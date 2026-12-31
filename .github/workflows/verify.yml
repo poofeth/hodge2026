@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install Python numeric helper (numpy)
+        run: python3 -m pip install --upgrade pip numpy
+
       - name: Install elan toolchain manager
         run: |
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
