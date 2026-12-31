@@ -61,4 +61,24 @@ Exact resultant elimination over `Q` in [verify_special_fibre_mf.py](../challeng
    (`36` smooth non-Fermat characteristic-0 Dwork sextic fourfolds over `Qbar`, including real smooth fibers at `psi = -0.810558417733...` and `psi = +0.628386238293...`).
 2. Verified across `16` split primes (`p in {19, 43, 73, 79, 109, 139, 193, 199, 229, 241, 313, 337, 349, 409, 421, 433}`), every such `4 x 4` `(2, 4)` matrix factorization projects **non-trivially onto `48` of the `360` persistent rank-1 level-4 blocks** (all `48` compatible with the `(Z/2)^5` pairing, while zero incompatible components appear).
 
-**Exact remaining open target on Track 5:** Extend from these `36` special characteristic-0 smooth non-Fermat Dwork fibers to a 1-parameter family of higher-rank or non-complete-intersection graded matrix factorizations defined over the quadratic base cover `u^2 = 1 - psi^6` (`Qbar(psi)[sqrt(1 - psi^6)]`).
+**Exact remaining open target on Track 5:** See Section 3 below for two explicit generic-`psi` rank-6 `(2, 4)` determinantal matrix factorizations spanning `450 / 1,170` persistent classes for every `psi`, leaving explicit generic-`psi` matrix factorizations open only for the `360` rank-1 `sqrt(1 - psi^6)` classes and the second `360` half of the rank-2 classes.
+
+---
+
+## 3. Two explicit generic-`psi` rank-6 `(2, 4)` determinantal matrix factorizations (`450 / 1,170` for every `psi`)
+
+Scanning the Gauss map of the `(Z/2)^5` cubic-fourfold quotient `Y_psi` isolates hyperplanes tangent at 6 nodes in general linear position (defect-1 determinantal cubic threefolds `C_psi = lambda Q + det M`), giving `6 x 6` graded Cramer/adjoint matrix factorizations
+
+$$
+A = \begin{pmatrix} M & \lambda I_3 \\ Q I_3 & -\operatorname{adj}(M) \end{pmatrix}, \qquad B = \begin{pmatrix} \operatorname{adj}(M) & \lambda I_3 \\ Q I_3 & -M \end{pmatrix}, \qquad A B = B A = F_\psi I_6
+$$
+
+with entry degrees `(2, 4)` in `x_0..x_5` valid **identically for every `psi`** ([verify_generic_fibre_mf.py](../challenges/track5_dwork_level4_and_monic_fano/verify_generic_fibre_mf.py)):
+
+1. **Family 1 (`90 / 90` rank-3 persistent classes, over `Q(psi, sqrt(psi^2 - 1))` with `tau + 1/tau = -2 psi`):**
+   $$
+   F_\psi = \left(\sum_{j=0}^5 x_j^2\right)\left(l_1^2 + l_2^2 + l_3^2 - l_1 l_2 - l_2 l_3 - l_3 l_1\right) + \det\begin{pmatrix} l_1 & \tau s_3 & s_2 \\ \tau^{-1} s_3 & l_2 & s_1 \\ 3 s_2 & 3 s_1 & 3 l_3 \end{pmatrix}.
+   $$
+   Verified across `16` primes on generic `psi`, its 6-fold Kapustin-Li supertrace lands strictly in persistent rank-3 blocks, and its `G_D x S_6` translates span all `90 / 90` rank-3 persistent classes.
+2. **Family 2 (`360 / 720` rank-2 persistent classes, over `Q(zeta_12)(psi, c)` with `c^3 - 3 c = 2 psi^3`):**
+   Setting `lambda = l_1 - c s_1`, `Q = l_1^2 + c l_1 s_1 + (c^2 - 3) s_1^2`, and `sigma = psi s_1` decomposes `F_psi = lambda Q + Z_0(sigma, l_2, s_2, l_3, s_3)` where `Z_0 = 2 sigma^3 + (l_2^3 - 3 l_2 s_2^2) + (l_3^3 - 3 l_3 s_3^2) - 6 sigma s_2 s_3 = det M_0` is an explicit `psi`-independent 6-nodal defect-1 cubic determinant over `Q(zeta_12)`. Verified across `16` primes `p == 1 mod 12` on generic `psi`, its `G_D x S_6` translates span `360` of the `720` rank-2 persistent classes (`450 / 1,170` total generic coverage).

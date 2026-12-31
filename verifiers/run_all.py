@@ -25,6 +25,7 @@ CHECKS = [
     ("Track 5: Characteristic-0 Level-4 Dwork Sextic Pencil & Monic Fano Covers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "eval_track5_dwork_level4.py", []),
     ("Track 5b: Dwork Order-12 Griffiths Tower, Gauss-Manin sqrt(1-psi^6) & Transposition Quotients", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_dwork_census.py", []),
     ("Track 5c: Special-Fiber Characteristic-0 (2,4) Matrix Factorizations on Dwork Sextic Fourfolds", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_special_fibre_mf.py", []),
+    ("Track 5d: Generic-Psi Rank-6 (2,4) Determinantal Matrix Factorizations on Every Dwork Fiber (450/1170)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_generic_fibre_mf.py", []),
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
