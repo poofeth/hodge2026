@@ -96,3 +96,11 @@ $$
 $$
 
 yielding an algebraic projector onto a rational variation of Hodge level 1 across all seven `S_9` pencils.
+
+---
+
+## 7. Davenport-Hasse rational 32D `M_8(H_Q)` descent, `Xi` on the projective carrier `Y`, and the curve-coniveau transfer criterion
+
+1. **Davenport-Hasse Galois descent to a single rational 32D `M_8(H_Q)` spin summand `H`:** Combining the `LG(4, 8)` cotangent zero-section compact identity tensor `1(-13)[-26] -> K(S_z) (x) K(S'_z)` (Euler number `16`), single-sign flips (`2F(m) + 1/t`), end interchanges `z' = 1/z`, and exact integer motivic Davenport-Hasse multiplication relations across all `[E : Q]` Galois units `t in (Z/NZ)^*` (`N in {36, 48, 72, 120, 126, 180}` across the 7 rows, zero CM-Hodge assumptions needed), the conjugates descend to a rational cohomological projector `H` of rank `32` (`M_8(H_Q)` simple left module, `H_Q = (-1, -1)_Q`, `(1 + 9 + 36 + 84 + 126) * 4 = 1024 = 32^2`, formalized in [Hodge_v2_Spin27_CarrierTransfer.lean](../lean_bundle/Hodge_v2_Spin27_CarrierTransfer.lean)) on the smooth projective completion `Y` (dimension `13` or `15`), satisfying `H ~= H^1(B, Q)` as rational weight-1 Hodge structures with algebraic even Clifford action.
+2. **All `U`-`H` Hodge tensors (including `Xi`) are algebraic on products of `S_9` and `Y`:** Because the inverse of the even Clifford map `oplus_{j even} Lambda^j U -> End(W)` is given by trace contraction against reversed words and `Lambda^9 U` is algebraic (Section 1), **every rational Hodge tensor formed from `U = T_9(1)` and `H` is represented by an algebraic cycle on `S_9^a x Y^b`**, including the `126` grade-4 alternating squares `sum_{|I|=4} s_I C_I^2 = Xi - 9 L^2` (as well as grade-1 `9` squares `= Xi`, grade-2 `36` squares `= Xi - 3 L^2`, and grade-3 `84` squares `= Xi + 5 L^2`).
+3. **Single-curve coniveau transfer reduction (`Transfer.curve`):** Because `H` is 32-dimensional simple over `Q` on a very general fiber and weight-1 Hodge morphisms between abelian varieties (`B` and `Jac(C)`) are unconditionally algebraic, **a single nonzero algebraic correspondence of codimension `r + 1` (`7` or `8`) on `C x Y` from any smooth projective curve `C` mapping `H^1(C)` nontrivially to `H` transfers every algebraic tensor cycle (including `Xi` and the two-surface Clifford class) from `Y` onto the Kuga-Satake abelian sixteenfold `B`**.
