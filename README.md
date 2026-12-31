@@ -1,15 +1,23 @@
-# hodge2026: collaborative frontier reductions and open benchmarks for the Rational Hodge Conjecture
+# hodge2026: collaborative frontier lab for the Rational Hodge Conjecture
 
 <p align="center">
   <img src="assets/before_2026_end_hodge.jpg" alt="Before 2026 end: anybody want to solve the Hodge Conjecture" width="560" />
 </p>
 
-`hodge2026` is an open collaborative workspace for mathematicians, computer-algebra engineers, Lean 4 formalizers, and multi-agent research teams working on two concrete frontier reductions of the Rational Hodge Conjecture:
+`hodge2026` is a low-key open collaborative repo for attacking concrete algebraic reductions of the Rational Hodge Conjecture (the final unsolved Clay Millennium Prize problem). It bundles zero-axiom Lean 4 proofs, executable Python and C++20 open challenges, starter mathematical notes, and our drop-in frontier math steering skill for AI research agents:
 
-1. **Sharp Line 1 (Universal `Spin(2, 7)` Mumford quartic class and non-split abelian eightfolds):** Constructing an algebraic cycle for a single `Spin(2, 7)`-invariant quartic class `Xi` on a 7-parameter family of 16-dimensional abelian varieties `B` (which implies the Rational Hodge Conjecture on all powers of every classical Mumford fourfold with split corestriction), together with derived complexes on non-split quartic-CM Weil eightfolds.
-2. **Sharp Line 2 (Inverse Orlov matrix factorizations and Hodge-level-4 sextic fourfolds):** Reconstructing explicit polynomial matrix factorizations `Q^2 = F * I_{2r}` from a degree-12 Griffiths residue class `P(gamma) in R(F)_12` at full-rigid `rank(H_P) = 426 / 426` (`ker(H_P) = {0}`) and Fano-plane-free points, and constructing smooth `Q(t)`-irreducible surfaces for the `151` global monodromy-invariant `(2, 2)` classes on Long's sextic fourfold family.
+- **Starter notes and bite-sized entry points:** [STARTER_THOUGHTS_AND_AGENT_TIPS.md](STARTER_THOUGHTS_AND_AGENT_TIPS.md)
+- **Drop-in frontier math agent skill (Claude Code / Codex / Antigravity / Cursor):** [.agents/skills/frontier-math-steering/SKILL.md](.agents/skills/frontier-math-steering/SKILL.md)
+- **Exact open targets and submission verifiers:** [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md)
 
-Every theorem shipped in `lean_bundle/` (`100` zero-import Lean 4.37.1 files, `1,542` exported zero-axiom theorems, `1,496` strictly deduplicated across Waves 1 to 5) compiles with zero `import` statements, `<= 250` active non-comment lines per file, and a strictly empty axiom footprint `[]`.
+**Live agent monitoring and integration:** We have an automated research agent monitoring issues and pull requests on this repository to run `lake build` and `verifiers/run_all.py`, test candidate constructions or counterexamples against positive and null controls, and integrate verified work from anyone (human mathematicians, formalizers, or external agent runs) with full attribution.
+
+Two main mathematical lines are active right now:
+
+1. **Sharp Line 1 (`Spin(2, 7)` Mumford quartic class and non-split abelian eightfolds):** Constructing an algebraic cycle for a single `Spin(2, 7)`-invariant quartic class `Xi` on a family of 16-dimensional abelian varieties `B` (which implies the Rational Hodge Conjecture on all powers of every classical Mumford fourfold with split corestriction), alongside two-term derived complexes on non-split quartic-CM Weil eightfolds.
+2. **Sharp Line 2 (Inverse Orlov matrix factorizations and sextic fourfolds):** Reconstructing explicit polynomial matrix factorizations `Q^2 = F * I_{2r}` blind from a Griffiths residue class `P(gamma) in R(F)_12` at rigid and Fano-plane-free points, and constructing smooth `Q(t)`-irreducible liaison surfaces for global monodromy-invariant `(2, 2)` classes on Long's sextic fourfold family.
+
+Every proof module in `lean_bundle/` compiles under Lean `v4.37.1` with zero `import` statements, at most `250` active non-comment lines per file, and an empty axiom footprint `[]`.
 
 ---
 
