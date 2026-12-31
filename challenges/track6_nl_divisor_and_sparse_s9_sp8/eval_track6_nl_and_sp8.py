@@ -11,10 +11,158 @@ Usage:
 """
 from __future__ import annotations
 
+from fractions import Fraction
+from itertools import combinations
 import json
 from math import isqrt
 import random
 import sys
+
+
+def verify_rational_spin16_connection_row1() -> dict[str, int | bool]:
+    """
+    Verify Thread 2's exact rational rank-16 Spin(2,7) differential system (1 - z) theta X = (A - z B) X
+    and horizontal 36-bivector Clifford Gram involution Gram^2 = I_36 in pure rational arithmetic on Row 1:
+      A_pos = (1/8, 1/5, 3/8, 2/5), B_pos = (1/12, 1/6, 1/4, 5/12).
+    """
+    A_pos = [Fraction(1, 8), Fraction(1, 5), Fraction(3, 8), Fraction(2, 5)]
+    B_pos = [Fraction(1, 12), Fraction(1, 6), Fraction(1, 4), Fraction(5, 12)]
+
+    # Partial-fraction residue h_j of p(X)/d(X) at X = b_j (distinct simple poles on Row 1):
+    def p_eval(x: Fraction) -> Fraction:
+        res = x
+        for a in A_pos:
+            res *= x * x - a * a
+        return res
+
+    u = [Fraction(1)] * 4
+    h = []
+    for j, bj in enumerate(B_pos):
+        denom = Fraction(1)
+        for k, bk in enumerate(B_pos):
+            if k != j:
+                denom *= bj * bj - bk * bk
+            else:
+                denom *= 2 * bj
+        h.append(p_eval(bj) / denom)
+    v = u + h
+
+    # Verify X + v^T G (X - D)^{-1} v == p(X) / d(X) at X = Fraction(3, 7):
+    x_test = Fraction(3, 7)
+    lhs = x_test + sum(2 * u[j] * h[j] * x_test / (x_test * x_test - B_pos[j] * B_pos[j]) for j in range(4))
+    d_test = Fraction(1)
+    for b in B_pos:
+        d_test *= x_test * x_test - b * b
+    assert lhs == p_eval(x_test) / d_test
+
+    # Build 9x9 skew matrices L, N for form G9 = [[0, I4, 0], [I4, 0, 0], [0, 0, 1]]:
+    L = [[Fraction(0)] * 9 for _ in range(9)]
+    for j in range(4):
+        L[j][j] = B_pos[j]
+        L[4 + j][4 + j] = -B_pos[j]
+    N = [[Fraction(0)] * 9 for _ in range(9)]
+    for i in range(8):
+        N[i][8] = v[i]
+    for j in range(4):
+        N[8][j] = -v[4 + j]
+        N[8][4 + j] = -v[j]
+
+    # Build 9 Clifford 16x16 generators on Lambda^*(Q^4): c_0..c_3, 2 c_0^T..2 c_3^T, parity P:
+    g: list[list[list[Fraction]]] = []
+    for i in range(4):
+        C = [[Fraction(0)] * 16 for _ in range(16)]
+        for mask in range(16):
+            if not (mask & (1 << i)):
+                low_bits = bin(mask & ((1 << i) - 1)).count("1")
+                C[mask | (1 << i)][mask] = Fraction(-1 if (low_bits & 1) else 1)
+        g.append(C)
+    for i in range(4):
+        CT = [[2 * g[i][c][r] for c in range(16)] for r in range(16)]
+        g.append(CT)
+    P_par = [[Fraction((-1 if (bin(r).count("1") & 1) else 1) if r == c else 0) for c in range(16)] for r in range(16)]
+    g.append(P_par)
+
+    def mm16(X: list[list[Fraction]], Y: list[list[Fraction]]) -> list[list[Fraction]]:
+        out = [[Fraction(0)] * 16 for _ in range(16)]
+        for r in range(16):
+            xr = X[r]
+            for k in range(16):
+                xrk = xr[k]
+                if xrk:
+                    yk = Y[k]
+                    for c in range(16):
+                        if yk[c]:
+                            out[r][c] += xrk * yk[c]
+        return out
+
+    # Spin Lie algebra lifts H, K:
+    trJ_half = sum(B_pos) / 2
+    H = [[-trJ_half if r == c else Fraction(0) for c in range(16)] for r in range(16)]
+    for j in range(4):
+        prod_jj = mm16(g[j], g[4 + j])
+        bj_half = B_pos[j] / 2
+        for r in range(16):
+            for c in range(16):
+                H[r][c] += bj_half * prod_jj[r][c]
+
+    K = [[Fraction(0)] * 16 for _ in range(16)]
+    for i in range(8):
+        prod_i8 = mm16(g[i], g[8])
+        vi_half = v[i] / 2
+        for r in range(16):
+            for c in range(16):
+                K[r][c] += vi_half * prod_i8[r][c]
+
+    # Verify exact Lie lift [H, g_i] == sum_j L_{j,i} g_j and [K, g_i] == sum_j N_{j,i} g_j for all i = 0..8:
+    for M_vec, M_spin in ((L, H), (N, K)):
+        for i in range(9):
+            comm = mm16(M_spin, g[i])
+            gi_M = mm16(g[i], M_spin)
+            for r in range(16):
+                for c in range(16):
+                    lhs_rc = comm[r][c] - gi_M[r][c]
+                    rhs_rc = sum(M_vec[j][i] * g[j][r][c] for j in range(9) if M_vec[j][i])
+                    assert lhs_rc == rhs_rc
+
+    # Descent matrices A = H + K, B = H + (I - Q) K - Q/2 with Q = (I - P_par)/2:
+    Q = [[(Fraction(1 if r == c else 0) - P_par[r][c]) / 2 for c in range(16)] for r in range(16)]
+    I_minus_Q = [[Fraction(1 if r == c else 0) - Q[r][c] for c in range(16)] for r in range(16)]
+    IQ_K = mm16(I_minus_Q, K)
+    A_mat = [[H[r][c] + K[r][c] for c in range(16)] for r in range(16)]
+    B_mat = [[H[r][c] + IQ_K[r][c] - Q[r][c] / 2 for c in range(16)] for r in range(16)]
+    D_res = [[A_mat[r][c] - B_mat[r][c] for c in range(16)] for r in range(16)]
+    D_sq = mm16(D_res, D_res)
+    for r in range(16):
+        for c in range(16):
+            assert D_sq[r][c] == D_res[r][c] / 2
+    # Since D_res * (2 D_res) = D_res, trace(2 D_res) equals rank(D_res) = 8:
+    rk_residue_at_1 = int(sum(2 * D_res[r][r] for r in range(16)))
+    assert rk_residue_at_1 == 8
+
+    # Verify 36 alternating bivectors 1/2 [g_i, g_j] satisfy Gram^2 == I_36 (pairing rank 36):
+    bivs = []
+    for i, j in combinations(range(9), 2):
+        ij = mm16(g[i], g[j])
+        ji = mm16(g[j], g[i])
+        bivs.append([[(ij[r][c] - ji[r][c]) / 2 for c in range(16)] for r in range(16)])
+    assert len(bivs) == 36
+    gram = [[Fraction(0)] * 36 for _ in range(36)]
+    for a_idx in range(36):
+        Ba = bivs[a_idx]
+        for b_idx in range(36):
+            Bb = bivs[b_idx]
+            tr = sum(Ba[r][k] * Bb[k][r] for r in range(16) for k in range(16) if Ba[r][k] and Bb[k][r])
+            gram[a_idx][b_idx] = tr / 16
+    for r in range(36):
+        for c in range(36):
+            val = sum(gram[r][k] * gram[k][c] for k in range(36) if gram[r][k] and gram[k][c])
+            assert val == (Fraction(1) if r == c else Fraction(0))
+
+    return {
+        "lie_lift_verified_generators": 9,
+        "residue_at_1_idempotent_rank": rk_residue_at_1,
+        "horizontal_clifford_bivector_gram_involution_rank": 36,
+    }
 
 
 def sp8_lie_basis() -> list[list[list[int]]]:
@@ -224,6 +372,10 @@ def main() -> int:
     det_b12 = 68 * (-68)
     assert det_b12 == -4624 and (-det_b12) == 68 * 68
 
+    # 6. Verify Thread 2's rational rank-16 Spin(2,7) connection (1 - z) theta X = (A - z B) X
+    #    and horizontal 36-bivector Clifford Gram involution Gram^2 == I_36 on Row 1:
+    spin16_conn = verify_rational_spin16_connection_row1()
+
     res = {
         "track": "track6_nl_divisor_and_sparse_s9_sp8",
         "status": "BASELINE_PASS",
@@ -237,6 +389,7 @@ def main() -> int:
             "net_tate_twist": net_tate_twist,
             "target_cohom_degree": 72 - 2 * net_tate_twist,
         },
+        "rational_spin16_connection_and_clifford_tensor": spin16_conn,
         "hodge_inflation_profile": {
             "generic_spin27": hodge_generic,
             "rank8_nl_divisor_Dv": hodge_nl_divisor,
