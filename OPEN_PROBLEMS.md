@@ -47,3 +47,23 @@ Each target below represents the exact verified frontier reached across Waves 1 
 - **Two open sub-challenges:**
   1. Construct a smooth sextic fourfold over `F_p` simultaneously achieving `cats = [6, 21, 56]`, exhaustive `F_2(F_p) = 0`, full rigid `rank(H_P) = 426 / 426` (`ker(H_P) = {0}`), and **trivial `GL_6` stabilizer** (`dim ker(M_F) = 0` modulo scalars, closing the `378 -> 426` or `423 -> 426` asymmetric gap).
   2. Develop a blind polynomial-time or sub-exponential syzygy / coupled Hessian-pencil inversion algorithm that recovers `Q^2 = F I_{2r}` when `ker(H_P) = {0}`, `C_{3,3}(F)` has full rank `56`, and `Aut(F) = {1}`.
+
+---
+
+## Target 5 (Added Dec 31, 2026): Characteristic-0 Hodge-level-4 Dwork sextic pencil multi-prime algebraization and 55-parameter monic Fano covers
+
+- **Verifier:** `python3 -B challenges/track5_dwork_level4_and_monic_fano/eval_track5_dwork_level4.py`
+- **Background:** See [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md). On the Dwork sextic fourfold pencil `F_psi = x_0^6 + ... + x_5^6 - 6 psi x_0...x_5` (`h^{4,0} = 1`), `1,170` to `1,290` primitive `(2, 2)` Hodge classes persist across every `psi` (including `360` explicit 1D `G_D`-character blocks `P_a = x^(a-1)` where `a` permutes `(1, 2, 3, 3, 4, 5)`), while `0 / 109,350` planes, `(2, 2, 3)` complete intersections, and coordinate-`P^3` sections survive even to first order.
+- **Concrete goals:**
+  1. **Multi-prime or symbolic `Qbar(psi)` non-Koszul matrix factorizations on Dwork size-1 blocks:** By Chevalley constructibility + Orlov + Polishchuk-Vaintrob, `HC(lambda)` holds in characteristic zero if and only if graded matrix factorizations `A B = B A = F_psi I_r` of one fixed shape realize `c P_a mod Jac(F_psi)_12` at infinitely many primes `p == 1 mod 6`. Because length `c >= 4` Koszul supertraces vanish identically, use `G_D`-equivariant symmetry, degree `7..10` colon syzygies `(Jac(F_psi) :_S P_a)` (`+90 / +222 / +346` Hilbert escape), and non-Koszul `(1, 5)` Ulrich, `(2, 4)`, or `(3, 3)` blocks across primes `p` (or over `Qbar(psi)`) to construct uniform-shape matrix factorizations for the Dwork-persistent classes.
+  2. **55-parameter and 20-parameter monic Fano cover exhaustion (`X_L = {H(x) + L(x, u)^{6/d} = 0} subset P^5`, `d in {2, 3}`):** Verify the `299`-class transfer on non-cyclic perturbations and formalize the single-node discriminant / Picard-Lefschetz exhaustion theorem `Hdg^2(X_L) = q_L^* Hdg^2(W) = Alg^2(X_L)` for very general monic `L`.
+
+---
+
+## Target 6 (Added Dec 31, 2026): Square-class rank-8 Noether-Lefschetz divisor semiregularity and sparse `S_9` `Spin(9)`-rigid `Sp_8` bundle modifications
+
+- **Verifier:** `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/eval_track6_nl_and_sp8.py`
+- **Background:** See [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md). In `T_9 ~= U^2 + <-1>^4 + <-2>`, every square-class divisor `D_v = v^perp` (`q(v) = -2 n^2`) carries the rank-8 Kuga-Satake theorem (`Xi|_{D_v}` algebraic with bounded degree) while shrinking `dim Hdg^2(B_t)` `1,200x` from `14,400` at `E_i^16` down to `12` (`9` exceptional). Simultaneously, `S_9` contains `7` sparse 5-monomial rank-9 hypergeometric subpencils (`6` finite-boundary with full `O(2, 7)` monodromy) where the 16D spinor local system `W_16` is physically rigid in `Spin(9)` (`32 + 32 + 8 - 72 = 0`) and balanced in Langlands-dual `Sp_8` (`16 + 20 = 36 = dim Sp_8`).
+- **Concrete goals:**
+  1. Compute `dim Ext^2(E_t, E_t)` and the full Buchweitz-Flenner Atiyah-trace rank of `sigma : Ext^2(E_t, E_t) -> sum_q H^{q,q+2}(B_t)` for a non-direct-sum `S_{22}` Killing-square convolution complex `E_t` on `B_t = A_t^+ x A_t^-` (`t in D_v`), testing full injectivity (`ker sigma = 0`, which propagates `Xi` across all `7` parameters).
+  2. Construct the algebraic 9-surface determinant `delta = det(T_9) in H^{18}(S_{9,lambda}^9, Q)` via length-9 Hecke modifications across the `7` sparse `S_9` pencils and test `Sp_8` (`36 / 36` open-orbit parabolic flag) isotropic-incidence modifications over `P^1` to realize `W_16` and `Theta_a` geometrically.

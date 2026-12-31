@@ -22,6 +22,8 @@ CHECKS = [
     ("Track 2: Non-Split Quartic-CM Eightfold 17-Adic & Moment Closure", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "eval_track2_eightfold.py", []),
     ("Track 3: Long's Sextic Fourfold 983 Smooth CIs & 151 Global Liaison", REPO_ROOT / "challenges" / "track3_long_global151_smooth_liaison" / "eval_track3_long_liaison.py", []),
     ("Track 4: C++20 Blind Inverse Orlov Matrix-Factorization Kernel", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "eval_blind_mf.py", ["--self-check"]),
+    ("Track 5: Characteristic-0 Level-4 Dwork Sextic Pencil & Monic Fano Covers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "eval_track5_dwork_level4.py", []),
+    ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
 ]
 
 

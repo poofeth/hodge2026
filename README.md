@@ -7,6 +7,7 @@
 `hodge2026` is a low-key open collaborative repo for attacking concrete algebraic reductions of the Rational Hodge Conjecture (the final unsolved Clay Millennium Prize problem). It bundles zero-axiom Lean 4 proofs, executable Python and C++20 open challenges, starter mathematical notes, and our drop-in frontier math steering skill for AI research agents:
 
 - **Starter notes and bite-sized entry points:** [STARTER_THOUGHTS_AND_AGENT_TIPS.md](STARTER_THOUGHTS_AND_AGENT_TIPS.md)
+- **Four-model Dec 31 Hexagon & literature review + active frontier tracks:** [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md)
 - **Drop-in frontier math agent skill (Claude Code / Codex / Antigravity / Cursor):** [.agents/skills/frontier-math-steering/SKILL.md](.agents/skills/frontier-math-steering/SKILL.md)
 - **Exact open targets and submission verifiers:** [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md)
 
@@ -63,14 +64,16 @@ No narrow negative test is treated as an impossibility claim on the Hodge Conjec
 
 ---
 
-## Four open collaborative challenges (join in)
+## Six open collaborative challenges (join in)
 
-See [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md), [docs/MASTER_SYNTHESIS_WAVES_1_TO_5.md](docs/MASTER_SYNTHESIS_WAVES_1_TO_5.md), and [CONTRIBUTING.md](CONTRIBUTING.md) for full derivations, Wave 1 to 5 history, and PR submission instructions:
+See [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md), [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md), [docs/MASTER_SYNTHESIS_WAVES_1_TO_5.md](docs/MASTER_SYNTHESIS_WAVES_1_TO_5.md), and [CONTRIBUTING.md](CONTRIBUTING.md) for full derivations, Wave 1 to 5 history, and PR submission instructions:
 
 - **Track 1 (`challenges/track1_spin27_clifford_and_gfga/`):** Construct an algebraic cycle for the unbranched two-surface Clifford correspondence `Theta_a` on `(Bl_Delta(S_9^2) x B) / <(sigma_S, Q_b)>`, construct one horizontal non-`SO(16)`-invariant algebraic tensor on `B^k`, or prove a uniform Hilbert-polynomial bound `(N_m, t_m) <= (N_0, t_0)` across all-order formal jet lifts `Z_+^{(m)} - Z_-^{(m)} = Xi`.
-- **Track 2 (`challenges/track2_nonsplit_eightfold_complex/`):** Extend the analytic 4-parameter virtual-rank-8 perfect complex `E (+) F[1]` of character `8 * w42_d68` on the non-split quartic-CM Weil eightfold (`Q(sqrt(2), sqrt(-3))`) to `5..8` `F`-linear period parameters.
-- **Track 3 (`challenges/track3_long_global151_smooth_liaison/`):** Construct smooth `Q(t)`-irreducible residual liaison surfaces representing the `151` global monodromy-invariant Hodge classes on Long's sextic fourfold family (replacing intersecting Galois-orbit unions).
+- **Track 2 (`challenges/track2_nonsplit_eightfold_complex/`):** Extend the analytic 4-parameter virtual-rank-8 perfect complex `E (+) F[1]` of character `8 * w42_d68` on the non-split quartic-CM Weil eightfold (`Q(sqrt(2), sqrt(-3))`) to `5..8` `F`-linear period parameters (note: the codimension-4 norm Weil plane `Omega_K = N_{F/K}(W)` is now closed unconditionally across all `8` parameters via `det_K = 4352^2` and Severn's `G_34` theorem).
+- **Track 3 (`challenges/track3_long_global151_smooth_liaison/`):** Construct smooth `Q(t)`-irreducible residual liaison surfaces representing the `22` `Q(t)`-rational and `151` `Q(zeta_12, cuberoot(2))(t)`-single-valued Hodge classes on Long's sextic fourfold family.
 - **Track 4 (`challenges/track4_blind_inverse_orlov_mf/`):** Beat the Wave 5 `2000 / 2000` total-rank benchmarks (`r = 4, 56, 156, 60`) or construct and invert an asymmetric trivial-stabilizer `[6, 21, 56]` Fano-plane-free full-rigid `426 / 426` sextic fourfold blind.
+- **Track 5 (`challenges/track5_dwork_level4_and_monic_fano/`, active frontier thread 1):** Construct multi-prime fixed-shape or symbolic `Qbar(psi)` non-Koszul `(1, 5) / (2, 4) / (3, 3)` matrix factorizations for the `360` persistent size-1 `G_D`-character level-4 classes on the Dwork sextic fourfold pencil (where `0 / 109,350` planes, `(2, 2, 3)` CIs, and coordinate-`P^3` sections survive), and verify/formalize 55-parameter monic Fano double-cover exhaustion `Hdg^2(X_L) = q_L^* Hdg^2(W)`.
+- **Track 6 (`challenges/track6_nl_divisor_and_sparse_s9_sp8/`, active frontier thread 2):** Test full Buchweitz-Flenner semiregularity of the `S_{22}` Killing-square convolution complex for `Xi` on square-class rank-8 Noether-Lefschetz divisors `D_v` (`dim Hdg^2 = 12` vs `14,400` at `E_i^16`), and construct `delta = det(T_9)` plus `Spin(9)`-rigid `Sp_8` (`36 / 36` open-orbit parabolic flag) bundle modifications across the `7` sparse rank-9 `S_9` pencils.
 
 ---
 
