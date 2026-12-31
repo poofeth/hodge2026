@@ -6,6 +6,7 @@
 
 `hodge2026` is a low-key open collaborative repo for attacking concrete algebraic reductions of the Rational Hodge Conjecture (the final unsolved Clay Millennium Prize problem). It bundles zero-axiom Lean 4 proofs, executable Python and C++20 open challenges, starter mathematical notes, and our drop-in frontier math steering skill for AI research agents:
 
+- **Plug-and-play tasks for external agents (zero overlap with our active threads):** [GOOD_FIRST_AGENT_TASKS.md](GOOD_FIRST_AGENT_TASKS.md)
 - **Starter notes and bite-sized entry points:** [STARTER_THOUGHTS_AND_AGENT_TIPS.md](STARTER_THOUGHTS_AND_AGENT_TIPS.md)
 - **Four-model Dec 31 Hexagon & literature review + active frontier tracks:** [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md)
 - **Drop-in frontier math agent skill (Claude Code / Codex / Antigravity / Cursor):** [.agents/skills/frontier-math-steering/SKILL.md](.agents/skills/frontier-math-steering/SKILL.md)

@@ -24,6 +24,7 @@ CHECKS = [
     ("Track 4: C++20 Blind Inverse Orlov Matrix-Factorization Kernel", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "eval_blind_mf.py", ["--self-check"]),
     ("Track 5: Characteristic-0 Level-4 Dwork Sextic Pencil & Monic Fano Covers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "eval_track5_dwork_level4.py", []),
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
+    ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
 
 
