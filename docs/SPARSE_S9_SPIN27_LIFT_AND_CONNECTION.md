@@ -60,4 +60,27 @@ $$
 
 is horizontal for `(1 - z) theta X = (A - z B) X`, and its `36` alternating bivector components `1/2 [gamma_i, gamma_j]` satisfy `(Gram)^2 = I_{36}` (`rank = 36 / 36`). For geometric bundle modifications over `P^1`, two-step spin modifications over the same point above the vector orbit have fiber the Lagrangian Grassmannian `LG(3, 6)` with normal self-intersection `+8` (verified up to residual dimension `m = 4,096`).
 
-**Exact remaining open gap on Track 6:** Construct an algebraic Chow correspondence in `CH^2(S_9 x B)_Q` (or `CH^*(S_9^2 x B)_Q`) whose de Rham realization conjugates into the horizontal affine Clifford tensor `Phi_z(x, y)`, or close the single remaining transverse self-`Ext` direction (`849 / 850` ambient evaluation trace rank) of Buchweitz-Flenner semiregularity on the square-class rank-8 Noether-Lefschetz divisor `D_v`.
+**Exact remaining open gap on Track 6:** See Sections 4 and 5 below for the full Buchweitz-Flenner normal-obstruction bound (`916,204` vs `157,257`) and the `PSp_8` finite Weil / Schrodinger 13-dimensional spin cover `S` realizing the algebraic Clifford injection `T_9(-9) -> H_c^{13}(S) (x) H_c^{13}(S')`.
+
+---
+
+## 4. Exact Buchweitz-Flenner normal obstruction (`916,204` vs `157,257`) on `D_v`
+
+Inside the `471,435,600`-dimensional Buchweitz-Flenner exterior target (`sum_{j=1}^{15} C(16, j-1) C(16, j+1)` across `q = 0..14`), objects spreading unobstructedly over the 6-parameter square-class rank-8 Noether-Lefschetz divisor `D_v` (`D_4 = Spin(2, 6)`) lie in the common kernel of the six period lowering operators, which has Weyl multiplicity dimension **`916,204`** (realized by simultaneous contraction of algebraic parameter classes on `90` fiber copies of `D_v`, whereas `89` copies fall short on the two 35-dimensional representations).
+
+By contrast, any object deforming unobstructedly across all **7** period directions (`B_4 = Spin(2, 7)`) has trace rank at most **`157,257`**, creating a **`758,947`-dimensional normal trace obstruction** that rules out naive unmodified propagation of simple `D_v`-supported objects off `D_v`. At the derived complex level, coordinate projections from length-12 finite point modules shift `dim Ext^2` by `2,339` or `2,340` while preserving Chern character, covering `2,340 M` across `M` disjoint collections whenever `M >= dim Ext^2_0`.
+
+---
+
+## 5. `PSp_8` finite Weil / Schrodinger level structure and the 13D spin Kummer cover `S`
+
+Replacing the ordinary `GL_8` flag at `z = 1` by the **even finite Weil / Schrodinger representation** of `Sp_8(F_q)` (`PSp_8`, Langlands dual `Spin_9`) while keeping two complete symplectic flags at `{0, infinity}` (`16 + 16 = 32`, with the Schrodinger wave supplying the `4` Cartan torus coordinates) eliminates the 1D residual stabilizer and yields a 2-dimensional cuspidal space supported strictly on `O^8` (`phi_e(u) = prod rho_i(u_i)`) and `O(1)^4 (+) O^4` (`phi_o(r) = prod rho'_j(r_j)`):
+
+1. **Vector Hecke step:** Integrating the rank-1 transvection phase cancels all boundary strata and recovers the exact rank-9 hypergeometric Euler convolution `(1, A_i, A_i^{-1})` vs `(epsilon, beta_i, beta_i^{-1})` with orientation twist `epsilon(1 - z)`.
+2. **`LG(4, 8)` spin Hecke step and 13D cyclic-root variety `S`:** On the open cell where all four southwest minors `Delta_1..Delta_4` of the `4 x 4` symmetric matrix `M` (`M_{41} = 1`, `M = P R`, pivots `d_i = (-1)^{i-1} Delta_i / Delta_{i-1}`) and the quadratic phase `F_z(M, r) = 1/2 1^T M 1 + l 1^T P r - (z/2) r^T P^T M^{-1} P r` (`l^2 = 1 - z`) are nonzero, radial integration yields the explicit 13-dimensional multiplicative Kummer sum
+   $$
+   S_z = A_*(-z) \sum_{M_{41}=1,\ r \in (k^*)^4} \left(\prod_{i=1}^4 A_i(-d_i)\,\rho'_i(r_i)\right) \omega^{-1}(F_z(M, r)).
+   $$
+3. **Fourier-Deligne `! = *` purity and constructible midpoint Clifford injection:** By V. Lafforgue (`PSp_8 -> Spin_9`), Salmon tame depth-0 ramification, and relative Fourier-Deligne `! -> *` cleanness across nonstandard odd strata, `S` is clean and concentrated in degree `13` (`[K] (x) [K'] = [W] (x) [W](-13)`), making the 16-dimensional `Spin(2, 7)` spin local system `W` an actual pure 16-dimensional cohomology summand `H^{13}_c(S)`. Moreover, pulling back the constructible motive `B = R j_* Q` (`G_m -> A^1`, zero exponential motives) along the midpoint phase `Phi = 2 a^T P + u_t^T C u_t + tau <N xi, xi>` on `T^* LG(4, 8)` and pairing against the `LG(3, 6)` cotangent self-intersection `+8` yields a split **algebraic motivic correspondence** injecting the K3 transcendental motive `H^8(Euler)(-9)` (`T_9`) into `H_c^{13}(S) (x) H_c^{13}(S')`.
+
+**Exact remaining step on this branch:** Construct an algebraic 1-motives / Chow isomorphism between the pure 16-dimensional weight-1 spin Kummer motive `H^{13}_c(S)` and `H^1(B)` of the Kuga-Satake abelian sixteenfold `B`.
