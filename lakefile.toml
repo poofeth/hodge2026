@@ -1,6 +1,6 @@
 name = "hodge2026"
 version = "0.1.0"
-description = "Collaborative frontier reductions, 100 zero-import zero-axiom Lean 4.37.1 modules (1484 theorems), and executable open challenges on Sharp Line 1 (Spin(2,7) Mumford & Weierstrass K3) and Sharp Line 2 (Inverse Orlov Matrix Factorizations & Sextic Fourfolds) of the Rational Hodge Conjecture."
+description = "Collaborative frontier reductions, 102 zero-import zero-axiom Lean 4.37.1 modules (1596 exported theorems), and executable open challenges on Sharp Line 1 (Spin(2,7) Mumford & Weierstrass K3) and Sharp Line 2 (Inverse Orlov Matrix Factorizations & Sextic Fourfolds) of the Rational Hodge Conjecture."
 keywords = ["math", "algebraic-geometry", "hodge-conjecture", "lean4", "formal-verification", "matrix-factorizations", "k3-surfaces"]
 homepage = "https://github.com/poofeth/hodge2026"
 license = "MIT"
@@ -111,5 +111,7 @@ roots = [
   "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeBallAndGrothendieck",
   "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeEightfoldDiscriminantAndReflections",
   "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeSixfoldConeAndSemiregularity",
-  "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeStage4UnboundedAndGrading"
+  "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeStage4UnboundedAndGrading",
+  "Hodge_v2_DworkFanoCensus",
+  "Hodge_v2_Spin27_CarrierTransfer"
 ]
