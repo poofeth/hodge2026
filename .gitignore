@@ -1,0 +1,10 @@
+.lake/
+build/
+__pycache__/
+*.pyc
+*.o
+*.so
+*.dylib
+scratch_probe/
+tmp/
+challenges/track4_blind_inverse_orlov_mf/blind_mf_eval_kernel

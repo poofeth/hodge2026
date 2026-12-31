@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these Lean 4 formalizations, verifiers, or open Hodge Conjecture benchmarks, please cite this repository."
+title: "hodge2026: Collaborative Frontier Reductions, 1,496 Zero-Axiom Lean 4 Theorems, and Executable Open Benchmarks for the Rational Hodge Conjecture"
+authors:
+  - family-names: "Barton"
+    given-names: "T.J."
+    alias: "poof"
+    orcid: "https://orcid.org/0009-0002-1182-9992"
+  - name: "DX Research Group"
+date-released: "2026-12-31"
+url: "https://github.com/poofeth/hodge2026"
+repository-code: "https://github.com/poofeth/hodge2026"
+license: MIT
