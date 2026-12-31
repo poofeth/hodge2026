@@ -1,69 +1,66 @@
-# Four open collaborative targets for the Rational Hodge Conjecture
+# Six open collaborative targets for the Rational Hodge Conjecture (post-audit edition)
 
-Each target below represents the exact verified frontier reached across Waves 1 to 5. Every target pairs with an executable baseline script under `challenges/` so contributors and automated research agents can test candidate witnesses locally and in GitHub Actions CI.
+Read [docs/STEPBACK_REVIEW_DEAD_ENDS_AND_HYPOTHESES.md](docs/STEPBACK_REVIEW_DEAD_ENDS_AND_HYPOTHESES.md) first for the cold three-model review (`GPT-6.3 Astra`, `Claude Opus 5.6`, `Gemini 4 Neon XHigh`), our 4-tier epistemic rubric (`[T1]` to `[T4]`), the list of retired/prior-art items to disregard, exact-scope dead ends, and active hypotheses `H1` to `H4`.
 
----
-
-## Target 1: Unbranched two-surface Clifford correspondence `Theta_a` or `GFGA` Hilbert-polynomial bound for `Xi`
-
-- **Verifier:** `python3 -B challenges/track1_spin27_clifford_and_gfga/eval_track1_spin27.py`
-- **Mathematical objective:** Prove rational algebraicity of the `Spin(2, 7)`-invariant quartic Hodge class `Xi in H^{2,2}(B, Q)` on a very general fiber of the 7-parameter family of 16-dimensional abelian varieties `B` (which implies the Rational Hodge Conjecture on all powers of every classical Mumford fourfold with split corestriction).
-- **Three equivalent positive routes proved in Wave 5:**
-  1. **Unbranched two-surface correspondence:** On the 20-dimensional quaternion-twisted quotient `(Bl_Delta(S_9^2) x B) / <(sigma_S, Q_b)>` (`b != a`) over the level-3 (`T_9 / 3 T_9`) or principally polarized mod-2 (`w^2 = a_3 f_0 D / R^3`, `chi(s) = (-1)^e Q_1^a Q_2^b`) global family, construct an algebraic cycle or derived object realizing `Theta_a = sum_{i<j} s_i s_j (t_i (x) t_j - t_j (x) t_i) (x) Psi J_i J_j Q_a in H^6(S_9^2 x B, Q)`, which satisfies `pr_{B,*}(Theta_a cup Theta_a) = -24 L^2 - 16 Xi`.
-  2. **Non-`SO(16)`-invariant horizontal cycle on `B^k`:** Construct one horizontal algebraic cycle on any power `B^k` whose spin-module tensor projection is not invariant under `SO(16)` (for example a global 7-fold of class `d L^[9] + c D`, where `D * D = 225,280 Xi + 1,239,040 L^[2]`). Its rotation Gram operator on `Lambda^3 V_9` (`dim = 84`) automatically projects out `Xi`.
-  3. **Uniform Hilbert-polynomial bound on formal determinantal jets:** Across the simultaneous flat integral determinantal jet lifts `Z_+^{(m)} - Z_-^{(m)} = Xi` over `Qbar[t_1..t_7] / (t_1..t_7)^{m+1}` (`m >= 1`), prove a uniform upper bound `(N_m, t_m) <= (N_0, t_0)` on the auxiliary bundle rank and ample twist. By Noetherian stabilization of constructible Hilbert-scheme jet images, Grothendieck `GFGA` (EGA III.5.4.1), and Artin approximation, uniform boundedness is logically equivalent to global rational algebraicity of `Xi`.
+Every target below pairs with executable baseline and control scripts under `challenges/` and `verifiers/`.
 
 ---
 
-## Target 2: Extending non-bundle derived complexes from 4 to 8 parameters on non-split quartic-CM eightfolds
+## Target 1 (`Hypothesis H1`): Residual `Spin(2, 7)` quartic class `Xi` via 4-fold Gysin slices `X_4 subset B`, `T_9` similarities, `Theta_a`, or relative Hilbert-component dominance
+
+- **Verifiers:** `python3 -B challenges/track1_spin27_clifford_and_gfga/eval_track1_spin27.py` and `python3 -B verifiers/verify_stepback_truth_and_reflections.py`
+- **Exact residual scope (`[T2]`/`[T3]`):** `Zheng 2612.06044` settles Mumford fourfolds where `F(i)` or `F(sqrt(-3))` embeds into `D`. Target 1 addresses the infinitely many **residual split-corestriction Mumford families** where neither embeds, anchored by our explicit benchmark `F = Q(zeta_7)^+` (`x^3 + x^2 - 2x - 1 = 0`, `disc = 49`), `D = (-11 - alpha + 7 alpha^2, -2)_F` (`Ram(D) = {inf_1, inf_2, P_1, P_2}` above `13`, `Cor_{F/Q}(D) ~= M_8(Q)`, `(Res_{F/Q}(D^0), -Tr(Nrd_D)) ~= V_9` over `Q`; see `Santini 2612.11244` for all-powers reduction from one exceptional class).
+- **Four concrete routes open:**
+  1. **4-fold complete-intersection singular-divisor Gysin slice (`i : X_4 subset B`):** Intersect `B` with `12` general ample divisors so `H^4(B, Q)` injects into `H^4(X_4, Q)` by Weak Lefschetz, and construct a singular divisor `D_sing subset X_4` whose resolution carries a divisor class pairing nontrivially with the primitive projection of `Xi|_{X_4}`.
+  2. **Direct `T_9 = U^2 (+) D_4(-1) (+) <-2>` Kuga-Satake / O'Grady-10 similarity:** Test whether multiplier-2 or multiplier-3 K3 Hodge similarities from singular O'Grady tenfolds (`Artsemyeu 2612.13168`) or quadratic K3 loci (`OpenAI Sept 30` rank-8 locus) extend to `T_9`.
+  3. **Unbranched two-surface Clifford correspondence `Theta_a`** on `(Bl_Delta(S_9^2) x B) / <(sigma_S, Q_b)>` (`pr_{B,*}(Theta_a cup Theta_a) = -24 L^2 - 16 Xi`) or one non-`SO(16)`-invariant horizontal algebraic cycle on `B^k`.
+  4. **Uniform relative Hilbert-component bound on formal determinantal jets (`[T2]` repaired `GFGA` equivalence):** Across simultaneous flat determinantal jet lifts `Z_+^{(m)} - Z_-^{(m)} = Xi` over `Qbar[t_1..t_7] / (t_1..t_7)^{m+1}`, bound `(N_m, t_m) <= (N_0, t_0)` inside a **finite union of bounded-degree relative Hilbert-scheme components**; by Krull intersection (`cap m^k = 0`) in the regular local completion plus Grothendieck `GFGA` and Artin approximation, this yields rational algebraicity of `Xi` up to fixed multiples (do not use descending constructible-image stabilization, which is false on `A^1 \ {1..j}`).
+
+---
+
+## Target 2 (`Hypothesis H4`): Extending non-split quartic-CM eightfold objects from 4 to `5..8` parameters
 
 - **Verifier:** `python3 -B challenges/track2_nonsplit_eightfold_complex/eval_track2_eightfold.py`
-- **Mathematical objective:** On the 8-parameter `F`-linear Weil eightfold family over `Q(sqrt(2), sqrt(-3))` with Hermitian polarization `h = (1, 1, -1, -68)`, construct a global algebraic cycle or derived perfect complex realizing the Weil class `W = X + 68 Y`.
-- **Exact constraints any construction must respect:**
-  - Every vector bundle of rank `1 <= R <= 7` is blocked at `r_2 <= 104`.
-  - At rank `8`, the unique full-support character `8 * w42_d68` (`r_2 = 100`, `BG = 26,112 > 0`) admits **no** slope-semistable torsion-free sheaf (ruled out by Bando-Siu admissible Hermitian-Einstein metrics, flat Bochner vanishing, and the 3D spherical site moment contradiction `E[tr A^3] = 1632 != 0`) and **no** locally free filtration with a line, projectively flat, or `theta`-only linear-factor graded piece (`17`-adic Newton valuations `v_17(b_{ij}) = 1_{i<4} + 1_{j<4}`).
-  - Virtual-rank-8 two-term perfect complexes `E (+) F[1]` exist analytically over a 4-parameter product subdomain (`1,584` nonzero coordinates verified) and lift to every finite jet order in all `8` directions. Extending a non-bundle perfect complex analytically or algebraically across `k in {5, 6, 7, 8}` parameters is the open target.
+- **Exact residual scope (`[T2]`):** Split Eisenstein `(4, 4)` Weil eightfolds and the codimension-4 norm plane `Omega_K = N_{F/K}(W)` (`det_K = 4352^2`) are closed by `Severn 2610.00387v2` plus `Schoen` compensation. Target 2 focuses strictly on the **non-split quartic-CM class `W = X + 68 Y` (`w_{42}`)** over `F = Q(sqrt(2), sqrt(-3))` with `h = (1, 1, -1, -68)`.
+- **Exact proved obstructions and open space:**
+  - Ranks `1 <= R <= 7` fail at `r_2 <= 104`; at rank `8`, `8 * w42_d68` admits no slope-semistable torsion-free sheaf (`E[tr A^3] = 1,632 != 0`) and no locally free filtration with a line, projectively flat, or `theta`-linear graded piece (`17`-adic Newton valuations `v_17(b_{ij}) = 1_{i<4} + 1_{j<4}`).
+  - **Open:** Extending two-term non-bundle derived complexes `E (+) F[1]` (verified analytically over `4` parameters) OR unstable rank-8 vector-bundle filtrations whose graded pieces all have rank `>= 2` and non-flat curvature (left untouched by the `17`-adic line/flat filtration proof) across `k in {5, 6, 7, 8}` parameters.
 
 ---
 
-## Target 3: Smooth `Q(t)`-irreducible residual liaison surfaces for Long's 151 global directions
+## Target 3: Explicit low-degree smooth `Q(t)`-irreducible surface equations for Long's `22` / `151` global directions
 
-- **Verifier:** `python3 -B challenges/track3_long_global151_smooth_liaison/eval_track3_long_liaison.py`
-- **Mathematical objective:** On Long's sextic fourfold family `X_t subset P^5` over `Q(t)`, all `983 / 983` local flat `(2, 2)` directions now have Singular-certified smooth mixed complete-intersection surface representatives (`(1,1,1)`, `(3,4,3)`, `(3,2,3)`, `(2,4,3)`, `(5,2,3)`, `(1,4,3)`, `(1,5,3)`) over the branch tower, and their Galois-orbit sums span all `151` global `Q(t)`-rational Hodge directions under `(Z/3)^4 x S_3` (order `486`).
-- **Why naive orbit unions fail smoothness:** Conjugate planes intersect along lines (`6 P . P' = -25`, intersection number `-4`), generic conjugate `(3, 3, 4)` surfaces intersect in points, and all `216` pairwise-disjoint smooth `(1, 1, 3)` conjugate pairs have opposite primitive classes (`6 P . P' = -225 = -6 P . P`, spanning `0` dimensions).
-- **Concrete goal:** Use residual algebraic liaison (`Y' = (G_1 = G_2 = G_3 = 0) \ cup_{g in O} S_g`) over `F_{1021}(t)` (`t = 340`) and `F_{1069}(t)` (`t = 409`) to construct smooth `Q(t)`-irreducible surfaces spanning all `151` global directions.
-
----
-
-## Target 4: Asymmetric trivial-stabilizer `[6, 21, 56]` Fano-plane-free full-rigid `426 / 426` blind matrix factorization
-
-- **Verifier:** `python3 -B challenges/track4_blind_inverse_orlov_mf/eval_blind_mf.py --self-check`
-- **Mathematical objective:** Given only `(F, P_target in R(F)_12)` on a smooth `GL_6(F_p)`-scrambled sextic fourfold `Z = {F = 0} subset P^5`, reconstruct polynomial matrix factorizations `A_m * B_m = B_m * A_m = F * I_{r_m}` whose weighted Kapustin-Li supertrace equals `c * P_target mod Jac(F)_12` (`c != 0 mod p`).
-- **Current Wave 5 `2000 / 2000` reference marks:**
-  - `w5_rung1_scrambled_333_deg27_cubic_ci` (`p = 157`, `hrank = 141`): `1` block, `total_rank = 4`.
-  - `w5_rung2_mixed_galois_112_plus_planes` (`p = 157`, `hrank = 318`): `7` blocks, `total_rank = 56`.
-  - `w5_rung3_fano_free_deg3_galois_rigid_426` (`p = 109`, `F_2 = 0`, `hrank = 426 / 426`): `13` blocks, `total_rank = 156` (proved minimal across `791,350` cubic-orbit unions).
-  - `w5_rung4_fano_free_maxcat_icosahedral_423` (`p = 109`, `cats = [6, 21, 56]`, `F_2 = 0`, `hrank = 423 / 426`): `15` blocks, `total_rank = 60`.
-- **Two open sub-challenges:**
-  1. Construct a smooth sextic fourfold over `F_p` simultaneously achieving `cats = [6, 21, 56]`, exhaustive `F_2(F_p) = 0`, full rigid `rank(H_P) = 426 / 426` (`ker(H_P) = {0}`), and **trivial `GL_6` stabilizer** (`dim ker(M_F) = 0` modulo scalars, closing the `378 -> 426` or `423 -> 426` asymmetric gap).
-  2. Develop a blind polynomial-time or sub-exponential syzygy / coupled Hessian-pencil inversion algorithm that recovers `Q^2 = F I_{2r}` when `ker(H_P) = {0}`, `C_{3,3}(F)` has full rank `56`, and `Aut(F) = {1}`.
+- **Verifiers:** `python3 -B challenges/track3_long_global151_smooth_liaison/eval_track3_long_liaison.py` and `python3 -B verifiers/verify_stepback_truth_and_reflections.py`
+- **Post-audit status (`[T2]`):** Rational algebraicity over `C` of all `983 / 983` generic Hodge classes on Long's sextic family `F_t` is **now proved** by admissible reflection-Fano quotients (`1,744 / 1,751` directions) plus `5` Shioda-Katsura join-divisor dimensions (`2` residual dims killed by `dF_t / dt`), alongside our `5,886 / 5,886` Singular-certified local smooth mixed complete-intersection representatives.
+- **Remaining explicit constructive target:** Exhibit explicit low-degree smooth `Q(t)`-irreducible residual liaison surface equations (`Y' = (G_1 = G_2 = G_3 = 0) \ cup_{g in O} S_g`) over `F_{1021}(t)` / `Q(t)` representing the `22` `Q(t)`-rational and `151` single-valued invariant directions without branch-tower orbit singularities.
 
 ---
 
-## Target 5 (Added Dec 31, 2026): Characteristic-0 Hodge-level-4 Dwork sextic pencil multi-prime algebraization and 55-parameter monic Fano covers
+## Target 4 (`Hypothesis H4`): Asymmetric `Aut(F) = {1}`, `[6, 21, 56]`, Fano-plane-free, full-rigid `426 / 426` blind matrix factorization
 
-- **Verifier:** `python3 -B challenges/track5_dwork_level4_and_monic_fano/eval_track5_dwork_level4.py`
-- **Background:** See [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md). On the Dwork sextic fourfold pencil `F_psi = x_0^6 + ... + x_5^6 - 6 psi x_0...x_5` (`h^{4,0} = 1`), `1,170` to `1,290` primitive `(2, 2)` Hodge classes persist across every `psi` (including `360` explicit 1D `G_D`-character blocks `P_a = x^(a-1)` where `a` permutes `(1, 2, 3, 3, 4, 5)`), while `0 / 109,350` planes, `(2, 2, 3)` complete intersections, and coordinate-`P^3` sections survive even to first order.
-- **Concrete goals:**
-  1. **Multi-prime or symbolic `Qbar(psi)` non-Koszul matrix factorizations on Dwork size-1 blocks:** By Chevalley constructibility + Orlov + Polishchuk-Vaintrob, `HC(lambda)` holds in characteristic zero if and only if graded matrix factorizations `A B = B A = F_psi I_r` of one fixed shape realize `c P_a mod Jac(F_psi)_12` at infinitely many primes `p == 1 mod 6`. Because length `c >= 4` Koszul supertraces vanish identically, use `G_D`-equivariant symmetry, degree `7..10` colon syzygies `(Jac(F_psi) :_S P_a)` (`+90 / +222 / +346` Hilbert escape), and non-Koszul `(1, 5)` Ulrich, `(2, 4)`, or `(3, 3)` blocks across primes `p` (or over `Qbar(psi)`) to construct uniform-shape matrix factorizations for the Dwork-persistent classes.
-  2. **55-parameter and 20-parameter monic Fano cover exhaustion (`X_L = {H(x) + L(x, u)^{6/d} = 0} subset P^5`, `d in {2, 3}`):** Verify the `299`-class transfer on non-cyclic perturbations and formalize the single-node discriminant / Picard-Lefschetz exhaustion theorem `Hdg^2(X_L) = q_L^* Hdg^2(W) = Alg^2(X_L)` for very general monic `L`.
+- **Verifier:** `python3 -B challenges/track4_blind_inverse_orlov_mf/eval_blind_mf.py --self-check` (compiles C++20 kernel and runs `1` live positive control + `3` planted negative controls)
+- **Open sub-challenges (`[T1]`/`[T2]`):**
+  1. Construct a smooth sextic fourfold over `F_p` simultaneously achieving full catalecticants `cats = [6, 21, 56]`, exhaustive `F_2(F_p) = 0`, full rigid `rank(H_P) = 426 / 426` (`ker(H_P) = {0}`), and **trivial finite projective automorphism group `Aut(F) = {1}`** (verify finite projective automorphisms explicitly, not only infinitesimal `dim ker(M_F) = 0`).
+  2. Develop a blind syzygy / coupled Hessian-pencil inversion solver recovering `A_m B_m = B_m A_m = F I_{r_m}` when `ker(H_P) = {0}`, `rank C_{3,3}(F) = 56`, and `Aut(F) = {1}`, or lower total matrix rank below `(4, 56, 156, 60)` on the locked Wave 5 rungs.
 
 ---
 
-## Target 6 (Added Dec 31, 2026): Square-class rank-8 Noether-Lefschetz divisor semiregularity and sparse `S_9` `Spin(9)`-rigid `Sp_8` bundle modifications
+## Target 5 (`Hypotheses H2 & H3`, redirected post-audit): Special `4 + 1` Hodge jumps in the 5D Dwork block `V_0` (`psi = 5/3`), `e = 2` weighted-conic Conte-Murre extraction on `W_6`, and coupled non-symmetric sextics
 
-- **Verifier:** `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/eval_track6_nl_and_sp8.py`
-- **Background:** See [docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md](docs/FOUR_MODEL_IDEATION_AND_ACTIVE_FRONTIERS.md). In `T_9 ~= U^2 + <-1>^4 + <-2>`, every square-class divisor `D_v = v^perp` (`q(v) = -2 n^2`) carries the rank-8 Kuga-Satake theorem (`Xi|_{D_v}` algebraic with bounded degree) while shrinking `dim Hdg^2(B_t)` `1,200x` from `14,400` at `E_i^16` down to `12` (`9` exceptional). Simultaneously, `S_9` contains `7` sparse 5-monomial rank-9 hypergeometric subpencils (`6` finite-boundary with full `O(2, 7)` monodromy) where the 16D spinor local system `W_16` is physically rigid in `Spin(9)` (`32 + 32 + 8 - 72 = 0`) and balanced in Langlands-dual `Sp_8` (`16 + 20 = 36 = dim Sp_8`).
-- **Concrete goals:**
-  1. Compute `dim Ext^2(E_t, E_t)` and the full Buchweitz-Flenner Atiyah-trace rank of `sigma : Ext^2(E_t, E_t) -> sum_q H^{q,q+2}(B_t)` for a non-direct-sum `S_{22}` Killing-square convolution complex `E_t` on `B_t = A_t^+ x A_t^-` (`t in D_v`), testing full injectivity (`ker sigma = 0`, which propagates `Xi` across all `7` parameters).
-  2. Construct the algebraic 9-surface determinant `delta = det(T_9) in H^{18}(S_{9,lambda}^9, Q)` via length-9 Hecke modifications across the `7` sparse `S_9` pencils and test `Sp_8` (`36 / 36` open-orbit parabolic flag) isotropic-incidence modifications over `P^1` to realize `W_16` and `Theta_a` geometrically.
+- **Verifiers:** `python3 -B challenges/track5_dwork_level4_and_monic_fano/eval_track5_dwork_level4.py`, `verify_dwork_census.py`, `verify_special_fibre_mf.py`, `verify_generic_fibre_mf.py`, and `verifiers/verify_stepback_truth_and_reflections.py`
+- **Prior-art retirement note:** Generic smooth Dwork off-`V_0` algebraicity and all `1,170 / 1,170` persistent mixed-degree CIs are already covered by `Chatzistamatiou 2008` (`arXiv:0804.2472` Thm 2.3), `Zheng 2612.04681` (Thm 24.1), and `lelong_ridge` (`rStation #163`). Disregard generic off-`V_0` existence!
+- **Three genuinely open level-4 sextic targets:**
+  1. **The 5D `G_D`-invariant `SO(5)` Dwork block `V_0` at Guillera's `psi = 5/3` and adjacent `4 + 1` rank-jump fibers (`Hypothesis H2`):** At `psi = 5/3` (`Long 2612.12762`), `V_0` splits `4 + 1` over `Q(sqrt(19))`, leaving a genuine 1D special `(2, 2)` Hodge class untouched by reflection-Fano transfer and `Lambda^5 V_0` determinant contractions. Construct an explicit algebraic surface or rank-4/6/8 matrix factorization on `X_{5/3}` whose `G_D`-averaged Griffiths residue has a nonzero coefficient on `x_0^2 x_1^2 x_2^2 x_3^2 x_4^2 x_5^2 mod Jac(F_{5/3})_12`.
+  2. **Effective `e = 2` weighted-conic Conte-Murre cycle extraction on `W_6 subset P(1^5, 2)` (`Hypothesis H3`):** Across the `107`-D moduli space of smooth non-Fermat, non-Dwork 3-reflection sextics (`1,400 / 1,751` directions reflection-settled), use the 3-fold `T` of `e = 2` weighted conics on `W_6 = X / tau` (`12 x 12` square system through a point) to extract explicit algebraic surfaces via `q^* f_*` without assuming unirationality of `W_6`.
+  3. **Coupled two-class non-symmetric level-4 sextic deformations (`Hypothesis H3`):** Take a linear combination `c_1 gamma_1 + c_2 gamma_2` of two non-symmetric primitive Koszul surface classes (`285..364` individual moduli inside `426`) and lift tangent directions in `ker(cdot (c_1 P_1 + c_2 P_2)) \ (T_{Z_1} + T_{Z_2})` to order `>= 2` via coupled higher-rank non-Koszul matrix factorizations.
+
+---
+
+## Target 6 (`Hypothesis H1`, redirected post-audit): Small-`Ext^2` `Spin(9)`-compatible (`q = 1`, `543`-D) objects on rank-8 NL divisors and multi-branch correspondences
+
+- **Verifiers:** `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/eval_track6_nl_and_sp8.py` and `verify_normal_nilpotence8_and_period_rigidity.py`
+- **Post-audit status (`[T2]`/`[T3]`, with 13D spin carrier parked as `[T4]` behind `GHC(6, 13, Y)`):**
+  - Weak semiregularity is falsified by `Tanaka 2612.11309`; saturated `X^{90}` locally free simple bundles `G` on `D_v` (`Long Thm 2 + Prop 16` & `Floccari Thm 3.5`) have central normal obstruction `o^7 != 0, o^8 = 0` (`916,204` vs `157,257`); single-moving-scalar-branch parabolic curve families on `P^1_t` are ruled out across all `7` sparse `S_9` rows (`excess 17/48, 5/18, 11/36, 25/72 > 0`); and the 13D `PSp_8` spin carrier stops at `GHC(6, 13, Y)`.
+- **Two high-value open constructive goals:**
+  1. **`q = 1` (`543`-D `B_4` inside `1,046`-D `D_4`) small-`Ext^2` bundles or complexes on `X` (`t in D_v`):** Since `q = 0` (`H^{0,2}`) has zero gap (`120 = 120`), engineer a twisted sheaf, hyperholomorphic bundle, or two-term complex carrying `Xi` whose `q = 1` (`H^{1,3}`) Atiyah trace lands strictly inside the `543`-D `Spin(9)` joint kernel (`o = 0`, enabling horizontal propagation across all `7` parameters).
+  2. **Multi-moving-branch or non-scalar-inertia Prym / Fano correspondences:** Construct a curve or Prym correspondence with `>= 2` moving branch points (or moving non-scalar inertia) escaping the 1-moving-branch parabolic Hermitian sign cut across the residual `Spin(2, 7)` locus.

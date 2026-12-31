@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   verify:
-    name: Zero-Import Zero-Axiom Lean 4.37.1 + Benchmark Suite
+    name: Zero-Import Zero-Axiom Lean 4.37.1 + Control Benchmark Suite
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -30,8 +30,8 @@ jobs:
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
-      - name: Build all 100 zero-import Lean 4.37.1 modules with Lake
+      - name: Build all zero-import Lean 4.37.1 modules with Lake
         run: lake build
 
-      - name: Run zero-axiom Lean audit and executable challenge verifiers
+      - name: Run zero-axiom Lean audit and positive/negative control verifiers
         run: python3 -B verifiers/run_all.py

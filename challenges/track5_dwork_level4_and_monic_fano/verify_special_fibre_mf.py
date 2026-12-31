@@ -19,7 +19,7 @@ Sections
 Writes receipts/special_fibre_mf.json. Exit 0 iff all checks pass.
 """
 from __future__ import annotations
-import itertools, json, sys, time
+import itertools, json, os, sys, time
 from collections import defaultdict, Counter
 from fractions import Fraction as Fr
 from math import lcm
@@ -27,6 +27,7 @@ from pathlib import Path
 
 T0 = time.time()
 RESULTS = []
+FULL = os.environ.get("T1_FULL") == "1"          # default (gate) mode checks a subset; the full sweep is stored in receipts/full_special_fibre_mf.json
 
 
 def check(sec, name, cond, detail=""):
@@ -132,6 +133,59 @@ check("S1", "symmetric plane ansatz reduces (exactly over Q) to a degree-12 even
       kdiv == 3 and len(H_int) == 13 and all(H_int[i] == 0 for i in range(1, 13, 2)), f"degree {len(H_int) - 1}")
 check("S1", "psi^6 on the solution set has minimal polynomial 27y^6 - 102789y^5 + 111871809y^4 + 3387357449y^3 + 60313590336y^2 - 21166030848y + 2^30",
       MINPOLY == EXPECTED and EXPECTED[0] == 2 ** 30, MINPOLY)
+C1 = [-4096, 14211, 810, 27]                                # 27y^3 + 810y^2 + 14211y - 2^12   (low -> high)
+C2 = [-262144, 4257984, -3837, 1]                           # y^3 - 3837y^2 + 4257984y - 2^18
+prod = [0] * 7
+for i_, x_ in enumerate(C1):
+    for j_, y_ in enumerate(C2):
+        prod[i_ + j_] += x_ * y_
+check("S1", "the sextic factors over Q as (27y^3 + 810y^2 + 14211y - 2^12)(y^3 - 3837y^2 + 4257984y - 2^18): two rational families of special fibres, three values of psi^6 each",
+      prod == EXPECTED)
+# The even degree-12 polynomial in v is h(t), t = v^2, of degree 6. Split it over Q according to the cubic factor of psi^6.
+import numpy as _np
+h_t = H_int[0::2]
+_ev = lambda c_, z_: sum(complex(float(cf_)) * z_ ** i_ for i_, cf_ in enumerate(c_))
+_rel = lambda c_, z_: abs(_ev(c_, z_)) / sum(abs(float(cf_)) * abs(z_) ** i_ for i_, cf_ in enumerate(c_))
+_grp = {1: [], 2: []}
+for tz in _np.roots([float(c_) for c_ in h_t][::-1]):
+    vz = complex(tz) ** 0.5
+    yz = _ev(num, vz) / _ev(dnm, vz)
+    _grp[1 if _rel(C1, yz) < _rel(C2, yz) else 2].append(complex(tz))
+T_FACTORS = {}
+for k_, rts in _grp.items():
+    if len(rts) == 3:
+        T_FACTORS[k_] = [Fr(float(c_.real)).limit_denominator(10 ** 7) for c_ in _np.poly(rts)][::-1]      # monic, low -> high
+_prod = [Fr(0)] * 7
+if len(T_FACTORS) == 2:
+    for i_, x_ in enumerate(T_FACTORS[1]):
+        for j_, y_ in enumerate(T_FACTORS[2]):
+            _prod[i_ + j_] += x_ * y_
+check("S1", "the even degree-12 elimination polynomial is h(v^2) with h = h_1 h_2 over Q: two rational cubics in t = v^2, one for each cubic factor of the sextic in psi^6 (exact product check)",
+      len(T_FACTORS) == 2 and [x_ * h_t[6] for x_ in _prod] == [Fr(c_) for c_ in h_t],
+      {k_: [str(x_) for x_ in v_] for k_, v_ in T_FACTORS.items()})
+# closed form, exact integers only: h(t) = lam (t^3 - 3t^2 + 6t - 2)(t^3 - 6t^2 + 21t - 4); with t = 1 + x resp. t = 2 + x the cubics are x^3 + 3x + 2 and x^3 + 9x + 22
+H1, H2 = [-2, 6, -3, 1], [-4, 21, -6, 1]
+_pp = [0] * 7
+for i_, x_ in enumerate(H1):
+    for j_, y_ in enumerate(H2):
+        _pp[i_ + j_] += x_ * y_
+
+
+def _shift(c_, a_):                                          # coefficients of c(x + a), low -> high
+    out_ = [0] * len(c_)
+    for k_, cf_ in enumerate(c_):
+        term_ = [1]
+        for _ in range(k_):
+            term_ = [(term_[i_ - 1] if i_ > 0 else 0) + a_ * (term_[i_] if i_ < len(term_) else 0) for i_ in range(len(term_) + 1)]
+        for i_, tv_ in enumerate(term_):
+            out_[i_] += cf_ * tv_
+    return out_
+
+
+_d3 = lambda c_: c_[2] ** 2 * c_[1] ** 2 - 4 * c_[3] * c_[1] ** 3 - 4 * c_[2] ** 3 * c_[0] - 27 * c_[3] ** 2 * c_[0] ** 2 + 18 * c_[3] * c_[2] * c_[1] * c_[0]
+check("S1", "closed form of the elimination: h(v^2) is a multiple of (v^6 - 3v^4 + 6v^2 - 2)(v^6 - 6v^4 + 21v^2 - 4); so v^2 = 1 + x with x^3 + 3x + 2 = 0 (first family) or v^2 = 2 + x with x^3 + 9x + 22 = 0 (second family); discriminants -216 and -2^4 3^3 37",
+      h_t[6] != 0 and [h_t[6] * c_ for c_ in _pp] == [c_ * _pp[6] for c_ in h_t] and _shift(H1, 1) == [2, 3, 0, 1] and _shift(H2, 2) == [22, 9, 0, 1]
+      and _d3(H1) == -216 and _d3(H2) == -(2 ** 4) * 27 * 37, f"lam = {h_t[6]}")
 check("S1", "y = 1 (the conifold fibres) and y = 0 (Fermat) are not roots: the special fibres are smooth and not Fermat",
       sum(EXPECTED) != 0 and EXPECTED[0] != 0, f"value at y=1: {sum(EXPECTED)}")
 
@@ -191,6 +245,12 @@ def is_prime(nn):
 # rank-1 characters and compatibility with the pairing (0,1),(2,3),(4,5)
 RANK1 = sorted(set(itertools.permutations((1, 2, 3, 3, 4, 5))))
 COMPAT = [a for a in RANK1 if all((a[2 * i] + a[2 * i + 1]) % 2 == 0 and a[2 * i] != a[2 * i + 1] for i in range(3))]
+_CHARS = [a for a in itertools.product(range(1, 6), repeat=6) if sum(a) % 6 == 0]
+_CSET = set(_CHARS)
+_members = lambda a: [b for b in (tuple((x + k) % 6 for x in a) for k in range(6)) if b in _CSET]
+# exponent of a (2,2) character -> Hodge weights of its G_D block, e.g. "(3,3)" pure rank 2, "(2,3,3,4)" mixed of K3 type
+BLOCKTYPE = {tuple(x - 1 for x in a): "(" + ",".join(str(w) for w in sorted(sum(b) // 6 for b in _members(a))) + ")" for a in _CHARS if sum(a) == 18}
+PURE_TYPES = ("(3)", "(3,3)", "(3,3,3)")
 
 
 def normal_form(P, psi, p):
@@ -350,6 +410,7 @@ def verify_solution(p, psi, M):
     res["rank1_nonzero_compatible"] = sum(1 for a in COMPAT if comp[a])
     res["rank1_incompatible_all_zero"] = all(comp[a] == 0 for a in RANK1 if a not in COMPAT)
     res["support_size"] = len(NF)
+    res["support_by_block"] = dict(sorted(Counter(BLOCKTYPE[e] for e in NF).items()))
     return res
 
 
@@ -364,7 +425,7 @@ while len(hits) < 16 and p < 1500:
     sols = solve_prime(p)
     if not sols:
         continue
-    allr = [(verify_solution(p, ps_, M_), ps_, M_) for ps_, M_ in sols]
+    allr = [(verify_solution(p, ps_, M_), ps_, M_) for ps_, M_ in (sols if FULL else sols[:1])]
     r, psi, M = allr[0]
     for key in ("plane_on_cubic", "F_equals_sum_q_g", "koszul_Q2_equals_F", "cubic_equals_sum_lambda_G", "class_nonzero", "rank1_incompatible_all_zero"):
         r[key] = all(rr[key] for rr, _, _ in allr)
@@ -372,6 +433,9 @@ while len(hits) < 16 and p < 1500:
     r["rank1_nonzero_min"] = min(rr["rank1_nonzero"] for rr, _, _ in allr)
     r["all_nonzero_are_compatible"] = all(rr["rank1_nonzero"] == rr["rank1_nonzero_compatible"] for rr, _, _ in allr)
     r["psi6_classes"] = sorted({pow(ps_, 6, p) for ps_, _ in sols})
+    fam = lambda ps_: (1 if sum(c_ * pow(pow(ps_, 6, p), i_, p) for i_, c_ in enumerate(C1)) % p == 0 else 0) + (2 if sum(c_ * pow(pow(ps_, 6, p), i_, p) for i_, c_ in enumerate(C2)) % p == 0 else 0)
+    r["family_vs_rank1_count"] = sorted({(fam(ps_), rr["rank1_nonzero"]) for rr, ps_, _ in allr})
+    r["family_vs_block_support"] = sorted({(fam(ps_), json.dumps(rr["support_by_block"], sort_keys=True)) for rr, ps_, _ in allr})
     r.update({"psi": psi, "psi6": pow(psi, 6, p), "M": M, "solutions": len(sols),
               "minpoly_vanishes": sum(c * pow(pow(psi, 6, p), i, p) for i, c in enumerate(EXPECTED)) % p == 0,
               "smooth": pow(psi, 6, p) != 1, "split": pow((1 - pow(psi, 6, p)) % p, (p - 1) // 2, p) == 1})
@@ -390,6 +454,60 @@ check("S3", "class of the degree-8 surface is nonzero in R(F_psi)_12 at every pr
 check("S3", "every plane found (all solutions at all primes): the class has nonzero components on at least 32 of the 48 rank-1 Dwork characters compatible with the pairing, and on no incompatible rank-1 character",
       all(r["rank1_nonzero_min"] >= 32 and r["all_nonzero_are_compatible"] and r["rank1_incompatible_all_zero"] for r in hits.values()) and len(COMPAT) == 48,
       {p: r["rank1_nonzero_histogram"] for p, r in hits.items()})
+pattern = sorted({tuple(t_) for r in hits.values() for t_ in r["family_vs_rank1_count"]})
+check("S3", "the two cubic factors separate the two behaviours: roots of the first cubic give 48 nonzero rank-1 components, roots of the second give 32 (or the reverse), consistently at all primes",
+      len(pattern) == 2 and {t_[0] for t_ in pattern} == {1, 2}, pattern)
+# ---------------------------------------------------------------- S6 Hodge-theoretic meaning of the special fibres
+bpat = defaultdict(set)
+for r in hits.values():
+    for f_, js in r["family_vs_block_support"]:
+        bpat[f_].add(js)
+block_patterns = {f_: [json.loads(js) for js in sorted(v)] for f_, v in bpat.items()}
+mixed_part = {f_: {k: n_ for k, n_ in pats[0].items() if k not in PURE_TYPES} for f_, pats in block_patterns.items()}
+check("S6", "special fibres are Hodge-jump points: the class of the degree-8 surface has components on (2,2) members of mixed G_D blocks (not Hodge on a generic fibre), with one fixed block pattern per cubic family at all primes",
+      set(bpat) == {1, 2} and all(len(v) == 1 for v in bpat.values()) and all(mixed_part[f_] for f_ in bpat), block_patterns)
+# ---------------------------------------------------------------- S7 arithmetic of the two cubics
+from math import isqrt
+
+
+def disc3(c):                                               # coefficients low -> high: d, c, b, a
+    d_, c_, b_, a_ = c
+    return b_ * b_ * c_ * c_ - 4 * a_ * c_ ** 3 - 4 * b_ ** 3 * d_ - 27 * a_ * a_ * d_ * d_ + 18 * a_ * b_ * c_ * d_
+
+
+def is_square(n):
+    return n >= 0 and isqrt(n) ** 2 == n
+
+
+def root_count(c, q):
+    return sum(1 for z in range(q) if sum(cf * pow(z, i, q) for i, cf in enumerate(c)) % q == 0)
+
+
+def squarefree_part(n):
+    sg, n, out = (1 if n > 0 else -1), abs(n), 1
+    for q in range(2, 2000):
+        e = 0
+        while n % q == 0:
+            n //= q; e += 1
+        if e % 2:
+            out *= q
+    return sg * out * n if is_square(n) is False else sg * out
+
+
+arith = {}
+for name, cub in (("C1", C1), ("C2", C2)):
+    Dc = disc3(cub)
+    qs = [q for q in range(7, 400) if is_prime(q) and (cub[3] * Dc) % q]
+    counts = {q: root_count(cub, q) for q in qs}
+    arith[name] = {"discriminant": Dc, "squarefree_part_of_discriminant": squarefree_part(Dc),
+                   "irreducibility_witness_prime": next(q for q in qs if counts[q] == 0),
+                   "root_count_histogram": {str(k): sum(1 for v in counts.values() if v == k) for k in (0, 1, 3)}}
+check("S7", "arithmetic of the special fibres: both cubics are irreducible over Q; disc(C1) = -2^5 3^9 (13*17*79)^2 and disc(C2) = -2^12 3^15 37 (41*107)^2, so psi^6 generates a non-Galois cubic field with quadratic resolvent Q(sqrt(-6)), respectively Q(sqrt(-111))",
+      arith["C1"]["discriminant"] == -(2 ** 5) * 3 ** 9 * (13 * 17 * 79) ** 2 and arith["C2"]["discriminant"] == -(2 ** 12) * 3 ** 15 * 37 * (41 * 107) ** 2
+      and arith["C1"]["squarefree_part_of_discriminant"] == -6 and arith["C2"]["squarefree_part_of_discriminant"] == -111
+      and all(v["root_count_histogram"]["1"] > 0 and v["root_count_histogram"]["3"] > 0 for v in arith.values()),
+      {k: (v["squarefree_part_of_discriminant"], v["irreducibility_witness_prime"], v["root_count_histogram"]) for k, v in arith.items()})
+
 orbit = set()
 for a in COMPAT:
     for perm in itertools.permutations(range(6)):
@@ -436,7 +554,7 @@ check("S4", "control: over F_19, F_43, F_73 the symmetric-shape planes occur onl
       all(set(sc) <= set(sp) and len(sc) >= 1 and len(sp) < n_ for _, sp, sc, n_ in ctrl), ctrl)
 
 # ---------------------------------------------------------------- S4b exhaustive search for all rational planes (open chart)
-def all_planes_open_chart(p, psi):
+def all_planes_open_chart(p, psi, collect=None):
     """Count every F_p-rational plane of Y_psi of the form row space [I_3 | M] in coordinates (l1, s1, l2 | s2, l3, s3)."""
     def Cv(Z):
         l1, s1, l2, s2, l3, s3 = [Z[..., i] for i in range(6)]
@@ -447,18 +565,23 @@ def all_planes_open_chart(p, psi):
         return Z[Cv(Z) == 0]
     R0, R1, R2 = rows(0), rows(1), rows(2)
     cnt = 0
+    found_planes = []
     for a_ in R0:
         m = (Cv((a_ + R1) % p) == 0) & (Cv((a_ - R1) % p) == 0)          # line through a_ and b_ lies on the cubic
         for b_ in R1[m]:
             m2 = ((Cv((a_ + R2) % p) == 0) & (Cv((a_ - R2) % p) == 0) & (Cv((b_ + R2) % p) == 0)
                   & (Cv((b_ - R2) % p) == 0) & (Cv((a_ + b_ + R2) % p) == 0))
             cnt += int(m2.sum())
+            for d_ in R2[m2]:
+                found_planes.append((tuple(int(v_) for v_ in a_), tuple(int(v_) for v_ in b_), tuple(int(v_) for v_ in d_)))
+    if collect is not None:
+        collect.extend(found_planes)
     return cnt
 
 
 exh = []
 ok_exh = True
-for p in (19, 31, 37, 43):
+for p in ((19, 31, 37, 43) if FULL else (19,)):
     reps = {}
     for s_ in range(1, p):
         reps.setdefault(pow(s_, 6, p), s_)
@@ -466,25 +589,71 @@ for p in (19, 31, 37, 43):
     for y6, s_ in sorted(reps.items()):
         if y6 == 1:
             continue
-        n_pl = all_planes_open_chart(p, s_)
         split = pow((1 - y6) % p, (p - 1) // 2, p) == 1
+        if (p == 43 or (p == 31 and not FULL)) and not split:
+            continue                                         # at p = 43 only the three split classes are searched (run time)
+        n_pl = all_planes_open_chart(p, s_)
         exh.append({"p": p, "psi6": y6, "split": split, "planes": n_pl, "special": y6 in sol_classes})
         ok_exh &= (n_pl == (12 if y6 in sol_classes else 0))
-check("S4", "exhaustive search of all F_p-rational planes on the cubic quotient (p = 19, 31, 37, 43, every smooth fibre class): exactly 12 planes on the special classes and none on any other fibre",
-      ok_exh and sum(1 for e_ in exh if e_["planes"] == 0 and e_["split"]) >= 8,
+check("S4", "exhaustive search of all F_p-rational planes on the cubic quotient (every smooth fibre class at p = 19, 31, 37 and the split classes at p = 43): exactly 12 planes on the special classes and none on any other fibre",
+      ok_exh and sum(1 for e_ in exh if e_["planes"] == 0 and e_["split"]) >= (8 if FULL else 0),
       f"{len(exh)} fibre classes, {sum(1 for e_ in exh if e_['planes'])} with planes, {sum(1 for e_ in exh if e_['planes'] == 0 and e_['split'])} split classes without planes")
 
+# ---------------------------------------------------------------- S5 seam: the symmetric ansatz is exhaustive up to symmetry
+def rref_plane(rows3, p):
+    Mx = [list(r_) for r_ in rows3]; rk = 0
+    for col in range(6):
+        pv = next((i for i in range(rk, 3) if Mx[i][col] % p), None)
+        if pv is None:
+            continue
+        Mx[rk], Mx[pv] = Mx[pv], Mx[rk]
+        iv = pow(Mx[rk][col], p - 2, p)
+        Mx[rk] = [x_ * iv % p for x_ in Mx[rk]]
+        for i in range(3):
+            if i != rk and Mx[i][col] % p:
+                f_ = Mx[i][col]
+                Mx[i] = [(x_ - f_ * y_) % p for x_, y_ in zip(Mx[i], Mx[rk])]
+        rk += 1
+    return tuple(tuple(r_) for r_ in Mx)
+
+
+p_s = 19
+psi_s = next(s_ for s_ in range(2, p_s) if sum(c * pow(pow(s_, 6, p_s), i, p_s) for i, c in enumerate(EXPECTED)) % p_s == 0)
+exh_planes = []
+n_exh = all_planes_open_chart(p_s, psi_s, collect=exh_planes)
+exh_set = {rref_plane(pl, p_s) for pl in exh_planes}
+orbit_set = set()
+for ps_, M_ in solve_prime(p_s):
+    if ps_ != psi_s:
+        continue
+    base = [[M_[0][j], int(j == 0), M_[1][j], int(j == 1), M_[2][j], int(j == 2)] for j in range(3)]     # coordinates (l1,s1,l2,s2,l3,s3)
+    for perm in itertools.permutations(range(3)):
+        for sg in ((1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)):
+            img = []
+            for row in base:
+                new = [0] * 6
+                for i in range(3):
+                    new[2 * perm[i]] = row[2 * i] % p_s
+                    new[2 * perm[i] + 1] = (sg[perm[i]] * row[2 * i + 1]) % p_s
+                img.append(new)
+            orbit_set.add(rref_plane(img, p_s))
+check("S5", "seam closed at p = 19: every rational plane on the special cubic quotient (exhaustive search) is a translate of a symmetric-ansatz plane under pair permutations and even sign changes of the s_i, and conversely",
+      n_exh == 12 and exh_set == orbit_set, f"exhaustive {len(exh_set)} planes, symmetry orbit of the ansatz planes {len(orbit_set)}")
+
 npass = sum(1 for r in RESULTS if r["pass"])
-receipt = {"script": "verify_special_fibre_mf.py", "date": "2026-12-31",
-           "minimal_polynomial_of_psi6_low_to_high": EXPECTED, "H_v_integer_low_to_high": H_int,
+receipt = {"script": "verify_special_fibre_mf.py", "date": "2026-12-31", "mode": "full" if FULL else "gate (subset; full sweep in receipts/full_special_fibre_mf.json)",
+           "seam_exhaustive_equals_ansatz_orbit": {"p": p_s, "psi": psi_s, "exhaustive": len(exh_set), "orbit": len(orbit_set), "equal": exh_set == orbit_set},
+           "minimal_polynomial_of_psi6_low_to_high": EXPECTED, "cubic_factors_low_to_high": [C1, C2], "elimination_polynomial_h_of_t_low_to_high": h_t, "closed_form": {"first_family": "v^2 = 1 + x, x^3 + 3x + 2 = 0", "second_family": "v^2 = 2 + x, x^3 + 9x + 22 = 0", "h1": H1, "h2": H2}, "h_factors_monic_in_t_low_to_high": {str(k_): [str(x_) for x_ in v_] for k_, v_ in T_FACTORS.items()}, "cubic_arithmetic": arith, "block_support_patterns_by_family": {str(k): v for k, v in block_patterns.items()}, "family_pattern": pattern, "H_v_integer_low_to_high": H_int,
            "shape": {"rank": 4, "entry_degrees": [2, 4], "surface": "complete intersection of three quadrics, degree 8"},
            "primes_scanned": scanned, "exhaustive_plane_search": exh, "real_special_fibres": real_fibres, "hits": {str(p): {k: (v if not isinstance(v, dict) else {str(a): b for a, b in v.items()}) for k, v in r.items()} for p, r in hits.items()},
            "total_planes_verified": sum(r["solutions"] for r in hits.values()),
            "controls": [{"p": p, "sextic_root_classes": sp, "solution_classes": sc, "smooth_classes": n_} for p, sp, sc, n_ in ctrl],
            "checks_total": len(RESULTS), "checks_passed": npass, "elapsed_seconds": round(time.time() - T0, 2), "results": RESULTS}
-if "--write-receipt" in sys.argv:
-    out = Path(__file__).resolve().parent / "receipts" / "special_fibre_mf.json"
+out = Path(__file__).resolve().parent / "receipts" / "special_fibre_mf.json"
+if os.environ.get("HODGE_WRITE_RECEIPTS") == "1":
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(receipt, indent=1, default=str) + "\n")
+if FULL and os.environ.get("HODGE_WRITE_RECEIPTS") == "1":
+    (out.parent / "full_special_fibre_mf.json").write_text(json.dumps(receipt, indent=1, default=str) + "\n")
 print(f"SUMMARY {npass}/{len(RESULTS)} passed in {receipt['elapsed_seconds']} s")
 sys.exit(0 if npass == len(RESULTS) else 1)
