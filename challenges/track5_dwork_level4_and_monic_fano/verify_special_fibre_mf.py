@@ -435,11 +435,50 @@ for p in (19, 43, 73):
 check("S4", "control: over F_19, F_43, F_73 the symmetric-shape planes occur only on fibres whose psi^6 is a root of the sextic (generic fibres have none)",
       all(set(sc) <= set(sp) and len(sc) >= 1 and len(sp) < n_ for _, sp, sc, n_ in ctrl), ctrl)
 
+# ---------------------------------------------------------------- S4b exhaustive search for all rational planes (open chart)
+def all_planes_open_chart(p, psi):
+    """Count every F_p-rational plane of Y_psi of the form row space [I_3 | M] in coordinates (l1, s1, l2 | s2, l3, s3)."""
+    def Cv(Z):
+        l1, s1, l2, s2, l3, s3 = [Z[..., i] for i in range(6)]
+        return (l1 * l1 * l1 - 3 * l1 * s1 * s1 + l2 * l2 * l2 - 3 * l2 * s2 * s2 + l3 * l3 * l3 - 3 * l3 * s3 * s3 - 6 * psi * s1 * s2 * s3) % p
+    free = np.array(list(itertools.product(range(p), repeat=3)), dtype=np.int64)
+    def rows(j):
+        Z = np.zeros((len(free), 6), dtype=np.int64); Z[:, j] = 1; Z[:, 3:] = free
+        return Z[Cv(Z) == 0]
+    R0, R1, R2 = rows(0), rows(1), rows(2)
+    cnt = 0
+    for a_ in R0:
+        m = (Cv((a_ + R1) % p) == 0) & (Cv((a_ - R1) % p) == 0)          # line through a_ and b_ lies on the cubic
+        for b_ in R1[m]:
+            m2 = ((Cv((a_ + R2) % p) == 0) & (Cv((a_ - R2) % p) == 0) & (Cv((b_ + R2) % p) == 0)
+                  & (Cv((b_ - R2) % p) == 0) & (Cv((a_ + b_ + R2) % p) == 0))
+            cnt += int(m2.sum())
+    return cnt
+
+
+exh = []
+ok_exh = True
+for p in (19, 31, 37, 43):
+    reps = {}
+    for s_ in range(1, p):
+        reps.setdefault(pow(s_, 6, p), s_)
+    sol_classes = {pow(ps, 6, p) for ps, _ in solve_prime(p)}
+    for y6, s_ in sorted(reps.items()):
+        if y6 == 1:
+            continue
+        n_pl = all_planes_open_chart(p, s_)
+        split = pow((1 - y6) % p, (p - 1) // 2, p) == 1
+        exh.append({"p": p, "psi6": y6, "split": split, "planes": n_pl, "special": y6 in sol_classes})
+        ok_exh &= (n_pl == (12 if y6 in sol_classes else 0))
+check("S4", "exhaustive search of all F_p-rational planes on the cubic quotient (p = 19, 31, 37, 43, every smooth fibre class): exactly 12 planes on the special classes and none on any other fibre",
+      ok_exh and sum(1 for e_ in exh if e_["planes"] == 0 and e_["split"]) >= 8,
+      f"{len(exh)} fibre classes, {sum(1 for e_ in exh if e_['planes'])} with planes, {sum(1 for e_ in exh if e_['planes'] == 0 and e_['split'])} split classes without planes")
+
 npass = sum(1 for r in RESULTS if r["pass"])
 receipt = {"script": "verify_special_fibre_mf.py", "date": "2026-12-31",
            "minimal_polynomial_of_psi6_low_to_high": EXPECTED, "H_v_integer_low_to_high": H_int,
            "shape": {"rank": 4, "entry_degrees": [2, 4], "surface": "complete intersection of three quadrics, degree 8"},
-           "primes_scanned": scanned, "real_special_fibres": real_fibres, "hits": {str(p): {k: (v if not isinstance(v, dict) else {str(a): b for a, b in v.items()}) for k, v in r.items()} for p, r in hits.items()},
+           "primes_scanned": scanned, "exhaustive_plane_search": exh, "real_special_fibres": real_fibres, "hits": {str(p): {k: (v if not isinstance(v, dict) else {str(a): b for a, b in v.items()}) for k, v in r.items()} for p, r in hits.items()},
            "total_planes_verified": sum(r["solutions"] for r in hits.values()),
            "controls": [{"p": p, "sextic_root_classes": sp, "solution_classes": sc, "smooth_classes": n_} for p, sp, sc, n_ in ctrl],
            "checks_total": len(RESULTS), "checks_passed": npass, "elapsed_seconds": round(time.time() - T0, 2), "results": RESULTS}

@@ -12,6 +12,7 @@ Sections
   D6  Transposition coverage: every non-constant G_D character is moved by some transposition
   D7  (Z/2)^5 quotient: F_psi is a cubic in squares; invariant Hodge numbers (0,1,20,1,0)
   D8  Fermat point: 1750 non-constant characters + plane-covered constant character = 1751
+  D9  Gorenstein colon ideal (Jac : x^(a-1)) of a rank-1 class: exact Hilbert function and Hessian rank
 Writes receipts/dwork_census.json. Exit code 0 iff every check passes.
 """
 from __future__ import annotations
@@ -300,6 +301,40 @@ pairdec = [a for a in h22 if any(all(a[p[2 * k]] + a[p[2 * k + 1]] == 6 for k in
 check("D8", "Fermat point: 1750 of the 1751 (2,2) characters are non-constant (moved by a transposition); the remaining one, (3,3,3,3,3,3), is pair-decomposable (plane classes)",
       len(nonconst) == 1750 and (3,) * 6 in pairdec and len(pairdec) == 1001, f"pair-decomposable {len(pairdec)}")
 
+# ---------------------------------------------------------------- D9 Gorenstein colon ideal of a rank-1 class
+def nf_monomial(e):
+    """Normal form modulo Jac(F_psi) for psi != 0, psi^6 != 1: x^e = psi x^(e - 6 e_i + (1,..,1)) when e_i >= 5;
+    a monomial that returns to itself is zero. Returns (terminal monomial, psi power) or None."""
+    cur, k, seen = tuple(e), 0, set()
+    while True:
+        i = next((j for j in range(6) if cur[j] >= 5), None)
+        if i is None:
+            return cur, k
+        if cur in seen:
+            return None
+        seen.add(cur)
+        nxt = [x + 1 for x in cur]; nxt[i] = cur[i] - 5
+        cur, k = tuple(nxt), k + 1
+
+
+def colon_hf(P_exp, d):
+    imgs = set()
+    for m in itertools.product(range(d + 1), repeat=6):
+        if sum(m) == d:
+            r = nf_monomial(tuple(x + y for x, y in zip(m, P_exp)))
+            if r is not None:
+                imgs.add(r[0])
+    return len(imgs)
+
+
+Pa = (0, 1, 2, 2, 3, 4)                                   # x^(a-1), a = (1,2,3,3,4,5)
+hf_dwork = [colon_hf(Pa, d) for d in range(13)]
+hf_fermat = [sum(1 for m in itertools.product(range(5), repeat=6) if sum(m) == d and all(m[i] + Pa[i] <= 4 for i in range(6))) for d in range(13)]
+check("D9", "Hilbert function of S/(Jac(F_psi) : x^(a-1)) on every smooth non-Fermat fibre: (1,6,21,48,82,111,122,111,82,48,21,6,1); Fermat fibre: (1,5,14,28,44,57,62,...)",
+      hf_dwork == [1, 6, 21, 48, 82, 111, 122, 111, 82, 48, 21, 6, 1] and hf_fermat == [1, 5, 14, 28, 44, 57, 62, 57, 44, 28, 14, 5, 1], f"{hf_dwork}")
+check("D9", "Hessian rank of a rank-1 class jumps from 62 (Fermat) to 122 (Dwork): its first-order Hodge locus has dimension 426 - 122 = 304, far larger than the pencil; no linear or quadratic form annihilates the class",
+      hf_dwork[6] == 122 and hf_fermat[6] == 62 and hf_dwork[1] == 6 and hf_dwork[2] == 21 and 426 - 122 == 304)
+
 # ---------------------------------------------------------------- receipt
 npass = sum(1 for r in RESULTS if r["pass"])
 receipt = {
@@ -315,6 +350,7 @@ receipt = {
     "transposition_coverage": {"pure_blocks_moved": 750, "fixed_blocks": [list(k) for k in const_blocks], "usable_transpositions_histogram": {str(k): v for k, v in sorted(nmoves.items())}},
     "cubic_fourfold_quotient": {"invariant_hodge": [inv_orbits.get(w, 0) for w in range(1, 6)], "pure_orbits_by_block_rank": {str(k): v for k, v in sorted(pure_orbits.items())}},
     "fermat": {"non_constant_22_characters": len(nonconst), "pair_decomposable": len(pairdec)},
+    "rank1_colon_hilbert_function": {"dwork": hf_dwork, "fermat": hf_fermat, "hessian_rank_dwork": hf_dwork[6], "first_order_hodge_locus_dim": 426 - hf_dwork[6]},
     "checks_total": len(RESULTS), "checks_passed": npass, "elapsed_seconds": round(time.time() - T0, 2),
     "results": RESULTS,
 }

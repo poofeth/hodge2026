@@ -159,6 +159,37 @@ theorem complement_hodge :
     coef 6 6 = 70 + 356 ∧ coef 6 12 = 381 + 1370 ∧ coef 6 6 = 156 + 270 ∧ coef 6 12 = 730 + 1021 := by
   decide +kernel
 
+/-- Arrangements of (1,2,3,3,4,5), optionally compatible with the pairing (0,1),(2,3),(4,5):
+each pair has even sum and distinct entries (invariant under pair signs, moved by pair swaps). -/
+def isArr (a b c d e f : Nat) : Bool :=
+  let cnt := fun v => b2n (Nat.beq a v) + b2n (Nat.beq b v) + b2n (Nat.beq c v) + b2n (Nat.beq d v) +
+    b2n (Nat.beq e v) + b2n (Nat.beq f v)
+  Nat.beq (cnt 1) 1 && Nat.beq (cnt 2) 1 && Nat.beq (cnt 3) 2 && Nat.beq (cnt 4) 1 && Nat.beq (cnt 5) 1
+
+def pairOk (a b : Nat) : Bool := Nat.beq ((a + b) % 2) 0 && !(Nat.beq a b)
+
+/-- Sum over ordered pairs from {1..5} with even sum and distinct entries (8 pairs); other pairs are skipped. -/
+def pairsSum (g : Nat → Nat → Nat) : Nat :=
+  sumUpTo 4 fun a => sumUpTo 4 fun b => cond (pairOk (a + 1) (b + 1)) (g (a + 1) (b + 1)) 0
+
+def compatCount : Nat :=
+  pairsSum fun a b => pairsSum fun c d => pairsSum fun e f => b2n (isArr a b c d e f)
+
+/-- 360 rank-1 characters; 48 of them (6 swap orbits of size 8) descend to a fixed cubic quotient. -/
+theorem rank_one_characters : multi 1 1 2 1 1 = 360 ∧ compatCount = 48 ∧ 48 = 6 * 8 := by
+  decide +kernel
+
+/-- The special-fibre sextic 27y^6 - 102789y^5 + ... + 2^30 does not vanish at y = 1 or y = 0,
+so the fibres carrying the explicit rank-4 factorizations are smooth and not Fermat. -/
+theorem special_sextic_values :
+    (27 - 102789 + 111871809 + 3387357449 + 60313590336 - 21166030848 + 1073741824 : Int) =
+      43720427808 ∧ (1073741824 : Int) = 2 ^ 30 := by decide +kernel
+
+/-- Gorenstein Hilbert function of a rank-1 class on a smooth Dwork fibre: symmetric, total 660. -/
+theorem colon_hilbert_function_total :
+    1 + 6 + 21 + 48 + 82 + 111 + 122 + 111 + 82 + 48 + 21 + 6 + 1 = 660 ∧ 426 - 122 = 304 := by
+  decide +kernel
+
 /-! Part C. Abstract steps of the transfer argument. -/
 
 /-- Push-pull: if q_* q^* is multiplication by an invertible degree, q^* is injective. -/

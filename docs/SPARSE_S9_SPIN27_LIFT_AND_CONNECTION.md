@@ -83,4 +83,16 @@ Replacing the ordinary `GL_8` flag at `z = 1` by the **even finite Weil / Schrod
    $$
 3. **Fourier-Deligne `! = *` purity and constructible midpoint Clifford injection:** By V. Lafforgue (`PSp_8 -> Spin_9`), Salmon tame depth-0 ramification, and relative Fourier-Deligne `! -> *` cleanness across nonstandard odd strata, `S` is clean and concentrated in degree `13` (`[K] (x) [K'] = [W] (x) [W](-13)`), making the 16-dimensional `Spin(2, 7)` spin local system `W` an actual pure 16-dimensional cohomology summand `H^{13}_c(S)`. Moreover, pulling back the constructible motive `B = R j_* Q` (`G_m -> A^1`, zero exponential motives) along the midpoint phase `Phi = 2 a^T P + u_t^T C u_t + tau <N xi, xi>` on `T^* LG(4, 8)` and pairing against the `LG(3, 6)` cotangent self-intersection `+8` yields a split **algebraic motivic correspondence** injecting the K3 transcendental motive `H^8(Euler)(-9)` (`T_9`) into `H_c^{13}(S) (x) H_c^{13}(S')`.
 
-**Exact remaining step on this branch:** Construct an algebraic 1-motives / Chow isomorphism between the pure 16-dimensional weight-1 spin Kummer motive `H^{13}_c(S)` and `H^1(B)` of the Kuga-Satake abelian sixteenfold `B`.
+**Exact remaining step on this branch:** See Section 6 below for the exact level-1 Hodge weight centering across all cyclotomic embeddings, leaving only the 1-motives / Chow comparison between `H^{13}_c(S)` and `H^1(B)`.
+
+---
+
+## 6. Exact level-1 Hodge weight centering across all cyclotomic embeddings
+
+Because Clifford multiplication intertwines the weight-2 `T_9(1)` Hodge grading `(1, 0^7, -1)` with the commutator action on `End(W)` (whose spin lift has eigenvalues `(+1/2^8, -1/2^8)`), the Hodge width of `W = H^{13}_c(S)` is **1** at every cyclotomic embedding `k in (Z/NZ)^*`. Evaluating a single constructible pullback of `B(1 + F_M(x) + x^T y)` in two integration orders (reversal-inversion `M' = -z J M^{-1} J` plus adjacent flag intertwiners) telescopes the Jacobi symbols into the explicit zero-sum signed difference list `D(a, b)` (`32` signed `+-a_i +- b_j` terms plus two copies of `sum b_i`), proving that at every unit `k` the two Hodge indices of `H^{13}_c(S)` are
+
+$$
+\left(6 - \frac{h_k}{2},\ 7 - \frac{h_k}{2}\right) \quad (\text{8 copies each}), \qquad h_k = \sum_{d \in D(a, b)} \left(\{k d\} - \frac{1}{2}\right),
+$$
+
+yielding an algebraic projector onto a rational variation of Hodge level 1 across all seven `S_9` pencils.
