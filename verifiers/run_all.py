@@ -23,6 +23,7 @@ CHECKS = [
     ("Step-Back Arbitration Suite: Residual Q(zeta_7)^+ Mumford V_9, F_oct 9-Reflection Closure & Unexplored Gates (20/20)", REPO_ROOT / "verifiers" / "verify_stepback_truth_and_reflections.py", []),
     ("Track 1: Spin(2,7) Quartic Class Xi & Two-Surface Clifford K3 Bridge", REPO_ROOT / "challenges" / "track1_spin27_clifford_and_gfga" / "eval_track1_spin27.py", []),
     ("Track 2: Non-Split Quartic-CM Eightfold 17-Adic & Moment Closure", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "eval_track2_eightfold.py", []),
+    ("Track 2b & 1b (Wave 2): Rank>=2 Unstable Filtrations, 2-Term Semi-Homogeneous M_4 Closure, and Unequal-Branch Row-2 Deg-12 Spin(2,7) Cover", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2_nonsplit_and_multibranch.py", []),
     ("Track 3: Long's Sextic Fourfold 983 Smooth CIs & 151 Global Liaison", REPO_ROOT / "challenges" / "track3_long_global151_smooth_liaison" / "eval_track3_long_liaison.py", []),
     ("Track 4: C++20 Blind Inverse Orlov Matrix-Factorization Kernel (Positive + 3 Negative Controls)", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "eval_blind_mf.py", ["--self-check"]),
     ("Track 5: Characteristic-0 Level-4 Dwork Sextic Pencil & Monic Fano Covers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "eval_track5_dwork_level4.py", []),

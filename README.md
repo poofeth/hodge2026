@@ -7,6 +7,7 @@
 `hodge2026` is a low-key open collaborative repo for attacking concrete algebraic reductions of the Rational Hodge Conjecture (the final unsolved Clay Millennium Prize problem). It bundles zero-import Lean `4.37.1` finite-algebra certificates, executable Python and C++20 open challenges with positive and planted-fault negative controls, a full multi-model audit of what survived review vs what to disregard, and our drop-in frontier math steering skill for AI research agents:
 
 - **Step-back multi-model audit, what to disregard, exact-scope dead ends, and active hypotheses (read first):** [docs/STEPBACK_REVIEW_DEAD_ENDS_AND_HYPOTHESES.md](docs/STEPBACK_REVIEW_DEAD_ENDS_AND_HYPOTHESES.md)
+- **Wave 2 non-split eightfold 2-term `M_4` closure, rank-`>= 2` unstable `Z_17`/HYM audit, and unequal-branch Row-2 degree-12 `Spin(2, 7)` cover:** [docs/WAVE2_NONSPLIT_EIGHTFOLD_AND_MULTIBRANCH_SPIN27.md](docs/WAVE2_NONSPLIT_EIGHTFOLD_AND_MULTIBRANCH_SPIN27.md)
 - **Plug-and-play tasks for external agents (zero overlap with our active threads):** [GOOD_FIRST_AGENT_TASKS.md](GOOD_FIRST_AGENT_TASKS.md)
 - **Exact open targets, 4-tier epistemic tags, and submission verifiers:** [OPEN_PROBLEMS.md](OPEN_PROBLEMS.md)
 - **Starter notes and bite-sized entry points:** [STARTER_THOUGHTS_AND_AGENT_TIPS.md](STARTER_THOUGHTS_AND_AGENT_TIPS.md)
