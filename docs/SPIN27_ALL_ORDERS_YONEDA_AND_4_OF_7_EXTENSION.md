@@ -356,3 +356,127 @@ with primitive component \(-32P_0/5\). In the node formula of the determinant no
 
 The lifting proof for the determinant applies at every order. On each allowed bundle lift the determinant can be kept fixed: if a lift changes it by a topologically trivial line, twist by the inverse 96th root of the change, using the formal Picard group. The complete intersection itself lifts by lifting its ample equations. Conversely an equisingular lift forces a lift of the bundle. The first-order period dimensions are therefore **0, 2 and 4**, respectively. The middle case gains the two further directions after quadratic ramification, by (2). For both new bundles the last three directions cannot enter even after ramification. The neutral block determinants impose their exact linear Hodge equations in the graph chart: the \((0,2)\) evaluation of a mixed line class on a graph is linear in the graph map, with no quadratic term. For the old bundle these equations cut out the origin. By full support of the unique node relation, preserving an adjoint defect locally requires preserving every node. These are local statements at the specified determinants. Systems with several independent defects or different central presentations are outside this comparison.
 
+
+
+---
+
+# A simple bundle with the full first trace inside the spin kernel
+
+## 1. Result
+
+On the marked Gaussian member of the actual spin family there is a simple ordinary vector bundle \(K\) with the following properties.
+
+* Its full rational Chern character is horizontal of Hodge type in the seven spin parameters. Its second character has nonzero component along the primitive quartic. Its first character is polar.
+* On **every** element of \(\operatorname{Ext}^2(K,K)\), the \(q=1\) trace lands in the specified 543-dimensional kernel. Its image has dimension **368**. A torsion-free precursor \(E\) of slope zero has image dimension **248** and normalized second character \(128 Z\).
+* If \(o_1,\ldots,o_7\) are the seven central obstruction classes, their subalgebra on either object is
+\[
+                \mathbb C[t_1,\ldots,t_7]/(t_1,\ldots,t_7)^6,\qquad t_i\mapsto o_i .
+\]
+In particular \(o_A^7=0\), indeed \(o_A^6=0\), while \(o_A^5\ne0\) for every nonzero complex direction \(A\). The rank string by powers is \(1,7,28,84,210,462,0\).
+
+These are large objects. The construction does not have small total \(\operatorname{Ext}^2\). It gives an example passing the full first-slice and seventh-power requirements with a surviving obstruction. Neither of these requirements, even together with horizontality of the entire character, implies propagation. This concerns the degree-two input to the first trace. The dual degree-14 input naturally sees the obstruction.
+
+The argument uses [the full contraction identity](TRACE.md) and the **linear** part of [the symmetric calculation](SYMMETRIC.md), Sections 3 to 6. It does not assume a solution of its mixed-product equations.
+
+## 2. A collection of lines and incidence weights
+
+Use \(B=E_i^{16}\) and the real symmetric marking. For one copy of the ball in Section 5 of the symmetric calculation use precisely the positive multiplicities \(m_S\) there, before enlarging its line scale to supply matrix channels. Use \(L_{8S}\) instead, that is, the line of Hermitian matrix \(8H\otimes S\), with \(H=\operatorname{diag}(1,-1)\). Its normalized sum character is \(\exp(128Z)\). Write \(h_i\) for individual first characters and \(o_i(A)=N_A h_i\). Here a subscript \(i\) on a line indexes a copy, distinct from a period index in the result above.
+
+For each edge of the lattice \(T-S=P_v\), join each copy at \(S\) to each copy at \(T\). Let \(W_e\subset Q\) be the two-dimensional space of scalar forms from the two copies of the row \(v\) on the elliptic factors. Then \(h_j-h_i\) has its scalar factors in \(W_e\), and \(F(P_v)\) generates \(\Lambda^2 W_e\). For every spin direction \(A\) there are signed weights \(b_e\in\Lambda^2 W_e\) with
+\[
+                     o_i(A)=\sum_{e\ {\rm at}\ i}\varepsilon_{ie} b_e ,
+                     \quad \varepsilon_{ie}=-\varepsilon_{je}.
+                                                               \tag{1}
+\]
+This is exactly (2) of the symmetric calculation and its finite version, applied to the derivative of the sum character. Divide an aggregated edge weight by \(m_S m_T\) to distribute it over all pairs. The two automatic directions have weight zero. The eighth direction \(I\) kills all the summands.
+
+Use 21 such graphs to test the whole normal algebra. Choose each unordered pair of inactive coordinate directions once. The corresponding chart is obtained by exchanging the old inactive indices with the new ones. A disjoint exchange of \(i,j\) uses the matrix \((I+g_i g_j)/\sqrt 2\), acting on both Hodge halves. Conjugation sends \(g_i\) to \(g_j\), \(g_j\) to \(-g_i\) and fixes the rest. The matrix is unitary and symplectic. It preserves \(L,Z\) and the eighth direction. For the product \(U\) of at most two such exchanges, \(U=W/\sqrt d\) with Gaussian integral \(W\), \(d=1,2,4\). The transformed Hermitian matrices \(8U(H\otimes S)U^*\) are even integral. Thus the transformed classes are still actual line classes on the *same* torus. The transformed rank-two difference has a rational Gaussian two-plane of scalar factors, since a common square root does not affect its span. The transformed (1) follows by equivariance. Let \(F_*\) be the direct sum over all vertices with their copies in all charts. It has rank \(21r\), with \(r\) the explicit [875-digit integer](receipts/18_balance.json). Its normalized character is still \(\exp(128Z)\).
+
+Every graph on its types is connected. The inward argument of Section 4 of the symmetric calculation gives a path to the box. Inside it the basis steps reduce the coordinates to zero. Each individual copy has an incident edge. All charts share the trivial line as a type. To make the labeled graph connected, also join copies of this trivial vertex from different charts by auxiliary edges of weight zero. These extra links will be specified separately to avoid identifying equal-type diagonal entries by an invalid argument.
+
+## 3. Bind the restrictions on the full Ext group
+
+First use all ordinary edges, whose endpoints have different classes. The ratio of the two endpoint lines pulls back from a nondegenerate line on an abelian surface quotient. Here is a direct justification. Its Hermitian matrix has rank two, trace zero and a Gaussian rational kernel. Over the Gaussian integers the saturated kernel is a direct summand of the lattice, since that ring is a principal ideal domain. Choose a Gaussian unimodular basis adapted to it. The matrix then has a nondegenerate two-by-two block and a zero block. The even representatives ensure actual pullback. The surface block has index one. Denote the connected kernel by \(D_e\simeq E_i^{14}\). Its space of scalar one-forms is \(Q/W_e\).
+
+In translates of \(D_e\) take all coordinate abelian fourfolds from a fixed product splitting of \(D_e\), each translated independently in \(B\). For each \(j\le4\) the simultaneous restrictions of \(H^j(\mathcal O_{D_e})\) to these fourfolds are injective. Each exterior coordinate occurs in one of the four-coordinate subsets. The difference line restricts trivially on each translate of \(D_e\), and is trivial on a neighborhood of that fiber by local triviality downstairs. For each selected fourfold \(Y\) use the quotient
+\[
+              L_i\oplus L_j\longrightarrow i_{Y*}(L_i|_Y)
+\]
+given by the two restrictions with coefficients 1 and 1 in a chosen local identification. Set the map to zero on every other summand. For the auxiliary zero-weight edges joining trivial lines take any translated coordinate fourfold and the same sum of restrictions. All chosen fourfolds, including any later additions, can be made disjoint. They are a finite list and the difference of two fourfolds has dimension at most eight in the sixteenfold.
+
+Let \(G\) be the direct sum of these quotients and the corrections in Section 5. Put
+\[
+                    0\longrightarrow E\longrightarrow F_*
+                           \xrightarrow{\pi}G\longrightarrow0.        \tag{2}
+\]
+Each component map is surjective, hence so is \(\pi\). The support has codimension 12. By the local Koszul resolution \(\operatorname{Ext}^j(G,F_*)=0\) for \(j<12\). For \(x\in\operatorname{Ext}^j(E,E)\), \(j=0,2,4\), its composite into \(F_*[j]\) therefore has a unique extension \(x_F:F_*\to F_*[j]\). Complete the square to a map of triangles. It gives \(x_G:G\to G[j]\) with \(x_G\pi=\pi[j]x_F\). Signs on the last map of the shifted triangle do not affect this square. The disjoint components of \(G\) have no cross Ext groups.
+
+Write \(x_i\in H^j(\mathcal O_B)\) for a diagonal entry of \(x_F\). At an ordinary link, evaluate the square on its two inputs and project to its quotient. The restrictions of the two cross entries between those inputs vanish. Indeed their groups are the cohomology of the index-one surface line times scalar cohomology of the kernel. They have positive cohomological degree on the surface and restrict to zero on the fiber by the product formula. The two composites with \(x_G\) agree after local identification of the input lines. This is an equality in \(H^j(\mathcal O_Y)\), because precomposition from a locally free line to this supported sheaf is computed on \(Y\) and can be checked in the indicated neighborhood. It follows that \(x_i|_Y=x_j|_Y\) for all the chosen fourfolds on this edge. Consequently for \(j=2,4\),
+\[
+                  x_i-x_j\ \in\ W_e\wedge\Lambda^{j-1}Q ,
+       \qquad b_e\wedge(x_i-x_j)=0 .                                 \tag{3}
+\]
+The argument applies to arbitrary Ext inputs. No splitting of the entire Ext algebra has been assumed.
+
+For simplicity take \(j=0\). Different types have no Hom, since a nontrivial zero-slope line admits no section. On each ordinary link \(x_G\) is scalar on that quotient. The functional on an input multiplicity space is just its chosen coordinate. The compatibility square forces that row of the endomorphism of the multiplicity space to be the scalar times the coordinate row. It forces the same scalar on the row at the other endpoint. This argument applies in the **whole** multiplicity space of that type, even if the same line occurs in several charts. Every copy has an ordinary edge. Thus the endomorphism is diagonal and constant on every connected component of the ordinary graph. The auxiliary sums of two coordinates on trivial lines now identify these constants. An endomorphism of \(E\) mapping to zero on \(F_*\) is zero by the inclusion in (2). This proves simplicity.
+
+
+## 4. First trace and exact nilpotence order
+
+In cohomological degrees below 12, restriction of a locally free sheaf's cohomology to the complement of the supports is injective by local cohomology and depth. Use algebraic coherent cohomology for this step. On that complement \(E=F_*\), and the morphisms there agree. By functorial restriction of the Atiyah class, for \(j=2,4\) and \(q+j<12\),
+\[
+                    \sigma_q(x)=\sum_i h_i^q x_i/q!.
+\]
+Thus for \(q\ge1\) the lowering \(N_A\sigma_q(x)\) vanishes. To see this substitute (1). On an edge the two contributions differ by \(b_e\) times
+\(h_i^{q-1}x_i-h_j^{q-1}x_j\). This vanishes by (3) and \(b_e\wedge(h_i-h_j)=0\). The eighth lowering is already zero on all lines. On degree two this gives **upper rank 248** for \(q=1\) by [the joint kernel calculation](TWISTOR.md). Central mixed words differentiate \(\operatorname{ch}_2(E)=128\,\operatorname{rank}(E)Z\), giving the matching lower rank. The zeroth trace is onto since the rank is nonzero. In fact the two traces have joint image \(\Lambda^2Q\oplus K_8\). The scalar words have zero first trace since \(c_1=0\), and the mixed words have zero zeroth trace.
+
+For \(x\in\operatorname{Ext}^4(E,E)\) use \(q=6\), where \(6+4<12\). By [full contraction](TRACE.md),
+\[
+               \operatorname{tr}(o_A^6 x)=N_A^6\sigma_6(x)=0.
+\]
+Serre duality gives \(o_A^6=0\). Polarization works since the obstruction classes are even and central. All degree-six monomials in them vanish.
+
+For the converse through degree five, restriction to the open complement detects each diagonal line product in \(H^{2k}(\mathcal O_B)\), since \(2k<12\). Fix one chart with its five active variables \(a_j\). On the vertices \(S=\sum b_j C_j\) the obstruction is, up to a common nonzero scalar and the change of basis, \(\sum a_j b_j F(I_8)\). This follows from the Clifford anticommutators. All vectors of integers with absolute sum at most five occur in the ball. The form \(F(I_8)^k\) is nonzero through degree eight. A homogeneous relation of degree \(k\le5\) would therefore vanish on the integer points \(b\) of the degree-\(k\) simplex in the five active coordinates, with all inactive variables set to zero. Such evaluation is injective. For instance on the hyperplane \(\sum b_j=k\), the polynomials \(\prod_j\binom{b_j}{m_j}\) with \(\sum m_j=k\) are the cardinal basis there, and homogenization identifies that polynomial space with homogeneous degree \(k\). Signed coordinate changes can be absorbed in the \(b_j\). Every monomial of degree through five uses at most five variables and hence occurs on at least one of the 21 charts. So there is no relation. This proves the exact algebra. [The link checks](receipts/22_links.json) verify the exterior identities and the depth windows. [The rotation and interpolation checks](receipts/23_bundle.json) verify all charts and the power ranks.
+
+## 5. Making the entire character horizontal
+
+Restricted low traces are unaffected by any additional quotient supported on disjoint smooth fourfolds. The purpose of this freedom is to control the top five Chern components in (2). The correction has a finite positive realization.
+
+For \(s=12,\ldots,16\), let \(H_s\) be the rational classes of type \((s,s)\) on the Gaussian torus. The classes of translates of Gaussian coordinate subgroups of dimension four and of their Gaussian linear changes of coordinates span \(H_{12}\) over the rationals. Here is a concrete proof. In the standard complex coframe such a subgroup class, up to a positive rational factor and the fixed exterior convention, is the Hermitian tensor \(w\bar w^t\) of a decomposable twelve-vector. Any rational Gaussian twelve-plane defines a subgroup by taking the connected kernel of integral Gaussian equations after clearing denominators. Diagonal matrix units come from coordinate planes. For two twelve-subsets \(I,J\), pair their unmatched indices arbitrarily. Wedge their common indices with the vectors \(e_i+z_i e_{j(i)}\) for \(i\in I\setminus J\), taking \(z_i\in\{1,-1,i,-i\}\). In \(w\bar w^t\), finite Fourier projection to the character using every phase with exponent one isolates the entry with all replacements on the first side and none on the second. Its conjugate gives the reverse entry. The two real Hermitian combinations span the two real coordinates. These are actual rational cohomology classes up to the constant convention. Equivalently the real span is the whole real \((12,12)\) space and the generators are rational, which proves the rational assertion by linear independence.
+
+Hard Lefschetz on the torus implies \(\theta^{s-12}H_{12}=H_s\) for these \(s\). For example every Lefschetz string reaching degree \(2s\) in these high degrees already passed through degree 24, and the decomposition is rational and respects type. Choose a finite spanning set of the indicated subgroups \(Y\). Allow the five integers \(a=3,4,5,6,7\). The character vectors
+\[
+                  [Y]e^{a\theta}=\operatorname{ch}(i_{Y*}\mathcal O_Y(a\theta))
+\]
+span the direct sum of the five \(H_s\). The equality follows from Riemann-Roch and trivial tangent bundles. The spanning statement follows from the five-by-five Vandermonde matrix and the preceding surjections. The same formula with the restricted first character in place of \(a\theta\) holds for each ordinary link quotient.
+
+For a fixed \(Y\) the orbit sum over coordinate phases and permutations preserving the product polarization is a positive multiple of \(\theta^{12}\): the phases remove off-diagonal entries, and the permutations equalize diagonal entries. Its twist sum for fixed \(a\) is therefore horizontal. Express the negative of the total link character in the rational span above. Replace all negative coefficients by adding sufficient multiples of these orbit sums, one generator at a time. The sum of link and correction characters is now polar. Clear denominators by repeating *all* prescribed link and correction quotients on new, disjoint translates. This changes neither the input rank nor any required link equation.
+
+Each extra quotient is available from the trivial-line summands of \(F_*\). The restrictions of \(\mathcal O_B(a\theta)\) are globally generated for these \(a\). Five general sections have no common zero on a fourfold by the dimension of the incidence, so five trivial summands suffice. There are more than five of them. They can be used repeatedly because all supports are disjoint. The original link rows still force simplicity. Consequently the full character of \(E\) is the difference of \(21r\exp(128Z)\) and a polar class supported in degrees at least 24. Its full character remains Hodge along the seven parameters. No such assertion is needed about the individual quotient sheaves.
+
+## 6. Passage to a simple vector bundle
+
+Take \(E_0=E\). For \(j=0,\ldots,10\) choose a sufficiently large \(n_j>0\) so \(D=E_j(n_j\theta)\) is generated by sections, has no higher cohomology and has strictly more sections than its rank. Set
+\[
+       E_{j+1}=\ker\left(P=H^0(D)\otimes\mathcal O_B
+                            \xrightarrow{\rm ev}D\right).
+\]
+Serre vanishing and the Hilbert polynomial suffice at each of these finitely many steps. The kernel in (2) has local projective dimension 11 along the supports by the Koszul resolution, since the quotient is locally a line on a regular immersion of codimension 12. Each evaluation drops positive projective dimension by one. Thus \(K=E_{11}\) is locally free.
+
+Here are the Ext and trace details. On the two-term presentation \([P\to D]\), represented with locally free resolutions, the endomorphism complex filtered by internal block shift has columns from \(\operatorname{Ext}(D,P)\), the two diagonal groups, and \(\operatorname{Ext}(P,D)\), in shifts \(-1,0,1\). The first vanishes in degrees below 16 by Serre duality, the last in degrees above zero by construction. In degree zero the map \(\operatorname{End}(P)\to\operatorname{Hom}(P,D)\) is an isomorphism by full evaluation. This gives
+\[
+ \operatorname{End}(E_{j+1})\simeq\operatorname{End}(D),\qquad
+ \operatorname{Ext}^k(E_{j+1},E_{j+1})
+ \simeq\operatorname{Ext}^k(P,P)\oplus\operatorname{Ext}^k(D,D),
+                    \quad 1\le k\le14 .
+\]
+Indeed a cocycle in that range can be made triangular by removing its closed shift \(-1\) block by a boundary. Its diagonal classes are unambiguous by vanishing one degree lower as well. Any pair in positive degree lifts by solving the shift-one equation. A remaining isolated shift-one block is exact by vanishing or by the degree-zero surjection just described. This also proves multiplicativity in the indicated range and simplicity by induction.
+
+Take block-preserving connections in the cone. The Atiyah representative is triangular with the two ordinary Atiyah representatives on its diagonal. Its supertrace on a triangular input is the difference of the two traces, including the shift of \(D\). The obstruction projects to zero on \(P\) and to the old obstruction on \(D\), since the polar twist deforms. In particular all products through degree six in the obstructions have exactly the asserted vanishing or nonvanishing, as their Ext degrees are at most 12.
+
+Under each twist the pair of trace components changes from \((x,y)\) to \((x,y+n_j\theta\wedge x)\) by the scalar connection rule. Each evaluation then sends \((x,y)\) and arbitrary scalar trace \(z\) on \(P\) to \((z-x,-y-n_j\theta\wedge x)\). From the joint image in Section 4, after the first step and thereafter it is
+\[
+              \Lambda^2 Q\ \oplus\ (K_8+\theta\wedge\Lambda^2Q).
+\]
+The summands of the second factor meet trivially since \(N_I\theta\) is a nonzero multiple of the symplectic form on \(Q\), and wedge by that form is injective on scalar two-forms. Both summands are killed by the seven normal equations. This proves the first-trace rank \(248+120=368\). The Chern character remains horizontal by additivity and polar twists. The primitive part of its second component changes sign at each evaluation and survives. The construction gives no stability assertion for \(K\). In particular, the extra endomorphism-matrix summands make the total \(\operatorname{Ext}^2\) large even though the trace image is small.
+

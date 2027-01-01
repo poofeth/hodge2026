@@ -31,6 +31,8 @@ CHECKS = [
     ("Track 5b: Dwork Order-12 Griffiths Tower, Gauss-Manin sqrt(1-psi^6) & Reflection-Fano Transfer", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_dwork_census.py", []),
     ("Track 5c: Special-Fiber Characteristic-0 (2,4) Matrix Factorizations & Two-Cubic K3 Hodge Jumps", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_special_fibre_mf.py", []),
     ("Track 5d: Generic-Psi Rank-6 (2,4) & (1,2,4,5) Determinantal Matrix Factorizations (810/1170)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_generic_fibre_mf.py", []),
+    ("Track 5e (Wave 2): Dwork V_0 100-Digit Monodromy-Betti Hodge Classes at psi=5/3 & Guillera Fibers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_hodge_class_receipts.py", []),
+    ("Track 5f (Wave 2): Guillera 1/pi^2 Polynomial = De Rham Realization of V_0 Hodge Class (5 Fibers)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_guillera_hodge_bridge.py", []),
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Track 6b: Normal Nilpotence Index 8 (o^7 != 0, o^8 = 0), Mukai-Fourier Bundles, 7-Row Mixed-Product RHC & Curve Collision Exclusion", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_normal_nilpotence8_and_period_rigidity.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
