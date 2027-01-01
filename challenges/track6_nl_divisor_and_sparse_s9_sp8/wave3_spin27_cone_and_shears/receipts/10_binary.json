@@ -1,0 +1,70 @@
+{
+  "face_identity": {
+    "edges": 12,
+    "faces": 6,
+    "lhs": "11918/77",
+    "vertex_term": "8756457744913807541777/56657645490054135296",
+    "face_term": "12968475222103944687/56657645490054135296",
+    "energy": "10595/5929",
+    "singleton_bound": "17/5929"
+  },
+  "rotations": {
+    "rotations": 4,
+    "determinant_factors": [
+      "1/25",
+      "1",
+      "1",
+      "17/25"
+    ],
+    "endpoints": 32,
+    "exterior_entries": 900
+  },
+  "reduction": {
+    "class_size": 2,
+    "subset_checks": 8,
+    "m0": "11",
+    "m1": [
+      "0",
+      "-13",
+      "0",
+      "-6"
+    ],
+    "m2": "25",
+    "common_factor": "14/5"
+  },
+  "lift": {
+    "lifted_directions": 4,
+    "vertices": 4,
+    "other_test": "36"
+  },
+  "lie": {
+    "distinct_sign_characters": 15,
+    "simple_ideal_sizes": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "largest_local_dimension": 11,
+    "sharp_period_ceiling": 4
+  },
+  "controls": [
+    "halved face weight",
+    "omit squares",
+    "incorrectly retained old weights",
+    "reversed Schur sign",
+    "wrong sign in graph stabilizer",
+    "four-letter sign separation"
+  ]
+}

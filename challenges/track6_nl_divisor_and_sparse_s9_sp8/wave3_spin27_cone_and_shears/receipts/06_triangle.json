@@ -1,0 +1,252 @@
+{
+  "trace_forms": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      7,
+      2,
+      0,
+      -1
+    ],
+    [
+      35,
+      -8,
+      0,
+      -5
+    ]
+  ],
+  "normalized_extreme_rays": [
+    [
+      2,
+      -7,
+      21,
+      0
+    ],
+    [
+      8,
+      35,
+      21,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      7
+    ]
+  ],
+  "facet_on_rays": [
+    [
+      0,
+      0,
+      126
+    ],
+    [
+      0,
+      126,
+      0
+    ],
+    [
+      7,
+      0,
+      0
+    ]
+  ],
+  "rational_plane_evaluations": [
+    {
+      "x_nonzero": [
+        [
+          0,
+          1
+        ],
+        [
+          36,
+          1
+        ]
+      ],
+      "y_nonzero": [
+        [
+          4,
+          1
+        ],
+        [
+          32,
+          -1
+        ]
+      ],
+      "values": [
+        "2",
+        "-2/7",
+        "-2/7",
+        "6/35"
+      ],
+      "positive_factor": "2/35"
+    },
+    {
+      "x_nonzero": [
+        [
+          0,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          33,
+          1
+        ],
+        [
+          45,
+          1
+        ]
+      ],
+      "y_nonzero": [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          32,
+          -1
+        ],
+        [
+          44,
+          -1
+        ]
+      ],
+      "values": [
+        "-8/3",
+        "-8/7",
+        "40/21",
+        "8/21"
+      ],
+      "positive_factor": "4/63"
+    },
+    {
+      "x_nonzero": [
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          26,
+          1
+        ],
+        [
+          36,
+          1
+        ],
+        [
+          45,
+          1
+        ],
+        [
+          55,
+          -1
+        ],
+        [
+          62,
+          -1
+        ]
+      ],
+      "y_nonzero": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          44,
+          -1
+        ],
+        [
+          54,
+          -1
+        ],
+        [
+          63,
+          1
+        ]
+      ],
+      "values": [
+        "-32/3",
+        "160/7",
+        "-32/21",
+        "32/21"
+      ],
+      "positive_factor": "8/63"
+    }
+  ],
+  "target_positivity": {
+    "checkable_biquadratic_coefficients": 4326400,
+    "nonzero_coefficients": 45568,
+    "largest_abs_coefficient": 84,
+    "multiplier": 672,
+    "terms_before_collecting": 798,
+    "changed_sign_detected": true
+  },
+  "barycentric": {
+    "target": [
+      "1",
+      "0",
+      "0"
+    ],
+    "old_cycle": [
+      "38/63",
+      "16/63",
+      "1/7"
+    ],
+    "cube": [
+      "30/41",
+      "48/287",
+      "29/287"
+    ],
+    "real_surface": [
+      "0",
+      "0",
+      "1"
+    ],
+    "other_corner": [
+      "0",
+      "1",
+      "0"
+    ]
+  },
+  "controls": [
+    "perturb each contraction",
+    "reverse one Clifford term",
+    "three traces each violating just one inequality"
+  ]
+}

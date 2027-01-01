@@ -1,0 +1,94 @@
+{
+  "spin_invariant_dimensions_in_degrees_2_and_4": {
+    "B4": [
+      1,
+      2
+    ],
+    "D5": [
+      0,
+      1
+    ]
+  },
+  "basis_signs": 256,
+  "block_sizes": [
+    1,
+    21,
+    63,
+    35
+  ],
+  "slope_dimensions": [
+    3,
+    7,
+    21,
+    105
+  ],
+  "coefficient_table": {
+    "0": {
+      "tau": [
+        1,
+        -7,
+        -21,
+        35
+      ],
+      "mixed": 224,
+      "uncorrected": 224
+    },
+    "1": {
+      "tau": [
+        1,
+        -15,
+        27,
+        -5
+      ],
+      "mixed": -224,
+      "uncorrected": 32
+    },
+    "2": {
+      "tau": [
+        1,
+        9,
+        3,
+        -5
+      ],
+      "mixed": 160,
+      "uncorrected": 160
+    },
+    "3": {
+      "tau": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "mixed": 96,
+      "uncorrected": 96
+    }
+  },
+  "distinct_cross_pairs": 9180,
+  "Z_eigen": [
+    48,
+    -8,
+    8,
+    0
+  ],
+  "Z_trace": [
+    48,
+    -168,
+    504,
+    0
+  ],
+  "Z_norm_squared": 7680,
+  "Z_terms": 736,
+  "mixed_norm_sum_equals_8_times": [
+    7,
+    2,
+    0,
+    1
+  ],
+  "controls": [
+    "one missing sign",
+    "one modified Z coefficient",
+    "wrong trace sign",
+    "omitted symplectic contraction changes sign on i*g0"
+  ]
+}

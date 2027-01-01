@@ -44,6 +44,7 @@ CHECKS = [
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Track 6b: Normal Nilpotence Index 8 (o^7 != 0, o^8 = 0), Mukai-Fourier Bundles, 7-Row Mixed-Product RHC & Curve Collision Exclusion", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_normal_nilpotence8_and_period_rigidity.py", []),
     ("Track 6c (Wave 2): 5-of-7 Spin(2,7) Bundle, 3-Eq Conic Pencil, Zero-RHS b^2=0 Stability & 1029/1168 Fourfold Cycle Verifier (28/28 Suites)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_spin27_fiveplane_subtorus_bundle.py", []),
+    ("Track 6d (Wave 3): Spin(2,7) Exact Metric Triangle, 98.1357% Finite b^2=0 Shears & All-n Binary-Factor 4-Direction Lie Ceiling (11/11 Suites + 4 Controls)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "wave3_spin27_cone_and_shears" / "verify_wave3_spin27_cone_and_shears.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
 
