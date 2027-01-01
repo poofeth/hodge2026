@@ -677,3 +677,50 @@ On the `4,560`-ray integer witness of `29_layers.json`, these two \(5\times5\) r
        = -5 \sum_{\triangle} m_W L \left(\frac{(p-q)^2}{r} + \frac{(q-r)^2}{p} + \frac{(r-p)^2}{q}\right) \le 0.
    \]
    Requiring `a^T R_v a = 0` on the **entire** null quadric forces `R_v` to be scalar, making the left-hand side `0`, separating unequal lengths into non-interacting blocks, and reducing back to the closed equal-length system. By contrast, evaluating only along a **single dense ray** allows a nonzero, nonscalar residual `R_v` (such as `R_v = diag(64, 0, 64, 64, 64)` with `(5 t^T R_v t - p^2 tr R_v)/2 = -512 != 0` in `33_mixed.json`) annihilated specifically by the target null direction `a`.
+
+---
+
+# Fixed-period zero-RHS quiver stability and the optimal `3 / 4` quaternionic-surface bundle (`34_stability.json`, `35_projection.json`)
+
+## 1. Zero-RHS fixed-period stability criterion (`[T2]`/`[T3]`, `34_stability.json`)
+
+Suppose a direct sum on the marked Gaussian sixteenfold is
+\[
+       D = \bigoplus_i D_i \otimes V_i,
+\]
+where the \(D_i\) are pairwise nonisomorphic slope-zero stable hyperholomorphic vector bundles for the marked polarization, and suppose \(c_1(D) = 0\) and \(\operatorname{ch}_2(D) = a Z\) with \(a \ne 0\) (\(Z = \Xi + L^2\)). Write \(b \in \operatorname{Ext}^1(D, D)\) in bases of \(\operatorname{Ext}^1(D_i, D_j)\) so each coefficient is a matrix arrow \(V_i \to V_j\), and call \(b\) **irreducible** if the only systems of subspaces \(W_i \subset V_i\) preserved by all arrows are \(0\) and the entire system \(V_i\).
+
+- **Sufficient fixed-fiber equation (`[T2]` deformation + stability proof, `[T3]` `7 / 7` propagation via hyperholomorphic twistor rotation):** To propagate \(\Xi\) across all `7 / 7` `Spin(2, 7)` period parameters, it suffices to find **one irreducible system on the fixed marked fiber satisfying**
+  \[
+            b^2 = 0
+  \]
+  in the ordinary Yoneda algebra of the fixed fiber (zero right-hand side, allowing nonzero vertex loops, multiple arrows, and arbitrary finite dimensions \(\dim V_i\)).
+- **Proof mechanism:** By the flat-torus all-orders Yoneda theorem (`16_curved.json`) at \(A = 0\), \(b^2 = 0\) gives a formal bundle deformation of \(D\) on the fixed marked fiber with first derivative \(b\). If the geometric generic fiber had a destabilizing subsheaf of smaller positive rank and slope \(\ge 0\), properness of relative Quot after finite ramification \(s = r^e\) specializes its saturated kernel off codimension \(\ge 2\) to a direct summand \(D' = \bigoplus_i D_i \otimes W_i\) (because \(D_i \not\simeq D_j\) are pairwise nonisomorphic stable slope-zero bundles). Comparing local graph transition coordinates at order \(e\) forces the \(D' \to D''\) block of \(b\) to be a coboundary off codimension \(\ge 2\), hence globally zero by Hartogs injectivity on \(H^1(\operatorname{Hom}(D', D''))\), contradicting irreducibility of \(b\). Taking complex points of a finite-type Quot component outside the countable union of proper destabilizing Quot images produces an actual complex slope-stable bundle on the marked Gaussian fiber with \(c_1 = 0\) and \(\operatorname{ch}_2 = a Z\), which carries a hyperholomorphic Hermitian-Einstein connection and rotates across all `7 / 7` spin directions (`TWISTOR.md`).
+
+## 2. Exact irreducibility locus of the 48-vertex `D_4` system and six moving rank-448 slope-stable bundles (`[T2]`, `34_stability.json`)
+
+On the `48`-vertex (`50`-row) `D_4` conormal quiver (`26_conormal.json`) with \(u = 1\), the Mukai-transformed vertex bundles are simple, projectively flat, and pairwise nonisomorphic by distinct slope cohomology classes. Their arrow system is irreducible if and only if
+\[
+       x y z \prod_{\eta, \nu = \pm 1} (x + \eta y + \nu z) \ne 0.
+\]
+Off these `7` exceptional planes in \((x, y, z)\), all `240` directed internal arrows among the `46` multiplicity-one core vertices are active (`46 x 46 = 2,116` ordered pairs reachable) and the `4` constant `2 x 2` endpoint minors equal \(\pm 3,600 \ne 0\). Because the two extreme vertices live on opposite abelian fourfold factors \(A_1 \times A_2\), no nontrivial finite-abelian deck character \(P\) can satisfy \(D_i \simeq D_i \otimes P\) simultaneously at both extremes (verified explicitly through torsion order `96`, \(96^{16}\) characters). Consequently, pullback along all finite deck isogenies and orthogonal-complement product covers preserves irreducibility: **all six rank-448 active groups** in the `5 / 7` bundle (`27_fiveplane.json`) deform to genuine slope-stable vector bundles across the five-plane (though no single rank-448 group alone has \(\operatorname{ch}_2 = a Z\), and the `12` neutral lines have \(c_1 \ne 0\)).
+
+## 3. Optimal `3 / 4` quaternionic-surface stable bundle and the `-8` degree-1 eigenspace bound (`[T2]`, `35_projection.json`)
+
+Can an irreducible \(b^2 = 0\) sum of rank-1 hyperholomorphic line pairs \(L_M \oplus L_M^{-1}\) pulled back from quaternionic abelian-surface quotients of \(E_i^{16}\) reach \(\operatorname{ch}_2 = a Z\)? Under the unitary exterior norm on \(\Lambda^2 P\) where real \((2, 2)\)-forms correspond to minus their \(120 \times 120\) Hermitian matrices (`T` for \(Z = \Xi + L^2\), with \(\|T\|^2 = 7,680\)), `T` decomposes across the four `Spin(7)` Clifford-color packets \(g_S (I_8 \otimes w) \varepsilon\) as:
+
+| Clifford degree \(\|S\|\) | Color \(w\) | Multiplicity | Eigenvalue of \(T\) | Eigenvalue of \(7 Y\) |
+|---:|---|---:|---:|---:|
+| `0` | \(I\) | `1` | `48` | `420` |
+| `1` | \(X, J, H\) | `21` | **`-8`** | `0` |
+| `2` | \(X, J, H\) | `63` | `8` | `40` |
+| `3` | \(I\) | `35` | `0` | `12` |
+
+- **Exact cone bound (`3 / 4` of \(\|T\|^2\)):** Every quaternionic line projector \(P_x = x x^\dagger + (\varepsilon \bar{x})(\varepsilon \bar{x})^\dagger\) with exterior unit vector \(u = x \wedge (-\varepsilon \bar{x})\) and real \(8 \times 4\) coordinate matrix \(A\) (\(r = \operatorname{tr}((A^t A)^2) \ge 1/4\)) has packet weights \((1/8,\ p,\ 1 - r - p,\ r - 1/8)\) with \(p \ge 0\), forcing
+  \[
+      \langle T - Y,\ u u^\dagger \rangle = 1 - 4 r - \frac{72}{7} p \le 0,
+      \qquad \langle T - Y,\ Y \rangle = 0.
+  \]
+  Hence \(Y\) is the unique closest point to \(T\) in the entire cone of real or irrational quaternionic-surface line sums, capturing \(\|Y\|^2 = 5,760 = \frac{3}{4} \|T\|^2\) (up from \(\|U_0\|^2 = 3,840 = \frac{1}{2} \|T\|^2\) for fully symmetric real covectors) while missing \(\|T - Y\|^2 = 1,920\) supported on the `21`-dimensional degree-1 `-8` eigenspace (and \(7 Y\) itself has spin-lowering Gram matrix \(138,240 I_7\), giving zero spin motion).
+- **Explicit irreducible `b^2 = 0` realization of `Y` (`392` Gaussian frames):** Seven cyclic `4`-tuple color-matching patterns (`49` commuting triple-involution frames \(\times 8\) sign characters \(= 392\) distinct rank-2 projectors \(P\) and even Gaussian Hermitian slopes \(M = 16 i (\sum g_j) P\)) achieve \(-\sum \Lambda^2 M = 448 Y\) exactly (`840` total weight). Choosing orthogonal dual \(\operatorname{Ext}^1\) vectors (\(b_j^2 = 0\) under the surface Serre pairing across dimensions `16, 32, 48, 64, 128, 192`) on the tensor product \(\bigotimes_{j=1}^{392} (L_{M_j} \oplus L_{M_j}^{-1})\) gives an **irreducible \(b^2 = 0\) system** (`76,636` anticommuting factor pairs vanish; `784` distinct bit-flip slope differences generate the full matrix-unit algebra), producing a genuine slope-stable vector bundle with \(c_1 = 0\) and normalized second character \(448 Y\).
+- **Sharp structural consequence for `Hypothesis H1`:** Any fixed-fiber irreducible \(b^2 = 0\) quiver system \(D = \bigoplus_i D_i \otimes V_i\) achieving \(\operatorname{ch}_2(D) = a Z\) (`100%` of \(\|T\|^2 = 7,680\)) must use higher-rank (`rank >= 2` or Mukai-transformed higher-dimensional subtorus) stable hyperholomorphic building blocks \(D_i\) whose second Chern character places negative exterior-matrix weight on the `21`-dimensional degree-1 colored eigenspace where \(T\) has eigenvalue `-8`.
