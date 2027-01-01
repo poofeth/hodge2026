@@ -1,0 +1,55 @@
+{
+  "A2_labels": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    26,
+    27,
+    29,
+    31,
+    33,
+    34
+  ],
+  "two_edge_counts": [
+    [
+      9,
+      16
+    ]
+  ],
+  "reached_by_layers": [
+    1,
+    9,
+    6
+  ],
+  "two_steps": 768,
+  "ambient_rank": 35,
+  "modulus": 1009,
+  "root_minus_one": 469,
+  "tests": {
+    "complex -1": {
+      "section_span": 6,
+      "symmetric_square_span": 20,
+      "rejected_identity_form_pairs": 48,
+      "six_label_rank": 16
+    },
+    "complex 1": {
+      "section_span": 6,
+      "symmetric_square_span": 20,
+      "rejected_identity_form_pairs": 48,
+      "six_label_rank": 16
+    },
+    "split": {
+      "section_span": 6,
+      "symmetric_square_span": 20,
+      "rejected_identity_form_pairs": 36,
+      "six_label_rank": 14
+    }
+  }
+}

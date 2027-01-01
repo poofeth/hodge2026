@@ -1,0 +1,54 @@
+{
+  "cuts": {
+    "0": 2,
+    "1": 2,
+    "2": 2,
+    "01": 2,
+    "02": 2,
+    "12": 4,
+    "012": 2
+  },
+  "coordinates": 12,
+  "reduced_coordinates": 2,
+  "tuples": 110592,
+  "central_rank_counts": [
+    [
+      0,
+      3072
+    ],
+    [
+      1,
+      30720
+    ],
+    [
+      2,
+      76800
+    ]
+  ],
+  "each_outer_rank_counts": [
+    [
+      1,
+      33792
+    ],
+    [
+      2,
+      76800
+    ]
+  ],
+  "step_tests": {
+    "directed_steps_at_rank_0": 18432,
+    "directed_steps_at_rank_1": 589824,
+    "directed_steps_at_rank_2": 1382400,
+    "pair_independence": 3686400
+  },
+  "prime": 1000000007,
+  "rotation_seeds": [
+    11,
+    2,
+    7
+  ],
+  "rejected": {
+    "unrotated_intersection": 3,
+    "bad_gluing_pairing": -1
+  }
+}

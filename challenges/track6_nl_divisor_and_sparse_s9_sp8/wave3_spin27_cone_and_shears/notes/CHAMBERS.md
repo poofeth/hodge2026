@@ -1,8 +1,8 @@
 # A curved determinant forces eleven occupied grades
 
-A nonzero equality case on real reflection slopes would require, on a minimal generic support, **a region of directions where the graded test needs at least 11 occupied levels**. This applies even with matrix loops and additional arrow labels. The mechanism is that the weights only have linear chamber hyperplanes, whereas the signatures used in [the graded test](GRADING.md) can change across a curved hypersurface.
+A nonzero equality case on real reflection slopes would require, on a minimal generic support, **a region of directions where the graded test needs at least 11 occupied levels**. This applies even with matrix loops and additional arrow labels. The mechanism is that the weights only have linear walls, whereas the signatures used in [the graded test](GRADING.md) can change across a curved hypersurface.
 
-## The finite set of linear chamber hyperplanes
+## The finite set of linear walls
 
 From [independent variation](DIRECTIONS.md) take an inclusion-minimal nonzero subdimension vector admitting a solution of the curved equation on a Zariski dense set of active parameters. There is such a vector because the family is finite. Solubility is constructible, so holds on a nonempty Zariski open set. Delete the finitely many proper closed exceptional sets supporting solutions on smaller nonzero vectors. On the remaining open set every solution on the chosen vector is irreducible. Real directions there can be chosen with rationally independent entries, so this fixed sublist has zero first character, all its characters are horizontal, and its second character is a nonzero multiple of \(Z\). In this application every slope is nonzero.
 
@@ -44,4 +44,4 @@ For projectively flat hyperholomorphic vertices of arbitrary slopes let \(P_i(a)
 \]
 The two suprema can come from different parameters. They recover the reflection bound since there the two indices are \(4+\sigma,4-\sigma\).
 
-[Verifier 20](../verify_20_chambers.py) checks the polarized identities, the rank of the quadratic determinant and the grade intervals. Its [receipt](../receipts/20_chambers.json) includes rational crossings at \(\lambda=16/25\). These illustrate the two signatures. The open-chamber conclusion uses the general polynomial argument, so no knowledge of the actual finite arrangement is required.
+[Verifier 20](verify_20_chambers.py) checks the polarized identities, the rank of the quadratic determinant and the grade intervals. Its [receipt](receipts/20_chambers.json) includes rational crossings at \(\lambda=16/25\). These illustrate the two signatures. The open-chamber conclusion uses the general polynomial argument, so no knowledge of the actual finite arrangement is required.

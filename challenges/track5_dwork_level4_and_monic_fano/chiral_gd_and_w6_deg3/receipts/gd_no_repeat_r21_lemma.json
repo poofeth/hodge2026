@@ -1,0 +1,112 @@
+{
+ "checks": {
+  "i_slot_lemma_L1_exhaustive": {
+   "passed": true,
+   "detail": {
+    "pairs_checked": 543750,
+    "two_slot_coincidences": 750,
+    "violations": [],
+    "same_symbol_column_pairs_checked": 75000,
+    "rows_serving_slots_at_two_columns_of_one_symbol": 0,
+    "rows_serving_two_slots_at_one_column": 0,
+    "root_serving_its_own_slot": 0
+   },
+   "elapsed_s": 2.5
+  },
+  "ii_monochromatic_rows_serve_no_slot": {
+   "passed": true,
+   "detail": {
+    "tested": 360000,
+    "s_range": [
+     -40,
+     40
+    ],
+    "monochromatic_slot_servers": 0,
+    "note": "coordinate sum forces s = f - d, so |s| <= 4 is the only range where equality could occur"
+   },
+   "elapsed_s": 1.2
+  },
+  "iii_pure_power_cells_stay_in_one_a_class": {
+   "passed": true,
+   "detail": {
+    "degrees": [
+     1,
+     17
+    ],
+    "tests": 84264,
+    "violations": 0
+   },
+   "elapsed_s": 0.8
+  },
+  "iii_controls_known_configurations_balanced_and_repeat_free": {
+   "passed": true,
+   "detail": {
+    "kummer_biplane_16": {
+     "rank": 16,
+     "repeat_free_complete": true,
+     "all_classes_balanced": true,
+     "class_sizes": [
+      1
+     ]
+    },
+    "koszul_32": {
+     "rank": 32,
+     "repeat_free_complete": true,
+     "all_classes_balanced": true,
+     "class_sizes": [
+      1,
+      2
+     ]
+    },
+    "koszul_32_d_123455": {
+     "rank": 32,
+     "repeat_free_complete": true,
+     "all_classes_balanced": true,
+     "class_sizes": [
+      1
+     ]
+    }
+   },
+   "elapsed_s": 0.0
+  },
+  "iv_v_counting_min_servers_20_rows_and_columns": {
+   "passed": true,
+   "detail": {
+    "row_with_repeat": {
+     "root_types": 62500,
+     "violations": 0,
+     "min_servers_histogram": {
+      "20": 62500
+     },
+     "rank_bound": "1 (root) + 1 (monochromatic) + 20 = 22"
+    },
+    "column_with_repeat": {
+     "root_types": 62500,
+     "violations": 0,
+     "min_servers_histogram": {
+      "20": 62500
+     },
+     "rank_bound": "1 (root) + 1 (monochromatic) + 20 = 22"
+    },
+    "control_repeat_free_roots": {
+     "root_types": 15625,
+     "violations": 0,
+     "min_servers_histogram": {
+      "15": 15625
+     },
+     "rank_bound": "1 + 15 = 16"
+    },
+    "planted_fake_row_serving_both_columns_of_the_repeated_symbol": {
+     "matching": 16,
+     "min_servers": 19,
+     "bound_would_be": 21
+    },
+    "elapsed_s": 42.5
+   },
+   "elapsed_s": 42.5
+  }
+ },
+ "all_passed": true,
+ "lemma": "A row type (or column type) with a repeated power symbol forces rank >= 22: the two columns of the repeated symbol a lie in one a-class, which is balanced, so a second (monochromatic) row exists and serves no slot; the 35 slots of the seven columns need at least 35 - 15 = 20 further rows.  Hence every reduced G_D-equivariant factorisation of rank <= 21 is repeat-free and (rank <= 31) multiplicity-free: exactly six power cells in every row and column, every slot served exactly once.",
+ "elapsed_s": 47.0
+}

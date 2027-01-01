@@ -1,0 +1,32 @@
+{
+  "critical": {
+    "beta": "125/29",
+    "raw": "21784/29",
+    "gram": [
+      [
+        "243264/841",
+        "0"
+      ],
+      [
+        "0",
+        "1568/29"
+      ]
+    ],
+    "axial_tests": 3
+  },
+  "covariance": {
+    "mixed_minimum": 19488,
+    "mixed_maximum": 21504,
+    "fourth_coefficients": [
+      236544,
+      10752,
+      1344
+    ]
+  },
+  "rejected": [
+    "sign on the inverse twist",
+    "uncentered primitive test",
+    "fourth moment without the subtraction",
+    "unit variance on all 36 axes"
+  ]
+}

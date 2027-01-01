@@ -1,0 +1,85 @@
+{
+  "gram_x": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "gram_y": [
+    [
+      2,
+      -1
+    ],
+    [
+      -1,
+      1
+    ]
+  ],
+  "subgroups": 67,
+  "pair_counts": [
+    [
+      1,
+      513
+    ],
+    [
+      2,
+      2250
+    ],
+    [
+      4,
+      1575
+    ],
+    [
+      8,
+      150
+    ],
+    [
+      16,
+      1
+    ]
+  ],
+  "sharp_pairs": 513,
+  "charts": [
+    {
+      "D": 2,
+      "cross_characters": 16,
+      "orientation_counts": [
+        128,
+        256,
+        64,
+        128
+      ]
+    },
+    {
+      "D": 4,
+      "cross_characters": 256,
+      "orientation_counts": [
+        8192,
+        16384,
+        4096,
+        8192
+      ]
+    },
+    {
+      "D": 8,
+      "cross_characters": 4096,
+      "orientation_counts": [
+        524288,
+        1048576,
+        262144,
+        524288
+      ]
+    }
+  ],
+  "mixed_size_checks": 19321,
+  "least_end_product_in_test": 4,
+  "rejected": {
+    "missing_vertical_character_rank": 4,
+    "changed_single_endpoint": true,
+    "transitive_scalar_returns": 81
+  }
+}

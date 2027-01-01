@@ -44,7 +44,7 @@ To specify \(L\) by two complex columns \(w,z\), append \(-\epsilon\bar w,-\epsi
 | 2 | \(e_0+i e_8,e_2+i e_{10}\) | \(-8/3,-8/7,40/21,8/21\) | \(4(7t+2u-v)/63\) |
 | 3 | \(e_0+i e_2+i e_5+e_7,e_8+i e_{10}-i e_{13}-e_{15}\) | \(-32/3,160/7,-32/21,32/21\) | \(8(35t-8u-5v)/63\) |
 
-Substitution of the four grade rows verifies the last column. These three tests prove (1). The [integer calculation](../receipts/06_triangle.json) also perturbs each test and supplies traces that violate just one inequality each.
+Substitution of the four grade rows verifies the last column. These three tests prove (1). The [integer calculation](receipts/06_triangle.json) also perturbs each test and supplies traces that violate just one inequality each.
 
 ## Why all metric tests still allow the target
 
@@ -67,7 +67,7 @@ The target with \(t=1\) has one representative with grade weights \((0,5,1,10)/1
        -\sum_{h\in\mathcal H}\langle Xh,X\rangle\langle Yh,Y\rangle .       \tag{3}
 \end{split}
 \]
-This is a finite polynomial identity. [The standalone check](../verify_06_triangle.py) expands both sides multiplied by 14, with integer weights \(15,1,2\) on the signed square lists of grades 1, 2, 3. It collects unordered monomials in \(X\) and \(Y\) separately. Of the \(2080^2\) possible coefficients, 45,568 are nonzero on both sides and all coincide. This is a coefficient proof for arbitrary real inputs.
+This is a finite polynomial identity. [The standalone check](verify_06_triangle.py) expands both sides multiplied by 14, with integer weights \(15,1,2\) on the signed square lists of grades 1, 2, 3. It collects unordered monomials in \(X\) and \(Y\) separately. Of the \(2080^2\) possible coefficients, 45,568 are nonzero on both sides and all coincide. This is a coefficient proof for arbitrary real inputs.
 
 For a quaternionic orthonormal frame \(L\), the last sum is zero since \(\langle Xh,X\rangle=0\). The eight vectors \(gX\) are orthogonal of norm \(\|X\|\) by the Clifford identities. The first line is therefore nonnegative by orthogonal projection, and the remaining terms are squares. This proves the full family of tests at \(A\). In fact the only null \(Y\) are in the real span of the eight \(gX\). For these inputs each remaining square vanishes as well, by skew symmetry when the two Clifford words differ and by the normalization otherwise.
 

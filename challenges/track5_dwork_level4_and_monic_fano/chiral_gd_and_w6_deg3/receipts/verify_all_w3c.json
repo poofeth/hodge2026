@@ -1,0 +1,52 @@
+{
+ "verifiers": {
+  "verify_kummer32_ext.py": {
+   "exit_code": 0,
+   "last_line": "ALL PASSED (88.2s)",
+   "n_checks": 10,
+   "n_passed": 10,
+   "passed": true,
+   "elapsed_s": 106.5,
+   "finished_at_utc": "2027-01-01T13:18:38Z"
+  },
+  "gd_koszul_family_grading.py": {
+   "exit_code": 0,
+   "last_line": "ALL PASSED (106.1s)",
+   "n_checks": 1,
+   "n_passed": 1,
+   "passed": true,
+   "elapsed_s": 106.1,
+   "finished_at_utc": "2027-01-01T13:20:24Z"
+  },
+  "gd_repeat_rank32_lemma.py": {
+   "exit_code": 0,
+   "last_line": "ALL PASSED (19.7s)",
+   "n_checks": 6,
+   "n_passed": 6,
+   "passed": true,
+   "elapsed_s": 19.7,
+   "finished_at_utc": "2027-01-01T13:20:44Z"
+  },
+  "verify_gd_r19_r20_enum.py": {
+   "exit_code": 0,
+   "last_line": "ALL PASSED (299.0s)",
+   "n_checks": 14,
+   "n_passed": 14,
+   "passed": true,
+   "elapsed_s": 299.1,
+   "finished_at_utc": "2027-01-01T13:51:44Z"
+  },
+  "verify_w6_span6.py": {
+   "exit_code": 0,
+   "last_line": "ALL PASSED (1258.2s)",
+   "n_checks": 22,
+   "n_passed": 22,
+   "passed": true,
+   "elapsed_s": 1258.3,
+   "finished_at_utc": "2027-01-01T13:46:08Z"
+  }
+ },
+ "all_passed": true,
+ "elapsed_s_of_last_invocation": 299.1,
+ "last_invocation": "--only=verify_gd_r19_r20_enum.py"
+}

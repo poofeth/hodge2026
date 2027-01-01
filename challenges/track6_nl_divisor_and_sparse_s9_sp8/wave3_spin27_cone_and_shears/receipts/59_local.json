@@ -1,0 +1,48 @@
+{
+  "unknowns": 540,
+  "modulus": 1009,
+  "tests": [
+    {
+      "axes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "nonzero_equations": 3460,
+      "dimensions": [
+        344,
+        8,
+        4
+      ]
+    },
+    {
+      "axes": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "nonzero_equations": 3460,
+      "dimensions": [
+        344,
+        8,
+        4
+      ]
+    }
+  ],
+  "pairing_with_reflection": [
+    "12/7",
+    "0",
+    "0",
+    "0"
+  ],
+  "pointwise_forms": 1,
+  "closed_exact_upper": 3,
+  "rejected": [
+    "uncorrected plus block",
+    "fourth traceless coefficient",
+    "one perturbed plane entry",
+    "anisotropic pointwise form"
+  ]
+}

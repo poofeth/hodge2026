@@ -34,7 +34,7 @@ where \(LQ=\chi(L,Q) QL\). In the second identity use \(4\operatorname{tr}(RL)^2
 \[
                      u=(12I+\chi)H/(2560 F).                          \tag{1}
 \]
-Subtract the squared mean on \(P\). Divide by one third of the resulting variance on the identity axis. The [rational check](../receipts/11_shears.json) confirms the 33 fixed variances at all four steps.
+Subtract the squared mean on \(P\). Divide by one third of the resulting variance on the identity axis. The [rational check](receipts/11_shears.json) confirms the 33 fixed variances at all four steps.
 
 Here are details of computing the derivatives without sampling. The unit variances on all symmetric Pauli coefficients form an orthogonally invariant symmetric Gaussian \(G\), with independent entries on and above the diagonal, variance 8 on the diagonal and 4 off it. Indeed the words divided by \(\sqrt8\) are orthonormal for the trace pairing. Add independent shifts to get
 \[
@@ -86,4 +86,4 @@ The traces depend only on \(\bar y=(y_1+y_2+y_3)/3\) by the signed permutations.
 \[
  (43.678185651453,-103.172784771795,387.311012589231,21.609071742735).
 \]
-The rational value in the opening follows. The [standalone verifier](../verify_11_shears.py) uses exact integer and fraction arithmetic. The [binary obstruction](BINARY.md) continues to apply to all the finite approximants. The gain in squared projection supplies no additional period directions.
+The rational value in the opening follows. The [standalone verifier](verify_11_shears.py) uses exact integer and fraction arithmetic. The [binary obstruction](BINARY.md) continues to apply to all the finite approximants. The gain in squared projection supplies no additional period directions.

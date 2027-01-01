@@ -8,7 +8,7 @@ Use the rescaling in [the fourth-character calculation](FOURTH.md). Let \(S\) de
 
 Write \(V_k\) for the space of \(k\)-minor polynomials on symmetric eight by eight matrices and \(V_0\) for constants. A product \(p q\), \(p\in V_i,\ q\in V_j\), is a linear combination of \((i+j)\)-minors of the slope. Just use the first block for one minor and the opposite block for the other. Thus its expectation is determined by the normalized character of index \(i+j\). In particular the Gram of a list of minor polynomials has rank at most the number of distinct matrices, by evaluation at the atoms.
 
-The [invariant count](RELATIONS.md) implies that every odd character is zero. In exterior degrees \(4k\) other than 16 the invariant space is a line. Above the middle this also follows by duality. Every \(Z^k\) for \(0\le k\le8\) is nonzero. Indeed the Gaussian mean exponential is \(e^Z\) by the [covariance calculation](../receipts/09_limit.json) and Wick expansion. For each \(k\), a nonzero \(k\)-minor has strictly positive Gaussian second moment. Consequently, except when \(i+j=8\), the expectations are
+The [invariant count](RELATIONS.md) implies that every odd character is zero. In exterior degrees \(4k\) other than 16 the invariant space is a line. Above the middle this also follows by duality. Every \(Z^k\) for \(0\le k\le8\) is nonzero. Indeed the Gaussian mean exponential is \(e^Z\) by the [covariance calculation](receipts/09_limit.json) and Wick expansion. For each \(k\), a nonzero \(k\)-minor has strictly positive Gaussian second moment. Consequently, except when \(i+j=8\), the expectations are
 \[
  \mathbb E[p(S)q(S)]=
   \begin{cases}
@@ -28,7 +28,7 @@ using the orthogonal action on spatial indices. Indeed the first space maps onto
 
 ## A first check through degree three
 
-Use the even minor spaces of orders 0,2 and the odd ones of orders 1,3. The [first reader](../receipts/14_minors.json) shows that these alone require 1,543 slopes. It also gives the necessary inequality
+Use the even minor spaces of orders 0,2 and the odd ones of orders 1,3. The [first reader](receipts/14_minors.json) shows that these alone require 1,543 slopes. It also gives the necessary inequality
 \[
                          \alpha_3\ \ge\ \tfrac35\alpha_2^2 .          \tag{2}
 \]
@@ -58,7 +58,7 @@ The color dimensions of the minor spaces are as follows. Each entry includes the
 | 4 | 210 | 840 | 600 | 105 | 9 |
 | 5 | 126 | 630 | 350 | 70 | 0 |
 
-The table follows by the character difference above. Use \(\binom4p\binom4{k-p}\) for weight \(2p-k\) in \(\Lambda^k U\). The [color reader](../verify_15_color.py) recomputes the table and both counts of \(D_5\) weights and dimensions.
+The table follows by the character difference above. Use \(\binom4p\binom4{k-p}\) for weight \(2p-k\) in \(\Lambda^k U\). The [color reader](verify_15_color.py) recomputes the table and both counts of \(D_5\) weights and dimensions.
 
 ### Subspaces on which the middle character is known
 
@@ -70,7 +70,7 @@ For the odd subspace use spins 0, 1, 2 of \(V_3\), spins 0, 1 of \(V_5\), and fo
 
 ## The two Gram bounds
 
-For \(V_i,V_j\) write \(A,B\) for their Gaussian self Grams, \(C\) for their cross Gram. The [second reader](../receipts/15_color.json) checks the positive semidefiniteness and loss of rank relative to \(\operatorname{rank}A+\operatorname{rank}B\) of
+For \(V_i,V_j\) write \(A,B\) for their Gaussian self Grams, \(C\) for their cross Gram. The [second reader](receipts/15_color.json) checks the positive semidefiniteness and loss of rank relative to \(\operatorname{rank}A+\operatorname{rank}B\) of
 \[
                   \begin{pmatrix} A&C\\ C^t&\gamma B\end{pmatrix}.
 \]

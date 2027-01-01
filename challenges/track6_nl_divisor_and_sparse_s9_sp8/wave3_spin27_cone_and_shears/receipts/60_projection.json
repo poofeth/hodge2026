@@ -1,0 +1,35 @@
+{
+  "site_quadrics": 4,
+  "active_tests": 5,
+  "prime": 1000003,
+  "three": {
+    "sites": 3,
+    "minimum_pair_rank": 8,
+    "distinct_step_checks": 242,
+    "tuples": 14,
+    "quadratic_rank": 207,
+    "local_columns": 9,
+    "augmented_rank": 11,
+    "output_directions": 3
+  },
+  "four": {
+    "sites": 4,
+    "minimum_pair_rank": 6,
+    "distinct_step_checks": 326,
+    "tuples": 14,
+    "quadratic_rank": 296,
+    "local_columns": 12,
+    "augmented_rank": 13,
+    "output_directions": 4,
+    "corners": 5308416,
+    "directed_each": 27648,
+    "rays_each": 9520,
+    "shared": 0
+  },
+  "rejected": [
+    "changed sign on site quadratic",
+    "extra independent active direction",
+    "add fifth to first",
+    "reuse the first pair projection without rotating"
+  ]
+}

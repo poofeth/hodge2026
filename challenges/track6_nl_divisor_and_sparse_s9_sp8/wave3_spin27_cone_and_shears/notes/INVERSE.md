@@ -19,7 +19,7 @@ For multiplier \(l\) its normalized character is \(\exp(t_l a^2 Z)\), with \(t_l
                 m_k=\frac{1}{4^k\,12\cdot11\cdots(13-k)},\qquad
                 0\le k\le 8.
 \]
-[Verifier 30](../verify_30_bundle.py) applies the moment functional to each cardinal polynomial. All probabilities are positive rational numbers given in [the receipt](../receipts/30_bundle.json). They sum to one and realize the nine assigned moments. Hence a positive direct sum has normalized character \(F_a\) defined by the same expression as (1) with \(a\) in place of \(2a\). It retains the six-dimensional lift.
+[Verifier 30](verify_30_bundle.py) applies the moment functional to each cardinal polynomial. All probabilities are positive rational numbers given in [the receipt](receipts/30_bundle.json). They sum to one and realize the nine assigned moments. Hence a positive direct sum has normalized character \(F_a\) defined by the same expression as (1) with \(a\) in place of \(2a\). It retains the six-dimensional lift.
 
 ## Recovering bundles at each corner
 
@@ -45,7 +45,7 @@ The output slope is \(2aH\otimes T\) where
 \[
                T|_V=-P-2(R-P)^{-1},\qquad T|_{V^\perp}=-P .
 \]
-On \(V\) the anticommutator of \(P\) with \(R-P\) is \(-2I\), so \(T^2=I\). This also handles supports of smaller dimension with different positive and negative \(P\)-dimensions. These slopes are hyperholomorphic and have degree zero. Exact triangles on the pieces therefore give a filtered bundle, by the long exact cohomology sequence. Its relative perfect lift on the five-plane is locally free near the center by the local free-complex criterion, or by reducing a minimal free complex at each point of the central fiber. The [filtered-bundle argument of Wave 2](../../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md) applies to its graded sum. In particular one obtains an ordinary Ext square on every one-parameter restriction. For the additional direction, after dividing the common slope scale out, the identity \(T^2=I\) gives the same pure quadratic cancellation as in [the critical kernel](SIX.md).
+On \(V\) the anticommutator of \(P\) with \(R-P\) is \(-2I\), so \(T^2=I\). This also handles supports of smaller dimension with different positive and negative \(P\)-dimensions. These slopes are hyperholomorphic and have degree zero. Exact triangles on the pieces therefore give a filtered bundle, by the long exact cohomology sequence. Its relative perfect lift on the five-plane is locally free near the center by the local free-complex criterion, or by reducing a minimal free complex at each point of the central fiber. The [filtered-bundle argument of Wave 2](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/FILTERED.md) applies to its graded sum. In particular one obtains an ordinary Ext square on every one-parameter restriction. For the additional direction, after dividing the common slope scale out, the identity \(T^2=I\) gives the same pure quadratic cancellation as in [the critical kernel](SIX.md).
 
 ## Computing the full character
 
@@ -75,6 +75,6 @@ It follows term by term that \((L_D-\Lambda_D)F_1=0\). The three middle operator
         \exp(L_D)\mathcal D_2\exp(-\Lambda_D)
               =2^8 \exp\big((\pi/4)(L_D-\Lambda_D)\big).
 \]
-This follows in the standard two-dimensional representation by multiplying the triangular matrices and the diagonal with entries \(\sqrt2,1/\sqrt2\). The scalar corrects for the middle degree eight. Alternatively [30](../receipts/30_bundle.json) expands the lowering on all \(D^pZ^q\) and checks 45 pairings with complementary degrees. Formula (2) now gives the factor \(2^8 a^{16}\) on rank and precisely \(F_{2a}\) on normalized character. In particular the first character is zero and the second is \(a^2 Z/12\) per unit rank.
+This follows in the standard two-dimensional representation by multiplying the triangular matrices and the diagonal with entries \(\sqrt2,1/\sqrt2\). The scalar corrects for the middle degree eight. Alternatively [30](receipts/30_bundle.json) expands the lowering on all \(D^pZ^q\) and checks 45 pairings with complementary degrees. Formula (2) now gives the factor \(2^8 a^{16}\) on rank and precisely \(F_{2a}\) on normalized character. In particular the first character is zero and the second is \(a^2 Z/12\) per unit rank.
 
 This gives an actual bundle with the full scalar character and five ordinary directions, and a positive six-dimensional construction before the last transform. The operation preserves the separate summands of the nine-node law and of the grid. It supplies no irreducibility statement.

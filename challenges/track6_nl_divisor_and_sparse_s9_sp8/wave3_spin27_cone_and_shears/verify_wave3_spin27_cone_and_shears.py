@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`52 / 52` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`70 / 70` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -183,6 +183,19 @@ SUITES = [
     "verify_50_auxiliary.py",
     "verify_51_six_sites.py",
     "verify_52_zeros.py",
+    "verify_53_angular.py",
+    "verify_54_moments.py",
+    "verify_55_ring.py",
+    "verify_56_common.py",
+    "verify_57_pencil_norm.py",
+    "verify_58_schur.py",
+    "verify_59_local.py",
+    "verify_60_projection.py",
+    "verify_61_matching.py",
+    "verify_62_trace.py",
+    "verify_63_orbit.py",
+    "verify_64_response.py",
+    "verify_65_regular.py",
 ]
 
 
@@ -346,7 +359,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_52_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_70_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

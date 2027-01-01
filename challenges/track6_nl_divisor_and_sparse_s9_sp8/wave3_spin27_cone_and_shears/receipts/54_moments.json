@@ -1,0 +1,29 @@
+{
+  "three": [
+    "653178733/49",
+    "5989917112/49",
+    "-126464/49",
+    "-480000/49"
+  ],
+  "four": [
+    "20430544/2401",
+    "36425472/343",
+    "-3392/343",
+    "3840/343"
+  ],
+  "quadrature": [
+    125,
+    625
+  ],
+  "fields": [
+    "mass",
+    "common second derivative",
+    "opposite volumes in derivative",
+    "one volume in derivative"
+  ],
+  "rejected": [
+    "conjugate point",
+    "lose mixed area term",
+    "halve opposite volumes"
+  ]
+}

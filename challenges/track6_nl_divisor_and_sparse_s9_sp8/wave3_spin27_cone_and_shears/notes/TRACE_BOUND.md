@@ -70,7 +70,7 @@ The orthogonal Hermitian axes for the slopes are the remaining words \(g_S w\), 
 | 2 | 21 | \(1,9,3,-5\) | 160 |
 | 3 | 105 | \(1,1,3,3\) | 96 |
 
-The eight conjugation signs of \(g_0,\ldots,g_5,iX,J\), using the last two on color, distinguish all 256 words. They preserve the four blocks and the sum over the seven directions. Polarizing therefore introduces no cross terms. [The trace calculation](../receipts/01_trace.json) also verifies all 9,180 mixed norm pairs directly. Both the hyperplane and
+The eight conjugation signs of \(g_0,\ldots,g_5,iX,J\), using the last two on color, distinguish all 256 words. They preserve the four blocks and the sum over the seven directions. Polarizing therefore introduces no cross terms. [The trace calculation](receipts/01_trace.json) also verifies all 9,180 mixed norm pairs directly. Both the hyperplane and
 \[
                        8\ell=\sum_j\mathcal Q(o_j)                    \tag{4}
 \]
@@ -109,7 +109,7 @@ In particular it bounds the cone before taking any tensor products. All quantiti
 
 ## Equality and centering
 
-If equality holds, every \(o_j\) is \(d\)-exact. The trace of its product with every central word vanishes. By (2), \(N_{g_j}\operatorname{ch}_k(D)=0\) for every \(j,k\). Reality adds the conjugate upperings. With Hodge rotation these generate the complex spin Lie algebra of type \(B_4\), by the Clifford anticommutators and the 21 compact brackets. The degree-four invariants are exactly the span of \(Z,L^2\). Indeed they are independent invariant forms and the alternating Weyl sum on exterior weights of two copies of the spin representation gives dimension two, as checked in [01](../receipts/01_trace.json). Hyperholomorphicity already gives \(N_I\operatorname{ch}=0\). Since \(N_I L^2\ne0\) and \(N_I Z=0\), the second character is \(aZ\). The sign follows from \(\tau_0=48a\). Conversely its block traces give \(\ell=0\).
+If equality holds, every \(o_j\) is \(d\)-exact. The trace of its product with every central word vanishes. By (2), \(N_{g_j}\operatorname{ch}_k(D)=0\) for every \(j,k\). Reality adds the conjugate upperings. With Hodge rotation these generate the complex spin Lie algebra of type \(B_4\), by the Clifford anticommutators and the 21 compact brackets. The degree-four invariants are exactly the span of \(Z,L^2\). Indeed they are independent invariant forms and the alternating Weyl sum on exterior weights of two copies of the spin representation gives dimension two, as checked in [01](receipts/01_trace.json). Hyperholomorphicity already gives \(N_I\operatorname{ch}=0\). Since \(N_I L^2\ne0\) and \(N_I Z=0\), the second character is \(aZ\). The sign follows from \(\tau_0=48a\). Conversely its block traces give \(\ell=0\).
 
 In particular equality is impossible with nonzero character supported on a proper common quaternionic subspace. Contracting \(Z\) in the two holomorphic slots by the symplectic bivector gives a nonzero multiple of the full-rank form \(F\). A character supported on a proper subspace cannot have this contraction. This excludes an exact repair by positive sums of lower-dimensional pullbacks, even when their supports differ.
 

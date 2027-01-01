@@ -1,0 +1,150 @@
+{
+  "systems": [
+    {
+      "lambda_pair": [
+        1,
+        1
+      ],
+      "surface_dimension": 2,
+      "ranks": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "curved_returns": [
+        [
+          [
+            "-2",
+            "2"
+          ],
+          [
+            "2",
+            "2"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "2"
+          ]
+        ],
+        [
+          [
+            "-2",
+            "0"
+          ],
+          [
+            "0",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "2",
+            "-2"
+          ],
+          [
+            "-2",
+            "-2"
+          ]
+        ]
+      ]
+    },
+    {
+      "lambda_pair": [
+        2,
+        0
+      ],
+      "surface_dimension": 1,
+      "ranks": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "curved_returns": [
+        [
+          [
+            "-2",
+            "2"
+          ],
+          [
+            "2",
+            "2"
+          ]
+        ],
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "0",
+            "2"
+          ]
+        ],
+        [
+          [
+            "-2",
+            "0"
+          ],
+          [
+            "0",
+            "-2"
+          ]
+        ],
+        [
+          [
+            "2",
+            "-2"
+          ],
+          [
+            "-2",
+            "-2"
+          ]
+        ]
+      ]
+    }
+  ],
+  "unshifted_scale": 4,
+  "centered_scale": 36,
+  "pairing_checks": {
+    "forward": [
+      1,
+      2
+    ],
+    "dual": [
+      -2,
+      1
+    ]
+  },
+  "mixed_twosteps": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "gram_tests_I_Z_X_ZminusX_ZplusX": [
+    "16/3",
+    "16/3",
+    "16/3",
+    "0",
+    "64/3"
+  ],
+  "rejected": {
+    "sign_changed": [
+      2,
+      2,
+      -2,
+      -2
+    ],
+    "rank_one_nonzero_return": 1,
+    "same_label_return": 5,
+    "centering_at_4": false
+  }
+}

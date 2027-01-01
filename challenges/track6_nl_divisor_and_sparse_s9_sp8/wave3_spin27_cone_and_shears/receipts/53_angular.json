@@ -1,0 +1,62 @@
+{
+  "bound": "2436/3433",
+  "nu": "19310743388160/3433",
+  "alpha": "10299/6496",
+  "polynomials": {
+    "zero": {
+      "degree": 7,
+      "homogenized": 7,
+      "monomials": 36,
+      "leaves": 116,
+      "max_depth": 8
+    },
+    "intersection": {
+      "degree": 12,
+      "homogenized": 57,
+      "monomials": 1708,
+      "leaves": 5827,
+      "max_depth": 8
+    },
+    "end": {
+      "degree": 8,
+      "homogenized": 53,
+      "monomials": 1485,
+      "leaves": 5072,
+      "max_depth": 8
+    },
+    "excess_b": {
+      "degree": 8,
+      "homogenized": 11,
+      "monomials": 78,
+      "leaves": 146,
+      "max_depth": 2
+    },
+    "excess_c": {
+      "degree": 8,
+      "homogenized": 11,
+      "monomials": 78,
+      "leaves": 78,
+      "max_depth": 0
+    },
+    "excess_d": {
+      "degree": 8,
+      "homogenized": 11,
+      "monomials": 78,
+      "leaves": 78,
+      "max_depth": 0
+    }
+  },
+  "limiting_six_directions": {
+    "F": "1007933194240/81",
+    "common": "173665157120/9",
+    "angular": "136230993920/27",
+    "weight": "1/448",
+    "variance": "2436/3433"
+  },
+  "rejected": [
+    "negative univariate intervals",
+    "flipped Lorentz sign",
+    "altered phase penalty",
+    "smaller upper bound 0.70958"
+  ]
+}

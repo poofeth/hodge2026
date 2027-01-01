@@ -1,6 +1,6 @@
 # A rational certificate for the third vertex
 
-This completes the sharpness assertion of [the metric triangle](TRIANGLE.md). Use its real \(8\) by \(8\) variables \(X,Y\) and the corner \(B=(8,35,21,0)\) divided by eight. The corresponding quadratic test is denoted \(q_B(X,Y)\). We prove it is nonnegative whenever \(X\) is a quaternionic orthonormal frame, for every real \(Y\). The proof is a finite sum of squares identity. Its rational coefficients and the entire integer check are in [the standalone reader](../verify_07_sharp.py) and [its receipt](../receipts/07_sharp.json).
+This completes the sharpness assertion of [the metric triangle](TRIANGLE.md). Use its real \(8\) by \(8\) variables \(X,Y\) and the corner \(B=(8,35,21,0)\) divided by eight. The corresponding quadratic test is denoted \(q_B(X,Y)\). We prove it is nonnegative whenever \(X\) is a quaternionic orthonormal frame, for every real \(Y\). The proof is a finite sum of squares identity. Its rational coefficients and the entire integer check are in [the standalone reader](verify_07_sharp.py) and [its receipt](receipts/07_sharp.json).
 
 ## Polynomial to check
 

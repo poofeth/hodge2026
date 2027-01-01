@@ -1,0 +1,849 @@
+{
+ "checks": {
+  "S0_wave3b_baseline_span_3_to_4": {
+   "passed": true,
+   "detail": {
+    "p": 251,
+    "rank_ci": 3,
+    "rank_ci_plus_R": 4,
+    "planting_rank_three_general_CIs": 81,
+    "kernel": 31,
+    "effective_sextic_parameters": 24,
+    "pairing_3x_diag_CI": [
+     100,
+     100,
+     100
+    ],
+    "pairing_R_dot_S_minus_10": [
+     -10,
+     -10,
+     -10
+    ],
+    "pairing_R_sq_minus_150_mod_p": 132
+   }
+  },
+  "S0b_original_wave3b_family_has_no_room_for_two_more": {
+   "passed": true,
+   "detail": {
+    "three_general_CIs": {
+     "conditions": 84,
+     "rank": 81,
+     "kernel": 31,
+     "effective_sextic_parameters": 24,
+     "x5^6_nonzero_on_kernel": true
+    },
+    "plus_fourth_general_CI": [
+     {
+      "conditions": 112,
+      "rank": 102,
+      "kernel": 10,
+      "effective_sextic_parameters": 3,
+      "x5^6_nonzero_on_kernel": false
+     },
+     {
+      "conditions": 112,
+      "rank": 101,
+      "kernel": 11,
+      "effective_sextic_parameters": 4,
+      "x5^6_nonzero_on_kernel": false
+     }
+    ],
+    "plus_one_conic_sharing_CI": [
+     {
+      "conditions": 112,
+      "rank": 101,
+      "kernel": 11,
+      "effective_sextic_parameters": 4,
+      "x5^6_nonzero_on_kernel": false
+     },
+     {
+      "conditions": 112,
+      "rank": 101,
+      "kernel": 11,
+      "effective_sextic_parameters": 4,
+      "x5^6_nonzero_on_kernel": false
+     }
+    ],
+    "plus_two_conic_sharing_CIs": {
+     "conditions": 140,
+     "rank": 105,
+     "kernel": 7,
+     "effective_sextic_parameters": 0,
+     "x5^6_nonzero_on_kernel": false
+    }
+   }
+  },
+  "S1_same_determinantal_datum_integer_sextic": {
+   "passed": true,
+   "detail": {
+    "same_u_M_w_D_as_wave3b": true,
+    "degrees": {
+     "u": [
+      2,
+      3,
+      3
+     ],
+     "w": [
+      4,
+      4,
+      3
+     ],
+     "D": 3,
+     "g": [
+      2,
+      2,
+      3
+     ],
+     "h": 3,
+     "F": 6
+    },
+    "x5_even": true,
+    "F_eq_w_dot_g_plus_D_h_over_Z": true,
+    "F_monomials": 289,
+    "F_content": 1,
+    "F_max_abs_coeff": 443,
+    "wave3b_F_max_abs_coeff_digits": 39
+   }
+  },
+  "S2_exact_identities_six_faces_on_X_over_Z": {
+   "passed": true,
+   "detail": {
+    "c1_D_eq_L1_QD_minus_L0_AD": true,
+    "l_lam1_from_splitting": true,
+    "Q0_eq_QD_plus_kappa_lam2_lam3": true,
+    "D_eq_dcoef_lam1_lam2_lam3_on_T0": true,
+    "F_eq_l_P5_plus_Q0_P4_plus_cprod_prod_lam": true,
+    "g_eq_l_a_plus_Q0_ap": true,
+    "h_eq_c0_lam456_plus_l_b_plus_Q0_bp": true,
+    "c1": 2,
+    "kappa": -1,
+    "dcoef": -1,
+    "c_prod": 1,
+    "l": [
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "lam": [
+     [
+      1,
+      0,
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      2,
+      -1,
+      -1,
+      2
+     ],
+     [
+      0,
+      0,
+      -1,
+      2,
+      0
+     ],
+     [
+      2,
+      -2,
+      0,
+      2,
+      0
+     ],
+     [
+      1,
+      -1,
+      1,
+      -2,
+      1
+     ],
+     [
+      -2,
+      0,
+      -2,
+      0,
+      -1
+     ]
+    ]
+   }
+  },
+  "S3_exact_planting_system_kernel_59_no_P5_obstruction": {
+   "passed": true,
+   "detail": {
+    "unknowns": 113,
+    "conditions": 84,
+    "rank_params": 54,
+    "rank_with_prod_lam_column": 54,
+    "kernel_dim": 59,
+    "effective_dim": 52,
+    "prod_lam_coefficient_free": true,
+    "x5^6_functional_nonzero_on_kernel": true,
+    "stored_solution_in_kernel": true,
+    "explicit_family_params": 55,
+    "explicit_family_effective_dim_mod_251": 52
+   }
+  },
+  "S4_generic_hexahedron_forces_threefold_negative_control": {
+   "passed": true,
+   "detail": {
+    "generic_draws_p251": [
+     {
+      "rank_params": 54,
+      "rank_with_prod_lam_column": 55,
+      "kernel": 58,
+      "prod_lam_coefficient_free": false
+     },
+     {
+      "rank_params": 54,
+      "rank_with_prod_lam_column": 55,
+      "kernel": 58,
+      "prod_lam_coefficient_free": false
+     },
+     {
+      "rank_params": 54,
+      "rank_with_prod_lam_column": 55,
+      "kernel": 58,
+      "prod_lam_coefficient_free": false
+     }
+    ],
+    "adapted_hexahedron_plus_one_wave3b_general_CI": {
+     "kernel": 35,
+     "prod_lam_coefficient_free": false
+    }
+   }
+  },
+  "S5_p251_smooth_sextic_six_faces_and_R": {
+   "passed": true,
+   "detail": {
+    "reduction_file_matches": true,
+    "hexahedron": {
+     "any_four_planes_independent": true,
+     "smooth_face_conics": 6,
+     "smooth_double_conics": 15,
+     "triple_points_off_branch": 20
+    },
+    "smooth": true,
+    "dims_6_12_18_24_25": [
+     426,
+     1751,
+     426,
+     1,
+     0
+    ],
+    "x5_odd_dim_R12": 730,
+    "aborted_singular": null,
+    "h_monomials": 38,
+    "F_at_P5": 8,
+    "F_in_u": false,
+    "F_in_w": false,
+    "F_in_v": false,
+    "Dh_in_w": false,
+    "faces_on_X_with_koszul_MF": 6,
+    "R": {
+     "eisenbud_ok": true,
+     "units_cancelled": 1,
+     "reduced_rank": 6,
+     "entry_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  "S6_p251_tau_invariant_classes_span_5_plus_1": {
+   "passed": true,
+   "detail": {
+    "all_classes_x5_odd": true,
+    "rank_faces": 5,
+    "rank_first_five_faces": 5,
+    "rank_faces_plus_R": 6,
+    "sum_of_six_face_classes_is_zero": true,
+    "supports": {
+     "face_1": 724,
+     "face_2": 728,
+     "face_3": 727,
+     "face_4": 726,
+     "face_5": 729,
+     "face_6": 728,
+     "R": 728
+    },
+    "kernel_eval_R": {
+     "status": "PASS",
+     "total_rank": 6,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    }
+   }
+  },
+  "S7_p251_residue_pairing_matches_intersection_numbers": {
+   "passed": true,
+   "detail": {
+    "socle_monomial": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ],
+    "pairing_rank_on_x5_odd_part": 730,
+    "kappa0": 226,
+    "three_times_face_gram": [
+     100,
+     -20,
+     -20,
+     "..."
+    ],
+    "face_block_is_100_3_diag_minus_20_3_off": true,
+    "R_dot_S_t": [
+     12,
+     24,
+     24,
+     0,
+     0,
+     0
+    ],
+    "R_sq_minus_150_mod_p": 132,
+    "R_sq": 282
+   }
+  },
+  "S8_p251_scheme_lengths_R_cap_faces": {
+   "passed": true,
+   "detail": {
+    "hilbert_function_in_degrees_9_10_11": [
+     [
+      12,
+      12,
+      12
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "S9_planted_faults": {
+   "passed": true,
+   "detail": {
+    "corrupted_h_breaks_face_incidence": true,
+    "corrupted_MF_rejected_check_mf": true,
+    "corrupted_MF_rejected_kernel": true,
+    "face_on_other_quadric_not_on_X": true,
+    "dropping_prod_lam_term_gives_sextic_through_threefold": true,
+    "tower_reports_it_singular": true,
+    "tower_detail": {
+     "smooth": false,
+     "dims_6_12_18_24_25": [
+      426,
+      1751,
+      -1,
+      -1,
+      -1
+     ],
+     "x5_odd_dim_R12": 0,
+     "aborted_singular": true
+    },
+    "seventh_coplanar_faces_not_on_X": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "x5_even_component_detected": true,
+    "random_odd_vector_raises_rank_to_7": true
+   }
+  },
+  "S5_p1009_smooth_sextic_six_faces_and_R": {
+   "passed": true,
+   "detail": {
+    "reduction_file_matches": true,
+    "hexahedron": {
+     "any_four_planes_independent": true,
+     "smooth_face_conics": 6,
+     "smooth_double_conics": 15,
+     "triple_points_off_branch": 20
+    },
+    "smooth": true,
+    "dims_6_12_18_24_25": [
+     426,
+     1751,
+     426,
+     1,
+     0
+    ],
+    "x5_odd_dim_R12": 730,
+    "aborted_singular": null,
+    "h_monomials": 38,
+    "F_at_P5": 8,
+    "F_in_u": false,
+    "F_in_w": false,
+    "F_in_v": false,
+    "Dh_in_w": false,
+    "faces_on_X_with_koszul_MF": 6,
+    "R": {
+     "eisenbud_ok": true,
+     "units_cancelled": 1,
+     "reduced_rank": 6,
+     "entry_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  "S6_p1009_tau_invariant_classes_span_5_plus_1": {
+   "passed": true,
+   "detail": {
+    "all_classes_x5_odd": true,
+    "rank_faces": 5,
+    "rank_first_five_faces": 5,
+    "rank_faces_plus_R": 6,
+    "sum_of_six_face_classes_is_zero": true,
+    "supports": {
+     "face_1": 730,
+     "face_2": 730,
+     "face_3": 728,
+     "face_4": 730,
+     "face_5": 728,
+     "face_6": 729,
+     "R": 730
+    },
+    "kernel_eval_R": {
+     "status": "PASS",
+     "total_rank": 6,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    }
+   }
+  },
+  "S7_p1009_residue_pairing_matches_intersection_numbers": {
+   "passed": true,
+   "detail": {
+    "socle_monomial": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ],
+    "pairing_rank_on_x5_odd_part": 730,
+    "kappa0": 250,
+    "three_times_face_gram": [
+     100,
+     -20,
+     -20,
+     "..."
+    ],
+    "face_block_is_100_3_diag_minus_20_3_off": true,
+    "R_dot_S_t": [
+     12,
+     24,
+     24,
+     0,
+     0,
+     0
+    ],
+    "R_sq_minus_150_mod_p": 132,
+    "R_sq": 282
+   }
+  },
+  "S8_p1009_scheme_lengths_R_cap_faces": {
+   "passed": true,
+   "detail": {
+    "hilbert_function_in_degrees_9_10_11": [
+     [
+      12,
+      12,
+      12
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "S5_p509_smooth_sextic_six_faces_and_R": {
+   "passed": true,
+   "detail": {
+    "reduction_file_matches": "computed on the fly",
+    "hexahedron": {
+     "any_four_planes_independent": true,
+     "smooth_face_conics": 6,
+     "smooth_double_conics": 15,
+     "triple_points_off_branch": 20
+    },
+    "smooth": true,
+    "dims_6_12_18_24_25": [
+     426,
+     1751,
+     426,
+     1,
+     0
+    ],
+    "x5_odd_dim_R12": 730,
+    "aborted_singular": null,
+    "h_monomials": 38,
+    "F_at_P5": 8,
+    "F_in_u": false,
+    "F_in_w": false,
+    "F_in_v": false,
+    "Dh_in_w": false,
+    "faces_on_X_with_koszul_MF": 6,
+    "R": {
+     "eisenbud_ok": true,
+     "units_cancelled": 1,
+     "reduced_rank": 6,
+     "entry_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  },
+  "S6_p509_tau_invariant_classes_span_5_plus_1": {
+   "passed": true,
+   "detail": {
+    "all_classes_x5_odd": true,
+    "rank_faces": 5,
+    "rank_first_five_faces": 5,
+    "rank_faces_plus_R": 6,
+    "sum_of_six_face_classes_is_zero": true,
+    "supports": {
+     "face_1": 730,
+     "face_2": 728,
+     "face_3": 727,
+     "face_4": 730,
+     "face_5": 728,
+     "face_6": 728,
+     "R": 728
+    },
+    "kernel_eval_R": {
+     "status": "PASS",
+     "total_rank": 6,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    }
+   }
+  },
+  "S7_p509_residue_pairing_matches_intersection_numbers": {
+   "passed": true,
+   "detail": {
+    "socle_monomial": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     24
+    ],
+    "pairing_rank_on_x5_odd_part": 730,
+    "kappa0": 304,
+    "three_times_face_gram": [
+     100,
+     -20,
+     -20,
+     "..."
+    ],
+    "face_block_is_100_3_diag_minus_20_3_off": true,
+    "R_dot_S_t": [
+     12,
+     24,
+     24,
+     0,
+     0,
+     0
+    ],
+    "R_sq_minus_150_mod_p": 132,
+    "R_sq": 282
+   }
+  },
+  "S8_p509_scheme_lengths_R_cap_faces": {
+   "passed": true,
+   "detail": {
+    "hilbert_function_in_degrees_9_10_11": [
+     [
+      12,
+      12,
+      12
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      24,
+      24,
+      24
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "S10a_bonus_exact_two_conic_sharing_CIs_on_second_integer_sextic": {
+   "passed": true,
+   "detail": {
+    "same_datum_and_hexahedron_as_hexa6": true,
+    "F_eq_w_dot_g_plus_D_h_over_Z": true,
+    "F_eq_l_P5_plus_Q0_P4_plus_cprod_prod_lam": true,
+    "F_content": 1,
+    "F_max_abs_coeff": 1252260562345384,
+    "extra": [
+     {
+      "name": "conic_7",
+      "face": 4,
+      "two_points_on_face_plane": true,
+      "third_point_off_it": true,
+      "linear_forms_vanish_on_plane": true,
+      "quadric_agrees_with_Q0_on_face_plane": true,
+      "on_X_over_Z": true,
+      "smooth_quadric_surface": true
+     },
+     {
+      "name": "conic_8",
+      "face": 5,
+      "two_points_on_face_plane": true,
+      "third_point_off_it": true,
+      "linear_forms_vanish_on_plane": true,
+      "quadric_agrees_with_Q0_on_face_plane": true,
+      "on_X_over_Z": true,
+      "smooth_quadric_surface": true
+     }
+    ],
+    "extra_system": {
+     "n_params": 55,
+     "n_conditions": 56,
+     "rank": 34,
+     "kernel_dim": 21,
+     "effective_dim_mod_251": 18
+    }
+   }
+  },
+  "S10b_p251_bonus_span_5_plus_2_plus_1": {
+   "passed": true,
+   "detail": {
+    "reduction_file_matches": true,
+    "smooth": true,
+    "dims_6_12_18_24_25": [
+     426,
+     1751,
+     426,
+     1,
+     0
+    ],
+    "x5_odd_dim_R12": 730,
+    "aborted_singular": null,
+    "F_at_P5": 203,
+    "F_in_u": false,
+    "F_in_w": false,
+    "F_in_v": false,
+    "Dh_in_w": false,
+    "planted_CIs_on_X_with_koszul_MF": 8,
+    "R": {
+     "eisenbud_ok": true,
+     "units_cancelled": 1,
+     "reduced_rank": 6,
+     "entry_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "all_classes_x5_odd": true,
+    "rank_faces": 5,
+    "rank_all_eight_CIs": 7,
+    "rank_with_R": 8,
+    "pairing_matches_geometry": true,
+    "extra_rows": {
+     "conic_7": {
+      "three_times_pairing_with_faces": [
+       4,
+       4,
+       4,
+       -20,
+       4,
+       4
+      ],
+      "three_times_self_pairing": 100,
+      "pairing_with_R": -10
+     },
+     "conic_8": {
+      "three_times_pairing_with_faces": [
+       4,
+       4,
+       4,
+       4,
+       -20,
+       4
+      ],
+      "three_times_self_pairing": 100,
+      "pairing_with_R": -10
+     }
+    },
+    "three_times_pairing_conic7_conic8": -2,
+    "R_dot_S_t": [
+     12,
+     24,
+     24,
+     0,
+     0,
+     0
+    ],
+    "R_sq_minus_150_mod_p": 132
+   }
+  },
+  "S10b_p1009_bonus_span_5_plus_2_plus_1": {
+   "passed": true,
+   "detail": {
+    "reduction_file_matches": true,
+    "smooth": true,
+    "dims_6_12_18_24_25": [
+     426,
+     1751,
+     426,
+     1,
+     0
+    ],
+    "x5_odd_dim_R12": 730,
+    "aborted_singular": null,
+    "F_at_P5": 469,
+    "F_in_u": false,
+    "F_in_w": false,
+    "F_in_v": false,
+    "Dh_in_w": false,
+    "planted_CIs_on_X_with_koszul_MF": 8,
+    "R": {
+     "eisenbud_ok": true,
+     "units_cancelled": 1,
+     "reduced_rank": 6,
+     "entry_degrees": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "all_classes_x5_odd": true,
+    "rank_faces": 5,
+    "rank_all_eight_CIs": 7,
+    "rank_with_R": 8,
+    "pairing_matches_geometry": true,
+    "extra_rows": {
+     "conic_7": {
+      "three_times_pairing_with_faces": [
+       4,
+       4,
+       4,
+       -20,
+       4,
+       4
+      ],
+      "three_times_self_pairing": 100,
+      "pairing_with_R": -10
+     },
+     "conic_8": {
+      "three_times_pairing_with_faces": [
+       4,
+       4,
+       4,
+       4,
+       -20,
+       4
+      ],
+      "three_times_self_pairing": 100,
+      "pairing_with_R": -10
+     }
+    },
+    "three_times_pairing_conic7_conic8": -2,
+    "R_dot_S_t": [
+     12,
+     24,
+     24,
+     0,
+     0,
+     0
+    ],
+    "R_sq_minus_150_mod_p": 132
+   }
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 1258.2
+}

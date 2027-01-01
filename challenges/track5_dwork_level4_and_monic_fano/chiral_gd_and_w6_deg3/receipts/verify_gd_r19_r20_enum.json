@@ -1,0 +1,547 @@
+{
+ "checks": {
+  "E0_repeat_lemma_rank_le_21_is_repeat_free": {
+   "passed": true,
+   "detail": {
+    "exit": 0,
+    "steps": {
+     "i_slot_lemma_L1_exhaustive": true,
+     "ii_monochromatic_rows_serve_no_slot": true,
+     "iii_pure_power_cells_stay_in_one_a_class": true,
+     "iii_controls_known_configurations_balanced_and_repeat_free": true,
+     "iv_v_counting_min_servers_20_rows_and_columns": true
+    },
+    "row_repeat_min_servers": {
+     "20": 62500
+    },
+    "rank_bound": "1 (root) + 1 (monochromatic) + 20 = 22"
+   }
+  },
+  "E0b_repeat_lemma_rank_le_31_is_repeat_free": {
+   "passed": true,
+   "detail": {
+    "exit": 0,
+    "steps": {
+     "L1_slot_lemma_exhaustive": true,
+     "M_monochromatic_rows_serve_no_slot": true,
+     "D_servers_of_R0_and_R1_are_disjoint": true,
+     "D_wide_range_a0": true,
+     "N_negative_control_a_slots_of_R1": true,
+     "E_equality_at_rank_32_kummer_extension_U1": true
+    },
+    "D1_cases": 3000000,
+    "D2_cases": 12000000,
+    "equality_example": {
+     "rank": 32,
+     "S0": 20,
+     "S1": 10
+    }
+   }
+  },
+  "E1_gamma_arithmetic_cxx_vs_gdtypes": {
+   "passed": true,
+   "detail": {
+    "pairs": 20000,
+    "power_cells": 5606,
+    "mismatches": 0
+   }
+  },
+  "E2_gate_a_w3b_counts_and_biplane_only_r16_r17_r18": {
+   "passed": true,
+   "detail": {
+    "16": {
+     "seeds": 210,
+     "nodes": 220,
+     "w3b_receipt": null,
+     "msets_cases": 210,
+     "msets_nodes": 220,
+     "orbit_seeds": 210,
+     "orbit_weighted_seeds": 210,
+     "configs_seeds_msets_orbits": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "only_the_biplane": true
+    },
+    "17": {
+     "seeds": 50610,
+     "nodes": 50696,
+     "w3b_receipt": [
+      50610,
+      50696
+     ],
+     "msets_cases": 3360,
+     "msets_nodes": 3401,
+     "orbit_seeds": 17010,
+     "orbit_weighted_seeds": 50610,
+     "configs_seeds_msets_orbits": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "only_the_biplane": true
+    },
+    "18": {
+     "seeds": 5695410,
+     "nodes": 5697173,
+     "w3b_receipt": [
+      5695410,
+      5697173
+     ],
+     "msets_cases": 25410,
+     "msets_nodes": 25692,
+     "orbit_seeds": 1149810,
+     "orbit_weighted_seeds": 5695410,
+     "configs_seeds_msets_orbits": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "only_the_biplane": true
+    }
+   }
+  },
+  "E3_gate_b_python_reference_equals_cxx_mirror_per_seed": {
+   "passed": true,
+   "detail": {
+    "17": {
+     "seeds": 42,
+     "reference_nodes": 52,
+     "completions": 1,
+     "mismatches": 0
+    },
+    "18": {
+     "seeds": 42,
+     "reference_nodes": 52,
+     "completions": 1,
+     "mismatches": 0
+    },
+    "19": {
+     "seeds": 42,
+     "reference_nodes": 1456,
+     "completions": 1,
+     "mismatches": 0
+    },
+    "20": {
+     "seeds": 42,
+     "reference_nodes": 1778,
+     "completions": 2,
+     "mismatches": 0
+    }
+   }
+  },
+  "E4_state_evaluation_cxx_vs_python_rules": {
+   "passed": true,
+   "detail": {
+    "stored_states": 240,
+    "fresh_states": 20,
+    "mismatches": 0,
+    "verdict_histogram": {
+     "0": 56,
+     "1": 39,
+     "2": 69,
+     "3": 50,
+     "4": 18,
+     "5": 5,
+     "6": 15,
+     "7": 8
+    },
+    "rows_with_absent_partners": 961,
+    "complete_rows_with_strangers": 104
+   }
+  },
+  "E5_no_false_prune_on_substates_of_complete_configurations": {
+   "passed": true,
+   "detail": {
+    "repeat_free_generalised_koszul_degree_vectors": 205,
+    "configurations": 10,
+    "substates": 1500,
+    "false_prunes": 0,
+    "partners_wrongly_declared_absent": 0,
+    "complete_rows_exactly_at_the_stranger_budget": 614
+   }
+  },
+  "E5b_triple_column_lemma_at_most_three_root_sharers": {
+   "passed": true,
+   "detail": {
+    "cases": 63000,
+    "violations": 0,
+    "root_sharing_rows_adjacent_to_X_histogram": {
+     "3": 62360,
+     "5": 300,
+     "6": 340
+    },
+    "elapsed_s": 61.4
+   }
+  },
+  "E6_positive_control_koszul_rank32_recovered": {
+   "passed": true,
+   "detail": {
+    "K(5, 5, 5, 5, 5, 5)_seed_32rows_6cols_w3b": {
+     "nodes": 27,
+     "completions": 1,
+     "recovered": true
+    },
+    "K(5, 5, 5, 5, 5, 5)_seed_32rows_6cols_full": {
+     "nodes": 27,
+     "completions": 1,
+     "recovered": true
+    },
+    "K(5, 5, 5, 5, 5, 5)_seed_24rows_6cols_w3b": {
+     "nodes": 1753077,
+     "completions": 1,
+     "recovered": true
+    },
+    "K(5, 5, 5, 5, 5, 5)_seed_24rows_6cols_full": {
+     "nodes": 62171,
+     "completions": 1,
+     "recovered": true
+    },
+    "K(1, 2, 3, 4, 5, 5)_seed_28rows_6cols_w3b": {
+     "nodes": 418,
+     "completions": 1,
+     "recovered": true
+    },
+    "K(1, 2, 3, 4, 5, 5)_seed_28rows_6cols_full": {
+     "nodes": 31,
+     "completions": 1,
+     "recovered": true
+    },
+    "koszul_32": {
+     "rank": 32,
+     "power_degrees": [
+      1,
+      5
+     ],
+     "n_jacobian": 192,
+     "prodx_everywhere": true
+    }
+   }
+  },
+  "E7_planted_faults_detected": {
+   "passed": true,
+   "detail": {
+    "biplane_seed_w3b": {
+     "clean_seed_completions": 1,
+     "clean_recovers_biplane": true,
+     "corrupted_column_completions": 0,
+     "corrupted_row_completions": 0
+    },
+    "biplane_seed_full": {
+     "clean_seed_completions": 1,
+     "clean_recovers_biplane": true,
+     "corrupted_column_completions": 0,
+     "corrupted_row_completions": 0
+    },
+    "fault_1_configs_found_at_rmax16": {
+     "seeds": 0,
+     "msets": 0
+    },
+    "fault_2_configs_found_at_rmax16": {
+     "seeds": 0,
+     "msets": 0
+    },
+    "fault_3_configs_found_at_rmax16": {
+     "msets": 0
+    },
+    "fault_4_configs_found_at_rmax16": {
+     "msets": 0
+    },
+    "fault_5_state_evaluation_mismatches": 80,
+    "corrupted_stored_configuration_complete": false
+   }
+  },
+  "E8_data_r19_complete_enumeration_biplane_only": {
+   "passed": true,
+   "detail": {
+    "mirror_cross_check": "complete",
+    "n_seeds": 397068210,
+    "n_nodes": 397127541,
+    "n_configs": 1,
+    "host": "epyc9655",
+    "threads": 12,
+    "elapsed_s": 56.03,
+    "in_progress": [],
+    "source_sha256_current": true,
+    "stored_configs_complete_canonical_biplane": true,
+    "methods": {
+     "seeds_w3b": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 0,
+      "nodes": 397127541,
+      "wall_s": 56.03,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 0,
+      "nodes": 595809,
+      "wall_s": 2.04,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "seeds_w3b_orbits": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 1,
+      "nodes": 62745980,
+      "wall_s": 8.51,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full_orbits": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 1,
+      "nodes": 99936,
+      "wall_s": 0.58,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "seeds_w3b_local": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 0,
+      "nodes": 397127541,
+      "wall_s": 205.94,
+      "threads": 6,
+      "host": "arm64-host",
+      "build": "final"
+     }
+    },
+    "live_recomputation": {
+     "seeds_w3b_orbits": {
+      "cases": 20715,
+      "seeds": 62712690,
+      "nodes": 62745980,
+      "reproduces_stored_log": true,
+      "wall_s": 13.28
+     },
+     "msets_full": {
+      "cases": 120960,
+      "seeds": 120960,
+      "nodes": 595809,
+      "reproduces_stored_log": true,
+      "wall_s": 5.49
+     }
+    },
+    "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 19 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 20"
+   }
+  },
+  "E9_data_r20_complete_enumeration_biplane_only": {
+   "passed": true,
+   "detail": {
+    "mirror_cross_check": "complete",
+    "n_seeds": 19182962610,
+    "n_nodes": 19188775519,
+    "n_configs": 1,
+    "host": "epyc9655",
+    "threads": 12,
+    "elapsed_s": 2858.44,
+    "in_progress": [],
+    "source_sha256_current": true,
+    "stored_configs_complete_canonical_biplane": true,
+    "methods": {
+     "seeds_w3b": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 0,
+      "nodes": 19188775519,
+      "wall_s": 2858.44,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 0,
+      "nodes": 10899410,
+      "wall_s": 32.31,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "seeds_w3b_orbits": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 1,
+      "nodes": 2663043568,
+      "wall_s": 65.22,
+      "threads": 24,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full_orbits": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 1,
+      "nodes": 1882193,
+      "wall_s": 4.92,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     }
+    },
+    "live_recomputation": {
+     "msets_full_orbits": {
+      "cases": 60365,
+      "seeds": 60365,
+      "nodes": 1882193,
+      "reproduces_stored_log": true,
+      "wall_s": 16.07
+     },
+     "seeds_w3b_slice_104_105": {
+      "cases": 1941,
+      "seeds": 91347441,
+      "nodes": 91380045,
+      "reproduces_stored_log": true,
+      "wall_s": 19.82
+     }
+    },
+    "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 20 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 21"
+   }
+  },
+  "E10_bonus_data_r21_complete_enumeration_biplane_only": {
+   "passed": true,
+   "detail": {
+    "mirror_cross_check": "complete",
+    "n_seeds": 680446445490,
+    "n_nodes": 87737804418,
+    "n_configs": 1,
+    "host": "epyc9655",
+    "threads": 24,
+    "elapsed_s": 5414.81,
+    "in_progress": [],
+    "source_sha256_current": true,
+    "stored_configs_complete_canonical_biplane": true,
+    "methods": {
+     "seeds_w3b": {
+      "log_ok_and_consistent": true,
+      "mode": "seeds",
+      "rules": "w3b",
+      "orbits": 1,
+      "nodes": 87737804418,
+      "wall_s": 5414.81,
+      "threads": 24,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 0,
+      "nodes": 142001711,
+      "wall_s": 394.33,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     },
+     "msets_full_orbits": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 1,
+      "nodes": 19021676,
+      "wall_s": 52.42,
+      "threads": 12,
+      "host": "epyc9655",
+      "build": "final"
+     }
+    },
+    "live_recomputation": {
+     "msets_full_orbits_slice_0_20": {
+      "cases": 5908,
+      "seeds": 5908,
+      "nodes": 937752,
+      "reproduces_stored_log": true,
+      "wall_s": 8.74
+     },
+     "seeds_w3b_orbits_slice_0_2": {
+      "cases": 135,
+      "seeds": 72820530,
+      "nodes": 72884401,
+      "reproduces_stored_log": true,
+      "wall_s": 17.88
+     }
+    },
+    "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 21 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 22"
+   }
+  },
+  "E11_bonus_data_r22_second_organisation_only": {
+   "passed": true,
+   "detail": {
+    "mirror_cross_check": "not run",
+    "n_seeds": null,
+    "n_nodes": 716040258,
+    "n_configs": 1,
+    "host": "epyc9655",
+    "threads": 16,
+    "elapsed_s": 3418.15,
+    "in_progress": [],
+    "source_sha256_current": true,
+    "stored_configs_complete_canonical_biplane": true,
+    "methods": {
+     "msets_full": {
+      "log_ok_and_consistent": true,
+      "mode": "msets",
+      "rules": "full",
+      "orbits": 1,
+      "nodes": 716040258,
+      "wall_s": 3418.15,
+      "threads": 16,
+      "host": "epyc9655",
+      "build": "final"
+     }
+    },
+    "live_recomputation": {
+     "msets_full_orbits_slice_0_6": {
+      "cases": 1134,
+      "seeds": 1134,
+      "nodes": 3660590,
+      "reproduces_stored_log": true,
+      "wall_s": 39.66
+     }
+    },
+    "statement": "SECOND ORGANISATION ONLY (no mirror run at this rank bound; a one-organisation result): every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 22 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 23"
+   }
+  }
+ },
+ "all_passed": true,
+ "result": {
+  "largest_rank_bound_verified_by_both_organisations": 21,
+  "largest_rank_bound_verified_by_the_second_organisation": 22,
+  "statement_second_organisation": "rank <= 22 forces the Kummer biplane; for psi != 0 the rank is >= 23 (one search organisation beyond the two-method bound)",
+  "statement": "rank <= 21 forces the Kummer biplane (psi = 0); for psi != 0 every reduced G_D-equivariant matrix factorisation has rank >= 22",
+  "bonus": {
+   "22": {
+    "rank_bound": 22,
+    "status": "second organisation only (no mirror run at this rank)",
+    "only_the_biplane": true
+   }
+  },
+  "remark": "the repeat-free hypothesis is certified for rank <= 21 by E0 and for rank <= 31 by E0b (gd_repeat_rank32_lemma.py: a repeat forces rank >= 32), so the enumerator is complete for every rank <= 31"
+ },
+ "elapsed_s": 299.0
+}

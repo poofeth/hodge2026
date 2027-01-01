@@ -1,0 +1,4067 @@
+{
+"checks": {
+"G1_all_210_generalised_koszul_configurations": {
+"passed": true,
+"detail": {
+"n_configurations": 210,
+"verdicts": {
+"gradable": 182,
+"no_P_term": 28
+},
+"gradable_iff_a_degree_1_or_5": true,
+"no_P_term_iff_all_degrees_in_2_3_4": true,
+"corrupted_certificates_rejected": true,
+"configurations_with_duplicate_types": [
+[
+3,
+3,
+3,
+3,
+3,
+3
+]
+],
+"max_n_vars": 3052,
+"scales": [
+1
+]
+}
+}
+},
+"all_passed": true,
+"per_configuration": [
+{
+"d": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 160,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+1,
+2
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 90,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+1,
+3
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+1,
+4
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 74,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+1,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+2,
+2
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 55,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+2,
+3
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+2,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 39,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+2,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 1184,
+"n_constraints": 10192,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+1,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+2,
+2
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+2,
+3
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+2,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 24,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+2,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+2,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5216,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1184,
+"n_constraints": 10192,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 24,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-3,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-3,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+1,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+2,
+2
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+2,
+3
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+2,
+4
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+2,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+2,
+2,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-3,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-5,
+5
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-4,
+3
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+2,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+2,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+2,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 640,
+"n_constraints": 3488,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5216,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+1,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1184,
+"n_constraints": 10192,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+1,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+1,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+2,
+2
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+2,
+3
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+2,
+4
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+2,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+2,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-3,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 12,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-4,
+4
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 12,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+2,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+2,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+2,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 544,
+"n_constraints": 2608,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 12,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 12,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-5,
+5
+]
+},
+{
+"d": [
+1,
+2,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-4,
+3
+]
+},
+{
+"d": [
+1,
+2,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+2,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+2,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 24,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 39,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+2,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 74,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 640,
+"n_constraints": 3808,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 544,
+"n_constraints": 2608,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 640,
+"n_constraints": 3488,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+1,
+3,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5216,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+3,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+3,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+3,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+1,
+3,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1184,
+"n_constraints": 10192,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+3,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+1,
+3,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+3,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+3,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+3,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+4,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+4,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+1,
+4,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+4,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 55,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+4,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 90,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+1,
+5,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 160,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+2,
+2
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+2,
+3
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+2,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+2,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+2,
+2,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+2,
+2,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+2,
+2,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+2,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+2,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+2,
+2,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 512,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 13,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 18,
+"nu_range": [
+-5,
+3
+]
+},
+{
+"d": [
+2,
+2,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+2,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 34,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+2,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 24,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 39,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+2,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 74,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 0,
+"n_vars": 608,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 512,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 544,
+"n_constraints": 2608,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 14,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+3,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+3,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+3,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 15,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+2,
+3,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+3,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+2,
+3,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+3,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+2,
+3,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+3,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+3,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+4,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+2,
+4,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 35,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+4,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+2,
+4,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 55,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+2,
+4,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 90,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+2,
+5,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 160,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+3,
+3
+],
+"duplicate_types": 32,
+"n_vars": 768,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+3,
+4
+],
+"duplicate_types": 0,
+"n_vars": 608,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+3,
+5
+],
+"duplicate_types": 0,
+"n_vars": 640,
+"n_constraints": 3808,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 512,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 544,
+"n_constraints": 2608,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 19,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+3,
+3,
+3,
+3,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 640,
+"n_constraints": 3488,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 24,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+3,
+3,
+3,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+3,
+3,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2128,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 20,
+"nu_range": [
+0,
+1
+]
+},
+{
+"d": [
+3,
+3,
+3,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3008,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+3,
+3,
+3,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5216,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-1,
+1
+]
+},
+{
+"d": [
+3,
+3,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 464,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+3,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 496,
+"n_constraints": 2132,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 25,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+3,
+3,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 592,
+"n_constraints": 3012,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 30,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+3,
+3,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 800,
+"n_constraints": 5220,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 45,
+"nu_range": [
+-3,
+3
+]
+},
+{
+"d": [
+3,
+3,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1184,
+"n_constraints": 10192,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 80,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+3,
+4,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 528,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+3,
+4,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 560,
+"n_constraints": 2754,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 40,
+"nu_range": [
+-1,
+2
+]
+},
+{
+"d": [
+3,
+4,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 656,
+"n_constraints": 3678,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 45,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+3,
+4,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 864,
+"n_constraints": 5946,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 60,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+3,
+4,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1248,
+"n_constraints": 10994,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 95,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+3,
+5,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1890,
+"n_constraints": 22068,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 165,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+4,
+4,
+4,
+4,
+4,
+4
+],
+"duplicate_types": 0,
+"n_vars": 688,
+"verdict": "no_P_term",
+"unsatisfiable_diagonal": 64
+},
+{
+"d": [
+4,
+4,
+4,
+4,
+4,
+5
+],
+"duplicate_types": 0,
+"n_vars": 720,
+"n_constraints": 4375,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 75,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+4,
+4,
+4,
+4,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 816,
+"n_constraints": 5443,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 80,
+"nu_range": [
+-2,
+2
+]
+},
+{
+"d": [
+4,
+4,
+4,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1024,
+"n_constraints": 7931,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 95,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+4,
+4,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 1408,
+"n_constraints": 13287,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 130,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+4,
+5,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 2050,
+"n_constraints": 24769,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 200,
+"nu_range": [
+-2,
+3
+]
+},
+{
+"d": [
+5,
+5,
+5,
+5,
+5,
+5
+],
+"duplicate_types": 0,
+"n_vars": 3052,
+"n_constraints": 49719,
+"verdict": "gradable",
+"scale": 1,
+"corrupted_certificate_violations": 327,
+"nu_range": [
+-1,
+2
+]
+}
+],
+"elapsed_s": 106.1
+}

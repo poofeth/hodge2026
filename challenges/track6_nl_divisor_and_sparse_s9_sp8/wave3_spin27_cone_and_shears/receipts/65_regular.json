@@ -1,0 +1,21 @@
+{
+  "generators": 6,
+  "infinitesimal_entries": 29400,
+  "chiral_dimensions": [
+    4,
+    4
+  ],
+  "min_transversality": 26873856,
+  "symmetric_permutations": 764,
+  "by_first_probe": [
+    [
+      0,
+      764
+    ]
+  ],
+  "rejected": {
+    "invalid_axis": true,
+    "missing_mode_zero_probes": 81,
+    "alternating_odd_mode_zero_probes": 27
+  }
+}

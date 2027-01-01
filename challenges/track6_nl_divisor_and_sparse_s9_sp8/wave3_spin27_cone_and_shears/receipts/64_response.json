@@ -1,0 +1,39 @@
+{
+  "constant_coefficient": 785,
+  "circle_grid": 1024,
+  "chain": {
+    "mass": 305,
+    "response_ranks": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "adjoint": {
+    "mass": 305,
+    "response_ranks": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "severed": {
+    "mass": 5,
+    "response_ranks": [
+      2,
+      2,
+      2,
+      2,
+      0
+    ]
+  },
+  "rejected": [
+    "conjugation sign",
+    "inactive last site",
+    "special singular phase on unit coupling"
+  ]
+}
