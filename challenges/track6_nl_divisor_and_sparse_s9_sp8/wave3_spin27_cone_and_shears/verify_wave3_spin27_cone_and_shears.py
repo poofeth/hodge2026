@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`51 / 51` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`52 / 52` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -115,6 +115,8 @@ Unified Wave 3 Spin(2, 7) verifier (`51 / 51` pure-stdlib exact rational/integer
   50_auxiliary:   `7,792`-pattern (`113,316`-term) auxiliary 5th-site log-Hessian law `tr a = (3 F / G) d_z d_{bar z} log F`,
                   giving rational skew-unitary variances `(3, 6405/5588)`.
   51_six_sites:   `71,435`-pattern (`604,325`-term) 6-site octonion-Pfaffian expansion and separated-pair factorization checks.
+  52_zeros:       Exact `n = 3, 4, 5` rank-1 zero-row / rounded-trial audit proving `a = 0` (`defect / w = 3 I_2`) is the
+                  singular rank-1 limit opposite to `a = 3 I_2` (`defect = 0`), rejecting `a = 0 => a = 3 I_2`.
 """
 from __future__ import annotations
 
@@ -180,6 +182,7 @@ SUITES = [
     "verify_49_spinor.py",
     "verify_50_auxiliary.py",
     "verify_51_six_sites.py",
+    "verify_52_zeros.py",
 ]
 
 
@@ -319,6 +322,10 @@ def verify_receipt_invariants() -> None:
     r51 = load_json("51_six_sites.json")
     assert r51["patterns"] == 71435 and r51["terms"] == 604325
 
+    r52 = load_json("52_zeros.json")
+    assert r52["rows_one_zero"]["3"]["a"] == [["0", "0"], ["0", "0"]]
+    assert "a=0 implies a=3I" in r52["rejected"]
+
 
 def main() -> int:
     t0 = time.time()
@@ -339,7 +346,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_51_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_52_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

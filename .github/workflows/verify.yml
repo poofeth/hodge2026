@@ -12,10 +12,10 @@ permissions:
   contents: read
 
 jobs:
-  verify:
-    name: Zero-Import Zero-Axiom Lean 4.37.1 + Control Benchmark Suite
+  lean-and-arbitration:
+    name: Zero-Import Zero-Axiom Lean 4.37.1 + Step-Back Arbitration
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 60
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -36,5 +36,28 @@ jobs:
       - name: Build all zero-import Lean 4.37.1 modules with Lake
         run: lake build
 
-      - name: Run zero-axiom Lean audit and positive/negative control verifiers
-        run: python3 -B verifiers/run_all.py
+      - name: Run zero-axiom Lean audit and step-back arbitration suite
+        run: python3 -B verifiers/run_all.py --only-lean
+
+  verifiers:
+    name: Open Hodge Challenge & Control Suite (Shard ${{ matrix.shard }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ["1/4", "2/4", "3/4", "4/4"]
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python numeric and symbolic helpers (numpy, sympy)
+        run: python3 -m pip install --upgrade pip numpy sympy
+
+      - name: Run challenge and planted-fault control verifiers (${{ matrix.shard }})
+        run: python3 -B verifiers/run_all.py --skip-lean --shard=${{ matrix.shard }}

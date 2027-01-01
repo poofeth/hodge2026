@@ -35,6 +35,8 @@ CHECKS = [
     ("Track 2j & 1k (Wave 2j): Bidirectional Loop Cancellation (3r>8 Multi-Cocycle m_4=0, Asym E(4,24) 16/16 Phi_2=0), 3-Shell E_8 L2-4 Survival (170/170) & Zero-Neutral Spin(2,7) 8D Seeds", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2j_eightfold_loop_and_3shell_e8.py", []),
     ("Track 2k & 1l (Wave 2k): Unsummed 16/16 Eightfold Loop m_4=0 (E(4,60), r=43), 576/576 Buchweitz-Flenner Higher-Chern Balance & 3-Shell E_8 Zero-Prime Rational Farkas Impossibility (4/4)", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2k_all_entry_m4_and_3shell_e8_farkas.py", []),
     ("Track 2l & 1m (Wave 2l): Connected 338-Component All-Chern Eightfold Complex (95,744 Line Bundles, 621/625 Non-ch_2 & 576/576 AXB^T=0, m_4=0, dim End=1) & Non-Product Flag Monogamy", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2l_connected_allchern_and_arrows_offdiag.py", []),
+    ("Track 2m-A & 1n-A (Wave 2m): Amplitude-4 Termination (k_max=4), Acyclic All-Order Polynomial Maurer-Cartan Closure D(eps)^2=0 on 338-Component Witness, Curved 45-Deg 8(1-z^2)^2 Law & Packet Reducibility", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2m_allorder_mc_and_curved_diamond.py", []),
+    ("Track 2m-B & 1n-B (Wave 2m): Coupled D_4 Multi-Site tr(A)<=39/11 Ceiling (110,592 Corners), Codim-2 Jump Exclusion, u_b^2 Static Repair (r=54..59) & All-Orders Kuranishi Contraction", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2m_coupled_d4_and_kuranishi_contraction.py", []),
     ("Track 3: Long's Sextic Fourfold 983 Smooth CIs & 151 Global Liaison", REPO_ROOT / "challenges" / "track3_long_global151_smooth_liaison" / "eval_track3_long_liaison.py", []),
     ("Track 4: C++20 Blind Inverse Orlov Matrix-Factorization Kernel (Positive + 3 Negative Controls)", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "eval_blind_mf.py", ["--self-check"]),
     ("Track 4d (Wave 2d): Blind Non-Koszul Rank-7 Residual MF Recovery (7-Stage Cascade, 3-Param Gauge & Unit-Cancellation Law)", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "blind_nonkoszul_residual" / "verify_blind_nonkoszul_mf.py", ["inst1_222_223", "inst3_223_123"]),
@@ -51,6 +53,7 @@ CHECKS = [
     ("Track 5i (Wave 2d): Guillera A_6 Discriminant Cover Transversality, chi_5 Twist & G_D-Equivariant MF Rank-4/Odd-Sign Law (5/5)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "guillera_a6_cover_and_mf" / "verify_guillera_a6_cover_and_mf.py", []),
     ("Track 5j & 4c (Wave 2d): Guillera psi=5/3 Exact De Rham Class 25(J_0+84J_1+1064J_2), Maximal-A_6 Obstructions & Smooth Plane-Free Aut(F)={1} 390/426 Sextic Witness", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "guillera_de_rham_and_390_asym" / "verify_guillera_de_rham_and_390_asym.py", []),
     ("Track 4e & 5p (Wave 2e): Certified 426/426 Full-Rigid F_13-Plane-Free Aut(F)={1} [6,21,56] Sextic Witness (11.56B Planes), Borsuk-Ulam p>=5 Cubic Theorem & Cl^0(W_4) Level-4 Bi-Weights", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "rigid_426_closure_and_psi53_chiral" / "verify_rigid_426_and_psi53_chiral.py", []),
+    ("Track 4g & 5q (Wave 2f): Strict Blind 426/426 Inverse Orlov Recovery (33/33 F_{13^3}-Planes, 11/11 12x12 MFs + GL_6 Scramble), 6-Square Cl_5 Supertrace Uniqueness & 7-Square Schur Closure at psi=5/3", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "rigid_426_closure_and_psi53_chiral" / "verify_blind_426_and_cl5_psi53.py", []),
     ("Track 5l (Wave 3): G_D-Equivariant MF Rank Floor (r >= 12/16/17), Kummer (16,6,2) Biplane Chiral Fermat Carrier & Resolvent Flatness (4/4)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "chiral_gd_and_w6_deg3" / "verify_chiral_gd_mf.py", []),
     ("Track 5m (Wave 3): Characteristic-Zero x_5-Even deg(D)=3 Non-Koszul Rank-6 Residual Cycle on W_6 (10/10)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "chiral_gd_and_w6_deg3" / "verify_w6_deg3_nonkoszul.py", []),
     ("Track 5n (Wave 3b): Unconditional G_D-Equivariant Slot-Count Law (r >= 16n), psi != 0 Rank-19 Floor, psi-Family V_0 Rigidity Gate & Rank-32 Koszul Gauge Classification (5/5)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "chiral_gd_and_w6_deg3" / "verify_gd_rank12_to_32_chiral.py", []),
@@ -59,14 +62,36 @@ CHECKS = [
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Track 6b: Normal Nilpotence Index 8 (o^7 != 0, o^8 = 0), Mukai-Fourier Bundles, 7-Row Mixed-Product RHC & Curve Collision Exclusion", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_normal_nilpotence8_and_period_rigidity.py", []),
     ("Track 6c (Wave 2): 5-of-7 Spin(2,7) Bundle, 3-Eq Conic Pencil, Zero-RHS b^2=0 Stability & 1029/1168 Fourfold Cycle Verifier (28/28 Suites)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_spin27_fiveplane_subtorus_bundle.py", []),
-    ("Track 6d (Wave 3): Spin(2,7) Regular 6-of-7 Slope-Stable Bundle B (ROTATION.md), Irreducible Sym^n D Beating Independent Gaussian Shift Max (99.8979734%), Shared-Line Packets & 6-Site Octonion-Pfaffians (51/51 Suites + 5 Controls)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "wave3_spin27_cone_and_shears" / "verify_wave3_spin27_cone_and_shears.py", []),
+    ("Track 6d (Wave 3): Spin(2,7) Regular 6-of-7 Slope-Stable Bundle B (ROTATION.md), Irreducible Sym^n D Beating Independent Gaussian Shift Max (99.8979734%), Shared-Line Packets & 6-Site Octonion-Pfaffians (52/52 Suites + 5 Controls)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "wave3_spin27_cone_and_shears" / "verify_wave3_spin27_cone_and_shears.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
 
 
 def main() -> int:
     t0 = time.time()
-    for label, script, extra in CHECKS:
+    only_lean = "--only-lean" in sys.argv[1:]
+    skip_lean = "--skip-lean" in sys.argv[1:]
+    shard_arg = None
+    for idx, arg in enumerate(sys.argv[1:]):
+        if arg.startswith("--shard="):
+            shard_arg = arg.split("=", 1)[1]
+        elif arg == "--shard" and idx + 2 <= len(sys.argv[1:]):
+            shard_arg = sys.argv[1:][idx + 1]
+
+    selected = list(CHECKS)
+    if only_lean:
+        selected = selected[:2]
+    elif skip_lean:
+        selected = selected[2:]
+
+    if shard_arg is not None:
+        k_str, n_str = shard_arg.split("/")
+        k_idx, n_tot = int(k_str), int(n_str)
+        assert 1 <= k_idx <= n_tot
+        selected = [item for i, item in enumerate(selected) if (i % n_tot) == (k_idx - 1)]
+        print(f"Running shard {k_idx}/{n_tot} ({len(selected)} checks)", flush=True)
+
+    for label, script, extra in selected:
         st = time.time()
         print(f"=== {label} ===", flush=True)
         proc = subprocess.run(
@@ -78,7 +103,7 @@ def main() -> int:
             print(f"FAILED: {label}", file=sys.stderr)
             return proc.returncode
         print(f"  [OK in {time.time() - st:.2f}s]", flush=True)
-    print(f"\nALL_HODGE2026_CHECKS_PASSED total_elapsed_s={time.time() - t0:.2f}")
+    print(f"\nALL_HODGE2026_CHECKS_PASSED count={len(selected)} total_elapsed_s={time.time() - t0:.2f}")
     return 0
 
 
