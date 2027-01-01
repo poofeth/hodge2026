@@ -1,0 +1,618 @@
+{
+  "vertices": 6020,
+  "edges": 23808,
+  "rank_seven_minimum_regular_neighbors": 5,
+  "regular_nonzero_minimum_neighbors": 8,
+  "regular_cap_by_pole_type": {
+    "B8_012": 3,
+    "B8_014": 2
+  },
+  "orbit_sizes": {
+    "B8_01": 288,
+    "B8_04": 288,
+    "B8_07": 192,
+    "B8_012": 384,
+    "B8_014": 1152,
+    "B8_016": 1152,
+    "B8_0123": 8,
+    "B8_0124": 192,
+    "B8_0125": 576,
+    "B8_0145": 24,
+    "B8_0146": 576,
+    "B8_0167": 36,
+    "DG_0123": 1152
+  },
+  "rows": [
+    {
+      "name": "B8_01",
+      "sign": 1,
+      "level": 2,
+      "rank": 6,
+      "degree": 12,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          4
+        ],
+        [
+          "B8_014",
+          7,
+          4
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_01",
+      "sign": -1,
+      "level": 6,
+      "rank": 6,
+      "degree": 12,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          4
+        ],
+        [
+          "B8_014",
+          7,
+          4
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_04",
+      "sign": 1,
+      "level": 2,
+      "rank": 6,
+      "degree": 12,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          8
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_04",
+      "sign": -1,
+      "level": 6,
+      "rank": 6,
+      "degree": 12,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          8
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_07",
+      "sign": 1,
+      "level": 2,
+      "rank": 4,
+      "degree": 6,
+      "neighbors": [
+        [
+          "B8_016",
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "B8_07",
+      "sign": -1,
+      "level": 6,
+      "rank": 4,
+      "degree": 6,
+      "neighbors": [
+        [
+          "B8_016",
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "B8_012",
+      "sign": 1,
+      "level": 3,
+      "rank": 7,
+      "degree": 14,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          3
+        ],
+        [
+          "B8_0123",
+          8,
+          1
+        ],
+        [
+          "B8_0124",
+          8,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          3
+        ],
+        [
+          "DG_0123",
+          8,
+          6
+        ]
+      ],
+      "regular_with_zero_centered_slope": 6,
+      "other_regular": 2,
+      "distinct_regular_cap": 3
+    },
+    {
+      "name": "B8_012",
+      "sign": -1,
+      "level": 5,
+      "rank": 7,
+      "degree": 14,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          3
+        ],
+        [
+          "B8_0123",
+          8,
+          1
+        ],
+        [
+          "B8_0124",
+          8,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          3
+        ],
+        [
+          "DG_0123",
+          8,
+          6
+        ]
+      ],
+      "regular_with_zero_centered_slope": 6,
+      "other_regular": 2,
+      "distinct_regular_cap": 3
+    },
+    {
+      "name": "B8_014",
+      "sign": 1,
+      "level": 3,
+      "rank": 7,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          1
+        ],
+        [
+          "B8_0124",
+          8,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          1
+        ],
+        [
+          "B8_0145",
+          8,
+          1
+        ],
+        [
+          "B8_0146",
+          6,
+          2
+        ],
+        [
+          "B8_04",
+          6,
+          2
+        ]
+      ],
+      "regular_with_zero_centered_slope": 0,
+      "other_regular": 2,
+      "distinct_regular_cap": 2
+    },
+    {
+      "name": "B8_014",
+      "sign": -1,
+      "level": 5,
+      "rank": 7,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          1
+        ],
+        [
+          "B8_0124",
+          8,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          1
+        ],
+        [
+          "B8_0145",
+          8,
+          1
+        ],
+        [
+          "B8_0146",
+          6,
+          2
+        ],
+        [
+          "B8_04",
+          6,
+          2
+        ]
+      ],
+      "regular_with_zero_centered_slope": 0,
+      "other_regular": 2,
+      "distinct_regular_cap": 2
+    },
+    {
+      "name": "B8_016",
+      "sign": 1,
+      "level": 3,
+      "rank": 5,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          2
+        ],
+        [
+          "B8_0146",
+          6,
+          2
+        ],
+        [
+          "B8_0167",
+          4,
+          1
+        ],
+        [
+          "B8_04",
+          6,
+          1
+        ],
+        [
+          "B8_07",
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "B8_016",
+      "sign": -1,
+      "level": 5,
+      "rank": 5,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_01",
+          6,
+          1
+        ],
+        [
+          "B8_0125",
+          6,
+          2
+        ],
+        [
+          "B8_0146",
+          6,
+          2
+        ],
+        [
+          "B8_0167",
+          4,
+          1
+        ],
+        [
+          "B8_04",
+          6,
+          1
+        ],
+        [
+          "B8_07",
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "B8_0123",
+      "sign": 1,
+      "level": 4,
+      "rank": 8,
+      "degree": 48,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "B8_0123",
+      "sign": -1,
+      "level": 4,
+      "rank": 8,
+      "degree": 48,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "B8_0124",
+      "sign": 1,
+      "level": 4,
+      "rank": 8,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ],
+        [
+          "B8_014",
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "B8_0124",
+      "sign": -1,
+      "level": 4,
+      "rank": 8,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ],
+        [
+          "B8_014",
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "B8_0125",
+      "sign": 1,
+      "level": 4,
+      "rank": 6,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ],
+        [
+          "B8_014",
+          7,
+          2
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_0125",
+      "sign": -1,
+      "level": 4,
+      "rank": 6,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ],
+        [
+          "B8_014",
+          7,
+          2
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_0145",
+      "sign": 1,
+      "level": 4,
+      "rank": 8,
+      "degree": 48,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "B8_0145",
+      "sign": -1,
+      "level": 4,
+      "rank": 8,
+      "degree": 48,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          48
+        ]
+      ]
+    },
+    {
+      "name": "B8_0146",
+      "sign": 1,
+      "level": 4,
+      "rank": 6,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          4
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_0146",
+      "sign": -1,
+      "level": 4,
+      "rank": 6,
+      "degree": 8,
+      "neighbors": [
+        [
+          "B8_014",
+          7,
+          4
+        ],
+        [
+          "B8_016",
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "B8_0167",
+      "sign": 1,
+      "level": 4,
+      "rank": 4,
+      "degree": 32,
+      "neighbors": [
+        [
+          "B8_016",
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "B8_0167",
+      "sign": -1,
+      "level": 4,
+      "rank": 4,
+      "degree": 32,
+      "neighbors": [
+        [
+          "B8_016",
+          5,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "DG_0123",
+      "sign": 1,
+      "level": 4,
+      "rank": 8,
+      "degree": 2,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "DG_0123",
+      "sign": -1,
+      "level": 4,
+      "rank": 8,
+      "degree": 2,
+      "neighbors": [
+        [
+          "B8_012",
+          7,
+          2
+        ]
+      ]
+    }
+  ],
+  "controls": {
+    "control_span": 5,
+    "deletion_span": 4,
+    "duplicate_Clifford_span": 3
+  }
+}

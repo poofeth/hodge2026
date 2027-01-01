@@ -1,0 +1,35 @@
+{
+  "base": {
+    "shared_coefficients": 1716,
+    "per_hyperplane": 924,
+    "linear_matching_equations": 4752,
+    "common_degree_ranks": [
+      1,
+      7,
+      28,
+      84,
+      210,
+      462,
+      924
+    ],
+    "degree_seven_kernel": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "private_generators_mod_products": 3829,
+    "tangent_dimension": 3836
+  },
+  "local": {
+    "corrected_nonzero_terms": 0,
+    "planted_degree": 6,
+    "planted_coefficient": -3,
+    "detected_by_omission": 6
+  }
+}

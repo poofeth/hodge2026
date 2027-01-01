@@ -1,0 +1,51 @@
+{
+  "relative": {
+    "ambiguity_weights": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "obstruction_weights": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "projection_roots": [
+      2,
+      4,
+      4,
+      4,
+      8,
+      8
+    ],
+    "normalization": 1548288,
+    "sample_values": [
+      "7/8192",
+      "0",
+      "0",
+      "0",
+      "1",
+      "245",
+      "27125"
+    ],
+    "missed_factor_controls": 6,
+    "relative_rows": [
+      8960,
+      1820
+    ]
+  },
+  "input": {
+    "central_rank": 124554051612,
+    "central_Z": 11811160064,
+    "primitive_coefficient": "11811160064/5",
+    "lifted_adams_weight": 2,
+    "multiplication_eigenvalue": 16,
+    "example_projection_maximum": 22
+  }
+}

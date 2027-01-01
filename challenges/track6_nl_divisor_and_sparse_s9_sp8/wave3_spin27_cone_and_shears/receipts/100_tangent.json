@@ -1,0 +1,23 @@
+{
+  "split": {
+    "per_list_lower_bound": 6,
+    "all_lower_bound": 7,
+    "candidate_axes": [
+      2,
+      6,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "nonzero_gram_entries": 256,
+    "sign_fault_gram_zeros": 240
+  },
+  "moving_critical_point": {
+    "uncorrected": 29,
+    "mixed": -58,
+    "corrected": 0,
+    "planted_smoothing": 1
+  }
+}

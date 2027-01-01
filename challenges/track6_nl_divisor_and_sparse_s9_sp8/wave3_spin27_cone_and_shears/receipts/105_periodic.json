@@ -1,0 +1,50 @@
+{
+  "box": {
+    "levels": 9,
+    "shift": 2,
+    "translated": 7,
+    "periodic_mismatches": 0,
+    "true_ranks": {
+      "1": 7411887,
+      "2": 14823774,
+      "3": 12706092,
+      "4": 6050520,
+      "5": 1728720,
+      "6": 296352,
+      "7": 28224,
+      "8": 1152
+    },
+    "total": 43046721,
+    "unmatched_pairs_per_coordinate_line": 28,
+    "unmatched_directed_pairs": 207532836,
+    "zero_shift_control": 0,
+    "one_wrap_spatial_rank": 2
+  },
+  "fan_diagonal_and_reachable": [
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "dropped_pair_reachable": 4,
+  "mixed": {
+    "transverse_decompositions": 448,
+    "parallel_choices": 13
+  }
+}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`98 / 98` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`104 / 104` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -229,6 +229,12 @@ SUITES = [
     "verify_96_indices.py",
     "verify_97_pairing.py",
     "verify_98_hyperplanes.py",
+    "verify_100_tangent.py",
+    "verify_101_descent.py",
+    "verify_102_jets.py",
+    "verify_103_turns.py",
+    "verify_104_poles.py",
+    "verify_105_periodic.py",
 ]
 
 
@@ -378,6 +384,24 @@ def verify_receipt_invariants() -> None:
     r85 = load_json("85_grid.json")
     assert r85["grid"]["total_factors"] == 119 and r85["grid"]["ordered_step_directions"] == 952
 
+    r100 = load_json("100_tangent.json")
+    assert r100["split"]["all_lower_bound"] == 7 and r100["moving_critical_point"]["corrected"] == 0
+
+    r101 = load_json("101_descent.json")
+    assert r101["input"]["central_Z"] == 11811160064 and r101["relative"]["relative_rows"] == [8960, 1820]
+
+    r102 = load_json("102_jets.json")
+    assert r102["base"]["shared_coefficients"] == 1716 and r102["base"]["linear_matching_equations"] == 4752
+
+    r103 = load_json("103_turns.json")
+    assert r103["vertices"] == 668036 and r103["edge_components"] == 321025
+
+    r104 = load_json("104_poles.json")
+    assert r104["vertices"] == 6020 and r104["regular_cap_by_pole_type"] == {"B8_012": 3, "B8_014": 2}
+
+    r105 = load_json("105_periodic.json")
+    assert r105["box"]["total"] == 43046721 and r105["box"]["true_ranks"]["1"] == 7411887
+
 
 def main() -> int:
     t0 = time.time()
@@ -398,7 +422,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_98_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_104_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0
