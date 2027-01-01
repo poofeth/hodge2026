@@ -111,3 +111,12 @@ On the flag side a jump by two dimensions is an Ext in degree two in the unshift
 ## Result 108 on 2027-01-01
 
 [The neighborhood proof](NEIGHBORHOOD.md) preserves a proper invariant family under arbitrary small square-zero perturbations on the fixed branch input for the stated generic choices. [Check 108](receipts/108_neighborhood.json) leaves one basis change in the two-frame model and 17 directions if the cross-group equations are omitted. The proof allows all internal and external matrix variations. It makes no assertion about distant solutions or the effects of adding vertices.
+
+## Results 109 and 110 on 2027-01-01
+
+* [Fixed rank and polynomial](FIXED.md) puts a bundle of rank eight with one fixed primitive coefficient on the glued fourfold. Its common jet extends in integral K-theory to all orders. Rank-eight representatives exist on each infinitesimal level with the same Hilbert polynomial. They need not agree as bundles. [Check 109](receipts/109_fixed.json) recomputes that polynomial via the normal bundle and tests the cancellation of extra twists.
+* [The missing coefficient](MISSING.md) compares the actual extension through degree seven of that jet with the obstruction classes of the two original ambient bundles. Their difference in K-theory is insufficient. [Check 110](receipts/110_mixed.json) detects a planted smoothing invisible on all seven branches.
+
+## Result 111 on 2027-01-01
+
+[The compatible classes](TOWER.md) give a single integral multiple on the seven full branches joined to the full seven-variable jet at every order. Restriction of the classes between these schemes is exact. This deals with a possible derived-limit error. [Check 111](receipts/111_tower.json) tests the weight polynomial including this term, the truncations and the first mixed monomial. One can choose the actual determinant once with a full lift through degree thirteen, so the first mixed obstruction vanishes for this choice.

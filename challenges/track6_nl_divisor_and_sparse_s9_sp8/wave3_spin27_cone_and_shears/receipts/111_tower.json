@@ -1,0 +1,85 @@
+{
+  "base": {
+    "shared_coefficients": 1716,
+    "first_hidden": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "example_full_order": 13,
+    "full_coefficients": 77520,
+    "hidden_coefficients_through_order_13": 1716,
+    "branch_cutoff": 14,
+    "private_branch_coefficients": 183456,
+    "dimension_S7_mod_J7_squared": 185172,
+    "first_square_degree": 14,
+    "factorizations_tested": 11628,
+    "diagonal_tests": [
+      7,
+      8,
+      14,
+      19
+    ],
+    "rejected_inconsistent_jet": true,
+    "detected_lost_full_component": true
+  },
+  "projector": {
+    "relative_K1_weights": [
+      0,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "relative_K0_weights": [
+      1,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4,
+      4,
+      8,
+      8
+    ],
+    "normalization": 9176764907520,
+    "coefficients_ascending": [
+      1048576,
+      -4718592,
+      9388032,
+      -10948608,
+      8349696,
+      -4391424,
+      1634368,
+      -433872,
+      81552,
+      -10584,
+      900,
+      -45,
+      1
+    ],
+    "deleted_root_faults": 12,
+    "ordinary_projector_misses_extension": true
+  },
+  "square": {
+    "matching_pairs": 81,
+    "outer_pairs": 27,
+    "pairs_if_missing_full_coordinate": 243
+  }
+}

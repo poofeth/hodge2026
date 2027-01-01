@@ -1,0 +1,69 @@
+{
+  "fourfold": {
+    "newton_trials": 625,
+    "primitive_square": "48/325",
+    "coefficients": [
+      -65,
+      208,
+      176
+    ],
+    "root_bracket": [
+      "1947572689167/500000000000",
+      "779029075667/200000000000"
+    ],
+    "missed_primitive_detected": true
+  },
+  "ambient": {
+    "dims": [
+      1,
+      21,
+      63,
+      35
+    ],
+    "eigenvalues_at_24": [
+      0,
+      56,
+      40,
+      48
+    ],
+    "threshold": 24,
+    "trace": [
+      0,
+      1176,
+      2520,
+      1680
+    ],
+    "projectors_per_32": [
+      [
+        0,
+        16,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        16
+      ],
+      [
+        0,
+        8,
+        8,
+        16
+      ]
+    ],
+    "mixture": [
+      3,
+      4,
+      1
+    ],
+    "wrong_weights_rejected": true
+  },
+  "bounded": {
+    "plucker_coordinates": 70,
+    "graph_tests": 15,
+    "pair_factor": "k+2d",
+    "wrong_degree_rejected": true
+  }
+}

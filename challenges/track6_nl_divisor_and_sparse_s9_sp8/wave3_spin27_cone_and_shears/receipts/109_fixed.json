@@ -1,0 +1,33 @@
+{
+  "compression": {
+    "koszul": [
+      5,
+      -10,
+      10,
+      -5,
+      1
+    ],
+    "expected_bad_codimension": 5,
+    "one_fewer_bad_codimension": 4,
+    "fixed_class_variable_positive_line_degrees": [
+      1,
+      2,
+      8,
+      1024
+    ]
+  },
+  "polynomial": {
+    "independent_evaluations": 120,
+    "rank": 8,
+    "primitive_term": -384,
+    "n0_to_n5_t3_b1": [
+      451839852562138667827200,
+      365625062106343770931200,
+      292654013934055444070400,
+      231458969898999030988800,
+      180661145681946824294400,
+      138970710790718065459200
+    ],
+    "second_difference_b1_t3": -17790765409389772800
+  }
+}

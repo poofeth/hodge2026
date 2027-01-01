@@ -1,0 +1,123 @@
+# The trace bound and the seven period directions
+
+The target \((2,-7,21,0)\) is an exposed ray. For every finite irreducible square-zero system in the question, the linear functional
+\[
+             \ell=7\tau_0+2\tau_1+\tau_3
+\]
+is nonnegative. Its zero set consists precisely of systems with **unaveraged** \(\operatorname{ch}_2=aZ,\ a\ge 0\). A positive mixture of rays that miss \(Z\) cannot reach it. This answers the trace-bound alternative. I have not constructed a nonflat irreducible equality case or proved it impossible.
+
+There are three different measurements of progress.
+
+| Question | Result | Evidence |
+| --- | --- | --- |
+| How close can a finite example get by the Wave 2 squared projection? | Above **99.897973399 percent**, starting from \(1029/1168\) in Wave 2 | [Finite powers](INTEGRAL.md), [exact intervals](receipts/45_finite.json) |
+| How many spin-period directions lift simultaneously for the stable example before averaging? | **Six of seven**. The seventh fails already on the second character. | [Regular transform](ROTATION.md), [stable return](RETURN.md) |
+| Can one fixed nodal determinant on a fourfold have compatible first-order motions in all seven directions? | **Yes**. One choice agrees through degree thirteen on seven analytic hyperplane families. Smoothness and a full seven-parameter family remain open. | [Normal sections](JETS.md), [compatible classes](TOWER.md) |
+
+The first number measures a squared angle between averaged characters. It counts neither lifted dimensions nor a fraction of an algebraic class.
+
+## 1. Exact inequalities
+
+Assume the stable hyperholomorphic summands are pairwise nonisomorphic, the multiplicity spaces are finite, \(c_1=0\), and the matrices of all the Ext coefficients have no common proper nonzero subrepresentation. Matrix loops are allowed. Put \(t=\tau_0,\ u=\tau_1,\ v=\tau_3\). Then
+\[
+ \boxed{\begin{gathered}
+       \tau_2=7t-u-v,\\
+       v\ge0,\qquad 7t+2u-v\ge0,\qquad 35t-8u-5v\ge0 .
+ \end{gathered}}
+\]
+Here \(t\) is proportional to curvature energy. For \(t>0\) the normalized allowed triangle has rays
+\[
+                (2,-7,21,0),\quad (8,35,21,0),\quad (1,0,0,7).
+\]
+This is the **exact region for all mixed degree-two metric tests**. The [two-plane calculation](TRIANGLE.md) and the [upper corner](UPPER_CORNER.md) prove necessity and sharpness for those tests. They leave open which points are attained by finite quivers. In particular those tests alone cannot give a strict universal numerical gap from the first corner.
+
+The stronger equality statement uses the actual arrow system. Balance \(b\) by minimizing its norm over changes of multiplicity bases. Write \(b^\natural\) for quaternionic conjugation on the form indices with adjoint on the coefficients, \(d=[b,-]\), \(d'=[b^\natural,-]\) in the graded Ext algebra, and \(o_j\) for the seven Chern-normalized Atiyah obstructions. The minimum and \(b^2=0\) give \(dd'+d'd=0\). Solve \(\Lambda dd'h_j=\Lambda o_j\) on traceless degree-zero endomorphisms. Then
+\[
+                  8\ell=\sum_{j=0}^6\|o_j-dd'h_j\|^2 .
+\]
+Irreducibility makes the kernel of this linear solve exactly the scalars before trace removal. At equality every obstruction is exact. Inserting each into the trace identities kills **all** lowerings of the entire character. The two degree-four spin invariants are \(Z,L^2\). The automatic lowering kills \(Z\) and excludes \(L^2\). Conversely \(\tau(Z)=24(2,-7,21,0)\) gives zero. See the [proof including the normalization](TRACE_BOUND.md) and [integer checks](receipts/01_trace.json).
+
+This applies to every finite rank-two-step system under the hypotheses and also to higher-rank stable vertices. It excludes a repair using positive translated tensors of off-target systems, even with different supports. A system on a proper common quaternionic subspace cannot itself give nonzero equality, since contracting \(Z\) in its holomorphic indices gives a full-rank form. For reducible arrows the bound applies to
+\[
+               \operatorname{ch}_2(D)-\sum_s c_1(D_s)^2/(2r_s)
+\]
+with \(s\) running over simple coefficient factors of ranks \(r_s\). The correction matters. Two opposite grade-one lines with zero arrows violate the uncorrected bound even though their total first character vanishes.
+
+## 2. What the two escape tests decide
+
+**A single period ray.** For a direction \(z\) whose seven entries are rationally independent in the marked basis and \(z\cdot z\ne0\), solving \(b^2=-o_{g(z)}\) gives solutions for independent parameters on the same multiplicity spaces, after passing to the direct sum of simple factors if necessary. The [proof](DIRECTIONS.md) first obtains horizontality from rationality, reality and a Clifford bracket. The norm argument then solves the higher corrections in the image of \(d'\). The allowed edges need only the original ones and their conjugates.
+
+The [mixed-length check](receipts/04_mixed.json) recovers the 107 labels from Wave 2. Their residual \(\operatorname{diag}(64,0,64,64,64)\) vanishes on the chosen active tuple and has nonzero first derivative \(128x\) in one independent direction. Changing labels would require a further argument. The [incidence proof](CONORMAL.md) excludes all multiplicities in the primitive loopless conormal model, also with scalar loops. It does not exclude unrestricted matrix loops on arbitrary new supports.
+
+**Symplectic Lagrangian planes.** The relaxed linear return equations have positive integer multiplicities of sum 30 already at Gram determinant at most four. For the saturated pair and triangle rules of the Wave 2 lattice, no closed family exists at any height. The [parity proof](LAGRANGIAN.md) uses the parity of the three primitive rays modulo two. The [census](receipts/05_lagrangian.json) finds 636 planes, 4,840 edges and 16 matching corners through determinant 36. The unlimited-height conclusion comes from the proof. In the eight-dimensional symmetric chart the whole covariance would have to span all 36 symmetric axes. Balanced reflections in half-dimensional Lagrangians are traceless and fail that requirement.
+
+## 3. The finite construction
+
+A first [256-vertex cube](CUBE.md) has all centered slopes of quaternionic rank eight and all 1,024 steps of complex rank two. Its projection is \(83167/87104\). The stronger example uses two rank-448 inputs, a regular graph transform, a symmetric power and a second inverse.
+
+1. Use the [three-parameter pencil](receipts/23_pencil.json) at the integral specialization of [the first kernel](INTEGRAL.md). All 2,304 corners are regular. The rank entering the symmetric power is 290,000 with gcd one among the component ranks. The isolated directed difference from index 22 to 70 and the rank-36 span give the [Lie algebra test](LIE.md) for irreducibility of the symmetric power.
+2. Take power \(9\,280\,000\) and add \((38\,480\,111/1009)Q\) in the stated units. Reduction modulo 1009 ensures every monomial is regular for the inverse. The [finite character calculation](SYMMETRIC_POWER.md) keeps 16 partition terms exactly and bounds the other 51 using the exterior Gram matrices. The resulting normalized second character, up to choice of scale, is
+\[
+           w\big(Z+(a-3)h_Q^2/2\big),\quad w>0,\qquad
+           1.79847975425752<a<1.79848444662086.
+\]
+3. The [rational graph and isogeny](RETURN.md) return a stable hyperholomorphic factor on the marked fiber. The intermediate square is curved. Stability and the zero first character on return give the six horizontal motions by primitivity. The seventh fails since \(a\ne3\). In the Wave 2 metric the squared projection after the color average is
+\[
+       \frac{4(a+17)^2}{5((a+6)^2+14(a+6)+113)} .
+\]
+The [finite lower endpoint](receipts/45_finite.json) exceeds \(0.99897973399\). The [integral input check](receipts/46_integral.json) ties this interval to the rank actually used. The bound is for an actual finite construction. There is no claim that it is optimal.
+
+For genuine nonzero square-zero arrows tensor a sufficiently large scalar pullback factor with opposite surface lines and use two nonzero Serre-orthogonal arrows. The strict projection threshold persists under this small relative change. The last section of [the return proof](RETURN.md) gives the translated tensor construction for the average. The six simultaneous directions above refer to the unperturbed stable bundle before averaging.
+
+There is a separate [six-dimensional family with the exact target](SIX.md). It uses a perfect complex and 14 opposite line pairs. Its central rank is \(124\,554\,051\,612\) and its second character is \(11\,811\,160\,064 Z\). At singular corners the 864 rank-seven adjugates are essential. The line projectors persist and their determinants obstruct the seventh direction. The [positive character correction](BALANCE.md) also gives a polystable realization up to normalization on this six-plane. Both results depend on keeping summands that can move together in six parameters.
+
+## 4. Matrix kernels and periodic closures
+
+The [positive flag law](FLAGS.md) solves every traced return at all nine levels. The [matrix construction](ARROWS.md) also meets the diagonal equations and has irreducible coefficients. Mixed products are a separate condition. The obstruction below uses them and is specific to the indicated graph.
+
+For the 86 orbits of [Wave 2r](../../../docs/WAVE2R_K24_86ORBIT_WITNESS_BRANCHES_BOUNDARY_AND_MUKAI_L4_CLOSURE.md), merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
+
+The [exact graph check](receipts/103_turns.json) finds 321,025 such classes in 962,304 edges on 668,036 vertices. Only one touches more than eight vertices. It has 6,020 vertices and 23,808 edges. See the [matrix proof](TURNS.md).
+
+A further [local calculation at the critical inverse](POLES.md) excludes nonzero equality on **any sublist** of these 86 orbits. It assumes positive transformed mass and the specified critical inverse of an irreducible square-zero input. A rank-seven pole would need at least five suitable regular neighbors. The [two surviving pole types](receipts/104_poles.json) can offer at most three and two. This permits arbitrary matrices, multiplicities and loops. The result leaves other graphs and transforms open.
+
+On the [21-branch construction](BRANCHES.md) an additional actual step can make the coefficients irreducible, but it violates a mixed square equation. Periodicity of labels does not give periodicity of slopes. Only 7,411,887 of 43,046,721 indices in the [nine-level test](PERIODIC.md) have the right rank, and the minimum terminal index precludes any full permutation. The [separation argument](SEPARATION.md) and [local deformation calculation](NEIGHBORHOOD.md) show that sufficiently small square-zero perturbations of the indicated generic choices remain reducible. This is local to the chosen summands, labels and frames.
+
+## 5. One fixed nodal determinant
+
+The [split example](SIX_SLICES.md) has [zero tangent image](TANGENT.md) despite the existence of ramified motions on the hyperplanes. I changed the central bundle. The new fixed example is an existence result, with no numerical upper bound on the polar twists or the common integer \(b\).
+
+Let \(A=\mathbb C[[t_0,\ldots,t_6]]\) and identify the seven disks \(t_i=0\) at their centers through all terms of degree six that come from a common polynomial. Let \(R\) be the resulting subring of \(\prod_i A/(t_i)\). [Descent](DESCENT.md) constructs an ordinary rational algebraic \(K_0\) class on the abelian scheme over \(R\) with central character \(Z\). It uses a common distinguished central class, multiplication by two to separate the weights of the infinitesimal obstruction and ambiguity groups, and descent for the finite normalization. The use of all rational rotations tests a single obstruction in a free module. No matrix or rank varies with the number of tests.
+
+After a single integral multiple and restriction to a sufficiently high intersection \(X\) of twelve polar cuts, the [rank reduction](FIXED.md) gives a rank-eight bundle of character \(8+bZ|_X\). A fixed high polar twist and four everywhere independent columns give the target of a four by four determinant. The kernel incidence has a divisor of primitive pairing
+\[
+                 -b\,t^{12}\,12!\,161280/5\ne0
+\]
+for cuts of class \(t\theta\). The [normal sections](JETS.md) give one linear right inverse of the map from the relative equisingular tangent space onto all seven coordinates. There is a single equisingular deformation through order six, with 1,716 common polynomial coefficients per coordinate. The seven analytic hyperplane families have precisely these jets and use the original coordinates.
+
+At degree seven exactly one monomial is invisible, \(m=t_0\cdots t_6\). Its coefficient is a vector in a cokernel. For the line \(L\) of the determinant and node set \(\Sigma\), compute the critical value at each moved node and take the class of the list in
+\[
+           \operatorname{coker}\left(H^0(X,L)\longrightarrow
+                                \bigoplus_{z\in\Sigma}L_z\right).
+\]
+The [obstruction calculation](MISSING.md) shows that its vanishing for the chosen jet is equivalent to lifting both individual ambient bundle jets used to represent the integral class. Their difference in \(K_0\) extends compatibly to every order. Each order admits a rank-eight representative on \(X\) with the same Hilbert polynomial. This has not given compatible **bundles** at all orders. The example at the end of [the fixed-rank proof](FIXED.md) explains the missing boundedness. The glued base has dimension six.
+
+**The first mixed obstruction can be made zero.** [The stronger proof](TOWER.md) keeps the seven branches fixed and joins them to the full jet at every order. The resulting integral classes are compatible on the joined schemes with a single multiplier \(b\). Choose the rank-eight representative and the four by four determinant once, for example at truncation modulo \(\mathfrak m^{14}\). This one matrix then has a full seven-variable jet through degree thirteen. The seven unramified analytic branches agree with it through that degree. It includes 77,520 coefficients per scalar series, of which [1,716 are invisible on every hyperplane](receipts/111_tower.json). In particular the test above vanishes for that choice. The compatible classes do not yet bound the polar twists or fix a common representative for the entire tower.
+
+## 6. Reproduction and limits of the checks
+
+The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
+
+From this directory, run the following with Python 3.12 and assertions enabled.
+
+~~~sh
+python3 -B verify_99_replay.py
+~~~
+
+The runner copies the numbered scripts into an empty temporary tree and compares the JSON results with [the saved receipts](receipts/). Add the flag below to include the original Wave 2 checks for receipts 33 through 38 from the sibling directory, read-only.
+
+~~~sh
+python3 -B verify_99_replay.py --wave2
+~~~
+
+Individual scripts can be run on their own. The two large enumerations in 35 and 51 include optional local C++ acceleration and a Python fallback. The [replay receipt](receipts/99_replay.json) records the list of passed checks and the independent changes rejected across receipts.

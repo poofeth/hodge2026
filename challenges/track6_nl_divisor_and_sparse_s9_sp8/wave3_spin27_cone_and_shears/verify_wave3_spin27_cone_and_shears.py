@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`107 / 107` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`112 / 112` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -238,6 +238,11 @@ SUITES = [
     "verify_106_labels.py",
     "verify_107_closure.py",
     "verify_108_neighborhood.py",
+    "verify_109_fixed.py",
+    "verify_110_mixed.py",
+    "verify_111_tower.py",
+    "verify_112_degree.py",
+    "verify_113_persistence.py",
 ]
 
 
@@ -417,6 +422,24 @@ def verify_receipt_invariants() -> None:
     assert r108["transverse_nullity"] == r108["gauge_rank"] == 1
     assert r108["without_cross_equations_nullity"] == 17
 
+    r109 = load_json("109_fixed.json")
+    assert r109["compression"]["koszul"] == [5, -10, 10, -5, 1]
+    assert r109["polynomial"]["rank"] == 8 and r109["polynomial"]["primitive_term"] == -384
+
+    r110 = load_json("110_mixed.json")
+    assert r110["ring"]["total"] == 3432 and r110["ring"]["projected"] == 3431
+    assert r110["compressed"]["trivial_rank_eight_tracefree_dimension"] == 7560
+
+    r111 = load_json("111_tower.json")
+    assert r111["base"]["example_full_order"] == 13 and r111["projector"]["normalization"] == 9176764907520
+
+    r112 = load_json("112_degree.json")
+    assert r112["ambient"]["threshold"] == 24 and r112["ambient"]["mixture"] == [3, 4, 1]
+
+    r113 = load_json("113_persistence.json")
+    assert r113["polynomial_model"]["main"]["nullities"] == [0, 0, 0]
+    assert r113["polynomial_model"]["mixed"]["nullities"] == [0, 0, 2]
+
 
 def main() -> int:
     t0 = time.time()
@@ -437,7 +460,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_107_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_112_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

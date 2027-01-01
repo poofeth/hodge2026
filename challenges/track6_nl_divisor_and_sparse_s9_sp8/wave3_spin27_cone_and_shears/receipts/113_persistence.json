@@ -1,0 +1,134 @@
+{
+  "layouts": [
+    {
+      "input_rank": 5,
+      "r": 155,
+      "source": 151,
+      "target": 159,
+      "by_degree": [
+        25,
+        50,
+        50,
+        25,
+        5
+      ],
+      "free_test_columns": 1,
+      "first_degree_coefficient": 400
+    },
+    {
+      "input_rank": 6,
+      "r": 186,
+      "source": 182,
+      "target": 190,
+      "by_degree": [
+        30,
+        60,
+        60,
+        30,
+        6
+      ],
+      "free_test_columns": 2,
+      "first_degree_coefficient": 480
+    },
+    {
+      "input_rank": 20,
+      "r": 620,
+      "source": 616,
+      "target": 624,
+      "by_degree": [
+        100,
+        200,
+        200,
+        100,
+        20
+      ],
+      "free_test_columns": 16,
+      "first_degree_coefficient": 1600
+    },
+    {
+      "input_rank": 137,
+      "r": 4247,
+      "source": 4243,
+      "target": 4251,
+      "by_degree": [
+        685,
+        1370,
+        1370,
+        685,
+        137
+      ],
+      "free_test_columns": 133,
+      "first_degree_coefficient": 10960
+    }
+  ],
+  "polynomial_model": {
+    "main": {
+      "columns": [
+        179,
+        33,
+        212
+      ],
+      "ranks": [
+        179,
+        33,
+        212
+      ],
+      "nullities": [
+        0,
+        0,
+        0
+      ]
+    },
+    "test": {
+      "columns": [
+        179,
+        33,
+        212
+      ],
+      "ranks": [
+        174,
+        33,
+        207
+      ],
+      "nullities": [
+        5,
+        0,
+        5
+      ]
+    },
+    "row": {
+      "columns": [
+        179,
+        33,
+        212
+      ],
+      "ranks": [
+        179,
+        30,
+        209
+      ],
+      "nullities": [
+        0,
+        3,
+        3
+      ]
+    },
+    "mixed": {
+      "columns": [
+        179,
+        33,
+        212
+      ],
+      "ranks": [
+        179,
+        33,
+        210
+      ],
+      "nullities": [
+        0,
+        0,
+        2
+      ]
+    }
+  }
+}
