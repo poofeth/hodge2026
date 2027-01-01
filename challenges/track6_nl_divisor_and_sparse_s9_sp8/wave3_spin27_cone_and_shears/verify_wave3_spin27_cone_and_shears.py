@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`30 / 30` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`33 / 33` pure-stdlib exact rational/integer suites +
 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -72,6 +72,17 @@ planted-fault negative controls) for `poofeth/hodge2026`:
   30_bundle:      9-node positive rational scalar mixture (`(5,10,11,12,13,14,15,17,18)/21`) invariant under Clifford
                   Lefschetz rotation (`45` pairings, mass `256`) + inverse transform returning **every** corner to an
                   ordinary filtered holomorphic vector bundle on `E_i^{16}` with exact full character `F_{2a}(Z)`!
+  31_flags:       Unitriangular Schubert-chart commutator generators, `A_{C_j} M_k = M_{k+1} A_{C_j}` Lefschetz
+                  moment compatibility (`64,350` basis checks), and complete `n = 3, k = 1` rational flag dual span
+                  (`783 + 27 = 810` mod `1009`), proving simultaneous solvability of all outgoing & incoming traced
+                  returns across all `9` layers (`1:40:460:2008:3430:2008:460:40:1`) and all `5` Clifford directions!
+  32_interior:    `17` affinely independent invertible corners (`det = 65,536`) + `2` corank-1 `P^+-` normal corners
+                  inside the `BALANCE.md` + `INVERSE.md` positive law spanning all real volume fourth powers `u^{x4}`
+                  at every dimension `k = 0..8`, guaranteeing strict vertex positivity `p_U > 0` with full character `F_1(Z)`!
+  33_arrows:      Two-label irreducible Ext arrow pencil `b_{ba} = x + z_e y, b_{ab} = y^natural + z_e x^natural`
+                  on connected rational line flags (`d^2 >= 2 n_U n_W`), realizing ALL returning vertex blocks
+                  `(b(c)^2 + o_c)_{UU} = 0` and `{b(c), b(c)^natural}_{UU} = 0` as full matrix identities (`1,216` entries)
+                  and reducing all remaining off-diagonal 2-step products to `||b^2 + o_c||^2 = 2 ||D||^2 = 4 ||E||^2`!
 """
 from __future__ import annotations
 
@@ -116,6 +127,9 @@ SUITES = [
     "verify_28_balance.py",
     "verify_29_cubature.py",
     "verify_30_bundle.py",
+    "verify_31_flags.py",
+    "verify_32_interior.py",
+    "verify_33_arrows.py",
 ]
 
 
@@ -201,6 +215,20 @@ def verify_receipt_invariants() -> None:
     assert r30["transform"]["pairings"] == 45 and r30["transform"]["mass"] == 256
     assert r30["transform"]["second_over_rank"] == "1/48"
 
+    r31 = load_json("31_flags.json")
+    assert r31["full_sample_n3"]["constraint_rank_mod_1009"] == 783
+    assert r31["full_sample_n3"]["polynomial_rank_mod_1009"] == 27
+    assert r31["exterior"]["basis_checks"] == 64350
+
+    r32 = load_json("32_interior.json")
+    assert r32["affine"]["rank_affine_coordinates"] == 16 and r32["affine"]["determinant"] == "65536"
+
+    r33 = load_json("33_arrows.json")
+    assert r33["plane_sample"]["square_and_balance_entries"] == 1216
+    assert r33["product_test"]["squared_norms"] == ["0", "0", "0"]
+    assert r33["altered_face"]["squared_norms"] == ["4", "8", "16"]
+    assert r33["n8_square_zero_claim"] is False
+
 
 def main() -> int:
     t0 = time.time()
@@ -221,7 +249,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_30_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_33_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

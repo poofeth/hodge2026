@@ -1,0 +1,45 @@
+{
+  "plane_sample": {
+    "masses": [
+      3,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "edges": 16,
+    "rank": 18,
+    "forward_labels": 144,
+    "square_and_balance_entries": 1216,
+    "status": "diagonal equations only"
+  },
+  "rejected": {
+    "multiplicity": "diagonal square",
+    "label": "diagonal square",
+    "balance": "diagonal balance"
+  },
+  "product_test": {
+    "product_phase": 1,
+    "off_diagonal_entries": 0,
+    "squared_norms": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "altered_face": {
+    "product_phase": -1,
+    "off_diagonal_entries": 4,
+    "squared_norms": [
+      "4",
+      "8",
+      "16"
+    ]
+  },
+  "n8_square_zero_claim": false
+}
