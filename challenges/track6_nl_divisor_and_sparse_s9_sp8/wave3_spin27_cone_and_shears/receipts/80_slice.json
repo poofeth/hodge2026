@@ -1,0 +1,81 @@
+{
+  "formula_evaluations_only": [
+    {
+      "input_rank": 290000,
+      "k": 1,
+      "cut": 3,
+      "twist": 48,
+      "unit": 1,
+      "bundle_copies": 58,
+      "each_line": 2030000,
+      "rank": 20880000,
+      "second_Z": "1595000",
+      "nodes": 934932659864828210674731177952451447011737600000000000,
+      "primitive_pairing": -13096740382143086592000000
+    },
+    {
+      "input_rank": 290000,
+      "k": 7,
+      "cut": 84,
+      "twist": 1200,
+      "unit": 1,
+      "bundle_copies": 2842,
+      "each_line": 2030000,
+      "rank": 828240000,
+      "second_Z": "78155000",
+      "nodes": 209961452572033868811895135058103144502788527363983519240683870088153006080000000000,
+      "primitive_pairing": -149023814163389723666382793735906787328000000
+    },
+    {
+      "input_rank": 3,
+      "k": 2,
+      "cut": 12,
+      "twist": 200,
+      "unit": 4,
+      "bundle_copies": 232,
+      "each_line": 21,
+      "rank": 738,
+      "second_Z": "1056",
+      "nodes": 7378327587771294774127160536076227846550323200,
+      "primitive_pairing": -145474323169414911996041625600
+    }
+  ],
+  "horizontal_directions": 6,
+  "transverse_square": "-7/29",
+  "reverse": {
+    "rotation_row": [
+      0,
+      "-7/29"
+    ],
+    "common_rows_0_19": [
+      [
+        "-1857729644218997045492116281100681/6524594208384756796582426380111506",
+        "795385097174530514155514823100489/13049188416769513593164852760223012"
+      ],
+      [
+        "19876220443328767/48250840525258954",
+        "15889316822165909/96501681050517908"
+      ]
+    ],
+    "determinant": "-11331826103926160047769208889035129263994955087773/157408577320400543900723293297907756682208022462362",
+    "first_square_twist": 7,
+    "copy_count": 203,
+    "permutation_row": [
+      7,
+      "-14/29"
+    ]
+  },
+  "two_sided_limit": {
+    "high_to_low_rank_at_fixed_units": "1087973875544912328928154322849027966835609/1785396721534902348537733370026573289980",
+    "signed_second_difference": "860267643684024854484275436032507820/8115439643340465220626060772848060409",
+    "residual": "0"
+  },
+  "scope": "Examples evaluate intersection formulas. Existence uses sufficiently large k, cut and twist in that order.",
+  "rejected": [
+    "delete one line pair",
+    "wrong sign of mixed intersection",
+    "discard block projector",
+    "discard equal-factor permutation",
+    "wrong ratio for signed difference"
+  ]
+}

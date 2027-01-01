@@ -1,0 +1,24 @@
+{
+  "clifford": {
+    "real_simple_dimension": 8,
+    "volume_sign": 1,
+    "minimum_symplectic_site": 16,
+    "permutation_terms": 120,
+    "adjoint_even_determinants": 6
+  },
+  "three_sites": {
+    "directed_steps": 288,
+    "unsigned_directions": 120,
+    "scalar_cases": 26,
+    "triples": 110592,
+    "unordered_adjacent_pairs": 995328
+  },
+  "test_differences": 1645,
+  "rejected": {
+    "non_Hamiltonian": true,
+    "dropped_alternation": true,
+    "incorrect_axis": true,
+    "repeated_projection": true,
+    "unequal_step_sizes": true
+  }
+}

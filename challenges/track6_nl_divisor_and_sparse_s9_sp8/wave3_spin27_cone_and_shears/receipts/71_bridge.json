@@ -1,0 +1,33 @@
+{
+  "vertices": 71,
+  "interior": 58,
+  "groups": [
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "direct_crossing_arrows": 18,
+  "relations": {
+    "different_directions_at_common_line": 96,
+    "replace_by_different_direction": 60,
+    "replace_by_later_exterior": 180,
+    "invisible_return": 240,
+    "later_exterior_return": 336,
+    "shorter_loop_transition": 72
+  },
+  "independent_products": 16,
+  "rejected": {
+    "exterior_shortcut": true,
+    "different_direction_link": true,
+    "one_missing_route": true
+  }
+}

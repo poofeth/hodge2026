@@ -1,0 +1,67 @@
+{
+  "second_minor_means_01_04": [
+    0,
+    -6
+  ],
+  "weyl_plus_minus_and_weight_counts": [
+    [
+      1,
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      3,
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        80
+      ]
+    ],
+    [
+      5,
+      [
+        2,
+        1504
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      7,
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        15252
+      ]
+    ]
+  ],
+  "common_kernel_sizes": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "prime": 1009,
+  "covariance_rank": 36,
+  "one_extra_rank": 63,
+  "two_extra_rank": 56,
+  "smallest_possible_columns": 8,
+  "rejected": {
+    "weight_count_in_place_of_multiplicity": true,
+    "four_column_identity_skew_norm_squared": 4
+  }
+}

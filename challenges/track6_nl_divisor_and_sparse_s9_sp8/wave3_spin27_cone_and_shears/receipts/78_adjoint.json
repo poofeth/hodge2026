@@ -1,0 +1,60 @@
+{
+  "generic_product": {
+    "ordered_step": [
+      22,
+      70
+    ],
+    "rank_one_direction": [
+      0,
+      -2,
+      -5,
+      -3,
+      1,
+      -1,
+      6,
+      0
+    ],
+    "Q_in_site_order": [
+      6,
+      0,
+      -1,
+      -1,
+      5,
+      -3,
+      0,
+      2
+    ],
+    "unique_spectator": 41,
+    "spectator_modular_singletons": 881,
+    "distinct_images": 1267,
+    "spectator_collision": [
+      1,
+      22,
+      145,
+      166
+    ],
+    "slope_span": 36,
+    "prime": 1009
+  },
+  "high": {
+    "variance": "11722425455818723291850281227708724945/6519340784279034501622848933831019711",
+    "variance_display": 1.798099814644847,
+    "t": 7,
+    "mass": "7301419033427728431971/19487171",
+    "mean": "96040632130930038167/1043059861918246918853",
+    "coefficient": "343761423698087285/1043059861918246918853"
+  },
+  "color": {
+    "rank": 290000,
+    "adjoint_rank": 84099999999,
+    "second_multiplier": "168200000000/84099999999",
+    "one": "-1740800000000/588699999993",
+    "coincident": "-160754346666086400000000/5501074444313622222223",
+    "cyclic": "7176533333913600000000/5501074444313622222223",
+    "coincident_fraction": "23361111113/546650000000"
+  },
+  "rejected": [
+    "use a colliding spectator",
+    "replace the cyclic triple by identical colors"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "unknowns": 288,
+  "prime": 1009,
+  "nonzero_rows": [
+    224,
+    176,
+    224,
+    224,
+    224
+  ],
+  "ranks": [
+    120,
+    200,
+    248,
+    272,
+    280
+  ],
+  "nullities": [
+    168,
+    88,
+    40,
+    16,
+    8
+  ],
+  "coordinate_hyperplane_nullities_4_5": [
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "translation_directions": 8,
+  "extra_matrix": "JZJ",
+  "overlapping_step": true,
+  "rejected": {
+    "wrong_covariance": true,
+    "free_term_after_five": true,
+    "off_axis_step": true
+  }
+}
