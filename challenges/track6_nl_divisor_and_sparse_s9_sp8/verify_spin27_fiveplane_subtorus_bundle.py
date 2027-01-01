@@ -1267,6 +1267,390 @@ def check_projection(d: dict) -> None:
     ] == [136, 3840, 3840]
 
 
+def _sparse_mod_rank(rows: list[dict[int, int]], p: int = 1013) -> int:
+    pivots: dict[int, dict[int, int]] = {}
+    for raw in rows:
+        cur = {k: v % p for k, v in raw.items() if v % p}
+        while cur:
+            col = min(cur)
+            if col not in pivots:
+                inv = pow(cur[col], p - 2, p)
+                pivots[col] = {k: (v * inv) % p for k, v in cur.items()}
+                break
+            factor = cur[col]
+            piv = pivots[col]
+            for k, pv in piv.items():
+                nv = (cur.get(k, 0) - factor * pv) % p
+                if nv:
+                    cur[k] = nv
+                else:
+                    cur.pop(k, None)
+    return len(pivots)
+
+
+def check_heights(d: dict, lattice: dict, conorm: dict) -> None:
+    assert d["controls"] == ["moved_one_height", "all_shorter", "parity_reverse"]
+    assert d["minimum"] == 5 and d["surviving"] == 512 and d["parity_count"] == 168
+    v_arr = np.array(lattice["vertices"], dtype=np.int64)
+    n_v = len(v_arr)
+    u_lvl = np.array(lattice["levels"], dtype=np.int64)
+    e_adj: dict[int, dict[int, tuple[int, ...]]] = defaultdict(dict)
+    for i, j, _, v_edge in lattice["edges"]:
+        e_adj[i][j] = e_adj[j][i] = tuple(v_edge)
+    for i in range(n_v):
+        rk_i = int_rank([(v_arr[i] - v_arr[j]).ravel().tolist() for j in e_adj[i]], 16)
+        assert [len(e_adj[i]), rk_i] == d["local_ranks"][i]
+        if i in (0, 47):
+            for k_c in range(3):
+                s_grp = sum(v_arr[i] - v_arr[j] for j, r_w in e_adj[i].items() if r_w[k_c])
+                assert np.array_equal(s_grp, (24 if i == 0 else -24) * np.eye(4, dtype=np.int64))
+        else:
+            assert rk_i == len(e_adj[i])
+    h_wts = conorm["weights"]
+    r_set = set()
+    w_set = set()
+    assert len(d["patterns"]) == 16
+    for w_word, neg_list, perm in d["patterns"]:
+        w_set.add(w_word)
+        q0 = kron(w_word)
+        for b_sgn, k_word in zip(neg_list, ("XI", "ZI", "JJ", "IJ")):
+            assert np.array_equal(q0 @ kron(k_word), b_sgn * kron(k_word) @ q0)
+        assert sorted(perm) == list(range(48)) and np.array_equal(q0 @ v_arr @ q0.T, v_arr[perm])
+        r_set.add(tuple(h_wts[idx] for idx in perm))
+    assert len(r_set) == 8 and len(w_set) == 16
+    x_deg4 = [i for i in range(n_v) if len(e_adj[i]) == 4]
+    assert x_deg4 == [j for j, _, _ in d["free_planes"]]
+    y_surv = set()
+    for h_base in r_set:
+        z_opts = [[val] for val in h_base]
+        for j_pl, t_nbs, k_col in d["free_planes"]:
+            assert t_nbs == sorted(e_adj[j_pl]) and h_base[j_pl] == 0 and len({h_base[idx] for idx in t_nbs}) == 1
+            assert all(r_w[k_col] != 0 and sum(s != 0 for s in r_w) == 1 for r_w in e_adj[j_pl].values())
+            z_opts[j_pl].append(h_base[t_nbs[0]] * 2)
+        y_surv.update(product(*z_opts))
+    assert len(y_surv) == 512 and all(max(h_p) - min(h_p) == 4 for h_p in y_surv)
+    diam = []
+    for i, j in combinations(range(1, 47), 2):
+        paths = sorted(e_adj[i].keys() & e_adj[j].keys())
+        if len(paths) == 2 and min(paths) > 0 and max(paths) < 47:
+            diam.append((i, j, paths))
+    assert len(diam) == d["two_path"] == 168
+
+    def wrong_height(h_cand: tuple[int, ...]) -> int:
+        for k_idx, (i_a, j_b, paths) in enumerate(diam):
+            if h_cand[i_a] != h_cand[j_b]:
+                continue
+            for x_u, y_v in ((i_a, j_b), (j_b, i_a)):
+                a_f, b_f = [e_adj[x_u][p] if h_cand[x_u] > h_cand[p] else e_adj[y_v][p] for p in paths]
+                if any(a_f[l0] * b_f[m0] != a_f[m0] * b_f[l0] for l0, m0 in ((0, 1), (0, 2), (1, 2))):
+                    return k_idx
+        return -1
+
+    bad_cnt: Counter[int] = Counter()
+    nt_cnt: Counter[int] = Counter()
+    ok_set = set()
+    for f_signs in product((-1, 1), repeat=6):
+        for h0 in range(-4, 5, 2):
+            h1 = [0] * n_v
+            h1[-1] = h0
+            for j_end, m_s in ((0, f_signs[:3]), (47, f_signs[3:])):
+                for t_nb, v_w in e_adj[j_end].items():
+                    h1[t_nb] = h1[j_end] + sum(a * b for a, b in zip(m_s, v_w)) // 2
+            choices = [[val] for val in h1]
+            for j_mid in range(13, 35):
+                choices[j_mid] = sorted(set.intersection(*[{h1[t_nb] - 1, h1[t_nb] + 1} for t_nb in e_adj[j_mid]]))
+            for h_cand in product(*choices):
+                width = max(h_cand) - min(h_cand) + 1
+                nt_cnt[width] += 1
+                t_err = wrong_height(h_cand)
+                if t_err < 0:
+                    ok_set.add(h_cand)
+                if width < 5:
+                    bad_cnt[t_err] += 1
+    assert ok_set == y_surv and {str(k): v for k, v in nt_cnt.items()} == d["heights"]
+    assert sum(nt_cnt.values()) == 8680 and [[a, b] for a, b in sorted(bad_cnt.items())] == d["short_faults"]
+    rng = Random(82937)
+    trials = []
+    v0_map = np.repeat(np.arange(n_v), lattice["endpoint_multiplicities"])
+    det_list = [u_d for u_d, _ in lattice["d4_bases"]]
+    c3 = np.stack([kron(s) for s in ("XI", "ZI", "JJ")])
+    for p_idx in range(36):
+        v_pt = [3, 4, 5] if p_idx == 0 else [rng.randint(-32, 32) for _ in range(3)]
+        if not all(v_pt) or any(v_pt[0] + a * v_pt[1] + b * v_pt[2] == 0 for a, b in product((-1, 1), repeat=2)):
+            continue
+        rec_pair = []
+        for h_vec in (u_lvl % 2, h_wts):
+            w_row = np.array(h_vec, dtype=np.int64)[v0_map]
+            z_mat = np.zeros((50, 50), dtype=np.int64)
+            for i_r, j_c, r_co in conorm["coefficients"]:
+                z_mat[i_r, j_c] = int(np.dot(r_co, [1, *v_pt]))
+            assert not (z_mat @ z_mat).any()
+            t_pos = z_mat * (w_row[:, None] > w_row)
+            m_vars = {(j, i): 0 for i in range(50) for j in range(50) if w_row[i] > w_row[j] and v0_map[i] in e_adj[v0_map[j]]}
+            j0_idx = {k: q for q, k in enumerate(m_vars)}
+            assert len(j0_idx) == 168
+            mx_rows = []
+            n_rows = []
+            for a_r, b_c in zip(*np.nonzero(w_row[:, None] == w_row)):
+                i_v = int(v0_map[a_r])
+                j_v = int(v0_map[b_c])
+                amp = [(j0_idx[c_k, b_c], int(t_pos[a_r, c_k]), int(v0_map[c_k])) for c_k in np.flatnonzero(t_pos[a_r]) if (c_k, b_c) in j0_idx]
+                amp.extend((j0_idx[a_r, c_k], int(t_pos[c_k, b_c]), int(v0_map[c_k])) for c_k in np.flatnonzero(t_pos[:, b_c]) if (a_r, c_k) in j0_idx)
+                if i_v != j_v:
+                    if amp:
+                        row_dict: Counter[int] = Counter()
+                        for k_var, x_co, _ in amp:
+                            row_dict[k_var] += x_co
+                        mx_rows.append(dict(row_dict))
+                    continue
+                z1_mat: dict[int, np.ndarray] = {}
+                for k_var, x_co, s_v in amp:
+                    term = x_co * (12 if u_lvl[s_v] < u_lvl[i_v] else 6) * det_list[s_v] * (v_arr[i_v] - v_arr[s_v]) // det_list[i_v]
+                    z1_mat[k_var] = z1_mat.get(k_var, 0) + term
+                if a_r == b_c:
+                    for j_col, m_c in enumerate(c3):
+                        z1_mat[168 + j_col] = -21600 * (m_c @ v_arr[i_v] + v_arr[i_v] @ m_c)
+                for e_i in range(4):
+                    for f_j in range(e_i, 4):
+                        u_eq = {k_var: int(x_m[e_i, f_j]) for k_var, x_m in z1_mat.items() if int(x_m[e_i, f_j])}
+                        if u_eq:
+                            n_rows.append(u_eq)
+            rec_pair.append([
+                len(mx_rows),
+                len(n_rows),
+                _sparse_mod_rank(mx_rows, 1013),
+                _sparse_mod_rank(mx_rows + [{k: v for k, v in q_r.items() if k < 168} for q_r in n_rows], 1013),
+                _sparse_mod_rank(mx_rows + n_rows, 1013),
+            ])
+        trials.append([v_pt, rec_pair])
+    assert len(trials) == 30 and trials == d["parity_trials"]
+
+
+def _unpack_gauss(x_obj) -> np.ndarray:
+    a = np.array(x_obj)
+    assert a.shape[-1] == 2
+    return a[..., 0] + 1j * a[..., 1]
+
+
+def _pack_gauss(x_obj) -> list:
+    return np.stack([np.real(x_obj), np.imag(x_obj)], axis=-1).astype(int).tolist()
+
+
+def _gauss_minor(a_mat: np.ndarray) -> np.ndarray:
+    ia, ib = np.array(list(combinations(range(a_mat.shape[0]), 2))).T
+    return a_mat[ia[:, None], ia] * a_mat[ib[:, None], ib] - a_mat[ia[:, None], ib] * a_mat[ib[:, None], ia]
+
+
+def check_cycle(d: dict) -> None:
+    assert d["controls"] == ["paired_sign_error", "changed_component", "unit_separation", "positive_semidefinite"]
+    assert d["rank"] == 4 and d["minor"] == -4 and d["squared"] == 568
+    v_rows = _unpack_gauss(d["rows"])
+    assert v_rows.tolist() == [[1, 0], [0, 1], [1, 1 + 1j], [1 - 1j, 1]]
+    k_mult = _unpack_gauss(d["multipliers"])
+    assert k_mult.tolist() == [-1j, -1, -1j, -1]
+    r_amp = _unpack_gauss(d["amplitudes"])
+    assert r_amp.tolist() == [1j, 1, 1, -1j]
+    s_slopes = _unpack_gauss(d["slopes"])
+    assert not s_slopes.sum(axis=0).any()
+    for h_i in range(4):
+        assert np.array_equal(s_slopes[(h_i + 1) % 4] - s_slopes[h_i], 4 * k_mult[h_i] * np.outer(v_rows[h_i], v_rows[h_i]))
+    assert len({tuple(a.ravel()) for a in s_slopes}) == 4
+    z0 = np.zeros((6, 6), dtype=complex)
+    j0 = kron("JI")
+    for m_s in s_slopes:
+        h_mat = np.zeros((4, 4), dtype=complex)
+        h_mat[:2, 2:] = m_s
+        h_mat[2:, :2] = m_s.T.conj()
+        assert np.array_equal(h_mat, h_mat.T.conj())
+        assert not (np.einsum("ij,jk->ik", h_mat, j0, optimize=False) + np.einsum("ij,jk->ik", j0, h_mat.conj(), optimize=False)).any()
+        z0 -= _gauss_minor(h_mat) / 4
+    assert np.array_equal(z0, _unpack_gauss(d["second"]))
+    assert z0[0, 0] * z0[-1, -1] - z0[0, -1] * z0[-1, 0] == d["minor"] and int(np.sum((z0 * z0.conj()).real)) == 568
+    expected_cls = [[_pack_gauss(s + 1j * t), _pack_gauss((s + 1j * t).conjugate())] for s, t in product((-1, 1), repeat=2)]
+    assert sorted(d["classification"]) == sorted(expected_cls)
+
+    def wrap_c(z_arr: np.ndarray, n_mod: int) -> np.ndarray:
+        return (z_arr.real % n_mod) + 1j * (z_arr.imag % n_mod)
+
+    def idx_pt(x_pt: np.ndarray, n_mod: int) -> int:
+        return int(sum((z.real * n_mod + z.imag) * (n_mod ** (2 * (1 - idx))) for idx, z in enumerate(x_pt)))
+
+    def det2_unit(a_v: np.ndarray, b_v: np.ndarray) -> complex:
+        d0 = a_v[0] * b_v[1] - a_v[1] * b_v[0]
+        assert abs(d0) == 1
+        return d0
+
+    def solve_pair(v_m: np.ndarray, y_val: complex, z_val: complex, i_a: int, j_b: int, n_mod: int) -> np.ndarray:
+        a_v, b_v = v_m[i_a], v_m[j_b]
+        h_det = det2_unit(a_v, b_v)
+        return wrap_c(np.array([b_v[1] * y_val - a_v[1] * z_val, -b_v[0] * y_val + a_v[0] * z_val]) * h_det.conjugate(), n_mod)
+
+    def probe_sq(w_m: np.ndarray, f_lbl: np.ndarray, g_lbl: np.ndarray, x_amp: np.ndarray, n_mod: int) -> list:
+        res = []
+        for i_s in range(4):
+            j_s, k_s, l_s = (i_s + 1) % 4, (i_s + 2) % 4, (i_s + 3) % 4
+            y_pt = solve_pair(w_m, f_lbl[i_s], f_lbl[j_s], i_s, j_s, n_mod)
+            z_pt = solve_pair(w_m, g_lbl[l_s], g_lbl[k_s], l_s, k_s, n_mod)
+            u_det = x_amp[i_s] * x_amp[j_s] * det2_unit(w_m[i_s], w_m[j_s])
+            v_det = x_amp[k_s] * x_amp[l_s] * det2_unit(w_m[l_s], w_m[k_s])
+            fails = 2 if not np.array_equal(y_pt, z_pt) else int(u_det + v_det != 0)
+            res.append([1, 1, fails, idx_pt(y_pt, n_mod), _pack_gauss(u_det), _pack_gauss(v_det)])
+        return res
+
+    assert d["labels"] == [0, 0, 1, 1]
+    f_0 = (2 + 2j) * np.array(d["labels"])
+    g_0 = (2 + 2j) - f_0
+    assert [probe_sq(v_rows, f_0, g_0, r_amp, 4), [0] * 4] == d["on_four"]
+    valid_lbl = [
+        list(h_bits)
+        for h_bits in product((0, 1), repeat=4)
+        if all(q[2] == 0 for q in probe_sq(v_rows, (2 + 2j) * np.array(h_bits), (2 + 2j) * (1 - np.array(h_bits)), r_amp, 4))
+    ]
+    assert valid_lbl == d["accepted_labels"] and len(valid_lbl) == 4
+    for idx in range(4):
+        y_bad = r_amp.copy()
+        y_bad[idx] *= -1
+        a_bad = f_0.copy()
+        a_bad[idx] = g_0[idx]
+        assert d["faults"][idx] == [
+            idx,
+            sum(q[2] for q in probe_sq(v_rows, f_0, g_0, y_bad, 4)),
+            16,
+            sum(q[2] for q in probe_sq(v_rows, a_bad, g_0, r_amp, 4)),
+        ]
+    assert len(d["trials"]) == 40
+    rng = Random(119332)
+    for j_t, (n_mod, t_mat, w_shift, ix_list) in enumerate(d["trials"]):
+        assert n_mod == 4 * (1 + j_t % 4)
+        r_uni = np.eye(2, dtype=complex)
+        for k0 in range(3):
+            r_uni[k0 % 2] += r_uni[1 - k0 % 2] * (rng.randint(-2, 2) + 1j * rng.randint(-2, 2))
+        r_uni[0] *= rng.choice([1, 1j, -1, -1j])
+        assert np.array_equal(r_uni, _unpack_gauss(t_mat))
+        h_tr = _unpack_gauss(w_shift)
+        assert idx_pt(h_tr, n_mod) == rng.randrange(n_mod**4)
+        w_rot = np.einsum("ij,jk->ik", v_rows, r_uni, optimize=False)
+        shift_v = np.einsum("ij,j->i", w_rot, h_tr, optimize=False)
+        y_pr = probe_sq(w_rot, shift_v + f_0 * (n_mod // 4), shift_v + g_0 * (n_mod // 4), r_amp, n_mod)
+        assert not any(k_item[2] for k_item in y_pr) and [k_item[3] for k_item in y_pr] == ix_list
+
+
+def check_orbit(d: dict, cycle: dict) -> None:
+    assert d["controls"] == ["missing_signs", "bad_quaternionic_column", "nonzero_gram"]
+    assert d["size"] == 256 * 2520 * 3 and d["common_scale"] == 16 and d["rank_power_two"] == 2 * d["size"]
+    assert d["limit"] == "1029/1168"
+    q0_slopes = _unpack_gauss(cycle["slopes"])
+    words16 = ["JII", "XJI", "XXJ", "XZJ", "ZIJ", "ZJX", "ZJZ"]
+    gam16 = [kron(w + "I") for w in words16]
+    id16 = kron("IIII")
+    j16 = kron("IIIJ")
+    i2 = list(combinations(range(16), 2))
+    lo = np.array([x[0] for x in i2])
+    hi = np.array([x[1] for x in i2])
+
+    def mx(a_m: np.ndarray, b_m: np.ndarray) -> np.ndarray:
+        return np.einsum("ij,jk->ik", a_m, b_m, optimize=False)
+
+    def pauli16():
+        for j_deg in range(4):
+            for c_comb in combinations(range(7), j_deg):
+                r_mat = reduce(lambda a, b: a @ b, (gam16[t] for t in reversed(c_comb)), id16)
+                for s_ch in "IXJZ":
+                    yield j_deg, c_comb, s_ch, r_mat @ kron("III" + s_ch)
+
+    f_axes = [(l_d, t_c, w_s, x0) for l_d, t_c, w_s, x0 in pauli16() if (l_d in (0, 3)) == (w_s == "I")]
+    col_units = [1j * kron("IIIX"), j16, 1j * kron("IIIZ")]
+    test_signs = [[1 if np.array_equal(mx(a0, y_ax), mx(y_ax, a0)) else -1 for _, _, _, y_ax in f_axes] for a0 in gam16 + col_units[:2]]
+    assert test_signs == d["signs"] and len(set(zip(*test_signs[:6], *test_signs[7:]))) == 120
+    assert d["color"] == [[2, 1], [0, 1], [1, 1]]
+    l_cyc = id16 + sum(col_units)
+    for idx, (a_idx, t_sgn) in enumerate(d["color"]):
+        assert np.array_equal(mx(l_cyc, col_units[idx]), t_sgn * mx(col_units[a_idx], l_cyc))
+    assert d["frequencies"] == [[comb(7, z), 2520 // comb(7, z)] for z in range(4)]
+    dims = [1, 21, 63, 35]
+    p_blocks = [sum(np.outer((y_ax @ j16)[lo, hi], (y_ax @ j16)[lo, hi]) for l_d, _, _, y_ax in f_axes if l_d == k_d) for k_d in range(4)]
+    assert np.array_equal(sum(p_blocks), 8 * np.eye(120, dtype=np.int64))
+
+    def recon_traces(a_val: int, b_val: int) -> list[int]:
+        c_emb = np.zeros((16, 2), dtype=complex)
+        for j_i, k_r in enumerate((0, 2, 5, 7)):
+            c_emb[k_r, 0] = [1, 1j, 1j, -1][j_i]
+            c_emb[(8, 10, 13, 15)[j_i], 1] = [-1, 1j, 1, -1j][j_i]
+        r_col = mx(c_emb, np.array([[a_val, (-1 + 1j) * b_val], [(-1 - 1j) * b_val, a_val]]))
+        b_mat = np.hstack([r_col, -mx(j16, r_col.conj())])
+        assert np.array_equal(mx(b_mat, kron("JI")), mx(j16, b_mat.conj()))
+        e_bad = b_mat.copy()
+        e_bad[0, 0] += 1
+        assert not np.array_equal(mx(e_bad, kron("JI")), mx(j16, e_bad.conj()))
+        n_acc = 0
+        for z_s in q0_slopes:
+            a_4 = np.zeros((4, 4), dtype=complex)
+            a_4[:2, 2:] = z_s
+            a_4[2:, :2] = z_s.T.conj()
+            m_16 = mx(b_mat, mx(a_4, b_mat.conj().T))
+            assert np.array_equal(m_16, m_16.conj().T) and not (mx(m_16, j16) + mx(j16, m_16.conj())).any()
+            n_acc = n_acc - _gauss_minor(m_16)
+        return [int(np.sum(q_b * n_acc.real) // 32) for q_b in p_blocks]
+
+    assert len(d["traces"]) == 8 and len(d["random"]) == 32
+    rng = Random(522293)
+    for a_v, b_v, _ in d["random"]:
+        assert [a_v, b_v] == [rng.randint(1, 32), rng.randint(-32, 32)]
+    for a_v, b_v, c_tr in d["traces"] + d["random"]:
+        s_val = 24 * (a_v * a_v - 2 * b_v * b_v) ** 2
+        k_val = s_val + 32 * (a_v * a_v - 4 * a_v * b_v + 2 * b_v * b_v) ** 2
+        assert c_tr == [k_val, -s_val, 6 * k_val + s_val, k_val] and c_tr == recon_traces(a_v, b_v)
+    assert int_det([[a_v**j * b_v ** (4 - j) for j in range(5)] for a_v, b_v, _ in d["traces"][:5]]) != 0
+
+    def smat16(m_in: np.ndarray) -> np.ndarray:
+        sq = 2 * (m_in[lo[:, None], hi] * m_in[hi[:, None], lo] - m_in[lo[:, None], lo] * m_in[hi[:, None], hi])
+        return -sq // 2
+
+    def parity_p(t_seq: tuple[int, ...]) -> int:
+        return -1 if sum(x > y for x, y in combinations(t_seq, 2)) % 2 else 1
+
+    def coeff16(x_m: np.ndarray) -> dict[tuple[int, ...], int]:
+        ia, ib = np.nonzero(x_m)
+        return {(i2[a] + tuple(z + 16 for z in i2[b])): int(x_m[a, b]) for a, b in zip(ia, ib)}
+
+    def action16(a_m: np.ndarray, shift: int = 0) -> dict[int, tuple[int, int]]:
+        return {int(i): (int(j) + shift, int(a_m[j, i])) for j, i in zip(*np.nonzero(a_m))}
+
+    def gl16(t_d: dict[tuple[int, ...], int], m_a: dict[int, tuple[int, int]]) -> dict[tuple[int, ...], int]:
+        r_c: Counter[tuple[int, ...]] = Counter()
+        for a_t, x_v in t_d.items():
+            for idx, k_p in enumerate(a_t):
+                if k_p not in m_a:
+                    continue
+                j_p, v_v = m_a[k_p]
+                if j_p in a_t:
+                    continue
+                w_t = a_t[:idx] + (j_p,) + a_t[idx + 1 :]
+                r_c[tuple(sorted(w_t))] += v_v * x_v * parity_p(w_t)
+        return {k: v for k, v in r_c.items() if v}
+
+    smat_j = smat16(j16)
+    rows_low = []
+    for v_pat in ([1, 0, 6, 1], [0, -1, 1, 0]):
+        a_op = -sum((315 * x // n) * p_b for x, n, p_b in zip(v_pat, dims, p_blocks)) @ smat_j
+        rows_low.append([gl16(coeff16(a_op), action16(g, 16)) for g in gam16])
+    for (a_i, b_j), y_exp in zip(((0, 0), (0, 1), (1, 1)), d["spin_gram_x2520_squared"]):
+        for i0, j0 in product(range(7), repeat=2):
+            dot_ij = sum(t_v * rows_low[b_j][j0].get(k_key, 0) for k_key, t_v in rows_low[a_i][i0].items())
+            assert dot_ij == int(i0 == j0) * y_exp
+    assert d["spin_gram_x2520_squared"] == [4976640, -1382400, 460800]
+    assert len(d["comparison"]) == 16
+    q_prev = Q(3, 4)
+    r_a, s_b = 1, 0
+    for a_v, b_v, k_v, h_v, y_str, n_str in d["comparison"]:
+        assert (r_a, s_b) == (a_v, b_v)
+        assert abs(a_v * a_v - 4 * a_v * b_v + 2 * b_v * b_v) == 1 and k_v - h_v == 32 and h_v == 24 * (a_v * a_v - 2 * b_v * b_v) ** 2
+        p_frac = Q((48 * k_v + 8 * h_v + 8 * (6 * k_v + h_v)) ** 2, 7680) / (k_v * k_v + Q(h_v * h_v, 21) + Q((6 * k_v + h_v) ** 2, 63) + Q(k_v * k_v, 35))
+        assert q_prev < p_frac < Q(d["limit"]) and p_frac == Q(y_str) and Q(n_str) == 7680 * (1 - p_frac)
+        r_a, s_b = 3 * r_a - 2 * s_b, r_a - s_b
+        q_prev = p_frac
+
+
 def main() -> int:
     rec25 = json.loads((RECEIPT_DIR / "25_lattice.json").read_text())
     rec26 = json.loads((RECEIPT_DIR / "26_conormal.json").read_text())
@@ -1279,6 +1663,9 @@ def main() -> int:
     rec33 = json.loads((RECEIPT_DIR / "33_mixed.json").read_text())
     rec34 = json.loads((RECEIPT_DIR / "34_stability.json").read_text())
     rec35 = json.loads((RECEIPT_DIR / "35_projection.json").read_text())
+    rec36 = json.loads((RECEIPT_DIR / "36_heights.json").read_text())
+    rec37 = json.loads((RECEIPT_DIR / "37_cycle.json").read_text())
+    rec38 = json.loads((RECEIPT_DIR / "38_orbit.json").read_text())
 
     check_d4_lattice(rec25)
     print("  [PASS] 25_lattice: 48 D_4 subspaces, 144 edges, 228 saturated index-1 diamonds, rank 448")
@@ -1313,6 +1700,15 @@ def main() -> int:
     check_projection(rec35)
     print("  [PASS] 35_projection: optimal 3/4 quaternionic-surface stable bundle (5760/7680) & -8 eigenspace bound")
 
+    check_heights(rec36, rec25, rec26)
+    print("  [PASS] 36_heights: 2-step extension linearization, complex cohomology collapse & 512 width-5 heights")
+
+    check_cycle(rec37)
+    print("  [PASS] 37_cycle: 4-vertex Mukai-Poincare cycle on E_i^2 x E_i^2 with b^2=0 & indefinite minor -4 < 0")
+
+    check_orbit(rec38, rec37)
+    print("  [PASS] 38_orbit: 1,935,360-orbit Pell bundle breaking 3/4 surface bound to 1029/1168 (88.10% of ||Z||^2)")
+
     # Planted in-memory mutation negative controls
     mutants = [
         ("25_lattice", rec25, ("reflection_screen", 1), 139, lambda: check_d4_lattice(rec25)),
@@ -1326,6 +1722,9 @@ def main() -> int:
         ("33_mixed", rec33, ("parameter",), 3, lambda: check_mixed(rec33)),
         ("34_stability", rec34, ("generic_reachable",), 2115, lambda: check_stability(rec34, rec26, rec25)),
         ("35_projection", rec35, ("supports",), 391, lambda: check_projection(rec35)),
+        ("36_heights", rec36, ("minimum",), 4, lambda: check_heights(rec36, rec25, rec26)),
+        ("37_cycle", rec37, ("minor",), 4, lambda: check_cycle(rec37)),
+        ("38_orbit", rec38, ("common_scale",), 8, lambda: check_orbit(rec38, rec37)),
     ]
     for label, rec, path, bad_val, fn in mutants:
         target = rec
@@ -1343,7 +1742,7 @@ def main() -> int:
         finally:
             target[key] = old_val
 
-    print("SPIN27_FIVEPLANE_SINGLERAY_STABILITY_AND_PROJECTION_VERIFIED (22/22 suites PASS)")
+    print("SPIN27_FIVEPLANE_STABILITY_AND_1029_1168_CYCLE_VERIFIED (28/28 suites PASS)")
     return 0
 
 

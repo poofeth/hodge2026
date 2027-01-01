@@ -27,6 +27,7 @@ CHECKS = [
     ("Track 2b & 1b (Wave 2): Rank>=2 Unstable Filtrations, 2-Term Semi-Homogeneous M_4 Closure, and Unequal-Branch Row-2 Deg-12 Spin(2,7) Cover", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2_nonsplit_and_multibranch.py", []),
     ("Track 2c & 1c (Wave 2b): 3- and 4-Term Massey Twisted-Complex M_4 Closure (m=5 Threshold) & Row-2 Norton MeatAxe Irreducibility", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2b_massey4_and_row2_meataxe.py", []),
     ("Track 2d & 1e (Wave 2d): 8D Single-Ray Associative Sandwich Annihilation & m=5 Anisotropic B_mat Rigidity (N_b=7 / m=6 Threshold, 5/5)", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2d_singleray_and_massey5.py", []),
+    ("Track 2e & 1f (Wave 2e): Gaussian Q(i)-Subtorus Closure, All-m K-Conic/Plane A_infty Contraction Closure & 16x16 ch=96(W_1+W_2) Witness (6/6)", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2e_qi_subtori_and_massey6.py", []),
     ("Track 3: Long's Sextic Fourfold 983 Smooth CIs & 151 Global Liaison", REPO_ROOT / "challenges" / "track3_long_global151_smooth_liaison" / "eval_track3_long_liaison.py", []),
     ("Track 4: C++20 Blind Inverse Orlov Matrix-Factorization Kernel (Positive + 3 Negative Controls)", REPO_ROOT / "challenges" / "track4_blind_inverse_orlov_mf" / "eval_blind_mf.py", ["--self-check"]),
     ("Track 5: Characteristic-0 Level-4 Dwork Sextic Pencil & Monic Fano Covers", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "eval_track5_dwork_level4.py", []),
@@ -40,7 +41,7 @@ CHECKS = [
     ("Track 4b (Wave 2): Smooth Plane-Free Aut(F)={1} [6,21,56] Weil-Restricted Rank-64 MF Witness & Capacity Law (11/11)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "opus_w6_and_residual_mf" / "verify_h4_asym_witness.py", []),
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Track 6b: Normal Nilpotence Index 8 (o^7 != 0, o^8 = 0), Mukai-Fourier Bundles, 7-Row Mixed-Product RHC & Curve Collision Exclusion", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_normal_nilpotence8_and_period_rigidity.py", []),
-    ("Track 6c (Wave 2): 5-of-7 Unramified Spin(2,7) Bundle, 3-Eq Conic Pencil & E_8 Frame/Mixed-Length Verifier (18/18 Suites)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_spin27_fiveplane_subtorus_bundle.py", []),
+    ("Track 6c (Wave 2): 5-of-7 Spin(2,7) Bundle, 3-Eq Conic Pencil, Zero-RHS b^2=0 Stability & 1029/1168 Fourfold Cycle Verifier (28/28 Suites)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_spin27_fiveplane_subtorus_bundle.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
 
