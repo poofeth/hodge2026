@@ -1,0 +1,201 @@
+{
+  "pairs": [
+    {
+      "free": [
+        "e2",
+        "e3"
+      ],
+      "fixed": [
+        "e4=a",
+        "e5=b"
+      ],
+      "system_det": "alpha**6",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 36,
+      "n_alpha_coeffs": 37,
+      "constant_alpha_coefficients": [],
+      "coefficient_ideal_is_unit": false,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=kappa",
+        "_[2]=b"
+      ],
+      "singular_output": [
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=kappa",
+        "   _[2]=b"
+      ],
+      "elapsed_s": 13.8
+    },
+    {
+      "free": [
+        "e2",
+        "e4"
+      ],
+      "fixed": [
+        "e3=a",
+        "e5=b"
+      ],
+      "system_det": "-2*alpha**5",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 41,
+      "n_alpha_coeffs": 41,
+      "constant_alpha_coefficients": [],
+      "coefficient_ideal_is_unit": false,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=kappa",
+        "_[2]=b"
+      ],
+      "singular_output": [
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=kappa",
+        "   _[2]=b"
+      ],
+      "elapsed_s": 13.2
+    },
+    {
+      "free": [
+        "e2",
+        "e5"
+      ],
+      "fixed": [
+        "e3=a",
+        "e4=b"
+      ],
+      "system_det": "3*alpha**4",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 48,
+      "n_alpha_coeffs": 48,
+      "constant_alpha_coefficients": [
+        "200000",
+        "-800000",
+        "1580000"
+      ],
+      "coefficient_ideal_is_unit": true,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=1"
+      ],
+      "singular_output": [
+        "1",
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=1"
+      ],
+      "elapsed_s": 22.3
+    },
+    {
+      "free": [
+        "e3",
+        "e4"
+      ],
+      "fixed": [
+        "e2=a",
+        "e5=b"
+      ],
+      "system_det": "alpha**4",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 36,
+      "n_alpha_coeffs": 37,
+      "constant_alpha_coefficients": [],
+      "coefficient_ideal_is_unit": false,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=kappa",
+        "_[2]=b"
+      ],
+      "singular_output": [
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=kappa",
+        "   _[2]=b"
+      ],
+      "elapsed_s": 13.2
+    },
+    {
+      "free": [
+        "e3",
+        "e5"
+      ],
+      "fixed": [
+        "e2=a",
+        "e4=b"
+      ],
+      "system_det": "-2*alpha**3",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 42,
+      "n_alpha_coeffs": 42,
+      "constant_alpha_coefficients": [
+        "-2278125",
+        "9112500"
+      ],
+      "coefficient_ideal_is_unit": true,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=1"
+      ],
+      "singular_output": [
+        "1",
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=1"
+      ],
+      "elapsed_s": 17.9
+    },
+    {
+      "free": [
+        "e4",
+        "e5"
+      ],
+      "fixed": [
+        "e2=a",
+        "e3=b"
+      ],
+      "system_det": "alpha**2",
+      "disc_terms": 246,
+      "deg_alpha_numerator": 36,
+      "n_alpha_coeffs": 36,
+      "constant_alpha_coefficients": [
+        "12800000",
+        "-57600000"
+      ],
+      "coefficient_ideal_is_unit": true,
+      "saturation_by_kappa_is_unit": true,
+      "minimal_associated_primes": [
+        "[1]:",
+        "_[1]=1"
+      ],
+      "singular_output": [
+        "1",
+        "SAT",
+        "1",
+        "MINASS",
+        "[1]:",
+        "   _[1]=1"
+      ],
+      "elapsed_s": 18.9
+    }
+  ],
+  "all_unit": true,
+  "negative_control_square_derivative_vanishes": true,
+  "elapsed_s": 118.9,
+  "conclusion": "For every coordinate-pair plane (two of e2..e5 constant, any constants a, b, any kappa != 0) the discriminant restricted to the plane has a component of multiplicity one along the double-root curve (the only exceptional locus is kappa = 0 together with a vanishing constant), so the discriminant double cover of P(1,2,3,4,5) never splits over such a plane; no kappa != 0 is special."
+}

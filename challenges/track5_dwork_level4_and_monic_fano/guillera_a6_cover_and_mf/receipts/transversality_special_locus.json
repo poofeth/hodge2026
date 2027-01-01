@@ -1,0 +1,82 @@
+{
+  "pairs": [
+    {
+      "free": [
+        "e2",
+        "e3"
+      ],
+      "fixed": [
+        "e4=a",
+        "e5=b"
+      ],
+      "dim_V(I)": 1,
+      "components": [
+        {
+          "index": 1,
+          "dim": 1,
+          "generators": [],
+          "kappa_elimination": [],
+          "kappa_constraint": [],
+          "contains_guillera1": true,
+          "contains_guillera2": true,
+          "sample_points": []
+        }
+      ],
+      "elapsed_s": 4.8,
+      "singular_raw": "DIM\n1\nNCOMP\n1\nCOMP\n1\n1\nkappa,\nb\nELIM\nkappa\n"
+    },
+    {
+      "free": [
+        "e2",
+        "e4"
+      ],
+      "fixed": [
+        "e3=a",
+        "e5=b"
+      ],
+      "dim_V(I)": 1,
+      "components": [
+        {
+          "index": 1,
+          "dim": 1,
+          "generators": [],
+          "kappa_elimination": [],
+          "kappa_constraint": [],
+          "contains_guillera1": true,
+          "contains_guillera2": true,
+          "sample_points": []
+        }
+      ],
+      "elapsed_s": 6.2,
+      "singular_raw": "DIM\n1\nNCOMP\n1\nCOMP\n1\n1\nkappa,\nb\nELIM\nkappa\n"
+    },
+    {
+      "free": [
+        "e3",
+        "e4"
+      ],
+      "fixed": [
+        "e2=a",
+        "e5=b"
+      ],
+      "dim_V(I)": 1,
+      "components": [
+        {
+          "index": 1,
+          "dim": 1,
+          "generators": [],
+          "kappa_elimination": [],
+          "kappa_constraint": [],
+          "contains_guillera1": true,
+          "contains_guillera2": true,
+          "sample_points": []
+        }
+      ],
+      "elapsed_s": 4.5,
+      "singular_raw": "DIM\n1\nNCOMP\n1\nCOMP\n1\n1\nkappa,\nb\nELIM\nkappa\n"
+    }
+  ],
+  "guillera_on_special_locus": {},
+  "all_nonsplit": true,
+  "elapsed_s": 15.5
+}

@@ -1,0 +1,12 @@
+K 1 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 2 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 3 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 4 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 5 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 6 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 7 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 8 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 9 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 10 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 11 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0
+K 12 g24 total=4455516 Q=0 N=0 zero=0 lowsupport=0

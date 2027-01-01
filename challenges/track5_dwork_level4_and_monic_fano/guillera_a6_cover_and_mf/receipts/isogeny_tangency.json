@@ -1,0 +1,286 @@
+{
+  "levels": {
+    "2": {
+      "bidegree": 3,
+      "fibres": {
+        "psi=5/3 (c=25)": {
+          "degree": 6,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        },
+        "psi^6=-512000 (c=-720)": {
+          "degree": 6,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        }
+      },
+      "controls": {
+        "control c=7": {
+          "degree": 6,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        },
+        "control c=-13": {
+          "degree": 6,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        }
+      },
+      "planted_tangent_detected": {
+        "c3": "-729",
+        "detected": true
+      }
+    },
+    "3": {
+      "bidegree": 1,
+      "fibres": {
+        "psi=5/3 (c=25)": {
+          "degree": 2,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "psi^6=-512000 (c=-720)": {
+          "degree": 2,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "controls": {
+        "control c=7": {
+          "degree": 2,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "control c=-13": {
+          "degree": 2,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "planted_tangent_detected": {
+        "c3": "2916",
+        "detected": true
+      }
+    },
+    "4": {
+      "bidegree": 6,
+      "fibres": {
+        "psi=5/3 (c=25)": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "psi^6=-512000 (c=-720)": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "controls": {
+        "control c=7": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "control c=-13": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "planted_tangent_detected": {
+        "note": "critical-value polynomial too large or no real root; skipped"
+      }
+    },
+    "5": {
+      "bidegree": 6,
+      "fibres": {
+        "psi=5/3 (c=25)": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        },
+        "psi^6=-512000 (c=-720)": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        }
+      },
+      "controls": {
+        "control c=7": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        },
+        "control c=-13": {
+          "degree": 12,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 2
+        }
+      },
+      "planted_tangent_detected": {
+        "note": "critical-value polynomial too large or no real root; skipped"
+      }
+    },
+    "7": {
+      "bidegree": 8,
+      "fibres": {
+        "psi=5/3 (c=25)": {
+          "degree": 16,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "psi^6=-512000 (c=-720)": {
+          "degree": 16,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "controls": {
+        "control c=7": {
+          "degree": 16,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        },
+        "control c=-13": {
+          "degree": 16,
+          "gcd_with_derivative_degree": 0,
+          "multiplicities": [
+            1
+          ],
+          "squarefree": true,
+          "n_irreducible_factors_Q": 1
+        }
+      },
+      "planted_tangent_detected": {
+        "note": "critical-value polynomial too large or no real root; skipped"
+      }
+    }
+  },
+  "fricke_point_count_check": {
+    "ok": true,
+    "samples": [
+      {
+        "p": 31,
+        "nu": 2,
+        "nu_fricke": 9,
+        "count": 36,
+        "count_fricke": 36
+      },
+      {
+        "p": 31,
+        "nu": 5,
+        "nu_fricke": 15,
+        "count": 27,
+        "count_fricke": 27
+      },
+      {
+        "p": 31,
+        "nu": 11,
+        "nu_fricke": 26,
+        "count": 30,
+        "count_fricke": 30
+      },
+      {
+        "p": 37,
+        "nu": 2,
+        "nu_fricke": 23,
+        "count": 36,
+        "count_fricke": 36
+      },
+      {
+        "p": 37,
+        "nu": 5,
+        "nu_fricke": 9,
+        "count": 42,
+        "count_fricke": 42
+      },
+      {
+        "p": 37,
+        "nu": 11,
+        "nu_fricke": 30,
+        "count": 45,
+        "count_fricke": 45
+      }
+    ]
+  },
+  "all_passed": true,
+  "elapsed_s": 10.1,
+  "conclusion": "At both Guillera fibres and for N in {2,3,4,5,7} the curve {nu1 nu2 = c^3} meets the isogeny locus transversally (squarefree resultant), so c - m has a simple zero on I_N and the isogeny-graph surfaces cannot split; this is the exact reason behind Epoch 1's negative factorisations."
+}

@@ -1,0 +1,2 @@
+K 1 g23 total=10599672564 Q=0 N=0 zero=0 lowsupport=0
+K 5 g23 total=10599672564 Q=0 N=0 zero=0 lowsupport=0

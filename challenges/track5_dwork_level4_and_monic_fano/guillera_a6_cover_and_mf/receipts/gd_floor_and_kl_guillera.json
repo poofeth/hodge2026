@@ -1,0 +1,173 @@
+{
+  "checks": {
+    "F1_isotypic_census": {
+      "passed": true,
+      "detail": {
+        "1": {
+          "n_monomials": 6,
+          "n_characters": 6,
+          "component_dims": [
+            1
+          ],
+          "invariant_monomials": []
+        },
+        "2": {
+          "n_monomials": 21,
+          "n_characters": 21,
+          "component_dims": [
+            1
+          ],
+          "invariant_monomials": []
+        },
+        "3": {
+          "n_monomials": 56,
+          "n_characters": 56,
+          "component_dims": [
+            1
+          ],
+          "invariant_monomials": []
+        },
+        "4": {
+          "n_monomials": 126,
+          "n_characters": 126,
+          "component_dims": [
+            1
+          ],
+          "invariant_monomials": []
+        },
+        "5": {
+          "n_monomials": 252,
+          "n_characters": 246,
+          "component_dims": [
+            1,
+            2
+          ],
+          "invariant_monomials": []
+        },
+        "6": {
+          "n_monomials": 462,
+          "n_characters": 426,
+          "component_dims": [
+            1,
+            2,
+            7
+          ],
+          "invariant_monomials": [
+            "x0^6",
+            "x0^1x1^1x2^1x3^1x4^1x5^1",
+            "x1^6",
+            "x2^6",
+            "x3^6",
+            "x4^6",
+            "x5^6"
+          ]
+        },
+        "degree5_two_dimensional_components_are_jacobian_pairs": true
+      },
+      "elapsed_s": 0.0
+    },
+    "F2_monomial_rank_floor": {
+      "passed": true,
+      "detail": {
+        "F_monomials": 7,
+        "max_monomials_per_product": 2,
+        "floor": 4,
+        "euler_identity": true,
+        "euler_koszul_rank": 32,
+        "note": "naive monomial floor 7 is false because of Jacobian pairs"
+      },
+      "elapsed_s": 0.5
+    },
+    "F3_family1_guillera_fibres": {
+      "passed": true,
+      "detail": {
+        "fibre1": [
+          {
+            "p": 13,
+            "psi_mod_p": 6,
+            "kappa_mod_p": 1,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0
+          },
+          {
+            "p": 61,
+            "psi_mod_p": 22,
+            "kappa_mod_p": 52,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0
+          },
+          {
+            "p": 73,
+            "psi_mod_p": 26,
+            "kappa_mod_p": 27,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0
+          }
+        ],
+        "fibre2": [
+          {
+            "p": 67,
+            "psi_mod_p": 5,
+            "psi6_check": true,
+            "tau_mod_p": 10,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0,
+            "kappa_mod_p": 1
+          },
+          {
+            "p": 109,
+            "psi_mod_p": 18,
+            "psi6_check": true,
+            "tau_mod_p": 48,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0,
+            "kappa_mod_p": 1
+          },
+          {
+            "p": 223,
+            "psi_mod_p": 15,
+            "psi6_check": true,
+            "tau_mod_p": 209,
+            "mf_ok": true,
+            "kl_monomials": 96,
+            "lam": 0,
+            "kappa_mod_p": 128
+          }
+        ]
+      },
+      "elapsed_s": 27.6
+    },
+    "F4_special_fibre_cubics": {
+      "passed": true,
+      "detail": {
+        "15625/729": {
+          "cubic1": "13465828251928/14348907",
+          "cubic2": "34576652347144084/387420489",
+          "is_root": false
+        },
+        "-512000": {
+          "cubic1": "-3623666326636036096",
+          "cubic2": "-135225754616070144",
+          "is_root": false
+        }
+      },
+      "elapsed_s": 0.0
+    },
+    "F5_controls": {
+      "passed": true,
+      "detail": {
+        "planted_positive_lam": true,
+        "corrupted_mf_rejected": true,
+        "planted_fake_class_lam_1": true
+      },
+      "elapsed_s": 3.9
+    }
+  },
+  "all_passed": true,
+  "elapsed_s": 32.1
+}

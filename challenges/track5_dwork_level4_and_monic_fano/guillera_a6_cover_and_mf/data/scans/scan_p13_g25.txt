@@ -1,0 +1,12 @@
+K 1 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 2 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 3 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 4 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 5 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 6 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 7 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 8 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 9 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 10 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 11 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
+K 12 g25 total=342732 Q=0 N=0 zero=0 lowsupport=0
