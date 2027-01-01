@@ -1,0 +1,119 @@
+{
+  "prime": 101,
+  "imaginary": 10,
+  "one_four_set": {
+    "rank": 20,
+    "independent_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      15,
+      18,
+      24,
+      25,
+      36,
+      37,
+      48,
+      96,
+      144
+    ],
+    "global_tests_failed": 0
+  },
+  "triangles": {
+    "rank": 20,
+    "independent_rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      12,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      32,
+      33,
+      34,
+      35
+    ],
+    "global_tests_failed": 0
+  },
+  "direct_four_coordinate_system": {
+    "planes": 166,
+    "variables": 664,
+    "two_rays_each_rank": 628,
+    "with_triples_rank": 648,
+    "with_four_sets_rank": 648,
+    "rows": 2396
+  },
+  "gaussian": {
+    "n": 16,
+    "planes": 103160,
+    "directed_space_dimension": 2888480,
+    "edges_shared_input_ray": 46819920,
+    "crossing_edges": 349440,
+    "two_rays_per_plane_dual": 45360,
+    "quotient_dimension": 8960,
+    "transfer_rank": 2879520,
+    "independent_conditions_from_either_extra_set": 36400
+  },
+  "faults": {
+    "ignored_conjugation": {
+      "rank": 21,
+      "independent_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        15,
+        18,
+        24,
+        25,
+        30,
+        36,
+        37,
+        48,
+        96,
+        144
+      ],
+      "global_tests_failed": 128
+    },
+    "just_real_crossings": {
+      "rank": 9,
+      "independent_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        12
+      ],
+      "global_tests_failed": 0
+    }
+  }
+}

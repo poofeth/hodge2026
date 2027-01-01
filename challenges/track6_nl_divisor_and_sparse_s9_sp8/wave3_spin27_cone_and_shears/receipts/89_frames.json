@@ -1,0 +1,52 @@
+{
+  "bases": 21,
+  "planes": 168,
+  "degree_per_plane": 16,
+  "theta2_over_2": 2688,
+  "primitive_pairing": -64512,
+  "rank": 99,
+  "block_eigenvalues": [
+    112,
+    0,
+    32,
+    16
+  ],
+  "frame_counts": [
+    7,
+    0,
+    2,
+    1
+  ],
+  "four_times_sum_squared_principal_cosines": {
+    "0": 1484,
+    "1": 11648,
+    "2": 896
+  },
+  "period_residual_sizes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "removed_one": [
+    128,
+    512,
+    0,
+    512,
+    128,
+    512,
+    0
+  ],
+  "duplicate_instead": [
+    128,
+    512,
+    512,
+    944,
+    624,
+    944,
+    0
+  ]
+}

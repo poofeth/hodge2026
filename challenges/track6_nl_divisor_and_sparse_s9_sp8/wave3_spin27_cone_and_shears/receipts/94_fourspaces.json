@@ -1,0 +1,31 @@
+{
+  "rank": 2688,
+  "maps": 6,
+  "reflections": 48,
+  "ranks": {
+    "8": 26,
+    "9": 16,
+    "16": 6
+  },
+  "projected_rank_histogram": {
+    "4": 2688
+  },
+  "four_spaces": 288,
+  "supports_commute": 5,
+  "transverse_tests": 73728,
+  "orthogonal_scales": [
+    193673,
+    187135
+  ],
+  "axes": 120,
+  "identity": {
+    "projectors": 64,
+    "eight_projectors": -7168,
+    "neutral": 1536,
+    "TZ": -512
+  },
+  "faults": {
+    "missing_eight_space": 28,
+    "opposite_one": 90
+  }
+}

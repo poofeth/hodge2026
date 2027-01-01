@@ -1,0 +1,20 @@
+{
+  "gaussian_tests": 125,
+  "defect_support": {
+    "0": 10,
+    "4": 115
+  },
+  "wrong_sign_detected": 115,
+  "positive_completion": {
+    "signed_pairs": 4,
+    "positive_pairs": 8,
+    "rays": 60,
+    "covariance": 1536,
+    "planes": 73,
+    "least_mass": 57600,
+    "base_copies": 50,
+    "defect_copies": 48
+  },
+  "hermitian_dimension": 256,
+  "plane_tensor_dimension": 14400
+}

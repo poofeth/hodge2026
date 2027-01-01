@@ -1,0 +1,42 @@
+{
+  "rays": 496,
+  "pairs": 122760,
+  "directions": 103160,
+  "primitive_coordinate_count_histogram": {
+    "1": 120,
+    "2": 6720,
+    "3": 8960,
+    "4": 87360
+  },
+  "coefficients": {
+    "scale": 7442,
+    "polar": 225
+  },
+  "surface_count": 56509440,
+  "minimum_weight": 2,
+  "maximum_weight": 148890,
+  "degree_theta2_over_2": 200934000,
+  "primitive_pairing": 1200245760,
+  "lowering_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "faults": {
+    "removed_coordinate": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "pure_polar_pairing": 0,
+    "common_tangent": 16
+  }
+}

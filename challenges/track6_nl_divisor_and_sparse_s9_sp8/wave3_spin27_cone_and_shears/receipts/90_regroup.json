@@ -1,0 +1,52 @@
+{
+  "total_isotropic": 11475,
+  "selected": 3675,
+  "plane_copies": 47880,
+  "types": {
+    "0062": 1260,
+    "0152": 1890,
+    "1061": 210,
+    "1133": 315
+  },
+  "mass": {
+    "1061": 6,
+    "0062": 2,
+    "1133": 1,
+    "0152": 1
+  },
+  "diagonal": [
+    1575,
+    105,
+    525,
+    315
+  ],
+  "axis_count": 7,
+  "each_axis": {
+    "fixed_planes": 14760,
+    "squares": 8280,
+    "active_groups": 795,
+    "weight_pairs": {
+      "[[1, 1], [1, 1]]": 135,
+      "[[1, 1], [2]]": 540,
+      "[[2, 2, 2], [6]]": 120
+    }
+  },
+  "moving_character_counts": {
+    "0062 has 4": 1260,
+    "0152 has 5": 1890,
+    "1061 has 4": 210,
+    "1133 has 3": 315
+  },
+  "faults": {
+    "one_mass_mismatched_groups": 1,
+    "zero_grade_one_mismatched_groups": [
+      540,
+      540,
+      540,
+      540,
+      540,
+      540,
+      540
+    ]
+  }
+}
