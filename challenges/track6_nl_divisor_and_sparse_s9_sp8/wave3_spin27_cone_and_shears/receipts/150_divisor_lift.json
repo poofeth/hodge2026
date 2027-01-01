@@ -1,0 +1,18 @@
+{
+  "classes": 72,
+  "local": {
+    "rank_fault": 1,
+    "off_divisor": 162,
+    "upper_change": 80
+  },
+  "needed_vanishings": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "scaling": {
+    "scalar_coefficients": 45,
+    "expanded_copies": 7
+  }
+}

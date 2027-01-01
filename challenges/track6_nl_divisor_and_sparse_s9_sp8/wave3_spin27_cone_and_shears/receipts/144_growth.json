@@ -1,0 +1,125 @@
+{
+  "small": {
+    "staircases": 1715,
+    "prefix_bounds": 4564,
+    "constant_ranges": 32
+  },
+  "complete_intersections": [
+    {
+      "degree": 1,
+      "d": 33,
+      "m": 1,
+      "last": 32,
+      "n": 33,
+      "genus": 496,
+      "first_moment": 528
+    },
+    {
+      "degree": 1,
+      "d": 121,
+      "m": 1,
+      "last": 120,
+      "n": 121,
+      "genus": 7140,
+      "first_moment": 7260
+    },
+    {
+      "degree": 1,
+      "d": 511,
+      "m": 1,
+      "last": 510,
+      "n": 511,
+      "genus": 129795,
+      "first_moment": 130305
+    },
+    {
+      "degree": 2,
+      "d": 33,
+      "m": 2,
+      "last": 33,
+      "n": 66,
+      "genus": 1024,
+      "first_moment": 1089
+    },
+    {
+      "degree": 2,
+      "d": 121,
+      "m": 2,
+      "last": 121,
+      "n": 242,
+      "genus": 14400,
+      "first_moment": 14641
+    },
+    {
+      "degree": 2,
+      "d": 511,
+      "m": 2,
+      "last": 511,
+      "n": 1022,
+      "genus": 260100,
+      "first_moment": 261121
+    },
+    {
+      "degree": 5,
+      "d": 33,
+      "m": 5,
+      "last": 36,
+      "n": 165,
+      "genus": 2806,
+      "first_moment": 2970
+    },
+    {
+      "degree": 5,
+      "d": 121,
+      "m": 5,
+      "last": 124,
+      "n": 605,
+      "genus": 36906,
+      "first_moment": 37510
+    },
+    {
+      "degree": 5,
+      "d": 511,
+      "m": 5,
+      "last": 514,
+      "n": 2555,
+      "genus": 654081,
+      "first_moment": 656635
+    },
+    {
+      "degree": 9,
+      "d": 33,
+      "m": 9,
+      "last": 40,
+      "n": 297,
+      "genus": 5644,
+      "first_moment": 5940
+    },
+    {
+      "degree": 9,
+      "d": 121,
+      "m": 9,
+      "last": 128,
+      "n": 1089,
+      "genus": 68608,
+      "first_moment": 69696
+    },
+    {
+      "degree": 9,
+      "d": 511,
+      "m": 9,
+      "last": 518,
+      "n": 4599,
+      "genus": 1186543,
+      "first_moment": 1191141
+    }
+  ],
+  "faults": {
+    "stalled_plateau": true,
+    "square_vs_row": [
+      15000,
+      195000
+    ],
+    "increased_tail": true
+  }
+}

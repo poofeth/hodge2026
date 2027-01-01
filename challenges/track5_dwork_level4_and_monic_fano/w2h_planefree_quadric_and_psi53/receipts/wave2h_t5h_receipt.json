@@ -1,0 +1,222 @@
+{
+  "receipt": "wave2h_t5h",
+  "generated_by": "verify_wave2h_t5h.py",
+  "mode": "default",
+  "only": null,
+  "all_pass": true,
+  "seconds": 9168.5,
+  "platform": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.12.7",
+    "cxx": [
+      "Apple clang version 21.0.0 (clang-2100.0.123.102)"
+    ],
+    "threads": 12
+  },
+  "compile": {
+    "build426": {
+      "cached": false,
+      "seconds": 519.1
+    },
+    "verify426": {
+      "cached": false,
+      "seconds": 423.6
+    },
+    "fano2_f4": {
+      "cached": false,
+      "seconds": 182.6
+    },
+    "blind426": {
+      "cached": false,
+      "seconds": 184.4
+    },
+    "f2_psi53_certs": {
+      "cached": false,
+      "seconds": 56.6
+    },
+    "t3_psi53_qlmf": {
+      "cached": false,
+      "seconds": 23.2
+    }
+  },
+  "checks": [
+    {
+      "check": "task1.witness_sha256",
+      "pass": true,
+      "summary": "c283ea38389932a5"
+    },
+    {
+      "check": "task1.witness_verification",
+      "pass": true,
+      "seconds": 798.3,
+      "summary": "h_Z=461 nb_rk=419 e_proj=7 rank_H_P=419/426 (hankel 419) cat=[6, 21, 55] lie=0",
+      "details": {
+        "h_Z": 461,
+        "dim_I_Z_6": 1,
+        "nb_rk": 419,
+        "e_proj": 7,
+        "smooth_R25_zero": true,
+        "R_dims": [
+          1,
+          6,
+          21,
+          56,
+          126,
+          246,
+          426,
+          666,
+          951,
+          1246,
+          1506,
+          1686,
+          1751,
+          1686,
+          1506,
+          1246,
+          951,
+          666,
+          426,
+          246,
+          126,
+          56,
+          21,
+          6,
+          1,
+          0
+        ],
+        "catalecticant_ranks": [
+          6,
+          21,
+          55
+        ],
+        "lie_aut_dim": 0,
+        "P_target_mult_ranks_d0_to_d6": [
+          1,
+          6,
+          21,
+          56,
+          126,
+          246,
+          419
+        ],
+        "rank_H_P": 419,
+        "rank_H_P_via_hankel": 419,
+        "orbit_class_rank_in_R12": 12,
+        "supertrace_ratio": [
+          8,
+          0,
+          0
+        ],
+        "weights": [
+          4,
+          6,
+          7,
+          5,
+          3,
+          12,
+          10,
+          3,
+          5,
+          10,
+          9,
+          9
+        ],
+        "scramble_det_g": 10
+      }
+    },
+    {
+      "check": "task1.plane_free_closure_section_h202",
+      "pass": true,
+      "seconds": 1814.4,
+      "summary": "cells with 1 in ideal: 10/10"
+    },
+    {
+      "check": "task1.control_plane13_not_certified",
+      "pass": true,
+      "seconds": 1107.5,
+      "summary": "cells with 1 in ideal: 9/10 (planted F_13-plane in the Schubert cell with pivots (1,2,3))"
+    },
+    {
+      "check": "task1.control_plane3_not_certified",
+      "pass": true,
+      "seconds": 1698.1,
+      "summary": "cells with 1 in ideal: 8/10 (planted Galois orbit of three F_{13^3}-planes in the cell with pivots (1,2,3))"
+    },
+    {
+      "check": "task1.blind_plain",
+      "pass": true,
+      "seconds": 338.2,
+      "summary": "orbits=12 (F13 11, F13^3 1) residual=0 exact=True keys_and_weights_match=None"
+    },
+    {
+      "check": "task1.blind_scrambled",
+      "pass": true,
+      "seconds": 379.1,
+      "summary": "orbits=12 (F13 11, F13^3 1) residual=0 exact=True keys_and_weights_match=True"
+    },
+    {
+      "check": "task1.blind_scrambled_zero_weights",
+      "pass": true,
+      "seconds": 279.1,
+      "summary": "orbits=12 (F13 11, F13^3 1) residual=0 exact=True keys_and_weights_match=True"
+    },
+    {
+      "check": "task1.blind_scrambled_fault",
+      "pass": true,
+      "seconds": 185.2,
+      "summary": "orbits=12 (F13 11, F13^3 1) residual=1619 exact=False keys_and_weights_match=True"
+    },
+    {
+      "check": "task2.psi53_exhaustive_certificates",
+      "pass": true,
+      "seconds": 1175.0,
+      "summary": "{\"program\": \"f2_psi53_certs\", \"pass\": true, \"threads\": 12, \"total_elapsed_sec\": 1174.95, \"failures\": 0, \"out\": \".build_",
+      "details": {
+        "exit_code": 0,
+        "json_keys": [
+          "c5_211_p61",
+          "controls",
+          "failures",
+          "partition_span_test_mod61",
+          "partitions_excluded_by_span",
+          "pass",
+          "program",
+          "quick",
+          "seed",
+          "signtwisted_d5_pf6_p331",
+          "threads",
+          "total_elapsed_sec"
+        ]
+      }
+    },
+    {
+      "check": "task3.cpp_equivariant_112_search_and_lambda",
+      "pass": true,
+      "seconds": 0.9,
+      "summary": "{\"out\": \".build_cache/task3.json\", \"all_checks_pass\": true, \"elapsed_sec\": 0.835559}"
+    },
+    {
+      "check": "task3.exact_characteristic_zero_elimination",
+      "pass": true,
+      "seconds": 3.2,
+      "summary": "}"
+    }
+  ],
+  "sha256": {
+    "data/witness_planefree_p13.json": "c283ea38389932a5652308ffe20d280f4673c90cfaacef5c96898eaab13c5a78",
+    "src/blind426.cpp": "de94aa3662a54b9a89b52dd4c34fe22cd5dd15686dbcac0482b9589b1658fff8",
+    "src/blindline.hpp": "88f151adbb39050e9af541754806b56b54e712feb44497d87fc4221eca0c99be",
+    "src/build426.cpp": "d40177464f0c554bce6d4b26fab6fcc1c06e05cc873caa81f2b3b89f6e56eeda",
+    "src/f2_psi53_certs.cpp": "5f094edf1bf9cece9a13ac857de03bd9ad92318b2c8e4966dd9bc20f683f0727",
+    "src/fano2_f4.cpp": "95d33750ffa176474e0ea4ef0c8f1cb0c3e73582cd9087aedd85ded25a267ef0",
+    "src/ff13.hpp": "807937022824f32afa854c95edea8e8edbbe54cf9027da829680eb1c0a156dce",
+    "src/jacring.hpp": "ce633a091ce9a9aadd1becdecc3c88414e6fd6e1e032a656f6055fcc2243e90a",
+    "src/kl426.hpp": "13a96ed8598aa8fda80d8f5a4b8089c38869c165aef9f88940160af1e046fe87",
+    "src/quadsurf.hpp": "0733a88da40e225bcdf184494feb36516939ee0b2bab9fe72ab81983ba537d76",
+    "src/recover426.hpp": "852022bda63e176a5179b3b1313f24ba86f00ea68304e851ef49e84238f42915",
+    "src/t3_psi53_qlmf.cpp": "4f1736300a43b531c390c89f2e651ccd7706c1cacb12c638c58b54a601f93186",
+    "src/verify426.cpp": "34dd25a016506c3450fdb0ee2d22bf8300e95cb4554a47221845552aa9930aa7",
+    "tools/t3_psi53_exact.py": "0326b5f18f6ee235b8d30ad7dfda98ecafc8fff7a1090fb781c6ed4bdcea72f7"
+  }
+}

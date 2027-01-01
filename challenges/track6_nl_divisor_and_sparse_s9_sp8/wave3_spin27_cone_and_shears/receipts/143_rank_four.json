@@ -1,0 +1,28 @@
+{
+  "characters": 108,
+  "slopes": {
+    "accepted": 197,
+    "rejected": 1905,
+    "negative_slope_fault": [
+      -36,
+      0,
+      38,
+      38
+    ]
+  },
+  "ranks": {
+    "Evaluation_columns": 8,
+    "bundle_rank": 5,
+    "quotient_rank": 3,
+    "fiber_ranks": [
+      [
+        5,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ]
+  }
+}

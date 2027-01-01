@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`138 / 138` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`149 / 149` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -271,6 +271,17 @@ SUITES = [
     "verify_137_surface_lattice.py",
     "verify_138_normal.py",
     "verify_139_conormal.py",
+    "verify_140_resolution.py",
+    "verify_141_quartic.py",
+    "verify_142_flat.py",
+    "verify_143_rank_four.py",
+    "verify_144_growth.py",
+    "verify_145_slicing.py",
+    "verify_146_five_sections.py",
+    "verify_147_divisor_gap.py",
+    "verify_148_crossing.py",
+    "verify_149_split.py",
+    "verify_150_divisor_lift.py",
 ]
 
 
@@ -548,6 +559,39 @@ def verify_receipt_invariants() -> None:
     r139 = load_json("139_conormal.json")
     assert r139["positivity"][2]["t"] == 6 and r139["positivity"][2]["ample_margin"] == "12/5"
 
+    r140 = load_json("140_resolution.json")
+    assert r140["exceptional"]["antinef"] == 58 and r140["exceptional"]["negative_parts_rejected"] == 9556
+
+    r141 = load_json("141_quartic.json")
+    assert r141["formula"]["coefficients"] == [300, 89375, 33800, -5708] and r141["descent"]["primitive_mod_nine"] == 0
+
+    r142 = load_json("142_flat.json")
+    assert r142["fourfold"][0]["expanded_pairs"] == 35 and r142["fourfold"][0]["largest_polar"] == 3
+
+    r143 = load_json("143_rank_four.json")
+    assert r143["characters"] == 108 and r143["ranks"]["bundle_rank"] == 5
+
+    r144 = load_json("144_growth.json")
+    assert r144["small"]["staircases"] == 1715 and r144["small"]["prefix_bounds"] == 4564
+
+    r145 = load_json("145_slicing.json")
+    assert r145["slices"]["good_points"] == 819 and r145["slices"]["reduced_fault"] == 42
+
+    r146 = load_json("146_five_sections.json")
+    assert r146["slices"]["characters"] == 216 and r146["residual"]["tests"] == 240
+
+    r147 = load_json("147_divisor_gap.json")
+    assert r147["interleaved"][0]["target"] == 96 and r147["interleaved"][0]["u"] == 90001
+
+    r148 = load_json("148_crossing.json")
+    assert len(r148) >= 1
+
+    r149 = load_json("149_split.json")
+    assert len(r149) >= 1
+
+    r150 = load_json("150_divisor_lift.json")
+    assert len(r150) >= 1
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -574,7 +618,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_138_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_149_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

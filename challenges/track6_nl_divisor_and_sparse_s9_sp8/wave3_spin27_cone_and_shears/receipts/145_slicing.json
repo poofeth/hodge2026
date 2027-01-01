@@ -1,0 +1,47 @@
+{
+  "slices": {
+    "good_points": 819,
+    "exceptional_points": 273,
+    "mixed": 54,
+    "reduced_fault": 42
+  },
+  "incidence": [
+    {
+      "parameter_dimension": 0,
+      "number": 1,
+      "N": 2,
+      "excess": -1
+    },
+    {
+      "parameter_dimension": 2,
+      "number": 3,
+      "N": 3,
+      "excess": -1
+    },
+    {
+      "parameter_dimension": 9,
+      "number": 10,
+      "N": 10,
+      "excess": -1
+    },
+    {
+      "parameter_dimension": 38,
+      "number": 39,
+      "N": 39,
+      "excess": -1
+    },
+    {
+      "parameter_dimension": 100,
+      "number": 101,
+      "N": 101,
+      "excess": -1
+    },
+    {
+      "parameter_dimension": 536,
+      "number": 537,
+      "N": 537,
+      "excess": -1
+    }
+  ],
+  "weighted": 95
+}

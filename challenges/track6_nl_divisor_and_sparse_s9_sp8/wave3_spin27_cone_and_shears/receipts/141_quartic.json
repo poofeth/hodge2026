@@ -1,0 +1,26 @@
+{
+  "formula": {
+    "coefficients": [
+      300,
+      89375,
+      33800,
+      -5708
+    ],
+    "tests": 336,
+    "primitive_square": "48/325"
+  },
+  "descent": {
+    "zeros_mod_three": [
+      [
+        0,
+        0
+      ]
+    ],
+    "solutions_mod_nine": 27,
+    "primitive_mod_nine": 0,
+    "wrong_coefficient_witness": [
+      1,
+      1
+    ]
+  }
+}

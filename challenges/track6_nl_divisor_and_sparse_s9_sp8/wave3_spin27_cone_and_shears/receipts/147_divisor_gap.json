@@ -1,0 +1,63 @@
+{
+  "interleaved": [
+    {
+      "s": 1,
+      "target": 96,
+      "u": 90001,
+      "p": 15,
+      "core": 0,
+      "first_gap": 0,
+      "fixed_divisor": 89986,
+      "minimum_numerator": 65569171917443763136
+    },
+    {
+      "s": 3,
+      "target": 190,
+      "u": 179314,
+      "p": 28,
+      "core": 0,
+      "first_gap": 0,
+      "fixed_divisor": 179286,
+      "minimum_numerator": 1033202472282483826752
+    },
+    {
+      "s": 5,
+      "target": 284,
+      "u": 283956,
+      "p": 45,
+      "core": 0,
+      "first_gap": 0,
+      "fixed_divisor": 283911,
+      "minimum_numerator": 6497238406787674183881
+    },
+    {
+      "s": 17,
+      "target": 848,
+      "u": 1234368,
+      "p": 231,
+      "core": 0,
+      "first_gap": 0,
+      "fixed_divisor": 1234137,
+      "minimum_numerator": 2319815225333684182023033
+    },
+    {
+      "s": 48,
+      "target": 2305,
+      "u": 6248959,
+      "p": 1378,
+      "core": 0,
+      "first_gap": 0,
+      "fixed_divisor": 6247581,
+      "minimum_numerator": 1523517516530789571092013417
+    }
+  ],
+  "packets": {
+    "tests": 1080,
+    "interior": 810
+  },
+  "faults": {
+    "endpoint": 17,
+    "overlap": true,
+    "moved_entry": true
+  }
+}

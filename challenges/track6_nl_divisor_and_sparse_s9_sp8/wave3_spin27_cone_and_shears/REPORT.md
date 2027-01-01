@@ -132,7 +132,28 @@ A [revised presentation](ONE_BUNDLE.md) starts directly with four distinct flat 
 
 **One divisor modification cannot give a bounded sequence from the interleaved construction** at the twists specified in [the endpoint proof](DIVISOR_TEST.md). Require a locally free quotient on a polar Cartier divisor and the same final character after twisting. Rank one and four contradict [the second Chern calculation on the divisor](DIVISOR.md). Rank two forces a symmetry between sections of the original bundle and first cohomology of its dual. If the last nonzero twists match, the next counts still differ by one. In rank three the symmetry would equate a one-dimensional group with zero. This includes singular divisors with the indicated quotient. It leaves open more general changes and a bound or divergence for arbitrary representatives of the class.
 
-## 7. Reproduction and limits of the checks
+## 7. Which divisor changes remain possible
+
+[Two filtrations of the same bundle](TWO_FLAGS.md) give a necessary rank identity at every separated group of degrees. They also recover a smaller monad for the proposed bounded result. [The Pfaffian construction](PFAFFIAN.md) gives a positive control. From a known bundle \(V\), a surjection \(V\to\Theta^u\) with kernel \(J\) and a general alternating form, one gets \(E=J^\vee\oplus\Theta^{-u}\) of maximal slope at least \(u/4\). One divisor change on a divisor of class \(5u\theta\) recovers \(V\) exactly. Taking \(V=\mathcal O^5\) works over the joined base. This does not supply a bounded \(V\) with the required nonzero primitive coefficient.
+
+Conversely in the displayed determinant choices of the Pfaffian proof, a bounded result at sufficiently large twists gives a lifted alternating bivector \(A\) with \(A\wedge A/2=s\nu\) and \(\iota_\nu A=0\), where \(s\) defines the divisor. On a **very general** fourfold cut by twelve members of \(|t\Theta|,\ t\ge6\), two cases fail.
+
+1. The zeros of a nonzero \(\nu\) cannot consist of a nonempty pure surface which is a normal local complete intersection, even with isolated singularities. [The class identity](ZERO_SCHEME.md) requires total normal degree zero. [The conormal argument](FIBER_SURFACES.md) and [its extension to a resolution](RESOLVED_SURFACES.md) identify a component with a section of the inverse normal determinant as a fiber of an abelian surface quotient. That would lose at least four period directions, while [the first-order equations](EXCESS.md) allow it to lose at most one. Every remaining component lifts in all seven directions. Such a component has self-intersection divided by degree at least \(5/13\) by [the integral lattice](SURFACE_LATTICE.md). [Varying the cuts](MOVING_CUTS.md) bounds that ratio by \(297/800\) at normal degree zero and forces strictly positive normal degree in this case.
+2. If \(A\) has rank two everywhere at the center, its image plane cannot lift in all seven directions. [The fourth Chern identity](QUARTIC.md) would require \(300w^2=89375p^2+33800pb-5708b^2\) with a nonzero rational triple. Reduction modulo three and then nine rules this out. A change to rank four off the divisor is a separate case.
+
+These arguments leave open a nowhere-zero \(\nu\), more general zero schemes and a matrix whose rank changes. They do not prove divergence for all representatives of \(5+y_h|_X\).
+
+## 8. A rank-four criterion with five central sections
+
+[The five-section criterion](FIVE_SECTIONS.md) gives a different equivalent form of the boundedness question in **integral algebraic K-theory**. On the fixed fourfold let \(H\) be very ample. It suffices to find rank-four bundles \(F\) of class
+\[
+                       5+y_h|_X-[H^{-u}],\qquad u\to\infty ,
+\]
+at arbitrarily large joined orders, and a single positive \(k\) such that five central sections of \(F(k)\) span outside codimension at least two. They only have to span on one suitable complete intersection curve and must come from the central fourfold. They need no lifts. There is no upper bound on \(u\).
+
+In the easier case of generation everywhere, [the opposite kernel](RANK_FOUR.md) has a large slope line and a bounded quotient. In the general case the five maximal minors can vanish together on a large surface. Their ideal has degree linear in \(u\) and sectional genus quadratic in \(u\). [The Hilbert function argument](SLICE_LENGTH.md) and [the incidence proof](SLICE_LIFT.md) put the entire scheme on a divisor of class \(5kH\), counting multiplicities even if it is nonreduced. This recovers a bounded rank-five bundle which lifts with \(F\). [The flat correction](FLAT_CORRECTION.md) absorbs a possible discrepancy by at most 35 differences of bounded lines. [Checks 142](receipts/142_flat.json), [143](receipts/143_rank_four.json), [144](receipts/144_growth.json), [145](receipts/145_slicing.json) and [146](receipts/146_five_sections.json) test the arithmetic and the roles of the hypotheses. Existence of the required rank-four sequence for nonzero \(b\) remains open.
+
+## 9. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

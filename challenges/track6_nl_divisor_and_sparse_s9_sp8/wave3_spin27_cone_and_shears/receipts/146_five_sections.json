@@ -1,0 +1,33 @@
+{
+  "slices": {
+    "characters": 216,
+    "slice_factor": 5
+  },
+  "residual": {
+    "tests": 240,
+    "wrong_twist_admitted": true
+  },
+  "models": [
+    {
+      "u": 43,
+      "k": 1,
+      "line": 42,
+      "fixed_divisor": 5,
+      "rank": 5
+    },
+    {
+      "u": 273,
+      "k": 3,
+      "line": 270,
+      "fixed_divisor": 15,
+      "rank": 5
+    },
+    {
+      "u": 2901,
+      "k": 12,
+      "line": 2889,
+      "fixed_divisor": 60,
+      "rank": 5
+    }
+  ]
+}

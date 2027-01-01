@@ -1,0 +1,92 @@
+{
+  "fourfold": [
+    {
+      "u": -110,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    },
+    {
+      "u": -1,
+      "products": 5,
+      "expanded_pairs": 19,
+      "pairs_after_cancellation": 10,
+      "largest_polar": 3
+    },
+    {
+      "u": 0,
+      "products": 1,
+      "expanded_pairs": 1,
+      "pairs_after_cancellation": 1,
+      "largest_polar": 0
+    },
+    {
+      "u": 1,
+      "products": 2,
+      "expanded_pairs": 3,
+      "pairs_after_cancellation": 1,
+      "largest_polar": 1
+    },
+    {
+      "u": 2,
+      "products": 5,
+      "expanded_pairs": 19,
+      "pairs_after_cancellation": 1,
+      "largest_polar": 2
+    },
+    {
+      "u": 3,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 19,
+      "largest_polar": 3
+    },
+    {
+      "u": 4,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    },
+    {
+      "u": 5,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 21,
+      "largest_polar": 3
+    },
+    {
+      "u": 10,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    },
+    {
+      "u": 4096,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    },
+    {
+      "u": 1234367,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    },
+    {
+      "u": 1000000000000000000000000,
+      "products": 7,
+      "expanded_pairs": 35,
+      "pairs_after_cancellation": 25,
+      "largest_polar": 3
+    }
+  ],
+  "other_dimensions": 20,
+  "pair_bound": 35,
+  "corrected_rank": 40,
+  "wrong_dimension_rejected": true
+}

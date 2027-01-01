@@ -1,0 +1,20 @@
+{
+  "exceptional": {
+    "antinef": 58,
+    "negative_parts_rejected": 9556,
+    "wrong_sign_missed": 362
+  },
+  "surface": {
+    "line_quotients": 9261,
+    "negative_with_missing_nefness": 64
+  },
+  "big": [
+    "225/16",
+    "1296/25",
+    "441/4",
+    "9216/49",
+    "18225/64",
+    "400",
+    "53361/100"
+  ]
+}
