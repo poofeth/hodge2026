@@ -51,8 +51,7 @@ The [five color patterns](receipts/03_packets.json) use matching lower and upper
 Run the following commands in this directory with Python 3.11 or later, NumPy, SciPy, SymPy and a C++17 compiler. The gate runs every producer in order, then the standalone reader. To check existing receipts without regenerating them use the second command alone.
 
 ~~~sh
-python3 -B /Users/punkyrest/Documents/antigravity/hopeful-pascal/.agent_work/20261231_hodge_wave2_full_court_press/gate_wave2_hodge_frontier.py
-python3 -B verify_99_replay.py
+python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/verify_spin27_fiveplane_subtorus_bundle.py
 ~~~
 
 [Sequential notes](LAB_NOTES.md) record the changes of construction, failed steps and repairs. [Gate receipt](GATE_RECEIPT.json) records the executable checks. The gate's score counts artifacts. The comparison that matters for propagation is four independent period motions versus zero at matched geometry, with seven required for the full family.
