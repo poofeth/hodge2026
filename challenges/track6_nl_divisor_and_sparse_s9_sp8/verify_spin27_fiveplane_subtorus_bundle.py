@@ -22,7 +22,7 @@ from __future__ import annotations
 from collections import Counter
 from fractions import Fraction as Q
 from functools import lru_cache, reduce
-from itertools import combinations, product
+from itertools import combinations, combinations_with_replacement, product
 from math import factorial as fact, gcd
 from pathlib import Path
 from random import Random
@@ -390,10 +390,98 @@ def check_fiveperiod(a: dict, d: dict) -> None:
         assert prim_pair == -Q(512, 5) * fact(12) * t**12 * 161280
 
 
+def check_singleray(d: dict) -> None:
+    assert d["cubic"] == [-1, -2, 1, 1]
+    assert d["delta_square"] == -7 and d["other_square"] == 2
+    assert d["full_dimension"] == 7 and d["active_dimension"] == 5
+    assert d["first_three_squares"] == 91 and d["full_norm"] == -5
+    assert d["quadratic_dimension"] == 6 and d["full_quadratic_dimension"] == 15
+    assert d["controls"] == ["redundant_automatic", "perturbed_null_coordinate"]
+
+    def times3(u: np.ndarray, v: np.ndarray) -> np.ndarray:
+        co = np.convolve(u, v)
+        for idx in (4, 3):
+            co[idx - 3 : idx] += co[idx] * np.array([1, 2, -1], dtype=np.int64)
+        return co[:3]
+
+    def mul6(u: np.ndarray, v: np.ndarray) -> np.ndarray:
+        return np.concatenate([
+            times3(u[:3], v[:3]) - 7 * times3(u[3:], v[3:]),
+            times3(u[:3], v[3:]) + times3(u[3:], v[:3]),
+        ])
+
+    def num6(r0: int, s0: int = 0, t0: int = 0, a0: int = 0, b0: int = 0, c0: int = 0) -> np.ndarray:
+        return np.array([r0, s0, t0, a0, b0, c0], dtype=np.int64)
+
+    def det6_field(mat: np.ndarray) -> np.ndarray:
+        n = len(mat)
+        acc = {0: num6(1)}
+        for i in range(n):
+            nxt: dict[int, np.ndarray] = {}
+            for mask, y in acc.items():
+                for j in range(n):
+                    if (mask >> j) & 1:
+                        continue
+                    k_mask = mask | (1 << j)
+                    sign = -1 if ((mask >> (j + 1)).bit_count() % 2) else 1
+                    p = mul6(y, mat[i, j]) * sign
+                    nxt[k_mask] = nxt[k_mask] + p if k_mask in nxt else p
+            acc = nxt
+        return acc[(1 << n) - 1]
+
+    u_one = num6(1)
+    delta = num6(0, 0, 0, 1)
+    alpha1 = num6(0, 1)
+    alpha2 = mul6(alpha1, alpha1) - 2 * u_one
+    alpha3 = -u_one - alpha1 - alpha2
+    coefs = [u_one - 4 * q for q in (alpha1, alpha2, alpha3)] + [
+        mul6(delta, u_one + 2 * alpha3),
+        2 * mul6(delta, alpha1),
+    ]
+    a_mat = np.stack([delta, *coefs])
+    assert a_mat.tolist() == d["basis"]
+    q_det = int_det(a_mat.tolist())
+    assert q_det == d["determinant"] == -448
+    assert not sum(mul6(t, t) for t in coefs).any()
+    assert np.array_equal(sum(mul6(t, t) for t in coefs[:3]), 91 * u_one)
+
+    t_quad = np.stack([mul6(x, y) for x, y in combinations_with_replacement(coefs, 2)])
+    assert t_quad.tolist() == d["quadratic_rows"]
+    assert int_rank(t_quad.tolist(), 6) == 6
+    piv = d["quadratic_pivots"]
+    assert len(piv) == 6
+    minor_det = int_det(t_quad[piv, :].T.tolist())
+    assert minor_det == d["quadratic_minor"] == 15410304
+
+    m_nil = np.einsum("kij,kr->ijr", np.stack(K5), a_mat[1:])
+    for i, j in product(range(8), repeat=2):
+        assert not sum(mul6(m_nil[i, k], m_nil[k, j]) for k in range(8)).any()
+    rows_w, cols_w, val_w = d["rank_four_witness"]
+    assert len(rows_w) == len(cols_w) == 4 and any(val_w)
+    assert det6_field(m_nil[rows_w][:, cols_w]).tolist() == val_w
+
+    wrong = np.stack([alpha1, delta, *coefs])
+    assert int_rank(wrong.tolist(), 6) == 6
+
+    rng = Random(71517)
+    assert len(d["trials"]) == 32
+    for c_vec, k_norm, fault_vec in d["trials"]:
+        c_arr = np.array([rng.randint(-4, 4) for _ in range(5)], dtype=np.int64)
+        assert c_arr.tolist() == c_vec and int(c_arr @ c_arr) == k_norm
+        g_refl = k_norm * np.eye(5, dtype=np.int64) - 2 * np.outer(c_arr, c_arr)
+        v_rot = g_refl @ a_mat[1:]
+        assert not sum(mul6(t, t) for t in v_rot).any()
+        assert int_det(np.vstack([delta, v_rot]).tolist()) == -q_det * (k_norm**5)
+        z_pert = v_rot.copy()
+        z_pert[0] += u_one
+        assert sum(mul6(t, t) for t in z_pert).tolist() == fault_vec and any(fault_vec)
+
+
 def main() -> int:
     rec25 = json.loads((RECEIPT_DIR / "25_lattice.json").read_text())
     rec26 = json.loads((RECEIPT_DIR / "26_conormal.json").read_text())
     rec27 = json.loads((RECEIPT_DIR / "27_fiveplane.json").read_text())
+    rec28 = json.loads((RECEIPT_DIR / "28_singleray.json").read_text())
 
     check_d4_lattice(rec25)
     print("  [PASS] 25_lattice: 48 D_4 subspaces, 144 edges, 228 saturated index-1 diamonds, rank 448")
@@ -404,11 +492,15 @@ def main() -> int:
     check_fiveperiod(rec25, rec27)
     print("  [PASS] 27_fiveplane: rank-2700 ch_2=512(Xi+L^2) bundle moving unramified in 5/7 Spin(2,7) periods")
 
+    check_singleray(rec28)
+    print("  [PASS] 28_singleray: single null-quadric Ax-Lindemann ray A_* (M_*^2=0, rank 4, 6 quad eqs -> 7/7)")
+
     # Planted in-memory mutation negative controls
     mutants = [
         ("25_lattice", rec25, ("reflection_screen", 1), 139, lambda: check_d4_lattice(rec25)),
         ("26_conormal", rec26, ("denominator",), 59, lambda: check_conormal_matrix(rec25, rec26)),
         ("27_fiveplane", rec27, ("second_Z",), 511, lambda: check_fiveperiod(rec25, rec27)),
+        ("28_singleray", rec28, ("determinant",), -447, lambda: check_singleray(rec28)),
     ]
     for label, rec, path, bad_val, fn in mutants:
         target = rec
@@ -426,7 +518,7 @@ def main() -> int:
         finally:
             target[key] = old_val
 
-    print("SPIN27_FIVEPLANE_SUBTORUS_BUNDLE_VERIFIED (6/6 suites PASS)")
+    print("SPIN27_FIVEPLANE_AND_SINGLERAY_VERIFIED (8/8 suites PASS)")
     return 0
 
 

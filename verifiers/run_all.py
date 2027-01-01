@@ -22,6 +22,7 @@ CHECKS = [
     ("Zero-Import Zero-Axiom Lean 4.37.1 Certificate Suite (102+ Modules)", REPO_ROOT / "verifiers" / "verify_lean_zero_axioms.py", []),
     ("Step-Back Arbitration Suite: Residual Q(zeta_7)^+ Mumford V_9, F_oct 9-Reflection Closure & Unexplored Gates (20/20)", REPO_ROOT / "verifiers" / "verify_stepback_truth_and_reflections.py", []),
     ("Track 1: Spin(2,7) Quartic Class Xi & Two-Surface Clifford K3 Bridge", REPO_ROOT / "challenges" / "track1_spin27_clifford_and_gfga" / "eval_track1_spin27.py", []),
+    ("Track 1d (Wave 2c): Bott-Periodicity Quotient Ceilings (d_max = 3, 4, 5) & Artsemyeu 2612.13168 / OpenAI Sept 30 T_9 Similarity Audit (9/9)", REPO_ROOT / "challenges" / "track1_spin27_clifford_and_gfga" / "verify_wave2c_bott_and_t9_artsemyeu.py", []),
     ("Track 2: Non-Split Quartic-CM Eightfold 17-Adic & Moment Closure", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "eval_track2_eightfold.py", []),
     ("Track 2b & 1b (Wave 2): Rank>=2 Unstable Filtrations, 2-Term Semi-Homogeneous M_4 Closure, and Unequal-Branch Row-2 Deg-12 Spin(2,7) Cover", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2_nonsplit_and_multibranch.py", []),
     ("Track 2c & 1c (Wave 2b): 3- and 4-Term Massey Twisted-Complex M_4 Closure (m=5 Threshold) & Row-2 Norton MeatAxe Irreducibility", REPO_ROOT / "challenges" / "track2_nonsplit_eightfold_complex" / "verify_wave2b_massey4_and_row2_meataxe.py", []),

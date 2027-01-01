@@ -577,3 +577,43 @@ whose combination \(\tfrac u2(P_U c P_U-(I-P_U)c(I-P_U))=\tfrac u4(cT_U+T_Uc)\) 
 ## 5. Assembly on the sixteenfold and matched nodal determinants
 
 Identify \(\mathbb R^8=\mathbb R^4\otimes\mathbb R^2\) and pull back across the six embeddings \(M=I_4\otimes a+J_*\otimes b\) (`6 * 448 = 2,688` active ranks) plus `12` neutral lines for \(C_4,C_5\), giving total rank `2,700` with \(c_1=c_3=0\) and \(\operatorname{ch}_2=512 Z\). In `27_fiveplane.json`, across 14 cut degrees \(72\le t\le 1152\) (\(a=12t+72\)), the general determinant on \(X_4\subset B\) has defect `1`, primitive pushforward \(-512P_0/5\), and augmented jet-rank gain `1`. The first-order unramified period dimensions across the five matched rank-2,700 presentations are `0, 2, 4, 2, 5` (`0, 4, 4, 5, 5` allowing ramification), leaving **two** genuine obstructed `Spin(2, 7)` directions (`1,158` full-rank `8x8` slope gaps).
+
+
+---
+
+# One algebraic period ray suffices (Hyperbolic Ax-Lindemann single-ray reduction)
+
+## 1. A smaller sufficient test for the entire seven-dimensional family
+
+Use the marked Gaussian point and the graph coordinates of the trace proof and the symmetric chart above. Write \(g_0,g_1,g_2,\ldots,g_6\) for the seven lowerings in that order. One can use **one fixed direction**, even before knowing the bundle (`[T2]`/`[T3]` conditional on Hyperbolic Ax-Lindemann, `Klingler, Ullmo, and Yafaev 2016` Theorem 1.6; finite field and nilpotent-Clifford identities verified standalone in `verify_spin27_fiveplane_subtorus_bundle.py` via `fiveplane_receipts/28_singleray.json`). The following choice keeps the last five Clifford coefficients on a null quadric.
+
+Let \(\alpha=\zeta_7+\zeta_7^{-1}\) (`x^3 + x^2 - 2x - 1 = 0`) and put
+\[
+   \alpha_1=\alpha,\quad \alpha_2=\alpha^2-2,\quad
+   \alpha_3=1-\alpha-\alpha^2,\quad \delta=\sqrt{-7}.
+\]
+Take
+\[
+ \begin{split}
+ a&=(1-4\alpha_1,\ 1-4\alpha_2,\ 1-4\alpha_3,\
+                   \delta(1+2\alpha_3),\ 2\delta\alpha_1),\\
+ A_*&=\delta g_0+\sqrt2 g_1+\sum_{j=1}^5 a_j g_{j+1}.
+ \end{split}
+\]
+Suppose an algebraic vector bundle on the marked fiber has second character a horizontal combination of \(Z\) and \(\theta^2\) with a nonzero \(Z\) coefficient. A formal lift of that bundle along \(tA_*\), even after finite ramification, suffices for algebraicity of \(\Xi\) on the whole connected family. In particular, for a hyperholomorphic starting bundle the single finite problem is
+\[
+                    b^2=-o_{A_*},\qquad b\in\operatorname{Ext}^1(E,E).
+\]
+For any of the symmetric presentations whose first two obstructions are zero, only the last five terms in \(A_*\) enter that equation. No square identity on all possible directions is required. This is a sufficient test. The converse for a specified bundle is not asserted.
+
+## 2. Why a single ray works
+
+Work on a neat arithmetic level in the marked orthogonal Shimura variety and its spin cover as necessary for the abelian scheme. By `Klingler, Ullmo, and Yafaev` (`arXiv:1307.3965`, Theorem 1.6, Hyperbolic Ax-Lindemann), the Zariski closure of the projection of an irreducible algebraic subset of the bounded domain is weakly special. On the spin module the lowering blocks have pairwise zero products, so exponentiating their sum acts on the Hodge plane by the linear graph chart, giving an algebraic preimage line through the Gaussian point.
+
+Because the ambient adjoint group is absolutely simple of type \(B_4\), any positive-dimensional proper weakly special subvariety through the base point lies in a proper special subvariety whose tangent lowering space is defined over \(\mathbb Q(i)\). Since all seven coefficients \((\delta,\sqrt2,a_1,\ldots,a_5)\) of \(A_*\) are linearly independent over \(\mathbb Q(i)\), no proper \(\mathbb Q(i)\)-defined lowering subspace contains \(A_*\), so the projection of the algebraic line \(tA_*\) is Zariski dense across all 7 dimensions.
+
+Choosing a globally generated positive twist at the central bundle with higher cohomology zero produces a compatible formal point of one fixed relative Quot scheme over \(\mathbb C[[s]]\). Any algebraic equation vanishing on the closure of the Quot-scheme image vanishes as a power series along the convergent period ray \(tA_*\), forcing a single Quot-scheme component through the central bundle to dominate the entire 7-dimensional base.
+
+## 3. Field and rank-4 nilpotent Clifford properties (`28_singleray.json`)
+
+In the ordered basis \(1,\alpha,\alpha^2,\delta,\delta\alpha,\delta\alpha^2\) of \(K=\mathbb Q(\zeta_7)^+(\sqrt{-7})\), the rows \(\delta,a_1,\ldots,a_5\) have determinant \(-448\ne0\), and adjoining \(i\) and \(\sqrt2\) keeps all seven entries \(\mathbb Q(i)\)-independent. Moreover, \(a_1^2+a_2^2+a_3^2=91\) while \(a_4^2+a_5^2=-91\), so \(a_1^2+\cdots+a_5^2=0\) and the active \(8\times8\) Clifford matrix \(M_*=\sum_{j=1}^5 a_j C_j\) satisfies \(M_*^2=0\) with exact rank `4` (leading \(4\times4\) minor \(4417-1120\alpha-1904\alpha^2\ne0\)), while quadratic identities in \(a_1,\ldots,a_5\) over \(\mathbb Q\) (or \(\mathbb Q(i)\)) span only **6** dimensions (minimal for a 5D \(\mathbb Q\)-independent null vector, minor determinant `15,410,304`) instead of `15`.
