@@ -1,0 +1,326 @@
+{
+  "thread": "wave2d_t4d_neon_singleray_8d_subtorus_and_massey5",
+  "status": "ALL_CHECKS_AND_CONTROLS_PASSED",
+  "elapsed_seconds": 25.14,
+  "part1_singleray_8d_subtorus": {
+    "1a_q_independence_and_conservation": {
+      "singleray_det": -448,
+      "R_star_sq_scalar": 91,
+      "min_abs_v_Mstar_v_on_1200_E8_lines": 0.621135,
+      "d4_fiveplane_level0_ratio": [
+        96,
+        8,
+        12
+      ],
+      "r8_universal_level0_ratio": 40,
+      "d8_56_isotropy_ratios": [
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "e8_half_64_isotropy_ratios": [
+        2,
+        0,
+        2,
+        2,
+        2
+      ],
+      "e8_120_isotropy_ratios": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "planted_fault_redundant_det": 0
+    },
+    "1b_weyl_reflection_screens": {
+      "W_B8_screen": {
+        "vertices": 32400,
+        "edges": 207104,
+        "steps": [
+          32400,
+          264,
+          2,
+          0
+        ]
+      },
+      "W_D8_screen": {
+        "vertices": 17040,
+        "steps": [
+          17040,
+          104,
+          0
+        ]
+      },
+      "W_E8_screen": {
+        "A1_count": 120,
+        "A1xA1_total": 3780,
+        "A1xA1_step1_survivors_Qplanes": 180,
+        "A1_step2_survivors": 0,
+        "collapses_to_zero": true
+      }
+    },
+    "1c_sandwich_annihilation_and_boundary": {
+      "positive_control_D4_sandwich_kills": [
+        0,
+        9
+      ],
+      "D8_single_sided_kills": {
+        "D8_56": [
+          56,
+          56
+        ],
+        "D8_64": [
+          64,
+          64
+        ]
+      },
+      "D8_192_iterative_closure_rounds": [
+        [
+          192,
+          112
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "E8_120_unsaturated_pairs": 0,
+      "E8_120_threshold_by_active_axes": {
+        "k=1": [
+          140,
+          295
+        ],
+        "k=2": [
+          223,
+          295
+        ],
+        "k=3": [
+          271,
+          295
+        ],
+        "k=4": [
+          295,
+          295
+        ],
+        "k=5": [
+          295,
+          295
+        ]
+      },
+      "E8_120_all_unordered_valid_pairs_killed": [
+        3540,
+        3540
+      ],
+      "E8_240_all_unordered_valid_pairs_killed": [
+        9540,
+        9540
+      ],
+      "E8_n4_mixed_rep_sandwich_kills": [
+        227,
+        227
+      ],
+      "E8_1080_rep_sandwich_kills_axis_and_mixed": [
+        [
+          280,
+          280
+        ],
+        [
+          283,
+          283
+        ]
+      ],
+      "E8_1200_boundary": {
+        "total_lines": 1200,
+        "valid_2planes": 91300,
+        "dim1_index2_unsaturated_diamonds": 3780,
+        "dim3_to_4_A1_3_squared_index": 4,
+        "uniform_mW1_m0_floor": 444,
+        "coordinate_frame_index2_clique_size": 8
+      }
+    }
+  },
+  "part2_m5_massey_off_M4": {
+    "2a_separation_and_exact_moment_ring": {
+      "m5_separation_table": {
+        "m=2": {
+          "pairs_hitting_11": [
+            [
+              1,
+              1
+            ]
+          ],
+          "cross_Ub_only_allowed": false,
+          "cross_Ua_and_Ub_simultaneous": false
+        },
+        "m=3": {
+          "pairs_hitting_11": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "cross_Ub_only_allowed": false,
+          "cross_Ua_and_Ub_simultaneous": false
+        },
+        "m=4": {
+          "pairs_hitting_11": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "cross_Ub_only_allowed": false,
+          "cross_Ua_and_Ub_simultaneous": false
+        },
+        "m=5": {
+          "pairs_hitting_11": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "cross_Ub_only_allowed": true,
+          "cross_Ua_and_Ub_simultaneous": false
+        },
+        "m=6": {
+          "pairs_hitting_11": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "cross_Ub_only_allowed": true,
+          "cross_Ua_and_Ub_simultaneous": true
+        }
+      },
+      "one_place_R25_Nkappa_rank": 18,
+      "one_place_Weil_kernel_dim": 7,
+      "two_place_R625_Nkappa_rank": 576,
+      "two_place_Weil_kernel_dim": 49,
+      "k23_f1_row_pure_a_verified": true,
+      "k14_f1f2_pure_b_verified": true,
+      "koszul_Kb_ch4_obstructed": true
+    },
+    "2b_fivepoint_bmat_rigidity_and_thresholds": {
+      "five_point_d68_all_zero_scalar_moment": {
+        "1a_Q_collinear": [
+          8,
+          2,
+          0.0
+        ],
+        "1b_sqrt2_collinear": [
+          8,
+          2,
+          0.0
+        ],
+        "1c_K_step_collinear": [
+          10,
+          0,
+          0.0
+        ],
+        "2a_Q_conic": [
+          8,
+          2,
+          0.0
+        ],
+        "2b_Q_quadric": [
+          10,
+          0,
+          0.0
+        ]
+      },
+      "random_15_5pt_K_conics_max_null_and_err": [
+        0,
+        0.0
+      ],
+      "planted_fault_split_d4_3pt_control": {
+        "rk": 5,
+        "null": 1,
+        "max_scalar_moment": 3.176418
+      },
+      "anisotropic_d68_same_3pt": {
+        "rk": 6,
+        "null": 0
+      },
+      "d68_multislope_unlock_thresholds": {
+        "K_conic_N6_vs_N7": [
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            2,
+            2.6794
+          ]
+        ],
+        "coplanar_N8_vs_N9": [
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            2,
+            0.5468
+          ]
+        ],
+        "generic3D_N10_vs_N11": [
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            2,
+            8.4053
+          ]
+        ]
+      }
+    }
+  }
+}

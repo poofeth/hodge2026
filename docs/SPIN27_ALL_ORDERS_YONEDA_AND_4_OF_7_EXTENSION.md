@@ -666,3 +666,14 @@ However, decomposing multiplicity spaces into generalized eigenspaces of the blo
        \sum_v t_v s_v^t = \sum_{\lambda} m_{0,\lambda}\, d_\lambda d_\lambda^t \succeq 0.
 \]
 On the `4,560`-ray integer witness of `29_layers.json`, these two \(5\times5\) rational matrices have traces `-24,375,168,000` and `-5,443,614,720 < 0`, ruling out matrix completion of that uncentered `3`-level witness before matrix search and supplying an exact linear+PSD screen for centered \(E_8\) flag designs.
+
+
+## 3. Third-product quaternionic-frame exclusion of equal-length `E_8` flags (`32_frames.json`) and mixed-length directional residuals (`33_mixed.json`)
+
+1. **Equal-length third-product obstruction (`FRAMES.md`, `32_frames.json`):** Although a single line of squared length `p = 10` (`h = 50, m_v = 16`) admits a centered positive-multiplicity local plane witness solving both linear and quadratic moment equations across all five variables (`90` saturated slots, `L in {1/10, 3/10, 1/2}`), imposing the global third-order bottom-space products `P_v P_u P_w = -h_u P_v P_w` across equal-length lines forces `rho = h / p^2 = 1/2`, decomposes each normalized ray projector `e_v = sum_{z perp v} E_{vz}` into orthogonal quaternionic-line frame idempotents, and forces `(w - v)^*(w - z) = 0`, hence `L = 1 - |v^* w|^2 = 1/2` on every positive-angle triangle, contradicting the required angular moment ratio `sum L^2 / sum L = (6 rho) / (16 rho) = 3 / 8`.
+2. **Mixed-length corner-sum identity and directional single-ray residual (`MIXED.md`, `33_mixed.json`):** Allowing unequal squared lengths `p, q, r` with symmetric quadratic residual `R_v = sum_{W ni v} m_W H H^T - m_v (6 h I + t t^T)` satisfies the exact corner-sum identity
+   \[
+     \sum_v \frac{(5 t_v t_v^T - p_v^2 I) : R_v}{p_v}
+       = -5 \sum_{\triangle} m_W L \left(\frac{(p-q)^2}{r} + \frac{(q-r)^2}{p} + \frac{(r-p)^2}{q}\right) \le 0.
+   \]
+   Requiring `a^T R_v a = 0` on the **entire** null quadric forces `R_v` to be scalar, making the left-hand side `0`, separating unequal lengths into non-interacting blocks, and reducing back to the closed equal-length system. By contrast, evaluating only along a **single dense ray** allows a nonzero, nonscalar residual `R_v` (such as `R_v = diag(64, 0, 64, 64, 64)` with `(5 t^T R_v t - p^2 tr R_v)/2 = -512 != 0` in `33_mixed.json`) annihilated specifically by the target null direction `a`.

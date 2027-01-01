@@ -799,6 +799,174 @@ def check_conic(d: dict) -> None:
         assert sum(y @ y for y in h)[:, 0].tolist() == r_err and any(r_err)
 
 
+def check_frames(d: dict, low: dict) -> None:
+    assert d["controls"] == ["extra_copy", "impossible_frame_signs", "wrong_moment_ratio"]
+    assert d["line"] == 16 and d["parameter"] == 50
+    a_vec = np.array(d["v"], dtype=np.int64)
+    i8 = np.eye(8, dtype=np.int64)
+    b_basis = np.vstack([
+        np.ones(8, dtype=np.int64),
+        2 * (i8[1:-1] - i8[2:]),
+        2 * (i8[6] + i8[7]),
+    ])
+    e_inv4 = _int_inv_times(b_basis.tolist(), 4)
+
+    def integral(v: np.ndarray) -> np.ndarray:
+        x = v @ e_inv4
+        assert not (x % 4).any() and int(v @ v) == 40 and gcd(*x.tolist()) == 4
+        return x // 4
+
+    u = integral(a_vec)
+    c_arr = np.stack(K5)
+    t_hopf = a_vec @ c_arr @ a_vec // 4
+    x_ret = np.zeros((5, 8, 8), dtype=np.int64)
+    y_sand = np.zeros((5, 5), dtype=np.int64)
+    z_sum = 16 * t_hopf
+    angles: Counter[int] = Counter()
+    faults = []
+    seen = set()
+    assert len(d["slots"]) == 90
+    for n_wt, w_raw in d["slots"]:
+        w = np.array(w_raw, dtype=np.int64)
+        t_int = integral(w)
+        assert 0 < n_wt <= 16 and gcd(*(int(u[i] * t_int[j] - u[j] * t_int[i]) for i, j in combinations(range(8), 2))) == 1
+        j_dot = int(a_vec @ w)
+        z_proj = 2 * w - a_vec * (j_dot // 20)
+        assert j_dot in (0, 20) and tuple(z_proj.tolist()) not in seen and tuple((-z_proj).tolist()) not in seen
+        seen.add(tuple(z_proj.tolist()))
+        if j_dot:
+            integral(w - a_vec)
+            f_vec = (w @ c_arr @ w + (w - a_vec) @ c_arr @ (w - a_vec) - 4 * t_hopf) // 8
+            angle = 75 - sum(int(a_vec @ k @ w // 4) ** 2 for k in (kron("IIJ"), kron("IJX"), kron("IJZ")))
+            angles[int(angle)] += n_wt
+        else:
+            assert not (w @ c_arr @ a_vec).any()
+            f_vec = t_hopf
+            angles[-1] += n_wt
+        m_contrib = f_vec[:, None, None] * outer2(z_proj)
+        x_ret += n_wt * m_contrib
+        y_sand += n_wt * outer2(f_vec)
+        z_sum += n_wt * f_vec
+        faults.append(400 * int(abs(m_contrib).sum()))
+    assert angles.pop(-1) == 16 and [list(a) for a in sorted(angles.items())] == d["angles"]
+    first = sum(a * b for a, b in angles.items())
+    second = sum(a * a * b for a, b in angles.items())
+    assert first == d["first"] and second == d["second"] and 3 * first * 100 == 8 * second
+    assert [q * first - second for q in (75, 50)] == d["forced_second_errors"]
+    assert not z_sum.any() and np.array_equal(y_sand, 16 * (outer2(t_hopf) + 300 * np.eye(5, dtype=np.int64)))
+    assert int(abs(y_sand).sum()) == d["sandwich_size"] and int(abs(x_ret).sum()) * 400 == d["return_size"]
+    g_proj = 40 * i8 - outer2(a_vec)
+    assert np.array_equal(x_ret, 8 * g_proj @ c_arr @ g_proj)
+    assert faults == d["unit_faults"] and min(faults) > 0
+    assert [[a, b, c, (a, b, c) == (-1, 1, 1)] for a, b, c in product((1, -1), repeat=3)] == d["frame_signs"]
+    rng = Random(12283)
+    assert len(d["hopf"]) == 48
+    for u_r, v_r, s_val, x_val in d["hopf"]:
+        assert [u_r, v_r] == [[rng.randint(-9, 9) for _ in range(8)] for _ in range(2)]
+        u_np, v_np = np.array(u_r, dtype=np.int64), np.array(v_r, dtype=np.int64)
+        assert int((u_np @ c_arr @ u_np) @ (v_np @ c_arr @ v_np)) == s_val - x_val
+        assert int(u_np @ u_np) * int(v_np @ v_np) == s_val + x_val
+        assert int((u_np @ c_arr @ v_np) @ (u_np @ c_arr @ v_np)) == x_val + int(u_np @ v_np) ** 2
+    assert d["lower_model"] == [12, 6]
+    for i in range(48):
+        if low["levels"][i] != 1:
+            continue
+        b_edges = np.array([t for p, q, _v, t in low["edges"] if i in (p, q)], dtype=np.int64)
+        assert len(b_edges) == 6 and not b_edges.sum(axis=0).any()
+
+
+def check_mixed(d: dict) -> None:
+    assert d["controls"] == ["off_pencil", "unit_corner", "renormalized_moment"]
+    assert d["v"] == [0] * 6 + [2, -2] and d["line"] == d["parameter"] == 4
+    g_arr = np.stack(K5)
+    v = np.array(d["v"], dtype=np.int64)
+    u = v @ g_arr @ v // 4
+    assert u.tolist() == [0, -2, 0, 0, 0]
+    raw = _e8_layer_points()
+    mask = ((raw * raw).sum(axis=1) == 8) & (raw @ v == 0)
+    z_inc = []
+    for w in raw[mask]:
+        f = w @ g_arr @ w // 4
+        if np.array_equal(f, u):
+            z_inc.append([4, 0, w.tolist()])
+        elif not int(u @ f):
+            z_inc.extend([[1, s, w.tolist()] for s in (1, -1)])
+        elif (w[0] and w[2]) or (w[1] and w[3]):
+            z_inc.extend([[2, s, w.tolist()] for s in (1, -1)])
+    assert z_inc == d["incidences"] and len(z_inc) == 107
+    slots: Counter[tuple[int, ...]] = Counter()
+    s_sum = 4 * u
+    x_ret = np.zeros((5, 8, 8), dtype=np.int64)
+    y_sand = np.zeros((5, 5), dtype=np.int64)
+    faults = []
+    i8 = np.eye(8, dtype=np.int64)
+    e_basis = np.vstack([
+        np.ones(8, dtype=np.int64),
+        2 * (i8[1:-1] - i8[2:]),
+        2 * (i8[6] + i8[7]),
+    ])
+    m_inv4 = _int_inv_times(e_basis.tolist(), 4)
+    ev = v @ m_inv4 // 4
+    for n_wt, a_sgn, w_raw in z_inc:
+        slots[tuple(w_raw)] += n_wt
+        w = np.array(w_raw, dtype=np.int64)
+        ew = w @ m_inv4 // 4
+        assert gcd(*(int(ev[j] * ew[k] - ev[k] * ew[j]) for j, k in combinations(range(8), 2))) == 1
+        if a_sgn:
+            y = w - a_sgn * v
+            f_vec = (w @ g_arr @ w + y @ g_arr @ y - 4 * u) // 8
+            assert int(y @ y) == 16
+        else:
+            assert not (v @ g_arr @ w).any()
+            f_vec = w @ g_arr @ w // 4
+        s_sum += n_wt * f_vec
+        p_mat = f_vec[:, None, None] * outer2(w)
+        faults.append(int(abs(p_mat).sum()) * 64)
+        x_ret += n_wt * p_mat
+        y_sand += n_wt * outer2(f_vec)
+    assert faults == d["unit_errors"] and min(faults) > 0
+    assert len(slots) == d["geometric_planes"] == 55 and max(slots.values()) == 4
+    p_proj = 8 * i8 - outer2(v)
+    assert np.array_equal(x_ret, p_proj @ g_arr @ p_proj) and not s_sum.any()
+    r_res = y_sand - 4 * (outer2(u) + 24 * np.eye(5, dtype=np.int64))
+    assert r_res.tolist() == d["residual"] and int(5 * u @ r_res @ u - 4 * r_res.trace()) // 2 == d["weighted_test"] == -512
+    rng = Random(13263)
+    assert len(d["trials"]) == 64
+    for x_t, y_t, z_t in d["trials"]:
+        assert [x_t, y_t] == [rng.randint(-12, 12), rng.randint(-12, 12)]
+        a_c = np.array([x_t, 1, y_t, 1j * y_t, 1j * x_t], dtype=complex)
+        assert sum(r_res[i, j] * a_c[i] * a_c[j] for i, j in product(range(5), repeat=2)) == 0
+        assert z_t == 64 * (2 * x_t + 1) and z_t != 0
+    expected_poly = sorted(
+        [
+            [[3, 1, 0, 1], 5],
+            [[2, 2, 0, 1], -10],
+            [[1, 3, 0, 1], 5],
+            [[3, 0, 1, 1], 5],
+            [[1, 0, 3, 1], 5],
+            [[2, 0, 2, 1], -10],
+            [[0, 3, 1, 1], 5],
+            [[0, 2, 2, 1], -10],
+            [[0, 1, 3, 1], 5],
+        ],
+        reverse=True,
+    )
+    assert sorted(d["polynomial"], reverse=True) == expected_poly
+    rng = Random(29071)
+    assert len(d["triangle_trials"]) == 64
+    for v_t, w_t, l_val, raw_y in d["triangle_trials"]:
+        for a_item in (v_t, w_t):
+            y_gen = [2 * rng.randint(-4, 4) for _ in range(8)]
+            y_gen[-1] += sum(y_gen) % 4
+            assert y_gen == a_item
+        v_np, w_np = np.array(v_t, dtype=np.int64), np.array(w_t, dtype=np.int64)
+        p_n, q_n, r_n = [int(z @ z // 4) for z in (v_np, w_np, v_np - w_np)]
+        assert l_val == p_n * q_n - sum(
+            int(v_np @ k @ w_np // 4) ** 2 for k in (i8, kron("IIJ"), kron("IJX"), kron("IJZ"))
+        )
+        assert raw_y == -5 * l_val * sum(i * j * (i - j) ** 2 for i, j in combinations((p_n, q_n, r_n), 2))
+
+
 def main() -> int:
     rec25 = json.loads((RECEIPT_DIR / "25_lattice.json").read_text())
     rec26 = json.loads((RECEIPT_DIR / "26_conormal.json").read_text())
@@ -807,6 +975,8 @@ def main() -> int:
     rec29 = json.loads((RECEIPT_DIR / "29_layers.json").read_text())
     rec30 = json.loads((RECEIPT_DIR / "30_spectrum.json").read_text())
     rec31 = json.loads((RECEIPT_DIR / "31_conic.json").read_text())
+    rec32 = json.loads((RECEIPT_DIR / "32_frames.json").read_text())
+    rec33 = json.loads((RECEIPT_DIR / "33_mixed.json").read_text())
 
     check_d4_lattice(rec25)
     print("  [PASS] 25_lattice: 48 D_4 subspaces, 144 edges, 228 saturated index-1 diamonds, rank 448")
@@ -829,6 +999,12 @@ def main() -> int:
     check_conic(rec31)
     print("  [PASS] 31_conic: 3-equation conic pencil (b^2=-o_V, bc+cb=-2o_D, c^2=-o_{U-W}) sufficient for 7/7")
 
+    check_frames(rec32, rec25)
+    print("  [PASS] 32_frames: equal-length E_8 third-product quaternionic frame obstruction (L=1/2 vs 3/8)")
+
+    check_mixed(rec33)
+    print("  [PASS] 33_mixed: unequal-length corner-sum scalar-residual separation vs directional single-ray witness")
+
     # Planted in-memory mutation negative controls
     mutants = [
         ("25_lattice", rec25, ("reflection_screen", 1), 139, lambda: check_d4_lattice(rec25)),
@@ -838,6 +1014,8 @@ def main() -> int:
         ("29_layers", rec29, ("denominator",), 7, lambda: check_layers(rec29)),
         ("30_spectrum", rec30, ("trace",), 1, lambda: check_spectrum(rec30, rec29, stats29)),
         ("31_conic", rec31, ("det",), 0, lambda: check_conic(rec31)),
+        ("32_frames", rec32, ("line",), 15, lambda: check_frames(rec32, rec25)),
+        ("33_mixed", rec33, ("parameter",), 3, lambda: check_mixed(rec33)),
     ]
     for label, rec, path, bad_val, fn in mutants:
         target = rec
@@ -855,7 +1033,7 @@ def main() -> int:
         finally:
             target[key] = old_val
 
-    print("SPIN27_FIVEPLANE_SINGLERAY_AND_E8_LAYERS_VERIFIED (14/14 suites PASS)")
+    print("SPIN27_FIVEPLANE_SINGLERAY_AND_E8_FRAMES_MIXED_VERIFIED (18/18 suites PASS)")
     return 0
 
 
