@@ -1,0 +1,73 @@
+{
+  "prime": 1009,
+  "absolute_determinants": 36,
+  "ranks": [
+    {
+      "rank": 290000,
+      "retained": 16,
+      "bounded": 51,
+      "gain_times_rank_lower": 4239309,
+      "a_lower_1e14": 179847975425752,
+      "score_lower_1e14": 99897973399852,
+      "power": 9280000,
+      "shift": "38480111/1009",
+      "normalized_squared": "143136658021638554107/30138455459200000000",
+      "a_upper_1e14": 179848444662086
+    },
+    {
+      "rank": 580000,
+      "retained": 16,
+      "bounded": 51,
+      "gain_times_rank_lower": 4583606,
+      "a_lower_1e14": 179847303871928,
+      "score_lower_1e14": 99897972187696,
+      "power": 18560000,
+      "shift": "54419142/1009",
+      "normalized_squared": "143136659227699261347/30138455459200000000",
+      "a_upper_1e14": 179847420873473
+    },
+    {
+      "rank": 1160000,
+      "retained": 16,
+      "bounded": 51,
+      "gain_times_rank_lower": 4755080,
+      "a_lower_1e14": 179846923515689,
+      "score_lower_1e14": 99897971501149,
+      "power": 37120000,
+      "shift": "76960322/1009",
+      "normalized_squared": "572546639267486315307/120553821836800000000",
+      "a_upper_1e14": 179846952727707
+    },
+    {
+      "rank": 2320000,
+      "retained": 16,
+      "bounded": 51,
+      "gain_times_rank_lower": 4840648,
+      "a_lower_1e14": 179846722243651,
+      "score_lower_1e14": 99897971137849,
+      "power": 74240000,
+      "shift": "108838355/1009",
+      "normalized_squared": "1099289555604539884241/231463337926656000000",
+      "a_upper_1e14": 179846729541865
+    },
+    {
+      "rank": 4640000,
+      "retained": 16,
+      "bounded": 51,
+      "gain_times_rank_lower": 4883391,
+      "a_lower_1e14": 179846618840495,
+      "score_lower_1e14": 99897970951205,
+      "power": 148480000,
+      "shift": "153920695/1009",
+      "normalized_squared": "1465719420163381137107/308617783902208000000",
+      "a_upper_1e14": 179846620664450
+    }
+  ],
+  "strict_a": "1.79846618",
+  "strict_projection": "0.99897970951",
+  "faults": [
+    "use an input determinant divisor for the prime",
+    "replace finite coefficient by its simplex limit",
+    "substitute a nonzero mixed weight at power one"
+  ]
+}

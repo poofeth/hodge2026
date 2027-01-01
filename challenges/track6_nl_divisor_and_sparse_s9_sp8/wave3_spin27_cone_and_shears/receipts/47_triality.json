@@ -1,0 +1,30 @@
+{
+  "ranks": 448,
+  "reflection_count": 48,
+  "nonzero_by_component": [
+    1,
+    68,
+    208,
+    68,
+    1
+  ],
+  "coordinate_tests": 65536,
+  "metric": "JXJ",
+  "mixed_axes": 8,
+  "cross_relations": 28,
+  "pure_coefficients": [
+    "-1/7",
+    "-1/7"
+  ],
+  "scale_moments": [
+    "1",
+    "1/14",
+    "1/168",
+    "1/1680",
+    "1/13440"
+  ],
+  "rejected": [
+    "omit both pure eigenspace volumes",
+    "same signs on E-F"
+  ]
+}

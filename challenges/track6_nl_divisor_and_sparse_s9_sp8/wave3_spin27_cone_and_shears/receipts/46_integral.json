@@ -1,0 +1,52 @@
+{
+  "kernel": {
+    "real_signature": [
+      8,
+      8
+    ],
+    "det_norm": "1/10000",
+    "lattice_determinants": [
+      256,
+      256
+    ],
+    "cover_index": 1
+  },
+  "rotation": [
+    "IJ (XI+ZI+JJ)",
+    "JJ-XI",
+    "1+2i"
+  ],
+  "seed": {
+    "pencil": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "arrows": 320,
+    "verified_returns": 5184
+  },
+  "products": 4900,
+  "data": {
+    "corners": 2304,
+    "total_rank": 290000,
+    "gcd": 1,
+    "prime": 1009,
+    "units": true,
+    "denominator": 139675536,
+    "distinct_differences": 9888,
+    "unique": 6144,
+    "step": [
+      22,
+      70
+    ],
+    "rank_mod_1009": 36,
+    "min00": "-27/2",
+    "max00": "85/4"
+  },
+  "controls": [
+    "wrong normalization of one pencil coefficient",
+    "drop the factor two on the dual",
+    "negative symmetry test"
+  ]
+}

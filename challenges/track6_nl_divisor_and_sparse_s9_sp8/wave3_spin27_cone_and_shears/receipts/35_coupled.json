@@ -1,0 +1,45 @@
+{
+  "direction": [
+    3,
+    4,
+    5
+  ],
+  "mix_axis": [
+    7,
+    1,
+    -5
+  ],
+  "cos": "1/7",
+  "u": "4/9",
+  "s": "8/5",
+  "modulus": 1000000007,
+  "corner_count": 5308416,
+  "singular_mod_prime": 0,
+  "schur_checks": 25,
+  "corank_counts": [
+    368,
+    864,
+    736,
+    288,
+    48
+  ],
+  "ranks_before_centering": [
+    2304,
+    27648,
+    153600,
+    506880,
+    1074688,
+    1483776,
+    1288192,
+    635904,
+    135424
+  ],
+  "matched_steps": 288,
+  "vertical_incidence_count": 55296,
+  "controls": [
+    "same generator sign on auxiliary block",
+    "unrotated matched pair",
+    "zero row and column families in accelerated test"
+  ],
+  "planted_failures": 23
+}

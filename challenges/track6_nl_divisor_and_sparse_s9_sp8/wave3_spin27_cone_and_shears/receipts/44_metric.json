@@ -1,0 +1,26 @@
+{
+  "metric": {
+    "axes": 10,
+    "anticommutators": 36,
+    "square_entries": 512,
+    "gram": [
+      [
+        7680,
+        768
+      ],
+      [
+        768,
+        480
+      ]
+    ]
+  },
+  "graph": {
+    "pairs": 2304,
+    "singular": 1936,
+    "sign_faults": 2304
+  },
+  "controls": [
+    "remove imaginary unit from E+F",
+    "forget a minus sign in the row exchange"
+  ]
+}

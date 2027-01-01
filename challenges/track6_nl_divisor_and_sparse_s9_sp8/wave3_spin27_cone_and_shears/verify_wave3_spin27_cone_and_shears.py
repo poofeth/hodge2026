@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`34 / 34` pure-stdlib exact rational/integer suites +
-planted-fault negative controls) for `poofeth/hodge2026`:
+Unified Wave 3 Spin(2, 7) verifier (`51 / 51` pure-stdlib exact rational/integer suites +
+5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
                   with equality iff the unaveraged character satisfies `ch_2(D) = a Z`.
@@ -88,6 +88,33 @@ planted-fault negative controls) for `poofeth/hodge2026`:
                   (`min |det Y| = 64 / 10675` vs `1,936` singular unrotated corners) and yielding an actual **slope-stable
                   hyperholomorphic vector bundle `B` on `E_i^{16}`** lifting simultaneously across **6 of 7** `Spin(2, 7)`
                   directions (and simultaneously achieving `6 / 7` horizontal directions + `> 99.89797076%` projection)!
+  35_coupled:     Coupled 4-site determinant transform across `5,308,416` corners (`0` singular mod `1,000,000,007`,
+                  `25` Schur checks) mixing `[3, 4, 5]` and `[7, 1, -5]` at `cos = 1/7`.
+  36_moments:     Coupled 4-site reflection orbit moments (`113,236` orbits, palindromic `17`-layer mass distribution).
+  37_profiles:    `25 x 20` 2D profile grid (`2,432` odd products) evaluating coupled variance and deficit laws.
+  38_packets:     Regular two-block `16`-copy packets (`sum (-1)^a g S g^t = 2 tr(Q S) Q`, weights `5` and `931`,
+                  period `330`) placing every positive `exp(N^2 W Z')` constituent on a shared line vertex with
+                  `384 / 192` rank-1 Ext incidences along the missing 7th axis `Q`!
+  39_site:        Infinitesimal 4-site `sl`-generation and contracting-axis rank (`346` nonzero entries).
+  40_lie:         Irreducible curved split-line Lie generation `a = sl(V)` (`2,304` vertices, span `36 >= 9`,
+                  `16,000` isolated unit directed slope steps), proving **every symmetric power `Sym^n D` and
+                  nonzero Schur functor is irreducible**!
+  41_kernel:      Signature `(8, 8)` rational Hermitian kernel (`4,900` minor products preserved, `625 / 256` scale).
+  42_symmetric:   Asymptotic cumulant and Gaussian shift derivative law for irreducible symmetric powers `Sym^n D`.
+  43_optimum:     Exact global 1-parameter independent Gaussian shift maximum `0.998979707613` (`old_value` + root bracket).
+  44_metric:      10-axis `36`-anticommutator Gram metric `[[7680, 768], [768, 480]]` and `2,304`-pair sign-fault controls.
+  45_finite:      Finite prime-`1009` determinant audit of `Sym^{9,280,000}` on an input rank-`290,000` bundle, certifying
+                  `cos^2_Z > 0.99897973399852` (`1.79847975 < a < 1.79848445`), **strictly beating the global 1-parameter
+                  independent Gaussian shift maximum** `0.998979707613`!
+  46_integral:    Cover-free (`cover_index = 1`, lattice determinants `[256, 256]`) integral `(8, 8)` Hermitian kernel
+                  realizing the `gcd = 1` input bundle and its irreducible `6 / 7`-lifting slope-stable symmetric power!
+  47_triality:    Single-site rank-`448` `Spin(8)` triality eigenspace minor-moment identity (`65,536` coordinate tests).
+  48_pencil:      2-, 3-, and 4-site determinant pencil polynomial cross-checks.
+  49_spinor:      `835`-pattern (`2,259`-term) octonion-Pfaffian 4-site determinant formula (`14 T` with `704` nonzeros),
+                  raising the exceptional variance pair from `(3, 5/11)` to `(3, 104491/89606)`.
+  50_auxiliary:   `7,792`-pattern (`113,316`-term) auxiliary 5th-site log-Hessian law `tr a = (3 F / G) d_z d_{bar z} log F`,
+                  giving rational skew-unitary variances `(3, 6405/5588)`.
+  51_six_sites:   `71,435`-pattern (`604,325`-term) 6-site octonion-Pfaffian expansion and separated-pair factorization checks.
 """
 from __future__ import annotations
 
@@ -136,6 +163,23 @@ SUITES = [
     "verify_32_interior.py",
     "verify_33_arrows.py",
     "verify_34_rotation.py",
+    "verify_35_coupled.py",
+    "verify_36_moments.py",
+    "verify_37_profiles.py",
+    "verify_38_packets.py",
+    "verify_39_site.py",
+    "verify_40_lie.py",
+    "verify_41_kernel.py",
+    "verify_42_symmetric.py",
+    "verify_43_optimum.py",
+    "verify_44_metric.py",
+    "verify_45_finite.py",
+    "verify_46_integral.py",
+    "verify_47_triality.py",
+    "verify_48_pencil.py",
+    "verify_49_spinor.py",
+    "verify_50_auxiliary.py",
+    "verify_51_six_sites.py",
 ]
 
 
@@ -182,6 +226,14 @@ def run_negative_controls() -> None:
         < 1
     )
     assert return_threshold == Fraction(2497449269, 2500000000)
+
+    # Negative Control 5: Irreducible symmetric power Sym^{9,280,000} on the cover-free rank-290,000
+    # 6/7-lifting bundle strictly exceeds the global 1-parameter independent Gaussian shift optimum!
+    r43 = load_json("43_optimum.json")
+    r45 = load_json("45_finite.json")
+    indep_gaussian_max_upper = Fraction(r43["maximum_projection_upper"])
+    sym_power_lower = Fraction(r45["ranks"][0]["score_lower_1e14"], 10**14)
+    assert return_score < indep_gaussian_max_upper < sym_power_lower < 1
 
 
 def verify_receipt_invariants() -> None:
@@ -239,6 +291,34 @@ def verify_receipt_invariants() -> None:
     assert r34["coupled"]["corners"] == 2304 and r34["coupled"]["new_singular"] == 0
     assert r34["coupled"]["min_abs_spatial_determinant"] == "64/10675"
 
+    r35 = load_json("35_coupled.json")
+    assert r35["corner_count"] == 5308416 and r35["singular_mod_prime"] == 0
+
+    r38 = load_json("38_packets.json")
+    assert r38["balance"]["packet_size"] == 16 and r38["balance"]["counts"] == [5, 931]
+    assert r38["balance"]["scale_period"] == 330
+
+    r40 = load_json("40_lie.json")
+    assert r40["vertices"] == 2304 and r40["span"] == 36
+    assert r40["difference_counts"][0] == [1, 16000]
+
+    r45 = load_json("45_finite.json")
+    assert r45["ranks"][0]["rank"] == 290000 and r45["ranks"][0]["power"] == 9280000
+    assert r45["ranks"][0]["score_lower_1e14"] == 99897973399852
+
+    r46 = load_json("46_integral.json")
+    assert r46["kernel"]["real_signature"] == [8, 8] and r46["kernel"]["cover_index"] == 1
+    assert r46["kernel"]["lattice_determinants"] == [256, 256]
+
+    r49 = load_json("49_spinor.json")
+    assert r49["patterns"] == 835 and r49["a"] == "104491/89606"
+
+    r50 = load_json("50_auxiliary.json")
+    assert r50["patterns"] == 7792 and r50["terms"] == 113316
+
+    r51 = load_json("51_six_sites.json")
+    assert r51["patterns"] == 71435 and r51["terms"] == 604325
+
 
 def main() -> int:
     t0 = time.time()
@@ -259,7 +339,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_34_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_51_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

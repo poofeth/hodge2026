@@ -1,0 +1,48 @@
+{
+  "vertices": 2304,
+  "span": 36,
+  "modulus": 1009,
+  "min00": "-32381/24",
+  "max00": "28927/20",
+  "rank_multiple": 1189181250000,
+  "steps": 27648,
+  "difference_counts": [
+    [
+      1,
+      16000
+    ],
+    [
+      2,
+      1696
+    ],
+    [
+      4,
+      480
+    ],
+    [
+      5,
+      768
+    ],
+    [
+      26,
+      96
+    ]
+  ],
+  "one_component": 1968,
+  "isolated_step": [
+    1,
+    49
+  ],
+  "first_projection": [
+    0,
+    1
+  ],
+  "second_projection": [
+    1,
+    1
+  ],
+  "controls": [
+    "erase one coordinate",
+    "repeat the step on two exterior backgrounds"
+  ]
+}

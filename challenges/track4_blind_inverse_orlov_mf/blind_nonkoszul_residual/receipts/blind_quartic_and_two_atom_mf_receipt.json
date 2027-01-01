@@ -1,0 +1,1777 @@
+{
+ "verifier": "verify_blind_quartic_and_two_atom_mf.py",
+ "thread": "w3_t3_opus56_blind_quartic_anchor_and_two_atom_mf",
+ "field": "F_251",
+ "hypotheses": "H1, H3.2, H4.2: blind inverse Orlov recovery of two atom Koszul decompositions and of cubic anchor free non-Koszul rank-6 matrix factorizations on smooth sextic fourfolds in P^5",
+ "blind_input": "only (F, P_target); every other item of each instance is hidden. Checks named T* and Q* and R* are blind. Checks named C* are completion checks that consume the planted net space and are not blind.",
+ "checks_total": 78,
+ "checks_passed": 78,
+ "instances": [
+  "ciplusres_222_223",
+  "quartic1_222_222",
+  "quartic2_222_222",
+  "quartic3_222_222",
+  "rank6a_223_123",
+  "rank6b_223_123",
+  "twoatom1_222_222",
+  "twoatom2_222_222",
+  "twoatom3_222_333",
+  "twoatom4_222_333"
+ ],
+ "per_instance": {
+  "twoatom1_222_222": {
+   "p": 251,
+   "mode": "two_atom",
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 279
+   },
+   "hessian_rank": 183,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "hilbert_of_quotient": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 111,
+    "5": 162,
+    "6": 183
+   },
+   "annihilator_seconds": 46.0,
+   "syzygies": {
+    "syzygy_dim": 36,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 15
+    },
+    "low_rank_count": 1
+   },
+   "low_rank_syzygies": [
+    6
+   ],
+   "syzygy_seconds": 0.6,
+   "net_space_dim": 6,
+   "commutant_attempts": [
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 2,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 0
+    },
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 3,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 2
+    },
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 4,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 0
+    }
+   ],
+   "cubic_completion": {
+    "atom1": {},
+    "atom2": {}
+   },
+   "segre_certificate": true,
+   "status": "ok",
+   "residual_info": {
+    "deg4": {
+     "anchor_cap_net": 12,
+     "stripped": 9,
+     "new": 3
+    },
+    "generator_degrees": [
+     4,
+     4,
+     4
+    ],
+    "error": "F is not in (w, det N) in degree 6"
+   },
+   "total_seconds": 49.5,
+   "wall_seconds": 49.5,
+   "syzygy_report": {
+    "syzygy_dim": 36,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 15
+    },
+    "low_rank_count": 1
+   },
+   "fitted_weights": [
+    188,
+    223
+   ],
+   "atom_class_rank": 2,
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 8,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   }
+  },
+  "twoatom2_222_222": {
+   "p": 251,
+   "mode": "two_atom",
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 279
+   },
+   "hessian_rank": 183,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "hilbert_of_quotient": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 111,
+    "5": 162,
+    "6": 183
+   },
+   "annihilator_seconds": 40.8,
+   "syzygies": {
+    "syzygy_dim": 36,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "14": 1,
+     "15": 14
+    },
+    "low_rank_count": 1
+   },
+   "low_rank_syzygies": [
+    6
+   ],
+   "syzygy_seconds": 0.7,
+   "net_space_dim": 6,
+   "commutant_attempts": [
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 2,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 0
+    },
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 3,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 2
+    },
+    {
+     "syzygy_rank": 6,
+     "net_space_dim": 6,
+     "want": 4,
+     "net_dim": 6,
+     "self_adjoint_dim": 2,
+     "candidates": 0
+    }
+   ],
+   "cubic_completion": {
+    "atom1": {},
+    "atom2": {}
+   },
+   "segre_certificate": true,
+   "status": "ok",
+   "residual_info": {
+    "deg4": {
+     "anchor_cap_net": 12,
+     "stripped": 9,
+     "new": 3
+    },
+    "generator_degrees": [
+     4,
+     4,
+     4
+    ],
+    "error": "F is not in (w, det N) in degree 6"
+   },
+   "total_seconds": 44.5,
+   "wall_seconds": 44.5,
+   "syzygy_report": {
+    "syzygy_dim": 36,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "14": 1,
+     "15": 14
+    },
+    "low_rank_count": 1
+   },
+   "fitted_weights": [
+    60,
+    12
+   ],
+   "atom_class_rank": 2,
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 8,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   }
+  },
+  "quartic1_222_222": {
+   "p": 251,
+   "mode": "quartic_anchor",
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "hilbert_of_quotient": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 111,
+    "5": 162,
+    "6": 182
+   },
+   "annihilator_seconds": 38.6,
+   "syzygies": {
+    "syzygy_dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "low_rank_count": 1
+   },
+   "low_rank_syzygies": [
+    6
+   ],
+   "syzygy_seconds": 0.5,
+   "net_space_source": "minimal rank quadratic syzygies of the anchor over 25 bases",
+   "net_space_candidates": 25,
+   "attempts": [
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63784,
+       "after_minor0": 63784,
+       "minor1_zeros": 63296,
+       "after_minor1": 270,
+       "minor2_zeros": 63842,
+       "after_minor2": 4,
+       "exact": 2
+      },
+      "points_found": 2,
+      "distinct_nets": 2
+     },
+     "support_rank_seconds": 1.4,
+     "residual_info": {
+      "deg4": {
+       "anchor_cap_net": 3,
+       "stripped": 0,
+       "new": 3
+      },
+      "generator_degrees": [
+       4,
+       4,
+       4
+      ],
+      "E_degrees": {
+       "E1": [
+        4,
+        4,
+        4,
+        6
+       ],
+       "E2": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       "E3": [
+        10,
+        10,
+        10
+       ]
+      },
+      "betti": [
+       1,
+       4,
+       6,
+       3
+      ],
+      "homotopy_identities": {
+       "last": true,
+       "s2": true
+      },
+      "deg_D": 6,
+      "multiplier_degrees": [
+       2,
+       2,
+       2,
+       0
+      ]
+     },
+     "colon_dim": 3,
+     "colon_equals_net": true
+    }
+   ],
+   "net_space_dim": 6,
+   "dim_anchor_cap_net_ideal": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "attempt0": {
+     "minor0_zeros": 63784,
+     "after_minor0": 63784,
+     "minor1_zeros": 63296,
+     "after_minor1": 270,
+     "minor2_zeros": 63842,
+     "after_minor2": 4,
+     "exact": 2
+    },
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "colon_dim": 3,
+   "colon_equals_net": true,
+   "residual_info": {
+    "deg4": {
+     "anchor_cap_net": 3,
+     "stripped": 0,
+     "new": 3
+    },
+    "generator_degrees": [
+     4,
+     4,
+     4
+    ],
+    "E_degrees": {
+     "E1": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "E2": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "E3": [
+      10,
+      10,
+      10
+     ]
+    },
+    "betti": [
+     1,
+     4,
+     6,
+     3
+    ],
+    "homotopy_identities": {
+     "last": true,
+     "s2": true
+    },
+    "deg_D": 6,
+    "multiplier_degrees": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   "status": "ok",
+   "total_seconds": 103.4,
+   "wall_seconds": 103.4,
+   "support_ranks_on_planted_net": {
+    "generic": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "w": [
+     3,
+     3,
+     3
+    ],
+    "v": [
+     3,
+     3,
+     3
+    ]
+   },
+   "mf": {
+    "raw_rank": 7,
+    "raw_entry_degrees": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "reduced_rank": 6,
+    "reduced_entry_degrees": [
+     2,
+     4
+    ],
+    "cancelled_units": 1
+   },
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 6,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "gauge": {
+    "joint_rank_with_planted_triples": 9,
+    "joint_rank_with_planted_net_space": 9
+   }
+  },
+  "quartic2_222_222": {
+   "p": 251,
+   "mode": "quartic_anchor",
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "hilbert_of_quotient": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 111,
+    "5": 162,
+    "6": 182
+   },
+   "annihilator_seconds": 34.5,
+   "syzygies": {
+    "syzygy_dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "low_rank_count": 1
+   },
+   "low_rank_syzygies": [
+    6
+   ],
+   "syzygy_seconds": 0.6,
+   "net_space_source": "minimal rank quadratic syzygies of the anchor over 25 bases",
+   "net_space_candidates": 25,
+   "attempts": [
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63960,
+       "after_minor0": 63960,
+       "minor1_zeros": 63627,
+       "after_minor1": 260,
+       "minor2_zeros": 64722,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "attempt1": {
+       "minor0_zeros": 63957,
+       "after_minor0": 63957,
+       "minor1_zeros": 64124,
+       "after_minor1": 245,
+       "minor2_zeros": 63821,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt2": {
+       "minor0_zeros": 63562,
+       "after_minor0": 63562,
+       "minor1_zeros": 63323,
+       "after_minor1": 267,
+       "minor2_zeros": 63739,
+       "after_minor2": 2,
+       "exact": 0
+      },
+      "attempt3": {
+       "minor0_zeros": 63983,
+       "after_minor0": 63983,
+       "minor1_zeros": 63984,
+       "after_minor1": 284,
+       "minor2_zeros": 63796,
+       "after_minor2": 3,
+       "exact": 0
+      },
+      "attempt4": {
+       "minor0_zeros": 63506,
+       "after_minor0": 63506,
+       "minor1_zeros": 63742,
+       "after_minor1": 266,
+       "minor2_zeros": 63462,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "attempt5": {
+       "minor0_zeros": 63763,
+       "after_minor0": 63763,
+       "minor1_zeros": 63712,
+       "after_minor1": 242,
+       "minor2_zeros": 63660,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "points_found": 0
+     },
+     "support_rank_seconds": 7.6
+    },
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63600,
+       "after_minor0": 63600,
+       "minor1_zeros": 63619,
+       "after_minor1": 258,
+       "minor2_zeros": 63630,
+       "after_minor2": 3,
+       "exact": 2
+      },
+      "points_found": 2,
+      "distinct_nets": 2
+     },
+     "support_rank_seconds": 1.8,
+     "residual_info": {
+      "deg4": {
+       "anchor_cap_net": 3,
+       "stripped": 0,
+       "new": 3
+      },
+      "generator_degrees": [
+       4,
+       4,
+       4
+      ],
+      "E_degrees": {
+       "E1": [
+        4,
+        4,
+        4,
+        6
+       ],
+       "E2": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       "E3": [
+        10,
+        10,
+        10
+       ]
+      },
+      "betti": [
+       1,
+       4,
+       6,
+       3
+      ],
+      "homotopy_identities": {
+       "last": true,
+       "s2": true
+      },
+      "deg_D": 6,
+      "multiplier_degrees": [
+       2,
+       2,
+       2,
+       0
+      ]
+     },
+     "colon_dim": 3,
+     "colon_equals_net": true
+    }
+   ],
+   "net_space_dim": 6,
+   "dim_anchor_cap_net_ideal": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "attempt0": {
+     "minor0_zeros": 63600,
+     "after_minor0": 63600,
+     "minor1_zeros": 63619,
+     "after_minor1": 258,
+     "minor2_zeros": 63630,
+     "after_minor2": 3,
+     "exact": 2
+    },
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "colon_dim": 3,
+   "colon_equals_net": true,
+   "residual_info": {
+    "deg4": {
+     "anchor_cap_net": 3,
+     "stripped": 0,
+     "new": 3
+    },
+    "generator_degrees": [
+     4,
+     4,
+     4
+    ],
+    "E_degrees": {
+     "E1": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "E2": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "E3": [
+      10,
+      10,
+      10
+     ]
+    },
+    "betti": [
+     1,
+     4,
+     6,
+     3
+    ],
+    "homotopy_identities": {
+     "last": true,
+     "s2": true
+    },
+    "deg_D": 6,
+    "multiplier_degrees": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   "status": "ok",
+   "total_seconds": 109.4,
+   "wall_seconds": 109.4,
+   "support_ranks_on_planted_net": {
+    "generic": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "w": [
+     3,
+     3,
+     3
+    ],
+    "v": [
+     3,
+     3,
+     3
+    ]
+   },
+   "mf": {
+    "raw_rank": 7,
+    "raw_entry_degrees": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "reduced_rank": 6,
+    "reduced_entry_degrees": [
+     2,
+     4
+    ],
+    "cancelled_units": 1
+   },
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 6,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "gauge": {
+    "joint_rank_with_planted_triples": 9,
+    "joint_rank_with_planted_net_space": 9
+   }
+  },
+  "quartic3_222_222": {
+   "p": 251,
+   "mode": "quartic_anchor",
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "hilbert_of_quotient": {
+    "0": 1,
+    "1": 6,
+    "2": 21,
+    "3": 56,
+    "4": 111,
+    "5": 162,
+    "6": 182
+   },
+   "annihilator_seconds": 32.5,
+   "syzygies": {
+    "syzygy_dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "low_rank_count": 1
+   },
+   "low_rank_syzygies": [
+    6
+   ],
+   "syzygy_seconds": 0.6,
+   "net_space_source": "minimal rank quadratic syzygies of the anchor over 25 bases",
+   "net_space_candidates": 25,
+   "attempts": [
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63738,
+       "after_minor0": 63738,
+       "minor1_zeros": 64198,
+       "after_minor1": 259,
+       "minor2_zeros": 63456,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt1": {
+       "minor0_zeros": 63725,
+       "after_minor0": 63725,
+       "minor1_zeros": 63382,
+       "after_minor1": 270,
+       "minor2_zeros": 63989,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "attempt2": {
+       "minor0_zeros": 63603,
+       "after_minor0": 63603,
+       "minor1_zeros": 63563,
+       "after_minor1": 259,
+       "minor2_zeros": 63726,
+       "after_minor2": 3,
+       "exact": 0
+      },
+      "attempt3": {
+       "minor0_zeros": 63879,
+       "after_minor0": 63879,
+       "minor1_zeros": 63457,
+       "after_minor1": 267,
+       "minor2_zeros": 63878,
+       "after_minor2": 2,
+       "exact": 0
+      },
+      "attempt4": {
+       "minor0_zeros": 63662,
+       "after_minor0": 63662,
+       "minor1_zeros": 63989,
+       "after_minor1": 273,
+       "minor2_zeros": 63993,
+       "after_minor2": 2,
+       "exact": 0
+      },
+      "attempt5": {
+       "minor0_zeros": 63607,
+       "after_minor0": 63607,
+       "minor1_zeros": 63430,
+       "after_minor1": 263,
+       "minor2_zeros": 64013,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "points_found": 0
+     },
+     "support_rank_seconds": 8.7
+    },
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63993,
+       "after_minor0": 63993,
+       "minor1_zeros": 63792,
+       "after_minor1": 242,
+       "minor2_zeros": 63890,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "attempt1": {
+       "minor0_zeros": 63601,
+       "after_minor0": 63601,
+       "minor1_zeros": 64017,
+       "after_minor1": 271,
+       "minor2_zeros": 63972,
+       "after_minor2": 2,
+       "exact": 0
+      },
+      "attempt2": {
+       "minor0_zeros": 64262,
+       "after_minor0": 64262,
+       "minor1_zeros": 63600,
+       "after_minor1": 239,
+       "minor2_zeros": 63593,
+       "after_minor2": 3,
+       "exact": 0
+      },
+      "attempt3": {
+       "minor0_zeros": 63798,
+       "after_minor0": 63798,
+       "minor1_zeros": 63841,
+       "after_minor1": 261,
+       "minor2_zeros": 64101,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt4": {
+       "minor0_zeros": 63627,
+       "after_minor0": 63627,
+       "minor1_zeros": 63856,
+       "after_minor1": 271,
+       "minor2_zeros": 63829,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "attempt5": {
+       "minor0_zeros": 64117,
+       "after_minor0": 64117,
+       "minor1_zeros": 63994,
+       "after_minor1": 265,
+       "minor2_zeros": 63856,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "points_found": 0
+     },
+     "support_rank_seconds": 9.1
+    },
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63703,
+       "after_minor0": 63703,
+       "minor1_zeros": 63870,
+       "after_minor1": 274,
+       "minor2_zeros": 63498,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt1": {
+       "minor0_zeros": 63660,
+       "after_minor0": 63660,
+       "minor1_zeros": 63613,
+       "after_minor1": 243,
+       "minor2_zeros": 63166,
+       "after_minor2": 2,
+       "exact": 0
+      },
+      "attempt2": {
+       "minor0_zeros": 63732,
+       "after_minor0": 63732,
+       "minor1_zeros": 63359,
+       "after_minor1": 254,
+       "minor2_zeros": 63400,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt3": {
+       "minor0_zeros": 63748,
+       "after_minor0": 63748,
+       "minor1_zeros": 63634,
+       "after_minor1": 222,
+       "minor2_zeros": 64118,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt4": {
+       "minor0_zeros": 64244,
+       "after_minor0": 64244,
+       "minor1_zeros": 63432,
+       "after_minor1": 241,
+       "minor2_zeros": 64094,
+       "after_minor2": 0,
+       "exact": 0
+      },
+      "attempt5": {
+       "minor0_zeros": 63885,
+       "after_minor0": 63885,
+       "minor1_zeros": 63797,
+       "after_minor1": 237,
+       "minor2_zeros": 63616,
+       "after_minor2": 1,
+       "exact": 0
+      },
+      "points_found": 0
+     },
+     "support_rank_seconds": 8.6
+    },
+    {
+     "net_space_dim": 6,
+     "linkage_plane_dim": 6,
+     "support_rank_split": {
+      "generic_support_rank": [
+       5,
+       5,
+       5,
+       5
+      ],
+      "attempt0": {
+       "minor0_zeros": 63648,
+       "after_minor0": 63648,
+       "minor1_zeros": 63549,
+       "after_minor1": 270,
+       "minor2_zeros": 64138,
+       "after_minor2": 2,
+       "exact": 2
+      },
+      "points_found": 2,
+      "distinct_nets": 2
+     },
+     "support_rank_seconds": 1.7,
+     "residual_info": {
+      "deg4": {
+       "anchor_cap_net": 3,
+       "stripped": 0,
+       "new": 3
+      },
+      "generator_degrees": [
+       4,
+       4,
+       4
+      ],
+      "E_degrees": {
+       "E1": [
+        4,
+        4,
+        4,
+        6
+       ],
+       "E2": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       "E3": [
+        10,
+        10,
+        10
+       ]
+      },
+      "betti": [
+       1,
+       4,
+       6,
+       3
+      ],
+      "homotopy_identities": {
+       "last": true,
+       "s2": true
+      },
+      "deg_D": 6,
+      "multiplier_degrees": [
+       2,
+       2,
+       2,
+       0
+      ]
+     },
+     "colon_dim": 3,
+     "colon_equals_net": true
+    }
+   ],
+   "net_space_dim": 6,
+   "dim_anchor_cap_net_ideal": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "attempt0": {
+     "minor0_zeros": 63648,
+     "after_minor0": 63648,
+     "minor1_zeros": 63549,
+     "after_minor1": 270,
+     "minor2_zeros": 64138,
+     "after_minor2": 2,
+     "exact": 2
+    },
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "colon_dim": 3,
+   "colon_equals_net": true,
+   "residual_info": {
+    "deg4": {
+     "anchor_cap_net": 3,
+     "stripped": 0,
+     "new": 3
+    },
+    "generator_degrees": [
+     4,
+     4,
+     4
+    ],
+    "E_degrees": {
+     "E1": [
+      4,
+      4,
+      4,
+      6
+     ],
+     "E2": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "E3": [
+      10,
+      10,
+      10
+     ]
+    },
+    "betti": [
+     1,
+     4,
+     6,
+     3
+    ],
+    "homotopy_identities": {
+     "last": true,
+     "s2": true
+    },
+    "deg_D": 6,
+    "multiplier_degrees": [
+     2,
+     2,
+     2,
+     0
+    ]
+   },
+   "status": "ok",
+   "total_seconds": 125.0,
+   "wall_seconds": 125.0,
+   "support_ranks_on_planted_net": {
+    "generic": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "w": [
+     3,
+     3,
+     3
+    ],
+    "v": [
+     3,
+     3,
+     3
+    ]
+   },
+   "mf": {
+    "raw_rank": 7,
+    "raw_entry_degrees": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "reduced_rank": 6,
+    "reduced_entry_degrees": [
+     2,
+     4
+    ],
+    "cancelled_units": 1
+   },
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 6,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "gauge": {
+    "joint_rank_with_planted_triples": 9,
+    "joint_rank_with_planted_net_space": 9
+   }
+  },
+  "rank6a_223_123": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 4,
+    "4": 29,
+    "5": 112,
+    "6": 304
+   },
+   "hessian_rank": 158,
+   "anchor_dim": 4,
+   "planted_cubic_generators": 2,
+   "planted_reduced_rank": 6,
+   "planted_cancelled_units": 1,
+   "planted_entry_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "planted_generator_degrees": [
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  "rank6b_223_123": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 4,
+    "4": 29,
+    "5": 112,
+    "6": 304
+   },
+   "hessian_rank": 158,
+   "anchor_dim": 4,
+   "planted_cubic_generators": 2,
+   "planted_reduced_rank": 6,
+   "planted_cancelled_units": 1,
+   "planted_entry_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "planted_generator_degrees": [
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  "ciplusres_222_223": {
+   "kind": "ciplusres",
+   "profile": "[2, 2, 2] + [2, 2, 3]",
+   "atoms": 2,
+   "atom_ranks": [
+    4,
+    7
+   ],
+   "hessian_rank": 192,
+   "note": "measured only, see REPORT.md"
+  },
+  "twoatom3_222_333": {
+   "kind": "twoatom",
+   "profile": "[2, 2, 2] + [3, 3, 3]",
+   "atoms": 2,
+   "atom_ranks": [
+    4,
+    4
+   ],
+   "hessian_rank": 198,
+   "note": "measured only, see REPORT.md"
+  },
+  "twoatom4_222_333": {
+   "kind": "twoatom",
+   "profile": "[2, 2, 2] + [3, 3, 3]",
+   "atoms": 2,
+   "atom_ranks": [
+    4,
+    4
+   ],
+   "hessian_rank": 198,
+   "note": "measured only, see REPORT.md"
+  },
+  "hessian_rank_table": {
+   "twoatom1_222_222": {
+    "profile": "[2, 2, 2] + [2, 2, 2]",
+    "atoms": 2,
+    "atom_ranks": [
+     4,
+     4
+    ],
+    "hessian_rank": 183
+   },
+   "twoatom2_222_222": {
+    "profile": "[2, 2, 2] + [2, 2, 2]",
+    "atoms": 2,
+    "atom_ranks": [
+     4,
+     4
+    ],
+    "hessian_rank": 183
+   },
+   "twoatom3_222_333": {
+    "profile": "[2, 2, 2] + [3, 3, 3]",
+    "atoms": 2,
+    "atom_ranks": [
+     4,
+     4
+    ],
+    "hessian_rank": 198
+   },
+   "twoatom4_222_333": {
+    "profile": "[2, 2, 2] + [3, 3, 3]",
+    "atoms": 2,
+    "atom_ranks": [
+     4,
+     4
+    ],
+    "hessian_rank": 198
+   },
+   "ciplusres_222_223": {
+    "profile": "[2, 2, 2] + [2, 2, 3]",
+    "atoms": 2,
+    "atom_ranks": [
+     4,
+     7
+    ],
+    "hessian_rank": 192
+   }
+  },
+  "negative_random_class": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 36
+   },
+   "hessian_rank": 426,
+   "status": "empty_degree_4_annihilator"
+  }
+ },
+ "data_sha256": {
+  "twoatom1_222_222.json": "32dfd2501b2571003ecccf937b69653ecaf49b021e791065393a5fdb78d18296",
+  "twoatom2_222_222.json": "9f4c39e64f33d3aa7a43777c64966d065e774cdee1259408885d7fa718f15e21",
+  "quartic1_222_222.json": "4d2c7ad05f02db757e3a1b511969872aeca8a66f366b46dd3e58c4bccc1f743e",
+  "quartic2_222_222.json": "e319cfa2e91b6278d5b43edbcf2ec7380fb22b886b161d388d2aafce5c837b19",
+  "quartic3_222_222.json": "03a2595822d49527ed518b4cd8b60de6e1667b15465428e71dc4af3281df9ed5",
+  "rank6a_223_123.json": "d55b50d22280628c569dd572691a32c404648044abbb10ebc7d6bc2455a33428",
+  "rank6b_223_123.json": "c51cffddd643cbfac457df46e6f1df6c8bc9d89732acdb724e47e906651de2a3",
+  "ciplusres_222_223.json": "5ca029d2181afa5ab547e8bdd69553ee7dcf79b504224f65d5fe5444581ac01e",
+  "twoatom3_222_333.json": "045b3cfbfa0539fa4ecf1700cb429e5945a1848b0754729cbe815ea9f0175aa0",
+  "twoatom4_222_333.json": "af701f4a1b1389434605baaf785ceb8fd2de29fe14bcbe1f1140086d94b192eb"
+ },
+ "elapsed_s": 2044.3,
+ "results": [
+  {
+   "check": "S0_instances_available",
+   "pass": true,
+   "detail": "10 instances: ['ciplusres_222_223', 'quartic1_222_222', 'quartic2_222_222', 'quartic3_222_222', 'rank6a_223_123', 'rank6b_223_123', 'twoatom1_222_222', 'twoatom2_222_222', 'twoatom3_222_333', 'twoatom4_222_333']"
+  },
+  {
+   "check": "[twoatom1_222_222] T1_blind_annihilator_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 0, 4: 15, 5: 90, 6: 279}, hessian rank 183, quotient Hilbert function {0: 1, 1: 6, 2: 21, 3: 56, 4: 111, 5: 162, 6: 183}"
+  },
+  {
+   "check": "[twoatom1_222_222] T2_anchor_is_segre_plus_both_linkage_triples",
+   "pass": true,
+   "detail": "anchor dim 15 = Segre 9 + w 3 + v 3, joint 15, joint with anchor 15"
+  },
+  {
+   "check": "[twoatom1_222_222] T3_minimal_rank_syzygy_gives_the_net_space",
+   "pass": true,
+   "detail": "syzygy module dim 36, rank profile {'6': 1, '12': 20, '15': 15}, entry span dim 6, equals the planted net space True"
+  },
+  {
+   "check": "[twoatom1_222_222] T4_commutant_split_recovers_both_hidden_nets",
+   "pass": true,
+   "detail": "self adjoint algebra dim 2, 2 candidates, matches (u, u') [(True, False), (False, True)]"
+  },
+  {
+   "check": "[twoatom1_222_222] T5_segre_certificate_and_exact_nets",
+   "pass": true,
+   "detail": "Segre certificate True, both recovered nets equal the planted nets True"
+  },
+  {
+   "check": "[twoatom1_222_222] T6_both_koszul_blocks_are_reduced_rank4_factorizations",
+   "pass": true,
+   "detail": "ranks [4, 4], entry degrees {'atom1': [2, 4], 'atom2': [2, 4]}, A B = B A = F I on every block True"
+  },
+  {
+   "check": "[twoatom1_222_222] T7_kernel_accepts_both_blind_atoms_against_P_target",
+   "pass": true,
+   "detail": "weights [188, 223], kernel says PASS, total rank 8, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[twoatom1_222_222] T8_recovered_atom_plane_equals_the_planted_atom_plane",
+   "pass": true,
+   "detail": "planted classes independent, joint rank of the four classes 2"
+  },
+  {
+   "check": "[twoatom1_222_222] N5_swapped_weights_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL with mismatches 1743"
+  },
+  {
+   "check": "[twoatom1_222_222] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F I and kernel says FAIL"
+  },
+  {
+   "check": "[twoatom1_222_222] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[twoatom1_222_222] N6_single_atom_does_not_carry_the_class",
+   "pass": true,
+   "detail": "one atom alone: kernel says FAIL with 1743 mismatches"
+  },
+  {
+   "check": "[twoatom2_222_222] T1_blind_annihilator_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 0, 4: 15, 5: 90, 6: 279}, hessian rank 183, quotient Hilbert function {0: 1, 1: 6, 2: 21, 3: 56, 4: 111, 5: 162, 6: 183}"
+  },
+  {
+   "check": "[twoatom2_222_222] T2_anchor_is_segre_plus_both_linkage_triples",
+   "pass": true,
+   "detail": "anchor dim 15 = Segre 9 + w 3 + v 3, joint 15, joint with anchor 15"
+  },
+  {
+   "check": "[twoatom2_222_222] T3_minimal_rank_syzygy_gives_the_net_space",
+   "pass": true,
+   "detail": "syzygy module dim 36, rank profile {'6': 1, '12': 20, '14': 1, '15': 14}, entry span dim 6, equals the planted net space True"
+  },
+  {
+   "check": "[twoatom2_222_222] T4_commutant_split_recovers_both_hidden_nets",
+   "pass": true,
+   "detail": "self adjoint algebra dim 2, 2 candidates, matches (u, u') [(True, False), (False, True)]"
+  },
+  {
+   "check": "[twoatom2_222_222] T5_segre_certificate_and_exact_nets",
+   "pass": true,
+   "detail": "Segre certificate True, both recovered nets equal the planted nets True"
+  },
+  {
+   "check": "[twoatom2_222_222] T6_both_koszul_blocks_are_reduced_rank4_factorizations",
+   "pass": true,
+   "detail": "ranks [4, 4], entry degrees {'atom1': [2, 4], 'atom2': [2, 4]}, A B = B A = F I on every block True"
+  },
+  {
+   "check": "[twoatom2_222_222] T7_kernel_accepts_both_blind_atoms_against_P_target",
+   "pass": true,
+   "detail": "weights [60, 12], kernel says PASS, total rank 8, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[twoatom2_222_222] T8_recovered_atom_plane_equals_the_planted_atom_plane",
+   "pass": true,
+   "detail": "planted classes independent, joint rank of the four classes 2"
+  },
+  {
+   "check": "[twoatom2_222_222] N5_swapped_weights_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL with mismatches 1745"
+  },
+  {
+   "check": "[twoatom2_222_222] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F I and kernel says FAIL"
+  },
+  {
+   "check": "[twoatom2_222_222] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[twoatom2_222_222] N6_single_atom_does_not_carry_the_class",
+   "pass": true,
+   "detail": "one atom alone: kernel says FAIL with 1745 mismatches"
+  },
+  {
+   "check": "[quartic1_222_222] Q1_blind_cubic_anchor_free_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 0, 4: 15, 5: 90, 6: 280} (a_1 = a_2 = a_3 = 0, first anchor in degree 4 of dimension 15), hessian rank 182, quotient Hilbert function {0: 1, 1: 6, 2: 21, 3: 56, 4: 111, 5: 162, 6: 182}"
+  },
+  {
+   "check": "[quartic1_222_222] Q2_both_linkage_triples_annihilate_but_the_segre_piece_does_not",
+   "pass": true,
+   "detail": "span(w) and span(v) are inside the 15 dimensional anchor, while the 9 dimensional Segre piece meets it in dimension 0: the certificate that drives the two atom split is absent once the sextic is deformed"
+  },
+  {
+   "check": "[quartic1_222_222] Q3_rank6_syzygy_stratum_enumerated_and_certified",
+   "pass": true,
+   "detail": "syzygy module dim 35, rank profile {'6': 1, '12': 20, '15': 14}, 25 net space candidates enumerated over randomized bases of the anchor, 1 of them tried and certified or rejected before one closed"
+  },
+  {
+   "check": "[quartic1_222_222] Q4_net_ideal_cuts_the_anchor_in_a_six_dimensional_linkage_plane",
+   "pass": true,
+   "detail": "a_4 cap (U)_4 has dimension 6 where the generic intersection of a 111 dimensional and a 15 dimensional subspace of the 126 dimensional S_4 is zero"
+  },
+  {
+   "check": "[quartic1_222_222] Q5_support_rank_scan_returns_exactly_two_nets",
+   "pass": true,
+   "detail": "support rank [5, 5, 5, 5] on generic members of the linkage plane, the interpolated rank drop scan finds 2 points of support rank 3 on a three dimensional section and 2 distinct nets"
+  },
+  {
+   "check": "[quartic1_222_222] Q5b_support_rank_drops_to_3_on_the_planted_generators",
+   "pass": true,
+   "detail": "with the planted net space the linkage plane is again 6 dimensional, generic support rank is [5, 5, 5, 5] and the rank is 3 on every planted generator (w [3, 3, 3], v [3, 3, 3])"
+  },
+  {
+   "check": "[quartic1_222_222] Q6_reconstructed_residual_ideal",
+   "pass": true,
+   "detail": "generator degrees [4, 4, 4, 6], Betti [1, 4, 6, 3], F_1 inside the ideal with multiplier degrees [2, 2, 2, 0], the last being the constant lambda"
+  },
+  {
+   "check": "[quartic1_222_222] Q7_reduced_rank6_non_koszul_factorization",
+   "pass": true,
+   "detail": "raw rank 7 degrees [0, 2, 4, 6], one unit cancelled, reduced rank 6 degrees [2, 4], A B = B A = F_1 I on both"
+  },
+  {
+   "check": "[quartic1_222_222] Q8_kernel_accepts_the_blind_reduced_rank6_factorization",
+   "pass": true,
+   "detail": "kernel says PASS, total rank 6, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[quartic1_222_222] Q9_colon_certificate_returns_the_net",
+   "pass": true,
+   "detail": "the colon space {q in S_2 : q F_1 in (w)_8}, forced to contain the net by adj(N) w = det(N) u, has dimension 3 and equals the recovered net True"
+  },
+  {
+   "check": "[quartic1_222_222] Q10_recovered_surface_is_an_independent_member_of_the_same_class_family",
+   "pass": true,
+   "detail": "the recovered triple is independent of both planted triples (joint rank 9 of 3 + 3 + 3) and the recovered net is independent of the planted net space (joint rank 9 of 3 + 6), yet the kernel accepts the class, so X_1 carries a family of determinantal residual surfaces with one and the same Hodge class"
+  },
+  {
+   "check": "[quartic1_222_222] N4_dropping_any_generator_loses_F1",
+   "pass": true,
+   "detail": "per generator [True, True, True, True]"
+  },
+  {
+   "check": "[quartic1_222_222] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F_1 I_6 and kernel says FAIL"
+  },
+  {
+   "check": "[quartic1_222_222] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[quartic2_222_222] Q1_blind_cubic_anchor_free_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 0, 4: 15, 5: 90, 6: 280} (a_1 = a_2 = a_3 = 0, first anchor in degree 4 of dimension 15), hessian rank 182, quotient Hilbert function {0: 1, 1: 6, 2: 21, 3: 56, 4: 111, 5: 162, 6: 182}"
+  },
+  {
+   "check": "[quartic2_222_222] Q2_both_linkage_triples_annihilate_but_the_segre_piece_does_not",
+   "pass": true,
+   "detail": "span(w) and span(v) are inside the 15 dimensional anchor, while the 9 dimensional Segre piece meets it in dimension 0: the certificate that drives the two atom split is absent once the sextic is deformed"
+  },
+  {
+   "check": "[quartic2_222_222] Q3_rank6_syzygy_stratum_enumerated_and_certified",
+   "pass": true,
+   "detail": "syzygy module dim 35, rank profile {'6': 1, '12': 20, '15': 14}, 25 net space candidates enumerated over randomized bases of the anchor, 2 of them tried and certified or rejected before one closed"
+  },
+  {
+   "check": "[quartic2_222_222] Q4_net_ideal_cuts_the_anchor_in_a_six_dimensional_linkage_plane",
+   "pass": true,
+   "detail": "a_4 cap (U)_4 has dimension 6 where the generic intersection of a 111 dimensional and a 15 dimensional subspace of the 126 dimensional S_4 is zero"
+  },
+  {
+   "check": "[quartic2_222_222] Q5_support_rank_scan_returns_exactly_two_nets",
+   "pass": true,
+   "detail": "support rank [5, 5, 5, 5] on generic members of the linkage plane, the interpolated rank drop scan finds 2 points of support rank 3 on a three dimensional section and 2 distinct nets"
+  },
+  {
+   "check": "[quartic2_222_222] Q5b_support_rank_drops_to_3_on_the_planted_generators",
+   "pass": true,
+   "detail": "with the planted net space the linkage plane is again 6 dimensional, generic support rank is [5, 5, 5, 5] and the rank is 3 on every planted generator (w [3, 3, 3], v [3, 3, 3])"
+  },
+  {
+   "check": "[quartic2_222_222] Q6_reconstructed_residual_ideal",
+   "pass": true,
+   "detail": "generator degrees [4, 4, 4, 6], Betti [1, 4, 6, 3], F_1 inside the ideal with multiplier degrees [2, 2, 2, 0], the last being the constant lambda"
+  },
+  {
+   "check": "[quartic2_222_222] Q7_reduced_rank6_non_koszul_factorization",
+   "pass": true,
+   "detail": "raw rank 7 degrees [0, 2, 4, 6], one unit cancelled, reduced rank 6 degrees [2, 4], A B = B A = F_1 I on both"
+  },
+  {
+   "check": "[quartic2_222_222] Q8_kernel_accepts_the_blind_reduced_rank6_factorization",
+   "pass": true,
+   "detail": "kernel says PASS, total rank 6, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[quartic2_222_222] Q9_colon_certificate_returns_the_net",
+   "pass": true,
+   "detail": "the colon space {q in S_2 : q F_1 in (w)_8}, forced to contain the net by adj(N) w = det(N) u, has dimension 3 and equals the recovered net True"
+  },
+  {
+   "check": "[quartic2_222_222] Q10_recovered_surface_is_an_independent_member_of_the_same_class_family",
+   "pass": true,
+   "detail": "the recovered triple is independent of both planted triples (joint rank 9 of 3 + 3 + 3) and the recovered net is independent of the planted net space (joint rank 9 of 3 + 6), yet the kernel accepts the class, so X_1 carries a family of determinantal residual surfaces with one and the same Hodge class"
+  },
+  {
+   "check": "[quartic2_222_222] N4_dropping_any_generator_loses_F1",
+   "pass": true,
+   "detail": "per generator [True, True, True, True]"
+  },
+  {
+   "check": "[quartic2_222_222] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F_1 I_6 and kernel says FAIL"
+  },
+  {
+   "check": "[quartic2_222_222] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[quartic3_222_222] Q1_blind_cubic_anchor_free_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 0, 4: 15, 5: 90, 6: 280} (a_1 = a_2 = a_3 = 0, first anchor in degree 4 of dimension 15), hessian rank 182, quotient Hilbert function {0: 1, 1: 6, 2: 21, 3: 56, 4: 111, 5: 162, 6: 182}"
+  },
+  {
+   "check": "[quartic3_222_222] Q2_both_linkage_triples_annihilate_but_the_segre_piece_does_not",
+   "pass": true,
+   "detail": "span(w) and span(v) are inside the 15 dimensional anchor, while the 9 dimensional Segre piece meets it in dimension 0: the certificate that drives the two atom split is absent once the sextic is deformed"
+  },
+  {
+   "check": "[quartic3_222_222] Q3_rank6_syzygy_stratum_enumerated_and_certified",
+   "pass": true,
+   "detail": "syzygy module dim 35, rank profile {'6': 1, '12': 20, '15': 14}, 25 net space candidates enumerated over randomized bases of the anchor, 4 of them tried and certified or rejected before one closed"
+  },
+  {
+   "check": "[quartic3_222_222] Q4_net_ideal_cuts_the_anchor_in_a_six_dimensional_linkage_plane",
+   "pass": true,
+   "detail": "a_4 cap (U)_4 has dimension 6 where the generic intersection of a 111 dimensional and a 15 dimensional subspace of the 126 dimensional S_4 is zero"
+  },
+  {
+   "check": "[quartic3_222_222] Q5_support_rank_scan_returns_exactly_two_nets",
+   "pass": true,
+   "detail": "support rank [5, 5, 5, 5] on generic members of the linkage plane, the interpolated rank drop scan finds 2 points of support rank 3 on a three dimensional section and 2 distinct nets"
+  },
+  {
+   "check": "[quartic3_222_222] Q5b_support_rank_drops_to_3_on_the_planted_generators",
+   "pass": true,
+   "detail": "with the planted net space the linkage plane is again 6 dimensional, generic support rank is [5, 5, 5, 5] and the rank is 3 on every planted generator (w [3, 3, 3], v [3, 3, 3])"
+  },
+  {
+   "check": "[quartic3_222_222] Q6_reconstructed_residual_ideal",
+   "pass": true,
+   "detail": "generator degrees [4, 4, 4, 6], Betti [1, 4, 6, 3], F_1 inside the ideal with multiplier degrees [2, 2, 2, 0], the last being the constant lambda"
+  },
+  {
+   "check": "[quartic3_222_222] Q7_reduced_rank6_non_koszul_factorization",
+   "pass": true,
+   "detail": "raw rank 7 degrees [0, 2, 4, 6], one unit cancelled, reduced rank 6 degrees [2, 4], A B = B A = F_1 I on both"
+  },
+  {
+   "check": "[quartic3_222_222] Q8_kernel_accepts_the_blind_reduced_rank6_factorization",
+   "pass": true,
+   "detail": "kernel says PASS, total rank 6, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[quartic3_222_222] Q9_colon_certificate_returns_the_net",
+   "pass": true,
+   "detail": "the colon space {q in S_2 : q F_1 in (w)_8}, forced to contain the net by adj(N) w = det(N) u, has dimension 3 and equals the recovered net True"
+  },
+  {
+   "check": "[quartic3_222_222] Q10_recovered_surface_is_an_independent_member_of_the_same_class_family",
+   "pass": true,
+   "detail": "the recovered triple is independent of both planted triples (joint rank 9 of 3 + 3 + 3) and the recovered net is independent of the planted net space (joint rank 9 of 3 + 6), yet the kernel accepts the class, so X_1 carries a family of determinantal residual surfaces with one and the same Hodge class"
+  },
+  {
+   "check": "[quartic3_222_222] N4_dropping_any_generator_loses_F1",
+   "pass": true,
+   "detail": "per generator [True, True, True, True]"
+  },
+  {
+   "check": "[quartic3_222_222] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F_1 I_6 and kernel says FAIL"
+  },
+  {
+   "check": "[quartic3_222_222] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[rank6a_223_123] R1_rank6_profile_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 4, 4: 29, 5: 112, 6: 304}, hessian rank 158, the four dimensional cubic anchor contains both planted cubic linkage generators (joint 4)"
+  },
+  {
+   "check": "[rank6a_223_123] R2_planted_profile_is_reduced_rank_6_after_one_unit",
+   "pass": true,
+   "detail": "raw rank 7, one unit cancelled, reduced rank 6, ideal generator degrees [3, 4, 5, 5], raw entry degrees [0, 1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "check": "[rank6a_223_123] R3_anchor_is_not_one_dimensional_so_the_wave2d_cascade_refuses",
+   "pass": true,
+   "detail": "the Wave 2d cascade starts from a one dimensional cubic anchor; here the anchor has dimension 4 and only two of those dimensions are linkage generators, so the cascade stops rather than guessing"
+  },
+  {
+   "check": "[rank6b_223_123] R1_rank6_profile_fingerprint",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 4, 4: 29, 5: 112, 6: 304}, hessian rank 158, the four dimensional cubic anchor contains both planted cubic linkage generators (joint 4)"
+  },
+  {
+   "check": "[rank6b_223_123] R2_planted_profile_is_reduced_rank_6_after_one_unit",
+   "pass": true,
+   "detail": "raw rank 7, one unit cancelled, reduced rank 6, ideal generator degrees [3, 4, 5, 5], raw entry degrees [0, 1, 2, 3, 4, 5, 6]"
+  },
+  {
+   "check": "[rank6b_223_123] R3_anchor_is_not_one_dimensional_so_the_wave2d_cascade_refuses",
+   "pass": true,
+   "detail": "the Wave 2d cascade starts from a one dimensional cubic anchor; here the anchor has dimension 4 and only two of those dimensions are linkage generators, so the cascade stops rather than guessing"
+  },
+  {
+   "check": "[ciplusres_222_223] M1_measured_configuration_recorded",
+   "pass": true,
+   "detail": "profile [2, 2, 2] + [2, 2, 3], atom ranks [4, 7], combined Hessian rank 192"
+  },
+  {
+   "check": "[twoatom3_222_333] M1_measured_configuration_recorded",
+   "pass": true,
+   "detail": "profile [2, 2, 2] + [3, 3, 3], atom ranks [4, 4], combined Hessian rank 198"
+  },
+  {
+   "check": "[twoatom4_222_333] M1_measured_configuration_recorded",
+   "pass": true,
+   "detail": "profile [2, 2, 2] + [3, 3, 3], atom ranks [4, 4], combined Hessian rank 198"
+  },
+  {
+   "check": "T9_two_atom_hessian_rank_ceiling_measured",
+   "pass": true,
+   "detail": "measured combined Hessian ranks {'twoatom1_222_222': {'profile': '[2, 2, 2] + [2, 2, 2]', 'atoms': 2, 'atom_ranks': [4, 4], 'hessian_rank': 183}, 'twoatom2_222_222': {'profile': '[2, 2, 2] + [2, 2, 2]', 'atoms': 2, 'atom_ranks': [4, 4], 'hessian_rank': 183}, 'twoatom3_222_333': {'profile': '[2, 2, 2] + [3, 3, 3]', 'atoms': 2, 'atom_ranks': [4, 4], 'hessian_rank': 198}, 'twoatom4_222_333': {'profil"
+  },
+  {
+   "check": "N3_random_degree12_class_has_no_quartic_anchor",
+   "pass": true,
+   "detail": "annihilator dims {1: 0, 2: 0, 3: 0, 4: 0, 5: 6, 6: 36}, Hessian rank 426 is the full 426, and the cascade returns empty_degree_4_annihilator rather than inventing a surface"
+  }
+ ]
+}

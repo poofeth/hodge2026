@@ -1,0 +1,54 @@
+{
+  "nonzero_entries": 346,
+  "factor": 13759414272,
+  "infinitesimal_axes": [
+    "IIJI",
+    "IIXJ",
+    "IIZJ",
+    "IJJJ",
+    "IJXI",
+    "IJZI",
+    "IXII",
+    "IZJJ",
+    "IZXI",
+    "IZZI",
+    "JJII",
+    "JXJJ",
+    "JXXI",
+    "JXZI",
+    "JZII",
+    "XJII",
+    "XXJJ",
+    "XXXI",
+    "XXZI",
+    "XZII",
+    "ZIII"
+  ],
+  "action_rank": 234,
+  "contracting_axes": [
+    "IJII",
+    "JIII",
+    "JXII",
+    "JZJJ",
+    "JZXI",
+    "JZZI",
+    "ZJII"
+  ],
+  "contraction_rank": 113,
+  "modulus": 1009,
+  "eighth": {
+    "axis": "XJII",
+    "nonzero_entries": 264,
+    "anchor": [
+      28,
+      28,
+      28,
+      28
+    ],
+    "raw_factor": 859963392
+  },
+  "controls": [
+    "eighth candidate",
+    "one extra copy"
+  ]
+}

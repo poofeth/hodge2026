@@ -1,0 +1,56 @@
+{
+  "packets": [
+    {
+      "site": [
+        0,
+        0
+      ],
+      "Q_coefficient": 0,
+      "incident_in_one_copy": 24,
+      "incident_in_packet": 384
+    },
+    {
+      "site": [
+        1,
+        5
+      ],
+      "Q_coefficient": 9,
+      "incident_in_one_copy": 12,
+      "incident_in_packet": 192
+    },
+    {
+      "site": [
+        3,
+        12
+      ],
+      "Q_coefficient": -9,
+      "incident_in_one_copy": 12,
+      "incident_in_packet": 192
+    }
+  ],
+  "balance": {
+    "packet_size": 16,
+    "mixture_scores_over_5887": [
+      -11440128,
+      61440
+    ],
+    "counts": [
+      5,
+      931
+    ],
+    "W": "132/29",
+    "D": "336/29",
+    "log_Z2": "-73/1682",
+    "count_step": "1/22",
+    "shift_step": "12/5",
+    "scale_period": 330,
+    "threshold_capacity_check": 935
+  },
+  "linear_checks": 36,
+  "controls": [
+    "omit elliptic signs",
+    "omit one copy",
+    "retain old weights",
+    "denominator clearing misses the factor three"
+  ]
+}

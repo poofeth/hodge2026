@@ -1,0 +1,51 @@
+{
+  "kernel": {
+    "real_signature": [
+      8,
+      8
+    ],
+    "complex_signature": [
+      4,
+      4
+    ],
+    "B_norm": "81/160000",
+    "lattice_degrees": [
+      9,
+      9
+    ],
+    "relative_scale": "625/256"
+  },
+  "rotation_numerator": [
+    1,
+    -2,
+    1
+  ],
+  "denominator": 2,
+  "products": 4900,
+  "data": {
+    "corners": 2304,
+    "total_rank": 4640000,
+    "gcd": 16,
+    "possible_ranks": [
+      4640000,
+      2320000,
+      1160000,
+      580000,
+      290000
+    ],
+    "distinct_differences": 9888,
+    "unique": 6144,
+    "step": [
+      1,
+      49
+    ],
+    "rank_mod_1009": 36,
+    "min00": "-27/2",
+    "max00": "85/4"
+  },
+  "controls": [
+    "uncovered fractional polarization",
+    "erase imaginary lattice coordinates",
+    "test symmetric weight support"
+  ]
+}
