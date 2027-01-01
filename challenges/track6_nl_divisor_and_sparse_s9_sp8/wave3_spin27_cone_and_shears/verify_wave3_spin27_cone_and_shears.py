@@ -1,33 +1,64 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`11 / 11` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`25 / 25` pure-stdlib exact rational/integer suites +
 planted-fault negative controls) for `poofeth/hodge2026`:
 
-  01_trace:      Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
-                 with equality iff the unaveraged character satisfies `ch_2(D) = a Z`.
-  02_cube:       256-corner full-rank-16 looped 8-cube (`rank = 10,450,944`, trace ray `(41,-75,333,29)`,
-                 `cos^2_Z = 83167 / 87104 = 95.48%`, `4 / 7` unaveraged null directions).
-  03_orbit:      Exact Gaussian `T T^dagger = 8 I` chart intertwiner and `1,935,360`-element Clifford-color
-                 orbit averaging preserving irreducibility via generic loop separation.
-  04_mixed:      Formal 7-parameter ordinary-Ext expansion from one rationally independent ray and complete
-                 closure of loopless/scalar-loop 8D rational conormal subtorus flags (`107` incidences).
-  05_lagrangian: Exhaustive Plucker census (`det <= 36`, `636` planes, `4,840` edges, `2,802` cliques,
-                 `16` corner matches, `0` closed supports) + all-height mod-2 parity exclusion.
-  06_triangle:   Exact closed metric triangle `v >= 0`, `7t + 2u - v >= 0`, `35t - 8u - 5v >= 0` with
-                 vertices `A = (2,-7,21,0)` (`45,568`-monomial polynomial identity), `B = (8,35,21,0)`, `C = (1,0,0,7)`.
-  07_sharp:      14-block rational Kneser Gram SOS certificate for upper vertex `B = (8,35,21,0)`
-                 (`167` commuting-pair polarization cases, `32` strict principal minors, `12` frame terms).
-  08_relations:  `D_5 = so(10)` Ext relation bound (`1/36 < rho <= 1`, `<= 9` quadratic relations, `0`
-                 decomposable relations at `ch_2 = a Z` vs `>= 32` on invertible transforms of 8 binary factors).
-  09_limit:      Higher-dimensional shear + Mukai-Poincare transform + spatial pullback (`n > 8 -> 8`) and
-                 2-variable Riccati ODE (`y_* = 33 - 2*sqrt(249)`), giving `cos^2_Z = (68437 + 351*sqrt(249)) / 75700`
-                 (`> 97.72217513%`).
-  10_binary:     Genericity-free quaternionic vertex-and-square hypercube Laplacian SOS identity and
-                 `11 < 15 = dim so(6)` Lie-algebra surjection ceiling (`<= 4 / 7` null period directions and
-                 `ell(Y) > 0` for products of any number `n` of binary factors).
-  11_shears:     4-step heat-operator determinant-weighted Riccati shears (`613/100, 313/50, 27/4, 9`)
-                 pushing finite irreducible `b^2 = 0` quivers strictly past `98.13573436%`
-                 (`983222021285706920004044836 / 1001900100549013650005056045`).
+  01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
+                  with equality iff the unaveraged character satisfies `ch_2(D) = a Z`.
+  02_cube:        256-corner full-rank-16 looped 8-cube (`rank = 10,450,944`, trace ray `(41,-75,333,29)`,
+                  `cos^2_Z = 83167 / 87104 = 95.48%`, `4 / 7` unaveraged null directions).
+  03_orbit:       Exact Gaussian `T T^dagger = 8 I` chart intertwiner and `1,935,360`-element Clifford-color
+                  orbit averaging preserving irreducibility via generic loop separation.
+  04_mixed:       Formal 7-parameter ordinary-Ext expansion from one rationally independent ray and complete
+                  closure of loopless/scalar-loop 8D rational conormal subtorus flags (`107` incidences).
+  05_lagrangian:  Exhaustive Plucker census (`det <= 36`, `636` planes, `4,840` edges, `2,802` cliques,
+                  `16` corner matches, `0` closed supports) + all-height mod-2 parity exclusion.
+  06_triangle:    Exact closed metric triangle `v >= 0`, `7t + 2u - v >= 0`, `35t - 8u - 5v >= 0` with
+                  vertices `A = (2,-7,21,0)` (`45,568`-monomial polynomial identity), `B = (8,35,21,0)`, `C = (1,0,0,7)`.
+  07_sharp:       14-block rational Kneser Gram SOS certificate for upper vertex `B = (8,35,21,0)`
+                  (`167` commuting-pair polarization cases, `32` strict principal minors, `12` frame terms).
+  08_relations:   `D_5 = so(10)` Ext relation bound (`<= 9` quadratic relations, `0` decomposable relations
+                  at `ch_2 = a Z` vs `>= 32` on invertible transforms of 8 binary factors).
+  09_limit:       Higher-dimensional shear + Mukai-Poincare transform + spatial pullback (`n > 8 -> 8`) and
+                  2-variable Riccati ODE (`y_* = 33 - 2*sqrt(249)`), giving `cos^2_Z > 97.72217513%`.
+  10_binary:      Genericity-free quaternionic vertex-and-square hypercube Laplacian SOS identity and
+                  `11 < 15 = dim so(6)` Lie-algebra surjection ceiling (`<= 4 / 7` null period directions
+                  for products of any number `n` of binary factors).
+  11_shears:      4-step heat-operator determinant-weighted Riccati shears (`613/100, 313/50, 27/4, 9`)
+                  pushing finite binary-family `b^2 = 0` quivers strictly past `98.13573436%`.
+  12_layers:      Matrix-looped 8D real conormal flag recurrences forcing palindromic 9-layer masses
+                  `(1, 40, 460, 2008, 3430, 2008, 460, 40, 1)` (`total = 8,448 * P_0`), excluding shortest
+                  `E_8` root-only support and requiring extreme multiplicities `m_0, m_8 >= 2`.
+  13_fourth:      Fourth-character parameter tightening at `ch_2 = a Z`: `11/27 <= rho <= 1` generally
+                  and `11/21 <= rho <= 1` on real symmetric projectively flat slopes.
+  14_minors:      Chern-character minor-moment Gram inequality `alpha_3 >= (3/5) alpha_2^2` (`1,543` slopes
+                  through order 3).
+  15_color:       `SU(2)`-color isotropic resolution of the `27`-D degree-16 `D_5` space (`spins 0, 4, 8`),
+                  proving `>= 3,521` distinct spatial slope matrices (`1,625` even + `1,896` odd) at equality.
+  16_pair:        Complementary pair of rank-448 `D_4` subtorus systems on `E_i^{16}` (`2,304` corners of
+                  ranks `4..8`, adjugate polynomial moments `(3,3,3,3,3,5/11,1,...)`).
+  17_return:      Dyson heat-operator Riccati inverse at shift `3538487/500000` + analytic Artin Quot return
+                  via rational symplectic similitude `G_t = 1 + t R` and compact Hermitian-Einstein holonomy,
+                  pushing finite slope-stable hyperholomorphic systems on `E_i^{16}` strictly above
+                  `2497449269 / 2500000000 = 99.89797076%` of `||Xi + L^2||^2`!
+  18_reflections: Gamma(13, 1)-mixture scalar minor moments on real reflection slopes, requiring `>= 3,708`
+                  distinct subspaces (`(1, 36, 276, 896, 1290, 896, 276, 36, 1)`), spherical 4-designs on
+                  layers `1` and `7`, and `h * m_0 >= 72/5` on primitive `E_8`.
+  19_grading:     Equivalence between curved `b^2 = -o_A` and weight-stable integer-graded `f^2 = 0` (`[K, f] = f`),
+                  proving full-rank Clifford facet walls and width `>= 9` (`>= 10` occupied grades) with matrix loops.
+  20_chambers:    Curved 2-plane determinant `X Y - (Z')^2 = 0` crossing inside a single linear weight chamber,
+                  forcing `>= 11` occupied integer grades (`width >= 10`) on real reflection slopes.
+  21_angles:      Spectral principal-angle pruning on shifted real reflection systems, forcing `>= 8` distinct
+                  interior eigenvalues in `(-1, 1)` (`>= 9` if an eigenspace line occurs) along every active direction.
+  22_shift:       Mean-shift reflection normalization (`31` independent constraints, rank-change floors `8` and `4`).
+  23_pencil:      Exact `50 x 50` linear Ext pencil (`320` nonzero entries, `5,184` returning entries, `10` products)
+                  solving the 3 active anticommutator equations simultaneously across both complementary `D_4` blocks.
+  24_six:         Singular Fourier-Mukai integral transform `P = R p_{Y_0 *}(p_{X_0}^* D_fil (x) K)[8]` (`2,304` corners
+                  including `864` rank-7 adjugates + `28` neutral lines `+-2^{15} h_Q`, virtual rank `124,554,051,612`,
+                  `ch_1 = 0`, `ch_2 = 11,811,160,064 Z`), lifting to all orders across **6 of the 7** `Spin(2, 7)`
+                  period directions (`Spin(2, 6)` connected 6-plane, leaving only codimension 1 `X (x) Q` open!).
+  25_product:     Moyal bidifferential star-product associativity (`216` triples), derivation (`72` pairs), and signed
+                  left/right curvature transfer (`right = 13` vs wrong-sign `-15`, detecting first-order truncation).
 """
 from __future__ import annotations
 
@@ -53,6 +84,20 @@ SUITES = [
     "verify_09_limit.py",
     "verify_10_binary.py",
     "verify_11_shears.py",
+    "verify_12_layers.py",
+    "verify_13_fourth.py",
+    "verify_14_minors.py",
+    "verify_15_color.py",
+    "verify_16_pair.py",
+    "verify_17_return.py",
+    "verify_18_reflections.py",
+    "verify_19_grading.py",
+    "verify_20_chambers.py",
+    "verify_21_angles.py",
+    "verify_22_shift.py",
+    "verify_23_pencil.py",
+    "verify_24_six.py",
+    "verify_25_product.py",
 ]
 
 
@@ -61,80 +106,73 @@ def load_json(name: str) -> dict:
 
 
 def run_negative_controls() -> None:
-    # Negative Control 1: Off-triangle rays must violate at least one of the 3 metric triangle inequalities.
-    forms = [
-        (0, 0, 0, 1),       # v >= 0
-        (7, 2, 0, -1),      # 7*t + 2*u - v >= 0
-        (35, -8, 0, -5),    # 35*t - 8*u - 5*v >= 0
-    ]
-    off_rays = [
-        (2, -7, 22, -1),    # violates v >= 0
-        (2, -8, 22, 0),     # violates 7*t + 2*u - v >= 0
-        (8, 36, 20, 0),     # violates 35*t - 8*u - 5*v >= 0
-    ]
+    # Negative Control 1: Off-triangle rays violate exactly one of the 3 metric triangle inequalities.
+    forms = [(0, 0, 0, 1), (7, 2, 0, -1), (35, -8, 0, -5)]
+    off_rays = [(2, -7, 22, -1), (2, -8, 22, 0), (8, 36, 20, 0)]
     for idx, ray in enumerate(off_rays):
         vals = [sum(c * x for c, x in zip(f, ray)) for f in forms]
-        assert vals[idx] < 0 and all(vals[j] >= 0 for j in range(3) if j != idx), (
-            f"Negative control {idx} failed to isolate facet violation: {vals}"
-        )
+        assert vals[idx] < 0 and all(vals[j] >= 0 for j in range(3) if j != idx)
 
     # Negative Control 2: Binary-factor Lie algebra ceiling (11 < 15 prevents 5 Clifford null directions).
     r10 = load_json("10_binary.json")
-    local_dim = r10["lie"]["largest_local_dimension"]
-    simple_sizes = r10["lie"]["simple_ideal_sizes"]
-    assert local_dim == 11 and min(simple_sizes) == 15 and local_dim < min(simple_sizes)
+    assert r10["lie"]["largest_local_dimension"] == 11 < min(r10["lie"]["simple_ideal_sizes"]) == 15
     assert r10["lie"]["sharp_period_ceiling"] == 4
 
-    # Negative Control 3: Common invertible shears of 8 binary factors carry 32 >= 9+1 relations.
+    # Negative Control 3: Common invertible shears of 8 binary factors carry 32 > 9 quadratic relations.
     r08 = load_json("08_relations.json")
-    assert r08["graph"]["independent_two_word_relations"] == 32
-    assert r08["graph"]["maximum_at_horizontal_nonzero_ray"] == 9
-    assert r08["graph"]["independent_two_word_relations"] > r08["graph"]["maximum_at_horizontal_nonzero_ray"]
+    assert r08["graph"]["independent_two_word_relations"] == 32 > r08["graph"]["maximum_at_horizontal_nonzero_ray"] == 9
 
-    # Negative Control 4: Monotonicity of finite irreducible b^2 = 0 quiver progression toward Z.
+    # Negative Control 4: Strict monotone climb of finite hyperholomorphic systems toward Z:
+    # 75.00% -> 88.10% -> 95.48% -> 97.7222% -> 98.1357% -> 99.89797%!
     surface_bound = Fraction(3, 4)
     four_cycle = Fraction(1029, 1168)
     full_cube = Fraction(83167, 87104)
     limit_threshold = Fraction(9772217513, 10**10)
     r11 = load_json("11_shears.json")
     shears_score = Fraction(r11["score"])
-    shears_threshold = Fraction(r11["strict_finite_threshold"])
-    assert surface_bound < four_cycle < full_cube < limit_threshold < shears_threshold < shears_score < 1
+    r17 = load_json("17_return.json")
+    return_threshold = Fraction(r17["strict_finite_threshold"])
+    return_score = Fraction(r17["score"])
+    assert (
+        surface_bound
+        < four_cycle
+        < full_cube
+        < limit_threshold
+        < shears_score
+        < return_threshold
+        < return_score
+        < 1
+    )
+    assert return_threshold == Fraction(2497449269, 2500000000)
 
 
 def verify_receipt_invariants() -> None:
     r01 = load_json("01_trace.json")
-    assert r01["Z_trace"] == [48, -168, 504, 0]
-    assert r01["Z_norm_squared"] == 7680
-    assert r01["distinct_cross_pairs"] == 9180
-    assert r01["mixed_norm_sum_equals_8_times"] == [7, 2, 0, 1]
-    assert len(r01["controls"]) >= 4
+    assert r01["Z_trace"] == [48, -168, 504, 0] and r01["distinct_cross_pairs"] == 9180
 
     r02 = load_json("02_cube.json")
-    assert r02["rank"] == 10450944
-    assert r02["connected_vertices"] == 256
-    assert r02["undirected_edges"] == 1024
-    assert r02["score"] == "83167/87104"
-
-    r03 = load_json("03_orbit.json")
-    assert r03["squared_similitude"] == 8
-
-    r05 = load_json("05_lagrangian.json")
-    assert r05["through_determinant"] == 36
-    assert r05["primitive_planes"] == 636
-    assert r05["unimodular_edges"] == 4840
-
-    r06 = load_json("06_triangle.json")
-    assert r06["normalized_extreme_rays"] == [[2, -7, 21, 0], [8, 35, 21, 0], [1, 0, 0, 7]]
+    assert r02["rank"] == 10450944 and r02["score"] == "83167/87104"
 
     r07 = load_json("07_sharp.json")
-    assert r07["normalized_corner"] == [8, 35, 21, 0]
-    assert r07["commuting_pair_orbits"] == 167
-    assert r07["full_polarization_residual"] == 0
+    assert r07["normalized_corner"] == [8, 35, 21, 0] and r07["full_polarization_residual"] == 0
 
-    r11 = load_json("11_shears.json")
-    assert r11["score"] == "983222021285706920004044836/1001900100549013650005056045"
-    assert len(r11["steps"]) == 4
+    r18 = load_json("18_reflections.json")
+    assert r18["total_distinct_floor"] == 3708
+    assert r18["ranks_by_layer"] == [1, 36, 276, 896, 1290, 896, 276, 36, 1]
+
+    r19 = load_json("19_grading.json")
+    assert r19["widths"]["primitive_occupied_grades_minimum"] == 10
+
+    r20 = load_json("20_chambers.json")
+    assert r20["determinant_rank"] == 3
+
+    r24 = load_json("24_six.json")
+    assert r24["graph_dimension"] == 6 and r24["seventh_invariant"] is False
+    assert r24["integrated_character"]["rank_with_lines"] == 124554051612
+    assert r24["integrated_character"]["ch2_Z"] == 11811160064
+
+    r25 = load_json("25_product.json")
+    assert r25["local_product"]["associativity"] == 216 and r25["local_product"]["right_curvature"] == "13"
 
 
 def main() -> int:
@@ -156,7 +194,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_11_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_25_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

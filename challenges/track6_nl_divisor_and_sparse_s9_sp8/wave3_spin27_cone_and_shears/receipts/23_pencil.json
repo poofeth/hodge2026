@@ -1,0 +1,79 @@
+{
+  "vertices": 48,
+  "basis": 50,
+  "pencil_terms": 320,
+  "denominator": 60,
+  "incidence_edges": 144,
+  "ordinary_nonzeros": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "all_return_entries": 5184,
+  "corrupted_ordinary_nonzeros": [
+    5,
+    15,
+    22,
+    15,
+    5,
+    4,
+    0,
+    6,
+    3,
+    5
+  ],
+  "external_product": {
+    "grades": [
+      [
+        -4,
+        4
+      ],
+      [
+        -3,
+        48
+      ],
+      [
+        -2,
+        232
+      ],
+      [
+        -1,
+        576
+      ],
+      [
+        0,
+        780
+      ],
+      [
+        1,
+        576
+      ],
+      [
+        2,
+        232
+      ],
+      [
+        3,
+        48
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "monomial_checks": 1905,
+    "largest_weight_difference": 8
+  },
+  "controls": [
+    "both orientations negated",
+    "one orientation negated",
+    "incorrect grade in the monomial substitution"
+  ]
+}

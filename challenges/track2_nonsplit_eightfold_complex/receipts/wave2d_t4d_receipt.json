@@ -1,7 +1,7 @@
 {
   "thread": "wave2d_t4d_neon_singleray_8d_subtorus_and_massey5",
   "status": "ALL_CHECKS_AND_CONTROLS_PASSED",
-  "elapsed_seconds": 25.14,
+  "elapsed_seconds": 27.1,
   "part1_singleray_8d_subtorus": {
     "1a_q_independence_and_conservation": {
       "singleray_det": -448,

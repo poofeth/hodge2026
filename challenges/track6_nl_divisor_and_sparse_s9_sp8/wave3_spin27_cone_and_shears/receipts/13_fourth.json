@@ -1,0 +1,57 @@
+{
+  "compression": {
+    "plane": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "u": [
+      [
+        1,
+        9,
+        1
+      ],
+      [
+        3,
+        11,
+        -1
+      ],
+      [
+        5,
+        13,
+        -1
+      ],
+      [
+        7,
+        15,
+        -1
+      ]
+    ],
+    "lower_R_W": [
+      -256,
+      -576
+    ],
+    "upper_R_W": [
+      4608,
+      4224
+    ],
+    "lower": "11/27",
+    "upper": "1"
+  },
+  "symmetric": {
+    "polarized_coefficients": 666,
+    "exterior_nonzero_entries": 88,
+    "wick_mean": 12,
+    "wick_second_moment": 252,
+    "lower": "11/21",
+    "equality_condition": "sum of five Clifford coefficient squares minus identity coefficient square equals 12 in normalized units"
+  },
+  "controls": [
+    "wrong alternating sign",
+    "rho below plane bound",
+    "rho above one",
+    "identity coefficient omitted",
+    "rho below symmetric bound"
+  ]
+}

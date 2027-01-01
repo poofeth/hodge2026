@@ -1,0 +1,15 @@
+{
+  "local_product": {
+    "associativity": 216,
+    "derivation_tests": 72,
+    "left_right_curvatures": 6,
+    "right_curvature": "13",
+    "wrong_sign": "-15"
+  },
+  "triple_coefficient_checks": 1000,
+  "controls": [
+    "left sign used on the right",
+    "truncated at the first derivative",
+    "nonconstant holomorphic frame change treated as constant"
+  ]
+}

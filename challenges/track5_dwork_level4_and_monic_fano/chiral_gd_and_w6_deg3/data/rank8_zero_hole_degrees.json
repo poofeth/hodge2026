@@ -1,0 +1,546 @@
+[
+ {
+  "square": 0,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 1,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 2,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 3,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 4,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 5,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 6,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 7,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 8,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 9,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 10,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 11,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 12,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 13,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 14,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 15,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 16,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 17,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 18,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 19,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 20,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 21,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 22,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 23,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 24,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 25,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 26,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 27,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 28,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 29,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 30,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ },
+ {
+  "square": 31,
+  "n_pair_equations": 120,
+  "free_params": [
+   "b7"
+  ],
+  "degree_expressions": [
+   "3"
+  ],
+  "n_admissible": 25,
+  "n_with_J_everywhere": 0,
+  "degree_value_sets": [
+   [
+    3
+   ]
+  ]
+ }
+]

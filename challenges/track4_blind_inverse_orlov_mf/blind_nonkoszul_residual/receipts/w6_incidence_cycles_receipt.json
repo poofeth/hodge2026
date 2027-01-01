@@ -1,0 +1,160 @@
+{
+ "verifier": "verify_w6_incidence_cycles.py",
+ "hypothesis": "H3.1 effective Conte-Murre cycle extraction on W_6 subset P(1^5, 2)",
+ "checks_total": 19,
+ "checks_passed": 19,
+ "p": 251,
+ "headline": {
+  "rank_weighted_CI_span": 4,
+  "rank_CI_span_plus_residual": 5,
+  "strict_increase": true,
+  "dim_R12": 1751,
+  "x5_odd_dim_equals_h22prim_W6": 730,
+  "residual_surface": "R = V(w_0, w_1, w_2, D), deg (4, 4, 3, 5), Betti 1 4 6 3, rank 7 MF",
+  "mirror_scalar": 1,
+  "conic_pencil_free": false,
+  "conic_through_point_jacobian_rank": 8
+ },
+ "class_support": {
+  "ci_00": {
+   "nonzero": 727,
+   "x5_odd": 727,
+   "x5_even": 0
+  },
+  "ci_01": {
+   "nonzero": 727,
+   "x5_odd": 727,
+   "x5_even": 0
+  },
+  "ci_10": {
+   "nonzero": 727,
+   "x5_odd": 727,
+   "x5_even": 0
+  },
+  "ci_11": {
+   "nonzero": 727,
+   "x5_odd": 727,
+   "x5_even": 0
+  },
+  "residual_R": {
+   "nonzero": 127,
+   "x5_odd": 127,
+   "x5_even": 0
+  },
+  "mirror_R2": {
+   "nonzero": 127,
+   "x5_odd": 127,
+   "x5_even": 0
+  },
+  "random": {
+   "nonzero": 1740,
+   "x5_odd": 727,
+   "x5_even": 1013
+  }
+ },
+ "data_sha256": {
+  "w6_conic_incidence_p251.json": "4b6a3a20a1e3dae2595346763589b83ca04cc5b3fbd8da5d95cfd42eacb01e32",
+  "w6_incidence_classes_p251.json": "8849c747197973b272a0fd843e9a45d2f0d296790eb8dfa87cf0606dfb847267",
+  "w6_incidence_construction_p251.json": "c03a8a0abc02874ed23a24c2145207bdc253db39fad24ed6c9963564d11dd02e",
+  "w6_mirror_residual_p251.json": "baed5143df472bfda838438c7de65d38691933e1d90b2743a102a484e17376f7",
+  "w6_nontau_control_p251.json": "f3a721bf8636ad4eef258724dff7eef47586c1100789a5e4499a20ff6004ae46"
+ },
+ "elapsed_s": 50.4,
+ "results": [
+  {
+   "check": "W1_reflection_family_non_fermat_non_dwork",
+   "pass": true,
+   "detail": "119 monomials, 74 with >= 3 variables, 6 pure powers, family size 119"
+  },
+  {
+   "check": "W2_smooth_macaulay_tower",
+   "pass": true,
+   "detail": "smooth=True, dim R12=1751, dim R25=0"
+  },
+  {
+   "check": "W3_weighted_hodge_numbers_156_730_156",
+   "pass": true,
+   "detail": "(h31, h22prim, h13) = (156, 730, 156)"
+  },
+  {
+   "check": "W4_four_weighted_CI_surfaces_on_X_tau_stable",
+   "pass": true,
+   "detail": "4 surfaces, ideal membership True, tau stable True, rank 4 MF True"
+  },
+  {
+   "check": "W5_reduced_rank7_nonkoszul_MF_betti_1_4_6_3",
+   "pass": true,
+   "detail": "A B = F I_7 True, degrees A [1, 2, 3, 4, 5] B [2, 3, 4, 5], cancelled 0, d1 d2 = 0 True, d2 d3 = 0 True, Betti (1,4,6,3) True"
+  },
+  {
+   "check": "W5b_I_R_has_four_minimal_generators_not_a_CI",
+   "pass": true,
+   "detail": "generator degrees [4, 4, 3, 5], projective dimension 3, so not a complete intersection"
+  },
+  {
+   "check": "W5c_koszul_strata_configuration",
+   "pass": true,
+   "detail": "planting the weighted CI forces the deformation term D h to vanish (h = 0): F in (u) True, F in (w) True, F in (w, D) True; so on this X the Koszul surface Z_1 = V(u) and the linking complete intersection V(w) also lie on X, and R is the residual non complete intersection surface of that linkage"
+  },
+  {
+   "check": "W2b_R12_tau_graded_split_730",
+   "pass": true,
+   "detail": "dim R12 1751, x5-odd 730 = h22prim(W_6), x5-even 1021"
+  },
+  {
+   "check": "W6_all_cycle_classes_lie_in_R12_tau_plus",
+   "pass": true,
+   "detail": "{'ci_00': {'nonzero': 727, 'x5_odd': 727, 'x5_even': 0}, 'ci_01': {'nonzero': 727, 'x5_odd': 727, 'x5_even': 0}, 'ci_10': {'nonzero': 727, 'x5_odd': 727, 'x5_even': 0}, 'ci_11': {'nonzero': 727, 'x5_odd': 727, 'x5_even': 0}, 'residual_R': {'nonzero': 127, 'x5_odd': 127, 'x5_even': 0}, 'mirror_R2': {'nonzero': 127, 'x5_odd': 127, 'x5_even': 0}}"
+  },
+  {
+   "check": "W7_residual_class_strictly_beyond_weighted_CI_span",
+   "pass": true,
+   "detail": "rank(weighted CI span) = 4 < rank(span + [R]) = 5 inside R(F)_12^(tau = +1)"
+  },
+  {
+   "check": "W8_mirror_residual_surface_same_class",
+   "pass": true,
+   "detail": "mirror rank 7 MF True, deg v [4, 4, 4], [R_2] = 1 * [R], joint rank 1"
+  },
+  {
+   "check": "W9_weighted_conic_pencil_inside_S_non_free",
+   "pass": true,
+   "detail": "G(L, Q) == 0 for all 5 members True, inside I_S True, through-point Jacobian ranks [8, 8, 8, 8, 8] (free would need 12), swept surface is S of degree 2"
+  },
+  {
+   "check": "W10_cpp_kernel_accepts_rank7_against_R_class",
+   "pass": true,
+   "detail": "{'status': 'PASS', 'total_rank': 7, 'c_scale': 1, 'r12_mismatches': 0}"
+  },
+  {
+   "check": "N6_cpp_kernel_rejects_wrong_target",
+   "pass": true,
+   "detail": "FAIL"
+  },
+  {
+   "check": "N1_corrupted_MF_entry_rejected",
+   "pass": true,
+   "detail": "A B != F I_7 after one coefficient bump"
+  },
+  {
+   "check": "N2_non_tau_plane_has_x5_even_support",
+   "pass": true,
+   "detail": "single plane x5-even support 1018 and 1018, tau symmetrized pair 0 even / 729 odd"
+  },
+  {
+   "check": "N3_perturbed_CI_datum_breaks_incidence",
+   "pass": true,
+   "detail": "F is no longer in (l_1 + x_0, l_2, x_5^2 - q)"
+  },
+  {
+   "check": "N4_random_form_raises_rank_but_fails_tau_test",
+   "pass": true,
+   "detail": "rank with a random degree 12 form 5, its x5-even support 1013 (a genuine tau even cycle class must have 0)"
+  },
+  {
+   "check": "N5_corrupted_conic_breaks_incidence",
+   "pass": true,
+   "detail": "G(L', Q) != 0"
+  }
+ ]
+}

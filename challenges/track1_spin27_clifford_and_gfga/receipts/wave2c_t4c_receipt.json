@@ -4,7 +4,7 @@
   "all_passed": true,
   "checks_passed": 9,
   "checks_total": 9,
-  "total_elapsed_sec": 49.5491,
+  "total_elapsed_sec": 27.4351,
   "results": {
     "check_1a_fourplane_and_u24_obstruction": {
       "status": "PASS",
@@ -68,7 +68,7 @@
         "off_zero": true,
         "off_nonzero_pairs": 0
       },
-      "elapsed_sec": 2.1071
+      "elapsed_sec": 1.0784
     },
     "check_1b_hyperholomorphic_and_wedge2_spectrum": {
       "status": "PASS",
@@ -179,7 +179,7 @@
         }
       },
       "U72_quaternionic_commutant_pairing_zero": true,
-      "elapsed_sec": 0.1338
+      "elapsed_sec": 0.0861
     },
     "check_1c_bott_periodicity_quotient_ceiling": {
       "status": "PASS",
@@ -210,7 +210,7 @@
       ],
       "E6_E7_is_division_algebra_H": true,
       "planted_control_d5_idempotent_rank": 8,
-      "elapsed_sec": 9.517
+      "elapsed_sec": 5.99
     },
     "check_1d_hopf_leakage_and_step_depth_floors": {
       "status": "PASS",
@@ -280,7 +280,7 @@
           "words": []
         }
       },
-      "elapsed_sec": 0.1052
+      "elapsed_sec": 0.0665
     },
     "check_1e_constructive_5of7_herm2c_reduction_and_f4": {
       "status": "PASS",
@@ -313,7 +313,7 @@
       },
       "F4_ch2_ch4_ch6_B1B2B3_invariant": true,
       "F4_planted_fault_ch4_nonzero_coords": 80,
-      "elapsed_sec": 37.5147
+      "elapsed_sec": 20.0655
     },
     "check_2a_t9_invariants_isometries_and_clifford": {
       "status": "PASS",
@@ -495,7 +495,7 @@
       },
       "explicit_9x9_isometry_T9_to_V9_2": true,
       "even_clifford_isomorphism_bivectors_checked": 36,
-      "elapsed_sec": 0.0975
+      "elapsed_sec": 0.0553
     },
     "check_2b_artsemyeu_explicit_embeddings_and_controls": {
       "status": "PASS",
@@ -542,7 +542,7 @@
         "rank_V5": 7,
         "rank_T9": 9
       },
-      "elapsed_sec": 0.0535
+      "elapsed_sec": 0.0444
     },
     "check_2c_openai_sept30_rank8_wall_and_nl_divisors": {
       "status": "PASS",
@@ -587,7 +587,7 @@
         },
         "unreachable_even_with_Artsemyeu_similarities": true
       },
-      "elapsed_sec": 0.0072
+      "elapsed_sec": 0.0231
     },
     "check_2d_residual_mumford_curve_and_four_barriers": {
       "status": "PASS",
@@ -645,7 +645,7 @@
         "max_a_b0": 4,
         "misses_det_T9_at_b9": true
       },
-      "elapsed_sec": 0.0126
+      "elapsed_sec": 0.0246
     }
   }
 }

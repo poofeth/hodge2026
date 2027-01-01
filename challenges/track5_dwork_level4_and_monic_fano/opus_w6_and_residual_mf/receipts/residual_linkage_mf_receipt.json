@@ -17,7 +17,7 @@
   "residual_mf_A4_disjoint_222_223_p251.json": "0c03536dcf7e5c37832a95bb46d7b4a0e78c5085cd70a9f6f481936e919c3300",
   "residual_classes_A4_disjoint_222_223_p251.json": "ae49daaf79f19b44511790ba05695ae1dda64fe7f8375b853d2f47c20f532187"
  },
- "elapsed_s": 10.9,
+ "elapsed_s": 8.1,
  "results": [
   {
    "check": "R1_bilinear_form_and_adjugate",

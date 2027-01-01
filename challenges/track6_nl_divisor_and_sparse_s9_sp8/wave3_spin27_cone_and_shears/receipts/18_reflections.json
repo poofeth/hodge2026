@@ -1,0 +1,115 @@
+{
+  "gaussian_squared_minor_sums": [
+    1,
+    384,
+    59136,
+    4730880,
+    212889600,
+    5449973760,
+    76299632640,
+    523197480960,
+    1307993702400
+  ],
+  "forced_alpha": [
+    "1",
+    "1",
+    "12/11",
+    "72/55",
+    "96/55",
+    "144/55",
+    "1728/385",
+    "3456/385",
+    "41472/1925"
+  ],
+  "dimensions": {
+    "0": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1": [
+      6,
+      30,
+      0,
+      0,
+      0
+    ],
+    "2": [
+      56,
+      180,
+      100,
+      0,
+      0
+    ],
+    "3": [
+      126,
+      630,
+      350,
+      70,
+      0
+    ],
+    "4": [
+      210,
+      840,
+      600,
+      105,
+      9
+    ],
+    "5": [
+      126,
+      630,
+      350,
+      70,
+      0
+    ],
+    "6": [
+      56,
+      180,
+      100,
+      0,
+      0
+    ],
+    "7": [
+      6,
+      30,
+      0,
+      0,
+      0
+    ],
+    "8": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "ranks_by_layer": [
+    1,
+    36,
+    276,
+    896,
+    1290,
+    896,
+    276,
+    36,
+    1
+  ],
+  "total_distinct_floor": 3708,
+  "design": {
+    "generators": 10,
+    "quartic_monomials": 330,
+    "invariant_dimension": 1,
+    "fourth_moment": "3/2",
+    "maximal_line_mass": "10/9",
+    "primitive_E8_h_times_bottom_multiplicity_at_least": "72/5"
+  },
+  "controls": [
+    "Gamma shape shifted by one",
+    "one isotropic direction omitted",
+    "only three active axes",
+    "E8 product 14 with norm four line"
+  ]
+}

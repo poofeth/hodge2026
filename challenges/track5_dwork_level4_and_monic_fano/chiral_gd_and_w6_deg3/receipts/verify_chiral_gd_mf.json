@@ -1,0 +1,97 @@
+{
+ "checks": {
+  "A_rank_floor_theorem": {
+   "passed": true,
+   "detail": {
+    "all_passed": true,
+    "checks": {
+     "T0_isotypic_census": true,
+     "T1_products_one_sixth_power": true,
+     "T3_rectangle_lemma": true,
+     "T4_no_repeat_character": true,
+     "T5_counting_r_ge_16_multiplicity_free": true,
+     "T7_controls_koszul32_family1": true
+    }
+   },
+   "elapsed_s": 0.6
+  },
+  "B_latin_certificates": {
+   "passed": true,
+   "detail": {
+    "commuting_fpf_involution_pairs_with_fpf_product_on_6_points": 0,
+    "rank6_reduced_latin_squares": 9408,
+    "rank6_with_property": 0,
+    "rank7_class_is_latin_with_223_quotients": true,
+    "rank7_hole_2cycle_pairs_per_symbol": [
+     24,
+     24,
+     24,
+     24,
+     24,
+     24,
+     24
+    ],
+    "rank8_zero_hole_latin_squares": 32,
+    "rank8_all_degrees_3": true
+   },
+   "elapsed_s": 0.0
+  },
+  "C_biplane16_fermat_chiral": {
+   "passed": true,
+   "detail": {
+    "checks": {
+     "at_least_one_biplane_with_valid_symbols": true,
+     "no_degree_assignment_with_jacobian_cells": true,
+     "fermat_rank16_mf_exists": true
+    },
+    "degree_value_sets": [
+     [
+      3
+     ]
+    ],
+    "lam_0_nonzero_all_primes": true,
+    "minimal_2_power": 2,
+    "distinct_row_types": 16
+   },
+   "elapsed_s": 3.2
+  },
+  "D_resolvent_split_surfaces": {
+   "passed": true,
+   "detail": {
+    "exact_identity_checks": 7,
+    "planted_random_sextic_disc_nonsquare": true,
+    "resolvent_receipt_all_passed": true,
+    "modp_counts_kappa1": {
+     "13": {
+      "square": 173,
+      "nonsquare": 0,
+      "zero": 27
+     },
+     "31": {
+      "square": 190,
+      "nonsquare": 0,
+      "zero": 10
+     },
+     "61": {
+      "square": 195,
+      "nonsquare": 0,
+      "zero": 5
+     },
+     "73": {
+      "square": 192,
+      "nonsquare": 0,
+      "zero": 8
+     },
+     "1009": {
+      "square": 199,
+      "nonsquare": 0,
+      "zero": 1
+     }
+    }
+   },
+   "elapsed_s": 0.0
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 3.8
+}

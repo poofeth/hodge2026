@@ -1,0 +1,177 @@
+{
+  "thread": "w2d_t5_carbon_guillera_v0_and_rigid426_asym",
+  "model": "Gemini 4 Carbon (High)",
+  "overall_status": "PASS",
+  "total_elapsed_s": 137.8966,
+  "python_executable": "/opt/anaconda3/bin/python3",
+  "problem1_guillera_v0_h2": {
+    "status": "PASS",
+    "elapsed_s": 0.3887,
+    "guillera_series_abs_err": "5E-74",
+    "omega_prime": [
+      -43,
+      82,
+      -102,
+      58,
+      -13
+    ],
+    "self_intersection": 4104,
+    "true_de_rham_formula": "25*Res(Omega_0/F) + 2100*Res(u*Omega_0/F^2) + 26600*Res(u^2*Omega_0/F^3)",
+    "true_de_rham_alignment_err": "3.87677018687611842170556427255897803075016448758500631106991931588978728521E-30",
+    "planted_fault_fable_formula": "81*Res(Omega_0/F) - 560*Res(u*Omega_0/F^2) + 26600*Res(u^2*Omega_0/F^3)",
+    "planted_fault_fable_alignment_err": "1.05507635630307582919618939063318786729870317846681001802824859965458991405",
+    "lam_53_jac12_generators_annihilated": 4752,
+    "planted_fault_lam_2_failures_caught": 42,
+    "split_primes_verified": {
+      "109_inert_caught": "Legendre(19,109) = -1",
+      "31": "PASS_4752_ZERO",
+      "61": "PASS_4752_ZERO",
+      "67": "PASS_4752_ZERO",
+      "73": "PASS_4752_ZERO",
+      "127": "PASS_4752_ZERO"
+    },
+    "x03_triple_squares_at_m25": {
+      "25_minus_24": 1,
+      "25_minus_9": 16,
+      "25_minus_neg24": 49,
+      "eisenstein_norm_25_9omega": 931
+    },
+    "hasse_minkowski_19adic_primitive_solutions": 0,
+    "klein_jacobi_psl2f5_disc_class": "5 * square (verified on 5 exact fibres)",
+    "imprimitive_222_caseA_disc_class": "-3 * square (verified exact formula at W=10)"
+  },
+  "problem2_breaking_304_ceiling_h4a": {
+    "status": "PASS",
+    "elapsed_s": 137.4945,
+    "prime": 13,
+    "field_extension": "F_13[t]/(t^3 - 2)",
+    "F_term_count": 432,
+    "catalecticant_ranks": [
+      6,
+      21,
+      56
+    ],
+    "planted_fault_fermat_catalecticants": [
+      6,
+      6,
+      6
+    ],
+    "lie_aut_dim": 0,
+    "covariant_centralizer_dim": 1,
+    "geometric_aut_trivial": true,
+    "planted_fault_involution_centralizer_dim": 2,
+    "exhaustive_fp_plane_count": 0,
+    "exhaustive_gr36_f13_planes_tested": 11561414060,
+    "fp_plane_sweep_s": 0.0366,
+    "planted_fault_fp_plane_count": 1,
+    "weil_12x12_mf_count": 68,
+    "symbolic_12x12_mf_exact_count": 3,
+    "kl_24x24_supertrace_to_tr_det_ratio_mod13": 12,
+    "mf_verification_s": 45.3514,
+    "jacobian_ring_R0_to_R25": [
+      1,
+      6,
+      21,
+      56,
+      126,
+      246,
+      426,
+      666,
+      951,
+      1246,
+      1506,
+      1686,
+      1751,
+      1686,
+      1506,
+      1246,
+      951,
+      666,
+      426,
+      246,
+      126,
+      56,
+      21,
+      6,
+      1,
+      0
+    ],
+    "smooth_over_F13_bar": true,
+    "planted_fault_nodal_rejected": true,
+    "jacobian_ring_build_s": 70.5326,
+    "mf_obstruction_law_verified": true,
+    "orbit1_H_P_rank": 57,
+    "certified_rank_H_P": 390,
+    "target_ambient_R6_dim": 426,
+    "prior_8pair_plane_ceiling": 304,
+    "surplus_above_304_ceiling": 86,
+    "effective_deformation_moduli_E_total": 71,
+    "excess_internal_moduli_e_proj": 36,
+    "kl_and_hessian_s": 81.5847,
+    "uncoupled_surface_capacity_table": [
+      {
+        "surface": "Plane P^2 (deg 1)",
+        "h": 28,
+        "e": 9,
+        "k_max": 16,
+        "cap": 304
+      },
+      {
+        "surface": "(1,1,2) Quadric (deg 2)",
+        "h": 49,
+        "e": 17,
+        "k_max": 9,
+        "cap": 288
+      },
+      {
+        "surface": "Veronese nu_2(P^2) (deg 4)",
+        "h": 91,
+        "e": 27,
+        "k_max": 5,
+        "cap": 320
+      },
+      {
+        "surface": "Bordiga 3x4 det (deg 6)",
+        "h": 110,
+        "e": 36,
+        "k_max": 4,
+        "cap": 296
+      },
+      {
+        "surface": "Del Pezzo dP_5 (deg 5)",
+        "h": 106,
+        "e": 35,
+        "k_max": 4,
+        "cap": 284
+      },
+      {
+        "surface": "7x7 linear Pfaffian (deg 14)",
+        "h": 203,
+        "e": 63,
+        "k_max": 2,
+        "cap": 280
+      },
+      {
+        "surface": "(2,2,3) CI (deg 12)",
+        "h": 182,
+        "e": 76,
+        "k_max": 2,
+        "cap": 212
+      },
+      {
+        "surface": "(3,3,3) CI (deg 27)",
+        "h": 274,
+        "e": 136,
+        "k_max": 1,
+        "cap": 138
+      },
+      {
+        "surface": "6x6 quadric Pfaffian (deg 20)",
+        "h": 308,
+        "e": 126,
+        "k_max": 1,
+        "cap": 182
+      }
+    ]
+  }
+}

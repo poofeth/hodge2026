@@ -1,0 +1,158 @@
+{
+  "polarization_grid": 1296,
+  "example_lambda": "16/25",
+  "curved_wall_crossings": [
+    {
+      "t": "0",
+      "lift": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "-7/24"
+      ],
+      "signs": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "t": "1",
+      "lift": [
+        "5/4",
+        "1",
+        "0",
+        "0",
+        "-4/3"
+      ],
+      "signs": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "t": "-1",
+      "lift": [
+        "-5/4",
+        "1",
+        "0",
+        "0",
+        "-4/3"
+      ],
+      "signs": [
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "t": "1/3",
+      "lift": [
+        "5/12",
+        "1",
+        "0",
+        "0",
+        "-11/27"
+      ],
+      "signs": [
+        -1,
+        0,
+        1
+      ]
+    }
+  ],
+  "determinant_rank": 3,
+  "inertias": 45,
+  "unit_changes": 317,
+  "grade_windows": [
+    {
+      "width": 8,
+      "positive_side": [
+        6
+      ],
+      "indefinite_side": [
+        4
+      ],
+      "common": []
+    },
+    {
+      "width": 9,
+      "positive_side": [
+        6,
+        7
+      ],
+      "indefinite_side": [
+        4,
+        5
+      ],
+      "common": []
+    },
+    {
+      "width": 10,
+      "positive_side": [
+        6,
+        7,
+        8
+      ],
+      "indefinite_side": [
+        4,
+        5,
+        6
+      ],
+      "common": [
+        6
+      ]
+    },
+    {
+      "width": 11,
+      "positive_side": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "indefinite_side": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "common": [
+        6,
+        7
+      ]
+    },
+    {
+      "width": 12,
+      "positive_side": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "indefinite_side": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "common": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "required_width_some_chamber": 10,
+  "required_occupied_grades": 11,
+  "controls": [
+    "mixed entry deleted from determinant",
+    "quaternionic plane with lambda zero",
+    "positive trace substituted for definiteness",
+    "width nine tested on both sides"
+  ]
+}

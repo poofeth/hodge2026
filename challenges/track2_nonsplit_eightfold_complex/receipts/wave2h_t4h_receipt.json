@@ -1,0 +1,759 @@
+{
+  "frontier1": {
+    "1a_3d_ray_pullbacks_ordered_web_and_5term_chW_complex": {
+      "e_omega_pullback_max_err": 2.220446049250313e-16,
+      "e_omega_ray_gram_dets": {
+        "u1_plus_u2": 4.0,
+        "u1_plus_u2_plus_u3": 12.0,
+        "u1_plus_u3": 2.0,
+        "u2_plus_u3": 6.0
+      },
+      "expanded_5term_complex_E_star": {
+        "K_base_face_ranks": [
+          11,
+          7,
+          11
+        ],
+        "K_base_rk": 22,
+        "M_int_negative_twists": 277,
+        "M_int_nonzero_twists": 565,
+        "M_int_positive_twists": 288,
+        "ch_scale_lcm": "4618336913735941186560000",
+        "expanded_A_X_BT_nonzero": {
+          "v1_k14": 0,
+          "v1_k23": 0,
+          "v2_k14": 0,
+          "v2_k23": 0
+        },
+        "expanded_Aa_slopes": 130,
+        "expanded_Ab_slopes": 144,
+        "expanded_nonzero_ch625_count": 4,
+        "nilpotent_truncation_order": 6,
+        "planted_fault_single_entry_A_X_BT_nonzero": {
+          "v1_k14": 208,
+          "v1_k23": 208,
+          "v2_k14": 208,
+          "v2_k23": 208
+        }
+      },
+      "positive_cone_25x16_witness": {
+        "ch_scale_c": 96,
+        "max_abs_entry": 216,
+        "nonzero_ch625_count": 4,
+        "nonzero_entries": 108
+      },
+      "strictly_ordered_totally_positive_web25_ord_rank": 25
+    },
+    "1b_distinct_ray_4term_theta_complex_and_indecomposability": {
+      "face_kernel_dims": {
+        "F12_24_vs_33": [
+          6,
+          11
+        ],
+        "F13_23_vs_23": [
+          5,
+          7
+        ],
+        "F23_33_vs_24": [
+          6,
+          11
+        ]
+      },
+      "theta_associativity_E_i": 2.220446049250313e-16,
+      "theta_associativity_E_omega": 3.3306690738754696e-16,
+      "theta_pointwise_mult_err_E_i": 3.2023728339893768e-15,
+      "theta_pointwise_mult_err_E_omega": 2.7203650143515583e-16,
+      "variants": {
+        "K2_11_7_11": {
+          "K1_to_K2_full_row_ranks": [
+            11,
+            7,
+            11
+          ],
+          "K_ranks": [
+            1,
+            7,
+            29,
+            1
+          ],
+          "dim_End_theta_exact": 1,
+          "eqs_d2_shape": [
+            46,
+            94
+          ],
+          "face_ranks": [
+            11,
+            7,
+            11
+          ],
+          "min_edge_block_norm": 0.163996,
+          "null_d2": 57,
+          "planted_fault_face12_sign_flip_err_d1d0": 9.044245,
+          "pointwise_checks": [
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                22,
+                0
+              ],
+              "err_d1d0": 3.204296758965566e-15,
+              "err_d2d1": 2.1620862982352715e-15
+            },
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                22,
+                0
+              ],
+              "err_d1d0": 2.980567609834353e-14,
+              "err_d2d1": 1.1691128165458814e-14
+            }
+          ],
+          "rk_d2": 37
+        },
+        "K2_7_7_7": {
+          "K1_to_K2_full_row_ranks": [
+            7,
+            7,
+            7
+          ],
+          "K_ranks": [
+            1,
+            7,
+            21,
+            1
+          ],
+          "dim_End_theta_exact": 1,
+          "eqs_d2_shape": [
+            46,
+            70
+          ],
+          "face_ranks": [
+            7,
+            7,
+            7
+          ],
+          "min_edge_block_norm": 0.294108,
+          "null_d2": 33,
+          "planted_fault_face12_sign_flip_err_d1d0": 5.936431,
+          "pointwise_checks": [
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                14,
+                0
+              ],
+              "err_d1d0": 3.204296758965566e-15,
+              "err_d2d1": 1.0589488703990707e-15
+            },
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                14,
+                0
+              ],
+              "err_d1d0": 2.980567609834353e-14,
+              "err_d2d1": 1.5773966383132088e-14
+            }
+          ],
+          "rk_d2": 37
+        },
+        "K2_8_7_8": {
+          "K1_to_K2_full_row_ranks": [
+            8,
+            7,
+            8
+          ],
+          "K_ranks": [
+            1,
+            7,
+            23,
+            1
+          ],
+          "dim_End_theta_exact": 1,
+          "eqs_d2_shape": [
+            46,
+            76
+          ],
+          "face_ranks": [
+            8,
+            7,
+            8
+          ],
+          "min_edge_block_norm": 0.241691,
+          "null_d2": 39,
+          "planted_fault_face12_sign_flip_err_d1d0": 9.044245,
+          "pointwise_checks": [
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "err_d1d0": 3.204296758965566e-15,
+              "err_d2d1": 9.463881510977149e-16
+            },
+            {
+              "cohomology_dims": [
+                0,
+                0,
+                16,
+                0
+              ],
+              "err_d1d0": 2.980567609834353e-14,
+              "err_d2d1": 1.3287501794109078e-14
+            }
+          ],
+          "rk_d2": 37
+        }
+      }
+    },
+    "1c_third_order_massey_m3_and_allchannel_joint_nullity": {
+      "allchannel_36eq_joint_theta_variants": {
+        "K2_11_7_11": {
+          "generic_d2_sol_max_m3": 0.14776,
+          "joint_nullity": 24,
+          "joint_shape": [
+            82,
+            94
+          ],
+          "joint_sol_d2_face_norms_F12_F13_F23": [
+            0.454184,
+            0.709654,
+            0.849644
+          ],
+          "joint_sol_ptwise_err_d2d1": 1.1631705747361533e-15,
+          "joint_sol_res_allchannel_m3": 3.920882615838194e-17,
+          "joint_sol_res_delta2": 1.457167719820518e-16,
+          "rk_joint": 70,
+          "three_face_connected": true
+        },
+        "K2_7_7_7": {
+          "generic_d2_sol_max_m3": 0.15725,
+          "joint_nullity": 2,
+          "joint_shape": [
+            82,
+            70
+          ],
+          "joint_sol_d2_face_norms_F12_F13_F23": [
+            0.0,
+            1.009957,
+            0.0
+          ],
+          "joint_sol_ptwise_err_d2d1": 2.555186391236927e-15,
+          "joint_sol_res_allchannel_m3": 6.443581341496258e-17,
+          "joint_sol_res_delta2": 1.8390606327608193e-16,
+          "rk_joint": 68,
+          "three_face_connected": false
+        },
+        "K2_8_7_8": {
+          "generic_d2_sol_max_m3": 0.138383,
+          "joint_nullity": 7,
+          "joint_shape": [
+            82,
+            76
+          ],
+          "joint_sol_d2_face_norms_F12_F13_F23": [
+            0.230975,
+            1.039157,
+            0.848596
+          ],
+          "joint_sol_ptwise_err_d2d1": 2.015512790662238e-15,
+          "joint_sol_res_allchannel_m3": 8.875322376530494e-17,
+          "joint_sol_res_delta2": 1.9438243466659178e-16,
+          "rk_joint": 69,
+          "three_face_connected": true
+        }
+      },
+      "distinct_ray_2step_phi_minus_sign_max": 4.731965572696658e-16,
+      "distinct_ray_2step_phi_plus_sign_max": 3.729332720133742e-16,
+      "koszul_3cube_control_m3_abs": {
+        "v1_k14": 3.7367087251761353e-17,
+        "v1_k23": 5.551115123125783e-17,
+        "v2_k14": 1.4304896245381992e-17,
+        "v2_k23": 8.326672684688674e-17
+      },
+      "nonkoszul_3cube_max_phi2step": 5.551115123125783e-16,
+      "nonkoszul_3step_path_threshold": {
+        "k2": {
+          "null": 0,
+          "rk": 2
+        },
+        "k3": {
+          "null": 0,
+          "rk": 3
+        },
+        "k4": {
+          "null": 0,
+          "rk": 4
+        },
+        "k5": {
+          "null": 0,
+          "rk": 5
+        },
+        "k6": {
+          "null": 1,
+          "rk": 5
+        }
+      },
+      "nonkoszul_6path_m3_max_res": 4.355503409735122e-16,
+      "nonkoszul_unbalanced_m3_v1k23_v2k23_v1k14_v2k14": [
+        6.561435,
+        4.726123,
+        0.925223,
+        0.670329
+      ],
+      "planted_fault_6path_eps_sign_flip_min_res": 0.019476,
+      "sylvester_4d_Theta_ex_max_err": 2.6704106533610963e-15
+    }
+  },
+  "frontier2": {
+    "2a_nonbinary_block_schur_bott_hierarchy_and_5of7_escape": {
+      "a2_x_a2_K_rot_WL_sweep_5x5_eigs": {
+        "WL_0": [
+          -11.735848,
+          4.893247,
+          4.893247,
+          4.969543,
+          4.969543
+        ],
+        "WL_2": [
+          -0.0,
+          4.0,
+          4.0,
+          7.142857,
+          7.142857
+        ],
+        "WL_4": [
+          4.299069,
+          4.299069,
+          4.299069,
+          8.091846,
+          8.091846
+        ]
+      },
+      "a2_x_a2_uncoupled_active_5x5_eigs": [
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "bott_periodicity_block_stabilizer_hierarchy": {
+        "m1": {
+          "algebraic_null_ceiling": "4/7",
+          "complex_rep_dim": 4,
+          "stabilizer_dim_sp2m_plus_R": 11
+        },
+        "m2": {
+          "algebraic_null_ceiling": "5/7",
+          "complex_rep_dim": 8,
+          "stabilizer_dim_sp2m_plus_R": 37
+        },
+        "m3": {
+          "algebraic_null_ceiling": "5/7",
+          "complex_rep_dim": 12,
+          "stabilizer_dim_sp2m_plus_R": 79
+        },
+        "m4": {
+          "algebraic_null_ceiling": "7/7",
+          "complex_rep_dim": 16,
+          "stabilizer_dim_sp2m_plus_R": 137
+        }
+      },
+      "chart2_clifford_lie_dims_k1_to_k7": {
+        "k1": 1,
+        "k2": 3,
+        "k3": 6,
+        "k4": 10,
+        "k5": 15,
+        "k6": 21,
+        "k7": 28
+      },
+      "cube_md_binary_baseline": {
+        "active_5x5_eigs": [
+          0.0,
+          0.0,
+          1064.57143,
+          1064.57143,
+          1712.57143
+        ],
+        "total_null_of_7": 4
+      },
+      "cycle_md_m2_coupled_7x7_eigs": {
+        "coupled_05_i_JxJ": [
+          -0.0,
+          5.51541,
+          6.32936,
+          8.32324,
+          8.88409,
+          10.89596,
+          10.89596
+        ],
+        "uncoupled": [
+          0.0,
+          2.0,
+          2.81386,
+          5.68614,
+          7.5,
+          7.5,
+          7.5
+        ]
+      },
+      "explicit_so6_in_sp4_m2_dim": 15,
+      "m4_D4_single_site_5of7_escape": {
+        "active_5x5_eigs": [
+          -0.0,
+          -0.0,
+          -0.0,
+          2.0,
+          2.0
+        ],
+        "total_null_of_7": 5,
+        "vertices": 48
+      },
+      "m4_D4_x_D4_K_rot_C4_coupled_5x5_eigs": [
+        16.10447,
+        16.10447,
+        16.10447,
+        16.10447,
+        18.71602
+      ],
+      "m4_D4_x_D4_full8D_5of7_escape": {
+        "active_5x5_eigs": [
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          4.0
+        ],
+        "total_null_of_7": 5,
+        "vertices": 2304
+      },
+      "o2_8_K_rot_7x7_eigs": [
+        4.666667,
+        4.666667,
+        4.666667,
+        4.666667,
+        4.666667,
+        8.666667,
+        8.666667
+      ],
+      "planted_fault_non_b2_R4xI2_5x5_eigs": [
+        -4.571429,
+        -4.571429,
+        -4.571429,
+        2.857143,
+        2.857143
+      ]
+    },
+    "2b_twoshell_e8_palindromic_floor_m02_loops_and_level012_solutions": {
+      "exact_infeasibility_proofs": {
+        "dW_in_3_4_7_only": {
+          "inconsistent": true,
+          "rk": 13
+        },
+        "dW_in_3_4_only": {
+          "inconsistent": true,
+          "rk": 10
+        },
+        "s2_s4a_only_min_infeasibility": "4115/24768",
+        "s4_only_min_infeasibility": "231/1376"
+      },
+      "exact_solution_1_sparse_6class_all3orbits": {
+        "gauges": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "line_weights": {
+          "p_s2": "1/15",
+          "p_s4a": "4/45",
+          "p_s4d": "1/45"
+        },
+        "moments": {
+          "P1": 40,
+          "P2": 460,
+          "sum_pW_lam": 160,
+          "sum_pW_lam2": 80
+        },
+        "nonzero_plane_classes": 6,
+        "planes": [
+          {
+            "class_idx": 0,
+            "count": 1280,
+            "d_W": 12,
+            "lambda_W": "0",
+            "m_W_at_min_m0": 2,
+            "p_W": "1/20",
+            "rays_s2_s4a_s4d": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "class_idx": 5,
+            "count": 5760,
+            "d_W": 12,
+            "lambda_W": "1/3",
+            "m_W_at_min_m0": 1,
+            "p_W": "1/40",
+            "rays_s2_s4a_s4d": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "class_idx": 8,
+            "count": 160,
+            "d_W": 12,
+            "lambda_W": "0",
+            "m_W_at_min_m0": 8,
+            "p_W": "1/5",
+            "rays_s2_s4a_s4d": [
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "class_idx": 11,
+            "count": 3840,
+            "d_W": 7,
+            "lambda_W": "4/7",
+            "m_W_at_min_m0": 2,
+            "p_W": "49/2880",
+            "rays_s2_s4a_s4d": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "class_idx": 13,
+            "count": 7680,
+            "d_W": 7,
+            "lambda_W": "4/7",
+            "m_W_at_min_m0": 2,
+            "p_W": "49/2880",
+            "rays_s2_s4a_s4d": [
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "class_idx": 16,
+            "count": 180,
+            "d_W": 4,
+            "lambda_W": "0",
+            "m_W_at_min_m0": 48,
+            "p_W": "2/15",
+            "rays_s2_s4a_s4d": [
+              2,
+              2,
+              0
+            ]
+          }
+        ],
+        "primitive_E8_h1_line_multiplicities": {
+          "m_s2": 96,
+          "m_s4a": 32,
+          "m_s4d": 8
+        },
+        "primitive_E8_h1_min_m0_m8": 5760
+      },
+      "exact_solution_2_9class_s2_s4diag_only": {
+        "gauges": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "line_weights": {
+          "p_s2": "11/93",
+          "p_s4a": "0",
+          "p_s4d": "5/186"
+        },
+        "moments": {
+          "P1": 40,
+          "P2": 460,
+          "sum_pW_lam": 160,
+          "sum_pW_lam2": 80
+        },
+        "nonzero_plane_classes": 9,
+        "planes": [
+          {
+            "class_idx": 0,
+            "count": 1280,
+            "d_W": 12,
+            "lambda_W": "0",
+            "m_W_at_min_m0": 17,
+            "p_W": "51/992",
+            "rays_s2_s4a_s4d": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "class_idx": 1,
+            "count": 3840,
+            "d_W": 12,
+            "lambda_W": "1/6",
+            "m_W_at_min_m0": 4,
+            "p_W": "3/248",
+            "rays_s2_s4a_s4d": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "class_idx": 2,
+            "count": 15360,
+            "d_W": 12,
+            "lambda_W": "1/2",
+            "m_W_at_min_m0": 2,
+            "p_W": "3/496",
+            "rays_s2_s4a_s4d": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "class_idx": 3,
+            "count": 3840,
+            "d_W": 12,
+            "lambda_W": "2/3",
+            "m_W_at_min_m0": 1,
+            "p_W": "3/992",
+            "rays_s2_s4a_s4d": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "class_idx": 10,
+            "count": 11520,
+            "d_W": 7,
+            "lambda_W": "2/7",
+            "m_W_at_min_m0": 8,
+            "p_W": "49/5952",
+            "rays_s2_s4a_s4d": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "class_idx": 14,
+            "count": 2880,
+            "d_W": 4,
+            "lambda_W": "1/2",
+            "m_W_at_min_m0": 80,
+            "p_W": "5/186",
+            "rays_s2_s4a_s4d": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "class_idx": 15,
+            "count": 480,
+            "d_W": 4,
+            "lambda_W": "1",
+            "m_W_at_min_m0": 32,
+            "p_W": "1/93",
+            "rays_s2_s4a_s4d": [
+              2,
+              0,
+              2
+            ]
+          },
+          {
+            "class_idx": 18,
+            "count": 160,
+            "d_W": 3,
+            "lambda_W": "0",
+            "m_W_at_min_m0": 832,
+            "p_W": "39/248",
+            "rays_s2_s4a_s4d": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "class_idx": 19,
+            "count": 960,
+            "d_W": 3,
+            "lambda_W": "2/3",
+            "m_W_at_min_m0": 224,
+            "p_W": "21/496",
+            "rays_s2_s4a_s4d": [
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "primitive_E8_h1_line_multiplicities": {
+          "m_s2": 1408,
+          "m_s4a": 0,
+          "m_s4d": 80
+        },
+        "primitive_E8_h1_min_m0_m8": 47616
+      },
+      "m0_2_triangle_rigidity_and_escapes": {
+        "m0_2_line_looped_2x2_verified": true,
+        "m0_2_loopless_lines_excluded": true,
+        "m0_3_mv_2_loopless_3x3_verified": true,
+        "planted_fault_sign_flip_breaks_trace": true,
+        "s4d_lamhalf_triangle_independent_h_forms_rank": 3
+      },
+      "palindromic_self_dual_integrality": {
+        "asymmetric_m0_2_min_m8": {
+          "h": "4",
+          "m0": 2,
+          "m8": 131072
+        },
+        "global_min_m0_m8_rational_h": {
+          "h": "1",
+          "m0": 7,
+          "m8": 7,
+          "product": 49
+        },
+        "min_m0_m8_product_exact": "1024/25",
+        "min_m0_m8_real_h_integer_floor": 41,
+        "palindromic_h1_min_m0_m8": 7
+      },
+      "planted_fault_p_s2_perturb_violated_eqs": 34,
+      "twoshell_e8_enumeration": {
+        "outgoing_system_rank": 15,
+        "outgoing_system_rows": 191,
+        "plane_classes": 20,
+        "rays": {
+          "s2": 120,
+          "s4_axis": 120,
+          "s4_diag": 960,
+          "total": 1200
+        },
+        "total_planes": 89860
+      }
+    }
+  },
+  "thread": "4h",
+  "wave": "2h"
+}

@@ -1,0 +1,121 @@
+{
+ "checks": {
+  "square_identity_sum": {
+   "passed": true,
+   "deg_in_roots": 30
+  },
+  "square_identity_product": {
+   "passed": true,
+   "deg_in_roots": 60
+  },
+  "tangency_root_is_center_of_mass": {
+   "passed": true
+  },
+  "modp_square_on_B": {
+   "passed": true,
+   "counts": {
+    "13": {
+     "kappa1": {
+      "square": 173,
+      "nonsquare": 0,
+      "zero": 27
+     },
+     "kappa_ctrl": {
+      "square": 166,
+      "nonsquare": 0,
+      "zero": 34
+     },
+     "perturbed": {
+      "square": 93,
+      "nonsquare": 90,
+      "zero": 17
+     }
+    },
+    "31": {
+     "kappa1": {
+      "square": 190,
+      "nonsquare": 0,
+      "zero": 10
+     },
+     "kappa_ctrl": {
+      "square": 189,
+      "nonsquare": 0,
+      "zero": 11
+     },
+     "perturbed": {
+      "square": 86,
+      "nonsquare": 107,
+      "zero": 7
+     }
+    },
+    "61": {
+     "kappa1": {
+      "square": 195,
+      "nonsquare": 0,
+      "zero": 5
+     },
+     "kappa_ctrl": {
+      "square": 196,
+      "nonsquare": 0,
+      "zero": 4
+     },
+     "perturbed": {
+      "square": 85,
+      "nonsquare": 113,
+      "zero": 2
+     }
+    },
+    "73": {
+     "kappa1": {
+      "square": 192,
+      "nonsquare": 0,
+      "zero": 8
+     },
+     "kappa_ctrl": {
+      "square": 194,
+      "nonsquare": 0,
+      "zero": 6
+     },
+     "perturbed": {
+      "square": 103,
+      "nonsquare": 94,
+      "zero": 3
+     }
+    },
+    "1009": {
+     "kappa1": {
+      "square": 199,
+      "nonsquare": 0,
+      "zero": 1
+     },
+     "kappa_ctrl": {
+      "square": 199,
+      "nonsquare": 0,
+      "zero": 1
+     },
+     "perturbed": {
+      "square": 115,
+      "nonsquare": 85,
+      "zero": 0
+     }
+    }
+   }
+  },
+  "modp_perturbed_not_square": {
+   "passed": true
+  }
+ },
+ "all_passed": true,
+ "pair_sum_surface": {
+  "E1": "1/3",
+  "E4(E2,E3,kappa)": "3*E2*E3 - 9*E3**2 - 9*kappa",
+  "e2": "2*E2 + 1/3",
+  "e3": "4*E2/3 + 1/27",
+  "e4": "E2**2 - 12*E2*E3 + 2*E2/9 + 36*E3**2 + E3/3 + 36*kappa",
+  "e5": "E2**2/3 - 4*E2*E3 + 12*E3**2 + E3/9 + 12*kappa",
+  "f_on_Disc_q_zero_factored": "(-T + 2*y1)*(-T + y1 + y3)**2*(-T + y1 + y4)**2*(-T + y3 + y4)",
+  "f_on_R_zero_factored": "(-T + y1 + y2)**2*(-T + y1 + y3)*(-T + y2 + y3)*(-T + y1 + 2*y2 - y3)*(-T + 2*y1 + y2 - y3)"
+ },
+ "flatness_statement": "B_kappa is defined for every kappa (the constraint e_6 = kappa is linear in E4), so the split surfaces form a flat family over the kappa-line; the anti-invariant class [B~] - [iota B~] is a flat section of the irreducible local system V_0 of Hodge type (2,2) at every fibre, hence zero. The resolvent surfaces therefore realise nothing in V_0 at psi = 5/3.",
+ "elapsed_s": 527.2
+}

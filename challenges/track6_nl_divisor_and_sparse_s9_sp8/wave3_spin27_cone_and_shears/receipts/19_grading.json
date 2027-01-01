@@ -1,0 +1,51 @@
+{
+  "commutant": {
+    "omitted_normals": 7,
+    "orthogonal_spatial_products": 64,
+    "active_chart_normals": 5,
+    "symmetric_axes": 36
+  },
+  "widths": {
+    "pencil": [
+      3,
+      17,
+      2,
+      1,
+      5
+    ],
+    "coordinate_subspaces": 256,
+    "signature_histogram": {
+      "0": 70,
+      "1": 56,
+      "2": 28,
+      "3": 8,
+      "4": 1,
+      "-1": 56,
+      "-2": 28,
+      "-3": 8,
+      "-4": 1
+    },
+    "steps": 1024,
+    "shortest_width": 8,
+    "primitive_minimal_width": 9,
+    "primitive_occupied_grades_minimum": 10
+  },
+  "signs": {
+    "two_vertex_weights": [
+      -9,
+      9
+    ],
+    "levels": [
+      0,
+      1
+    ],
+    "norm_squared": 18
+  },
+  "controls": [
+    "tangential contamination on each facet",
+    "double step allowed as one",
+    "one grade removed or displaced",
+    "doubled grading operator",
+    "extra loop breaking the moment equation"
+  ]
+}

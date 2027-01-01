@@ -1,0 +1,59 @@
+{
+  "obstruction_transfer": {
+    "polarized_inputs": 7,
+    "kernel_checks": 7168,
+    "corner_counts": [
+      2304,
+      2304,
+      2304,
+      2304,
+      2304,
+      2304,
+      2304
+    ],
+    "residual_nonzeros": [
+      0,
+      0,
+      2288,
+      2288,
+      2288,
+      0,
+      2296
+    ],
+    "mixed_unhandled_seventh": 2296,
+    "additional_axis": "XJXJ",
+    "twice_bivector": "-JIII",
+    "beta": "-2 JIII"
+  },
+  "integrated_character": {
+    "rank": 124554051584,
+    "rank_with_lines": 124554051612,
+    "ch2_Z": 11811160064,
+    "missing_square_coefficient": 30064771072,
+    "norm_of_line_slope": 32768,
+    "opposite_pairs": 14,
+    "cross": [
+      {
+        "slope": 32768,
+        "off_diagonal_determinant": "1329228000736676036962857191812890625",
+        "rank_floor": 4
+      },
+      {
+        "slope": -32768,
+        "off_diagonal_determinant": "1329228000736676036962857191812890625",
+        "rank_floor": 4
+      }
+    ],
+    "full_rank_lost_variance": "1",
+    "covariance_entries": 1296
+  },
+  "graph_dimension": 6,
+  "seventh_invariant": false,
+  "controls": [
+    "wrong right action sign",
+    "quadratic term omitted",
+    "seventh direction inserted",
+    "singular adjugates removed",
+    "one or two neutral lines removed"
+  ]
+}

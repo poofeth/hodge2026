@@ -8,7 +8,7 @@
  "gap_to_rigid": 122,
  "capacity_bound": "rank <= h - 35 + s - e; here h = 447, s = 0, e = 108 (16 * 9 - 36), so rank <= 304",
  "data_sha256": "7bfc62aeb4f57bf2b00931e540ad309475dab572ed26dbecf71bb2c01f0ca7bb",
- "elapsed_s": 107.6,
+ "elapsed_s": 65.8,
  "results": [
   {
    "check": "W1_eight_weil_restricted_blocks_are_MFs",
@@ -58,7 +58,7 @@
   {
    "check": "W3_original_kernel_eval_PASS",
    "pass": true,
-   "detail": "{'status': 'PASS', 'challenge_id': 'h4', 'p': 251, 'num_blocks': 8, 'total_rank': 64, 'c_scale': 1, 'r12_mismatches': 0, 'elapsed_ms': 74953}"
+   "detail": "{'status': 'PASS', 'challenge_id': 'h4', 'p': 251, 'num_blocks': 8, 'total_rank': 64, 'c_scale': 1, 'r12_mismatches': 0, 'elapsed_ms': 42603}"
   },
   {
    "check": "W7_stored_smooth_rank_304",

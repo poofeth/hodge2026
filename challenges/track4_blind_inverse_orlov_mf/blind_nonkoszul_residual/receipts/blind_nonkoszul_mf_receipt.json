@@ -1,0 +1,311 @@
+{
+ "verifier": "verify_blind_nonkoszul_mf.py",
+ "hypotheses": "H3.2 and H4.2 blind inverse Orlov recovery of non-Koszul rank-7 determinantal-linkage matrix factorizations",
+ "checks_total": 17,
+ "checks_passed": 17,
+ "instances": [
+  "inst1_222_223",
+  "inst3_223_123"
+ ],
+ "blind_input": "only (F_1, P_target); every other item of each instance is hidden",
+ "per_instance": {
+  "inst1_222_223": {
+   "p": 251,
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 17,
+    "5": 89,
+    "6": 276
+   },
+   "hessian_rank": 186,
+   "macaulay_dims": [
+    1,
+    6,
+    21,
+    56,
+    126,
+    246,
+    426,
+    666,
+    951,
+    1246,
+    1506,
+    1686,
+    1751,
+    1686,
+    1506,
+    1246,
+    951,
+    666,
+    426,
+    246,
+    126,
+    56,
+    21,
+    6,
+    1,
+    0
+   ],
+   "annihilator_seconds": 31.5,
+   "anchor_degree": 3,
+   "anchor_dim": 1,
+   "dim_b5_b6_b7": [
+    85,
+    262,
+    612
+   ],
+   "dim_N5": 4,
+   "dim_Q6": 14,
+   "F1_class_in_Q6_is_zero": true,
+   "bD_scan_seconds": 0.4,
+   "bD_first_minor_hits": 126517,
+   "bD_candidates": 1,
+   "bD_verified": 1,
+   "bD_seconds": 6.8,
+   "dim_U_colon": 11,
+   "bS1_inside_colon": true,
+   "dim_V5": 5,
+   "colon_seconds": 0.1,
+   "plane_affine_dim": 5,
+   "plane_L0_rank": 4,
+   "line_dim": 2,
+   "anchor_vanishes_on_line": true,
+   "plane_z_candidates": 1,
+   "plane_found": true,
+   "anchor_equals_l_dot_u": true,
+   "dim_a4_cap_U4": 8,
+   "num_extra_quartics": 2,
+   "D_solve_kernel_dim": 33,
+   "F1_in_I_R": true,
+   "deg_D_from_det_N": 5,
+   "completion_seconds": 0.1,
+   "F1_in_I_R_with_det_N": true,
+   "mf_seconds": 42.1,
+   "E_degrees": {
+    "E1": [
+     4,
+     4,
+     3,
+     5
+    ],
+    "E2": [
+     8,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    "E3": [
+     9,
+     9,
+     9
+    ]
+   },
+   "homotopy_identities": {
+    "last": true,
+    "s2": true
+   },
+   "status": "ok",
+   "total_seconds": 81.3,
+   "wall_seconds": 81.3,
+   "kernel_eval": {
+    "status": "PASS",
+    "total_rank": 7,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "recovered_generator_degrees": [
+    3,
+    4,
+    4,
+    5
+   ],
+   "ideal_dims_recovered": {
+    "3": 1,
+    "4": 8,
+    "5": 34,
+    "6": 104,
+    "7": 254,
+    "8": 529
+   },
+   "ideal_dims_planted": {
+    "3": 1,
+    "4": 8,
+    "5": 34,
+    "6": 104,
+    "7": 254,
+    "8": 529
+   },
+   "ideal_literally_identical": false
+  },
+  "inst3_223_123": {
+   "p": 251,
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 4,
+    "4": 29,
+    "5": 112,
+    "6": 304
+   },
+   "hessian_rank": 158,
+   "macaulay_dims": [
+    1,
+    6,
+    21,
+    56,
+    126,
+    246,
+    426,
+    666,
+    951,
+    1246,
+    1506,
+    1686,
+    1751,
+    1686,
+    1506,
+    1246,
+    951,
+    666,
+    426,
+    246,
+    126,
+    56,
+    21,
+    6,
+    1,
+    0
+   ],
+   "annihilator_seconds": 37.0,
+   "anchor_degree": 3,
+   "anchor_dim": 4,
+   "status": "profile_not_supported",
+   "wall_seconds": 37.0,
+   "planted_generator_degrees": [
+    3,
+    4,
+    5,
+    5
+   ],
+   "planted_mf_raw_rank": 7,
+   "planted_mf_minimal_rank": 6,
+   "planted_mf_entry_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "negative_random_class": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6,
+    "6": 36
+   },
+   "status": "profile_not_supported",
+   "hessian_rank": 426
+  }
+ },
+ "data_sha256": {
+  "inst1_222_223.json": "3de991099d1c06ce5ea956f821cfbf11951a95604f16433ef43b767c1ee52e24",
+  "inst3_223_123.json": "f91c894d1e8654361fff48d118fd8c3ce606f37c3611a0902d7d77a9cb170ae0"
+ },
+ "elapsed_s": 326.0,
+ "results": [
+  {
+   "check": "S0_instances_available",
+   "pass": true,
+   "detail": "2 instances: ['inst1_222_223', 'inst3_223_123']"
+  },
+  {
+   "check": "[inst1_222_223] B1_annihilator_lowest_degree_matches_planted_generator_degree",
+   "pass": true,
+   "detail": "lowest annihilator degree 3, planted generator degrees [3, 4, 4, 5], dim a_3 = 1 >= 1"
+  },
+  {
+   "check": "[inst1_222_223] B1b_main_profile_fingerprint_and_hessian_rank",
+   "pass": true,
+   "detail": "dims {1: 0, 2: 0, 3: 1, 4: 17, 5: 89, 6: 276}, hessian rank 186"
+  },
+  {
+   "check": "[inst1_222_223] B2_anchor_is_the_planted_cubic_generator",
+   "pass": true,
+   "detail": "degree 3, dim 1, matches planted w_2 True"
+  },
+  {
+   "check": "[inst1_222_223] B3_deformation_direction_recovered",
+   "pass": true,
+   "detail": "unique rank-one point in P(N_5), b proportional to the planted b: True, N_5 dim 4, Q_6 dim 14"
+  },
+  {
+   "check": "[inst1_222_223] B4_colon_space_splits_as_u_plus_bS1_plus_u2",
+   "pass": true,
+   "detail": "colon dim 11 = 3 + 6 + 2, joint span 11"
+  },
+  {
+   "check": "[inst1_222_223] B5_plane_in_the_cubic_and_koszul_quadrics_mod_b",
+   "pass": true,
+   "detail": "plane recovered exactly True, u + b S_1 equal (gauge orbit) True, anchor factors as l . u"
+  },
+  {
+   "check": "[inst1_222_223] B6_reconstructed_ideal_matches_planted_hilbert_function",
+   "pass": true,
+   "detail": "generator degrees [3, 4, 4, 5], dims {3: 1, 4: 8, 5: 34, 6: 104, 7: 254, 8: 529}, F_1 inside True, literally the planted ideal False (gauge member)"
+  },
+  {
+   "check": "[inst1_222_223] B7_reduced_rank7_nonkoszul_matrix_factorization",
+   "pass": true,
+   "detail": "rank 7, entry degrees [1, 2, 3, 4, 5], units cancelled 0, Betti [1, 4, 6, 3], A B = B A = F_1 I_7 True"
+  },
+  {
+   "check": "[inst1_222_223] B8_kernel_accepts_blind_factorization_against_P_target",
+   "pass": true,
+   "detail": "kernel says PASS, total rank 7, c_scale 1, mismatches 0"
+  },
+  {
+   "check": "[inst1_222_223] N1_corrupted_entry_rejected",
+   "pass": true,
+   "detail": "A B != F_1 I_7 and kernel says FAIL"
+  },
+  {
+   "check": "[inst1_222_223] N2_wrong_target_class_rejected",
+   "pass": true,
+   "detail": "kernel says FAIL on the monomial target"
+  },
+  {
+   "check": "[inst1_222_223] N4_dropping_any_generator_loses_F1",
+   "pass": true,
+   "detail": "per generator [True, True, True, True]"
+  },
+  {
+   "check": "[inst1_222_223] N5_offgauge_shift_breaks_degree4_intersection",
+   "pass": true,
+   "detail": "gauge member keeps 8 quartics, off-gauge shift keeps 0"
+  },
+  {
+   "check": "[inst3_223_123] B1_annihilator_lowest_degree_matches_planted_generator_degree",
+   "pass": true,
+   "detail": "lowest annihilator degree 3, planted generator degrees [3, 4, 5, 5], dim a_3 = 4 >= 1"
+  },
+  {
+   "check": "[inst3_223_123] B0_offprofile_recorded",
+   "pass": true,
+   "detail": "profile [2, 2, 3] + [1, 2, 3], planted reduced rank 6 (raw 7, entry degrees [0, 1, 2, 3, 4, 5, 6]), cascade status profile_not_supported"
+  },
+  {
+   "check": "N3_random_class_has_no_cubic_anchor",
+   "pass": true,
+   "detail": "status profile_not_supported, annihilator dims {1: 0, 2: 0, 3: 0, 4: 0, 5: 6, 6: 36}, hessian rank 426"
+  }
+ ]
+}
