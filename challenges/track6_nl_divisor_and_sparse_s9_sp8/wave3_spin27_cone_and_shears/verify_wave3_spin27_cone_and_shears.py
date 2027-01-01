@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`127 / 127` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`138 / 138` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -260,6 +260,17 @@ SUITES = [
     "verify_126_vanishing.py",
     "verify_127_outer.py",
     "verify_128_euler.py",
+    "verify_129_defect.py",
+    "verify_130_cuts.py",
+    "verify_131_divisor.py",
+    "verify_132_divisor_test.py",
+    "verify_133_filtrations.py",
+    "verify_134_pfaffian.py",
+    "verify_135_zero_scheme.py",
+    "verify_136_excess.py",
+    "verify_137_surface_lattice.py",
+    "verify_138_normal.py",
+    "verify_139_conormal.py",
 ]
 
 
@@ -504,6 +515,39 @@ def verify_receipt_invariants() -> None:
     assert r128["product"]["cohomology_rank"] == 5 and r128["product"]["mixed_faults"] == 56
     assert r128["product"]["first_detected_h"] == 8 and r128["slopes"]["rank_tests"] == 216
 
+    r129 = load_json("129_defect.json")
+    assert r129["enumeration"]["majorized_lists"] == 8621 and r129["examples"][0]["first_sufficient"] == 9
+
+    r130 = load_json("130_cuts.json")
+    assert r130["cuts"]["lists"] == 8110 and r130["polar"]["flat_neighbors"] == 792
+
+    r131 = load_json("131_divisor.json")
+    assert r131["trials"] == 64 and r131["single_possible_rank_after_dual"] == 2
+
+    r132 = load_json("132_divisor_test.json")
+    assert r132["expanded"][0]["rank_two_discrepancy"] == 1 and r132["expanded"][0]["rank_three_discrepancy"] == 1
+
+    r133 = load_json("133_filtrations.json")
+    assert r133["reflection"]["cases"] == 19 and r133["flags"]["elementary_exchanges"] == 600
+
+    r134 = load_json("134_pfaffian.json")
+    assert r134["odd"]["boolean_vertices"] == 1024 and r134["classes"]["output_rank"] == 5
+
+    r135 = load_json("135_zero_scheme.json")
+    assert r135["local_form"]["points"] == 625 and r135["local_form"]["wrong_contractions"] == 600
+
+    r136 = load_json("136_excess.json")
+    assert r136["periods"] == 7 and r136["excess_rank"] == 1 and r136["minimum_loss"] == 4
+
+    r137 = load_json("137_surface_lattice.json")
+    assert r137["lattice"]["minor_gcd"] == 4 and r137["lattice"]["denominator"] == 2
+
+    r138 = load_json("138_normal.json")
+    assert r138["bounds"]["lorentz_samples"] == 2400 and r138["bounds"]["joint_constant"] == "33/128"
+
+    r139 = load_json("139_conormal.json")
+    assert r139["positivity"][2]["t"] == 6 and r139["positivity"][2]["ample_margin"] == "12/5"
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -530,7 +574,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_127_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_138_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

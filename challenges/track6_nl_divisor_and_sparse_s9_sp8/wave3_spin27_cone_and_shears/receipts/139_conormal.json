@@ -1,0 +1,76 @@
+{
+  "positivity": [
+    {
+      "t": 4,
+      "a": "4/3",
+      "upper": "8/3",
+      "required": "8/3",
+      "ample_margin": "0"
+    },
+    {
+      "t": 5,
+      "a": "5/4",
+      "upper": "5/2",
+      "required": "15/4",
+      "ample_margin": "5/4"
+    },
+    {
+      "t": 6,
+      "a": "6/5",
+      "upper": "12/5",
+      "required": "24/5",
+      "ample_margin": "12/5"
+    },
+    {
+      "t": 7,
+      "a": "7/6",
+      "upper": "7/3",
+      "required": "35/6",
+      "ample_margin": "7/2"
+    },
+    {
+      "t": 9,
+      "a": "9/8",
+      "upper": "9/4",
+      "required": "63/8",
+      "ample_margin": "45/8"
+    },
+    {
+      "t": 99,
+      "a": "99/98",
+      "upper": "99/49",
+      "required": "9603/98",
+      "ample_margin": "9405/98"
+    }
+  ],
+  "residual": {
+    "divisions": 2870,
+    "missed_by_reduction": 1026
+  },
+  "fibers": {
+    "singular_rank_cost": 3,
+    "counts": [
+      {
+        "points": 1,
+        "parameters": 16,
+        "conditions": 15,
+        "difference": 1
+      },
+      {
+        "points": 2,
+        "parameters": 30,
+        "conditions": 30,
+        "difference": 0
+      },
+      {
+        "points": 3,
+        "parameters": 44,
+        "conditions": 45,
+        "difference": -1
+      }
+    ],
+    "tensor_jet_trials": 620,
+    "least_t_in_triple_test": 6,
+    "two_point_proof_rejected": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "classes": {
+    "curve_errors": 81,
+    "point_errors": 81,
+    "polar_surface_errors": 81,
+    "coordinate_surface": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "local_form": {
+    "points": 625,
+    "on_surface": 25,
+    "nonzero_pfaffians": 564,
+    "wrong_contractions": 600
+  }
+}

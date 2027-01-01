@@ -1,0 +1,21 @@
+{
+  "even": {
+    "ranks_0_2_4": [
+      1,
+      244,
+      484
+    ],
+    "rank_zero_rejected": 1
+  },
+  "odd": {
+    "boolean_vertices": 1024,
+    "rejected_signs": 465
+  },
+  "classes": {
+    "cases": 9,
+    "output_rank": 5,
+    "rank_two_change": true,
+    "normalizing_multiple": 2,
+    "divisor_multiple": 5
+  }
+}

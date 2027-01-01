@@ -1,0 +1,20 @@
+{
+  "reflection": {
+    "cases": 19,
+    "sample": {
+      "u": 30,
+      "m": 60,
+      "levels": 33,
+      "low_signed_rank": 5,
+      "outside_errors": 12
+    },
+    "inside_faults": 19,
+    "wrong_center_faults": 19
+  },
+  "flags": {
+    "fiber_tests": 12,
+    "elementary_exchanges": 600,
+    "rank_per_center": 5,
+    "total_auxiliary_rank": 10
+  }
+}

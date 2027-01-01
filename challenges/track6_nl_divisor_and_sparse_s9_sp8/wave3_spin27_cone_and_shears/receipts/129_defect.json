@@ -1,0 +1,55 @@
+{
+  "enumeration": {
+    "majorized_lists": 8621,
+    "sharp_lists": 621,
+    "split_false_conclusions": 621
+  },
+  "gaussian": {
+    "tests": 16,
+    "divisor_denominator_factor": 16
+  },
+  "examples": [
+    {
+      "e": 3,
+      "b": 1,
+      "M": "0",
+      "defect_cap": "8/45",
+      "first_sufficient": 9
+    },
+    {
+      "e": 3,
+      "b": 1,
+      "M": "1/2",
+      "defect_cap": "241/90",
+      "first_sufficient": 131
+    },
+    {
+      "e": 3,
+      "b": 4,
+      "M": "1",
+      "defect_cap": "482/45",
+      "first_sufficient": 519
+    },
+    {
+      "e": 5,
+      "b": 7,
+      "M": "7/3",
+      "defect_cap": "61754/1125",
+      "first_sufficient": 4401
+    },
+    {
+      "e": 4,
+      "b": 11811160064,
+      "M": "3",
+      "defect_cap": "5905580482/5",
+      "first_sufficient": 75591430182
+    },
+    {
+      "e": 7,
+      "b": 0,
+      "M": "5",
+      "defect_cap": "250",
+      "first_sufficient": 28021
+    }
+  ]
+}

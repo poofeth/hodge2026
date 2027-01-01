@@ -1,0 +1,43 @@
+{
+  "cuts": {
+    "lists": 8110,
+    "inside": 4073,
+    "at_break": 4037,
+    "sharp": 281,
+    "examples": {
+      "inside": [
+        [
+          0,
+          -4
+        ],
+        [
+          -2,
+          -2
+        ]
+      ],
+      "break": [
+        [
+          2,
+          -4
+        ],
+        [
+          0,
+          -2
+        ]
+      ]
+    },
+    "rejected_nonintegral_break": [
+      6,
+      3,
+      1,
+      -2
+    ]
+  },
+  "polar": {
+    "flat_neighbors": 792,
+    "rank_five": 131,
+    "after_low": 241,
+    "Euler_lower_defect": "5/8",
+    "slope_only_fault": true
+  }
+}

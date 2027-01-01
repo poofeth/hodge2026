@@ -1,0 +1,21 @@
+{
+  "periods": 7,
+  "coordinate_losses": {
+    "6": 56,
+    "7": 64
+  },
+  "sharp_losses": {
+    "4": 56
+  },
+  "wrong_without_conjugation": {
+    "3": 56
+  },
+  "other_samples": [
+    7,
+    6,
+    5,
+    5
+  ],
+  "excess_rank": 1,
+  "minimum_loss": 4
+}

@@ -1,0 +1,39 @@
+{
+  "trials": 64,
+  "sample": [
+    {
+      "q": 1,
+      "after_dual": 1,
+      "c1": "2",
+      "c2": "33/25",
+      "centered_loss_per_rank": "33/25",
+      "line_model_error": "33/5"
+    },
+    {
+      "q": 2,
+      "after_dual": 2,
+      "c1": "3",
+      "c2": "116/25",
+      "centered_loss_per_rank": "239/200",
+      "line_model_error": "239/20"
+    },
+    {
+      "q": 3,
+      "after_dual": 2,
+      "c1": "3",
+      "c2": "149/25",
+      "centered_loss_per_rank": "74/75",
+      "line_model_error": "74/5"
+    },
+    {
+      "q": 4,
+      "after_dual": 1,
+      "c1": "2",
+      "c2": "107/25",
+      "centered_loss_per_rank": "139/200",
+      "line_model_error": "139/10"
+    }
+  ],
+  "orientation_tests": 4,
+  "single_possible_rank_after_dual": 2
+}

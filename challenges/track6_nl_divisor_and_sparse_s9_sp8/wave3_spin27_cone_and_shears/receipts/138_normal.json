@@ -1,0 +1,47 @@
+{
+  "bounds": {
+    "lorentz_samples": 2400,
+    "max_pair": "81/10496",
+    "joint_constant": "33/128",
+    "rank_one_constant": "129/1024",
+    "trivial_determinant": "17/128"
+  },
+  "cuts": {
+    "tests": [
+      {
+        "t": 5,
+        "a": "5/4",
+        "zero_degree": "825/2048"
+      },
+      {
+        "t": 6,
+        "a": "6/5",
+        "zero_degree": "297/800"
+      },
+      {
+        "t": 7,
+        "a": "7/6",
+        "zero_degree": "539/1536"
+      },
+      {
+        "t": 12,
+        "a": "12/11",
+        "zero_degree": "27/88"
+      },
+      {
+        "t": 48,
+        "a": "48/47",
+        "zero_degree": "594/2209"
+      },
+      {
+        "t": 5000,
+        "a": "5000/4999",
+        "zero_degree": "12890625/49980002"
+      }
+    ],
+    "lower": "5/13",
+    "strict_normal_lower": "1/200",
+    "use_t_five_rejected": true,
+    "excessive_rounding_rejected": true
+  }
+}
