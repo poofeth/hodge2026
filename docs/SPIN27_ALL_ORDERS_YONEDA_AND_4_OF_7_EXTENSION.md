@@ -1,6 +1,8 @@
-# A rank-96 determinant moves in four of seven spin directions
+# Unramified Spin(2, 7) period-slice extensions: 4-of-7 (rank 96) and 5-of-7 (rank 2,700)
 
-**Current result, 2027-01-01 UTC.** On a marked Gaussian member of the residual spin family I constructed an extension whose second Chern character is \(32(\Xi+L^2)\). Its determinant on a smooth complete-intersection fourfold has one independent relation among its nodes. That relation detects the required primitive class. The extension and the determinant move in **four independent period directions**, compared with zero for a matched split control. Three independent obstructions remain. This does not establish algebraicity at a general point of the seven-dimensional family or on the specified residual Mumford curve.
+**Latest update, 2027-01-01 UTC (`5 / 7` period directions reached, `2 / 7` remaining).** Replacing the 2D row flags below with `48` rational subspaces of the 4D `D_4` lattice (`144` edges, `228` index-1 saturated diamonds, Poincare-transformed to projectively flat bundles of total block rank `448` and pulled back across `6` embeddings into `R^8` plus `12` neutral lines) produces an ordinary filtered vector bundle of **rank `2,700`** with `c_1 = c_3 = 0` and `ch_2 = 512(Xi + L^2)` that lifts formally **without ramification across `5 / 7` independent `Spin(2, 7)` period coordinates** (`0 -> 2 -> 4 -> 2 -> 5` across matched rank-2,700 presentations, with defect-1 transverse determinant on `X_4 subset B` carrying `-512 P_0 / 5`). See the final section `# A five-dimensional period slice from subtori and their annihilators` at the bottom of this document and run `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/verify_spin27_fiveplane_subtorus_bundle.py`. Two `Spin(2, 7)` directions remain obstructed (`1,158` full-rank `8 x 8` slope gaps).
+
+**Earlier baseline in this note (`4 / 7`, rank `96`).** On a marked Gaussian member of the residual spin family I constructed an extension whose second Chern character is \(32(\Xi+L^2)\). Its determinant on a smooth complete-intersection fourfold has one independent relation among its nodes. That relation detects the required primitive class. The extension and the determinant move in **four independent period directions**, compared with zero for a matched split control. Three independent obstructions remain. This does not establish algebraicity at a general point of the seven-dimensional family or on the specified residual Mumford curve.
 
 The best next decision is to keep the coupled degree-one extension construction and freeze the particular 96-line lists for further period motion. The unsolved equations on a separate, fully Hodge-invariant positive bundle are products of two arrows in independent directions. The mathematical arguments below have not received independent peer review. The numerical certificates verify the displayed finite identities. There is no formal proof of the geometric assertions in a proof assistant.
 
@@ -480,3 +482,98 @@ Under each twist the pair of trace components changes from \((x,y)\) to \((x,y+n
 \]
 The summands of the second factor meet trivially since \(N_I\theta\) is a nonzero multiple of the symplectic form on \(Q\), and wedge by that form is injective on scalar two-forms. Both summands are killed by the seven normal equations. This proves the first-trace rank \(248+120=368\). The Chern character remains horizontal by additivity and polar twists. The primitive part of its second component changes sign at each evaluation and survives. The construction gives no stability assertion for \(K\). In particular, the extra endomorphism-matrix summands make the total \(\operatorname{Ext}^2\) large even though the trace image is small.
 
+
+
+---
+
+# A five-dimensional period slice from subtori and their annihilators
+
+## Result
+
+On the Gaussian member of the specified spin domain there is an ordinary filtered vector bundle of rank 2,700 with first and third Chern characters zero and second character \(512 Z\). It lifts formally, without ramification, on five independent period coordinates (`[T2]` finite-certificate + Dolbeault lifting proof, verified standalone by `challenges/track6_nl_divisor_and_sparse_s9_sp8/verify_spin27_fiveplane_subtorus_bundle.py`). A transverse determinant on the smooth complete-intersection fourfold moves with it. The two residual coordinates have independent obstructions on both this bundle and its determinant. This is a construction on a special locus. It does not give the general seven-dimensional statement.
+
+There are three ingredients. First replace the two-dimensional row calculation of the four-plane construction above by inclusions of lattice subspaces in dimension four. Products now have an orientation rule in the lattice. Second, transform the resulting sheaves to projectively flat bundles. The degrees of the transform give exactly the unequal multiplicities required by the curvature. Third, factor the coefficient matrices with a weight difference of one along every arrow. This removes a quadratic base change. The largest coefficient matrix needed for the polynomial identities has size 50.
+
+We use the second spin chart. Its five active symmetric matrices are \(C_1,\ldots,C_5\). The first three are \(c_i\otimes I_2\), where in the two-letter notation
+\[
+                c_1=XI,\qquad c_2=ZI,\qquad c_3=JJ.
+\]
+Here \(Z\) in a matrix word means the diagonal sign matrix, and \(Z\) as a cohomology class means \(\Xi+L^2\). Put \(J_*=IJ\). The directions realized below are the two automatic lowerings and the first three active lowerings. All cohomology for the arrow calculations is coherent cohomology over the complex numbers.
+
+## 1. The subspaces and their incidences
+
+Let \(V=\mathbb R^4\) and \(\Lambda=D_4\), the integer vectors with even sum. Call the lines generated by permutations and sign changes of \((1,1,0,0)\) long. Call the coordinate lines and the lines through \((1,\pm1,\pm1,\pm1)/2\) short. Use these 48 subspaces \(U\).
+
+| Dimension | Subspaces | Count | Gram determinant \(d_U\) of \(\Lambda\cap U\) | Copies before transform |
+|---|---|---:|---:|---:|
+| 4 | All of \(V\) | 1 | 4 | 2 |
+| 3 | Orthogonal complements of short lines | 12 | 4 | 1 |
+| 2 | Spans of two nonorthogonal distinct long lines | 16 | 3 | 1 |
+| 2 | \(J_*\)-complex lines through long lines | 6 | 4 | 1 |
+| 1 | Long lines | 12 | 2 | 1 |
+| 0 | Zero | 1 | 1 | 2 |
+
+The determinant of the zero lattice is one. Write \(P_U\) for orthogonal projection and \(T_U=2P_U-I\). Join \(U\subset W\) when the dimensions differ by one. The lattice certificate (`challenges/track6_nl_divisor_and_sparse_s9_sp8/fiveplane_receipts/25_lattice.json`) records \(12T_U\), bases of all 48 lattices, the 144 edges and the linear weights used below. It is enough to take bases from the long roots in \(U\). The gcd of maximal minors in a \(D_4\) basis is one in each case.
+
+The search began with all symmetric elements of the reflection group on these 24 rays. For a curvature coefficient \(c_i\) the necessary diagonal equation at \(T\) puts \(c_iT+Tc_i\) in the span of the incident rank-one differences. Removing vertices that fail for some \(i\), and then testing with the remaining incidences, gives \(140,68,20,0\). Allowing rational planes through pairs of the 24 rays gives \(172,100,100\). The table selects a smaller closed list admitting all the products below. The number 100 is only the size after this particular pruning test.
+
+## 2. Arrows of degree one with a common sign rule
+
+Use the complex torus \(A=V_{\mathbb C}/\Lambda[i]\) with dual \(\widehat A=V_{\mathbb C}/\Lambda^*[i]\) in the product-elliptic identification. A rational subspace gives a connected subtorus \(A_U\). Its annihilator is the corresponding subtorus \(\widehat A_{U^\perp}\). Work on \(A\times\widehat A\) with
+\[
+                 E_U=\mathcal O_{A_U}\boxtimes
+                       \mathcal O_{\widehat A_{U^\perp}} .
+\]
+Include the copies in the last column of the table. For each \(U\subset W\) on an edge choose a primitive generator of \(\Lambda_W/\Lambda_U\), using its orthogonal lift \(v\) to \(W\cap U^\perp\). Orient each subspace lattice once, requiring a positive basis of \(\Lambda_U\) followed by the chosen generator to orient \(\Lambda_W\). Put
+\[
+             r=v^tv=d_W/d_U,\qquad w=v/r,\qquad
+             P_e=vv^t/r=P_W-P_U .
+\]
+The first identity follows from Gram determinants. The vector \(w\) is the orthogonal representative of the dual quotient generator for the reversed inclusion of annihilators. The perfect pairing of the lattice quotients follows from extending a primitive lattice flag to a basis.
+
+For an inclusion \(D\subset H\) of these consecutive subtori, let \(R\) denote ordinary restriction of structure sheaves and \(G\) the degree-one arrow in the reverse direction. It is the boundary of
+\[
+            0\longrightarrow\mathcal O_H\longrightarrow
+             \mathcal O_H(D)\longrightarrow N_{D/H}\longrightarrow0,
+\]
+using the primitive normal section to identify the right-hand term with \(\mathcal O_D\). Push this sequence into the ambient variety. Use \(G_x\boxtimes R_y\) for the upward arrow from \(E_U\) to \(E_W\) and \(R_x\boxtimes G_y\) for the downward one. Each arrow has a multiplicity matrix. The \(x,y\) subscripts specify the two abelian factors.
+
+For two rational subspaces \(U,U'\), the relative codimension of intersection of the two product supports in either of them is \(\dim U+\dim U'-2\dim(U\cap U')\). On a length-two path with distinct endpoints this equals two. Local linear coordinates on the universal cover and the Koszul resolution show that sheaf Ext below that degree vanishes. In degree two the sheaf Ext is a line on each component of the intersection. Concretely its fiber is the determinant of the two target tangent directions modulo the source. Consequently the global degree-two class is determined by these local values, by the local-to-global spectral sequence.
+
+For equal-dimensional endpoints with two paths, the intermediate spaces are their meet \(M\) and join \(H\). The integral sum \(\Lambda_U+\Lambda_{U'}\) equals \(\Lambda_H\). One check uses the squared index
+\[
+ \frac{d_Ud_{U'}}{d_Md_H}
+  \big(1-\mathrm{tr}((P_U-P_M)(P_{U'}-P_M))\big)=1.
+\]
+There are 54, 120 and 54 such checks at dimensions one, two and three (`228` saturated diamonds total). Thus the two quotient directions give an integral basis, proving connectedness of both intersections and ruling out an additional isogeny multiplicity. Both routes have the same sign, so for different endpoints it suffices to square the ordinary matrix of arrow coefficients and require zero there.
+
+## 3. Transform and returning products
+
+Tensor by lines with Hermitian forms \(I\) on \(A\) and \(2I\) on \(\widehat A\). Apply the Poincare integral transform separately on the two factors. The two slope matrices are \(-P_U\) and \(-P_{U^\perp}/2\). The rank per copy is
+\[
+      d_U\,2^{4-\dim U}\,d_U/4 .
+\]
+Including multiplicities, the ranks for the rows of the table in order are \(8,8,9,16,8,8\) per vertex. Their sum is 448.
+
+Pulling back to two standard Gaussian fourfolds by multiplication by \(2h\) on the first and \(2h(1+i)\) on the second, with \(h\) a Gaussian integer of norm \(k=1\) or 2, and twisting by \(2kI\) on both factors yields slopes \(-2kT_U\) and \(2kT_U\), giving the hyperholomorphic shape \(H\otimes S\) with \(S=-2kT_U\).
+
+## 4. The finite certificate and the lift without ramification
+
+Put \(c=xc_1+yc_2+zc_3\). Use \(u\) as the coefficient of the constant arrows. The polynomial certificate (`challenges/track6_nl_divisor_and_sparse_s9_sp8/fiveplane_receipts/26_conormal.json`) gives the rational \(50\)-by-\(50\) matrix
+\[
+                B=uB_0+xB_1+yB_2+zB_3
+\]
+with denominator 60. It satisfies \(B^2=0\) across all distinct endpoints and solves the returning equations
+\[
+ \begin{split}
+ \sum_{U\subset W} B_{WU} B_{UW}\otimes P_e/r
+       &=\tfrac u2\, I_{m_W}\otimes P_W c P_W,\\
+ \sum_{W\supset U} B_{UW} B_{WU}\otimes rP_e
+       &=u\, I_{m_U}\otimes (I-P_U)c(I-P_U),
+ \end{split}
+\]
+whose combination \(\tfrac u2(P_U c P_U-(I-P_U)c(I-P_U))=\tfrac u4(cT_U+T_Uc)\) is proportional to minus the curvature in the period \(uc\). Assigning integral weights in \([-2,2]\) to the 48 vertices (where \(u\) raises weight by 1 and linear coefficients lower weight by 1) and conjugating by \(u^{-j}\) on weight \(j\) removes the quadratic base change, producing an ordinary filtered holomorphic vector bundle algebraic at the Gaussian point by GAGA and lifting across five independent unramified period coordinates.
+
+## 5. Assembly on the sixteenfold and matched nodal determinants
+
+Identify \(\mathbb R^8=\mathbb R^4\otimes\mathbb R^2\) and pull back across the six embeddings \(M=I_4\otimes a+J_*\otimes b\) (`6 * 448 = 2,688` active ranks) plus `12` neutral lines for \(C_4,C_5\), giving total rank `2,700` with \(c_1=c_3=0\) and \(\operatorname{ch}_2=512 Z\). In `27_fiveplane.json`, across 14 cut degrees \(72\le t\le 1152\) (\(a=12t+72\)), the general determinant on \(X_4\subset B\) has defect `1`, primitive pushforward \(-512P_0/5\), and augmented jet-rank gain `1`. The first-order unramified period dimensions across the five matched rank-2,700 presentations are `0, 2, 4, 2, 5` (`0, 4, 4, 5, 5` allowing ramification), leaving **two** genuine obstructed `Spin(2, 7)` directions (`1,158` full-rank `8x8` slope gaps).

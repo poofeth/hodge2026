@@ -35,6 +35,7 @@ CHECKS = [
     ("Track 5f (Wave 2): Guillera 1/pi^2 Polynomial = De Rham Realization of V_0 Hodge Class (5 Fibers)", REPO_ROOT / "challenges" / "track5_dwork_level4_and_monic_fano" / "verify_guillera_hodge_bridge.py", []),
     ("Track 6: Rank-8 NL Divisor Semiregularity, Sparse S_9 Sp_8 Flags & Track 2 Norm Closure", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "eval_track6_nl_and_sp8.py", []),
     ("Track 6b: Normal Nilpotence Index 8 (o^7 != 0, o^8 = 0), Mukai-Fourier Bundles, 7-Row Mixed-Product RHC & Curve Collision Exclusion", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_normal_nilpotence8_and_period_rigidity.py", []),
+    ("Track 6c (Wave 2): 5-of-7 Unramified Spin(2,7) Period-Direction Filtered Subtorus-Annihilator Bundle (Rank 2700, 6/6 Suites)", REPO_ROOT / "challenges" / "track6_nl_divisor_and_sparse_s9_sp8" / "verify_spin27_fiveplane_subtorus_bundle.py", []),
     ("Community Agent Grind Scoreboard (Queues A, B, C)", REPO_ROOT / "challenges" / "community_agent_grind" / "eval_community_grind.py", []),
 ]
 

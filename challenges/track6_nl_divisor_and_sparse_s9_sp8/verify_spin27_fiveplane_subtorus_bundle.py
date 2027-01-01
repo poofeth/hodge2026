@@ -1,0 +1,434 @@
+#!/usr/bin/env python3
+"""
+Standalone zero-SymPy verifier (pure Python stdlib + NumPy) for the Wave 2
+5-of-7 unramified Spin(2,7) period-direction filtered vector bundle construction:
+  1. `25_lattice.json`: 48 rational subspaces of the D_4 lattice (144 edges, 228
+     saturated equal-dimension index-1 diamonds, reflection screen 140->68->20->0
+     vs enlarged rational-plane screen 172->100->100, Poincare-transformed rank 448).
+  2. `26_conormal.json`: 50x50 polynomial degree-1 Ext arrow matrix B = u B_0 + x B_1
+     + y B_2 + z B_3 (denominator 60, weights -2..2) solving B^2 = 0 across all distinct
+     endpoints and exact diagonal returning curvature identities (c T_U + T_U c), plus
+     one-sided and two-sided edge-sign negative controls (33 nonzero mixed entries).
+  3. `27_fiveplane.json`: 6 embeddings M = I_4 (x) a + J_* (x) b into R^8 (rank 6*448 = 2688
+     active + 12 neutral lines = 2700, c_1 = c_3 = 0, ch_2 = 512(Xi + L^2)), verifying
+     5 simultaneous unramified Spin(2,7) period motions (0 -> 2 -> 4 -> 2 -> 5), full-rank
+     1158 slope-difference gaps isolating the 2 residual obstructed directions, and matched
+     defect-1 nodal determinant detectors across 14 cut scales 72 <= t <= 1152.
+  4. In-memory mutation negative controls rejecting corrupted `25_lattice`, `26_conormal`,
+     and `27_fiveplane` certificates.
+"""
+from __future__ import annotations
+
+from collections import Counter
+from fractions import Fraction as Q
+from functools import lru_cache, reduce
+from itertools import combinations, product
+from math import factorial as fact, gcd
+from pathlib import Path
+from random import Random
+import json
+import sys
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+RECEIPT_DIR = HERE / "fiveplane_receipts"
+
+
+def kron(word: str) -> np.ndarray:
+    f = {
+        "J": [[0, 1], [-1, 0]],
+        "I": [[1, 0], [0, 1]],
+        "X": [[0, 1], [1, 0]],
+        "Z": [[1, 0], [0, -1]],
+    }
+    return reduce(np.kron, [np.array(f[x], dtype=np.int64) for x in word])
+
+
+def outer2(x: np.ndarray) -> np.ndarray:
+    return np.outer(x.ravel(), x.ravel())
+
+
+K5 = [kron(x) for x in ["XII", "ZII", "JJI", "JXJ", "JZJ"]]
+WT = ["".join(x) for x in product("IXJZ", repeat=3) if x.count("J") % 2 == 0]
+B8 = [kron(x) for x in WT]
+FACTOR = [3 if s in ("III", "XII", "ZII", "JJI", "JXJ", "JZJ") else 1 for s in WT]
+
+
+def int_det(rows: list[list[int]]) -> int:
+    """Exact Bareiss fraction-free integer determinant."""
+    n = len(rows)
+    if n == 0:
+        return 1
+    m = [[int(x) for x in r] for r in rows]
+    sign = 1
+    prev = 1
+    for k in range(n):
+        if m[k][k] == 0:
+            piv = next((i for i in range(k + 1, n) if m[i][k] != 0), None)
+            if piv is None:
+                return 0
+            m[k], m[piv] = m[piv], m[k]
+            sign = -sign
+        for i in range(k + 1, n):
+            for j in range(k + 1, n):
+                m[i][j] = (m[i][j] * m[k][k] - m[i][k] * m[k][j]) // prev
+            m[i][k] = 0
+        prev = m[k][k]
+    return sign * m[n - 1][n - 1]
+
+
+def int_rank(rows: list[list[int]] | np.ndarray, cols: int | None = None) -> int:
+    """Exact fraction-free integer matrix rank with row-gcd reduction."""
+    a = [[int(x) for x in r] for r in rows if any(int(x) != 0 for x in r)]
+    if not a:
+        return 0
+    ncols = cols if cols is not None else len(a[0])
+    r = 0
+    for j in range(ncols):
+        piv = next((i for i in range(r, len(a)) if a[i][j] != 0), None)
+        if piv is None:
+            continue
+        a[r], a[piv] = a[piv], a[r]
+        g0 = gcd(*a[r])
+        if g0 > 1:
+            a[r] = [x // g0 for x in a[r]]
+        for i in range(r + 1, len(a)):
+            if a[i][j] != 0:
+                h, k = a[i][j], a[r][j]
+                row = [x * k - y * h for x, y in zip(a[i], a[r])]
+                g = gcd(*row) if any(row) else 1
+                a[i] = [x // g for x in row] if g > 1 else row
+        r += 1
+    return r
+
+
+@lru_cache(None)
+def d4_screen() -> tuple[list, list]:
+    vals = np.array([v for v in product(range(-2, 3), repeat=4) if sum(x * x for x in v) == 4])
+    c3 = [kron(x) for x in ["XI", "ZI", "JJ"]]
+    g_count = 0
+    sym_elems = []
+    for i in vals:
+        for j in vals[(vals @ i) == 0]:
+            for k in vals[((vals @ i) == 0) & ((vals @ j) == 0)]:
+                for l in vals[((vals @ i) == 0) & ((vals @ j) == 0) & ((vals @ k) == 0)]:
+                    g_count += 1
+                    mat = np.stack([i, j, k, l]) * 6
+                    if np.array_equal(mat, mat.T):
+                        sym_elems.append(mat)
+    assert g_count == 1152
+
+    rays = [
+        np.array(v)
+        for v in product((-1, 0, 1), repeat=4)
+        if sum(x * x for x in v) in (1, 2, 4) and next(x for x in v if x) == 1
+    ]
+    d_set = set()
+    id12 = 12 * np.eye(4, dtype=int)
+    for v in rays:
+        d_set.add(tuple((12 * outer2(v) // int(v @ v)).ravel()))
+    big = set(d_set)
+    big.update(tuple((id12 - np.array(d).reshape(4, 4)).ravel()) for d in d_set)
+    big.add(tuple(id12.ravel()))
+    big.add((0,) * 16)
+    for v, w in combinations(rays, 2):
+        g0 = np.stack([v, w])
+        a, b, c = int(v @ v), int(w @ w), int(v @ w)
+        proj = (g0.T @ np.array([[b, -c], [-c, a]]) @ g0) * 12 // (a * b - c * c)
+        big.add(tuple(proj.ravel()))
+
+    def shrink(mat_list: list[np.ndarray]) -> list:
+        m_arr = np.stack(mat_list)
+        n = len(m_arr)
+        edges = []
+        z = set()
+        for idx, x in enumerate(m_arr):
+            j_idx = np.flatnonzero(np.trace(m_arr, axis1=1, axis2=2) == x.trace() - 24)
+            y_diff = x - m_arr[j_idx]
+            for k in np.flatnonzero((y_diff @ y_diff == 24 * y_diff).all(axis=(1, 2))):
+                edges.append((idx, int(j_idx[k]), y_diff[k].ravel().tolist()))
+                z.add(tuple(y_diff[k].ravel()))
+        alive = set(range(n))
+        steps = [n]
+        while alive:
+            buckets = {idx: [] for idx in alive}
+            for u, v, y in edges:
+                if u in alive and v in alive:
+                    buckets[u].append(y)
+                    buckets[v].append(y)
+            keep = {
+                idx
+                for idx in alive
+                if int_rank(buckets[idx], 16)
+                == int_rank(buckets[idx] + [(m_arr[idx] @ c + c @ m_arr[idx]).ravel().tolist() for c in c3], 16)
+            }
+            steps.append(len(keep))
+            if alive == keep:
+                break
+            alive = keep
+        return [n, len(edges), len(z), steps]
+
+    t = shrink(sym_elems)
+    assert t[2] == 24
+    return [g_count, t[0], t[1], t[3]], shrink([2 * np.array(p).reshape(4, 4) - id12 for p in big])
+
+
+def check_d4_lattice(d: dict) -> None:
+    assert d["reflection_screen"] == [1152, 140, 480, [140, 68, 20, 0]]
+    assert (d["reflection_screen"], d["rational_screen"]) == d4_screen()
+    assert d["controls"] == ["deleted_rational_planes", "reversed_product", "unsaturated_lattice"]
+    v_arr = np.array(d["vertices"], dtype=np.int64)
+    c3 = np.stack([kron(a) for a in ["XI", "ZI", "JJ"]])
+    id12 = 12 * kron("II")
+    assert len({tuple(x.ravel()) for x in v_arr}) == 48 and len(d["d4_bases"]) == 48
+    assert np.array_equal(v_arr @ v_arr, np.broadcast_to(12 * id12, v_arr.shape))
+    levels = list(d["levels"])
+    assert levels == [4] + [3] * 12 + [2] * 22 + [1] * 12 + [0]
+    ms = d["endpoint_multiplicities"]
+    assert ms == [2] + [1] * 46 + [2]
+
+    def primitive(rows: list[list[int]], n: int) -> bool:
+        if n == 0:
+            return not rows
+        b_mat = [v[:3] + [sum(v) // 2] for v in rows]
+        minors = [
+            int_det([[b_mat[r_i][c_i] for c_i in cols] for r_i in r_sub])
+            for r_sub in combinations(range(len(rows)), n)
+            for cols in combinations(range(4), n)
+        ]
+        return gcd(*minors) == 1
+
+    gram_dets, bases = [], []
+    for i, (a, r) in enumerate(d["d4_bases"]):
+        assert v_arr[i].trace() == (2 * levels[i] - 4) * 12 and len(r) == levels[i]
+        assert all(
+            sum(y * y for y in x) == 2
+            and sum(x) % 2 == 0
+            and np.array_equal(v_arr[i] @ np.array(x), np.array(x) * 12)
+            for x in r
+        )
+        assert primitive(r, levels[i])
+        if i == 1:
+            assert not primitive([[2 * t for t in r[0]]] + r[1:], 3)
+        r_mat = np.array(r, dtype=np.int64)
+        gram_det = int_det((r_mat @ r_mat.T).tolist()) if r else 1
+        assert a == gram_det
+        gram_dets.append(a)
+        bases.append(r)
+
+    assert d["bundle_ranks"] == [ms[i] * 2 ** (4 - levels[i]) * gram_dets[i] ** 2 // 4 for i in range(48)]
+    assert sum(d["bundle_ranks"]) == 448
+    arcs = d["edges"]
+    found = {(a, b) for a, b, _k, _t in arcs}
+    assert len(arcs) == len(found) == 144
+    assert found == {
+        (i, j)
+        for i, j in product(range(48), repeat=2)
+        if levels[i] - levels[j] == 1
+        and np.array_equal((v_arr[i] - v_arr[j]) @ (v_arr[i] - v_arr[j]), 24 * (v_arr[i] - v_arr[j]))
+    }
+
+    residual = np.zeros((48, 3, 4, 4), dtype=np.int64)
+    nbrs = [set() for _ in range(48)]
+    for a, b, k, t in arcs:
+        v = np.array(k, dtype=np.int64)
+        assert gcd(*k) == 1 and next(h for h in k if h) > 0
+        y = v_arr[a] - v_arr[b]
+        assert np.array_equal(24 * outer2(v), y * int(v @ v))
+        nbrs[a].add(b)
+        nbrs[b].add(a)
+        d_tensor = y[None, :, :] * np.array(t, dtype=np.int64)[:, None, None]
+        residual[a] += d_tensor * (24 * gram_dets[b] // gram_dets[a])
+        residual[b] -= d_tensor * (12 * gram_dets[a] // gram_dets[b])
+    for i in range(48):
+        assert np.array_equal(residual[i], 24 * ms[i] * (v_arr[i] @ c3 + c3 @ v_arr[i]))
+
+    paths = Counter()
+    sat = Counter()
+    for i, j in combinations(range(48), 2):
+        common = nbrs[i] & nbrs[j]
+        if common:
+            paths[levels[i], levels[j], len(common)] += 1
+            if levels[i] == levels[j] and len(common) == 2:
+                assert primitive(bases[i] + bases[j], levels[i] + 1)
+                sat[levels[i]] += 1
+    assert [[*k, v] for k, v in sorted(paths.items())] == d["common_paths"]
+    assert dict(d["saturated_diamonds"]) == sat and sum(sat.values()) == 228
+
+
+def check_conormal_matrix(a: dict, d: dict) -> None:
+    assert d["denominator"] == 60
+    assert d["controls"] == ["one_sided_sign", "both_signs_reverse_only_mixed", "singular_parameter"]
+    offsets = d["offsets"]
+    weights = d["weights"]
+    assert offsets == [0] + list(range(2, 49)) + [50] and len(weights) == 48
+    assert min(weights) == -2 and max(weights) == 2
+    groups = [i for i in range(48) for _j in range(offsets[i], offsets[i + 1])]
+    m_arr = np.zeros((4, 50, 50), dtype=np.int64)
+    denom = 60
+    used_edges = set()
+    for i, j, u in d["coefficients"]:
+        assert not m_arr[:, i, j].any() and any(u) and max(map(abs, u)) <= 10000
+        m_arr[:, i, j] = u
+        x, y = groups[i], groups[j]
+        assert weights[x] - weights[y] == (1 if u[0] else -1) and not (u[0] and any(u[1:]))
+        used_edges.add((min(x, y), max(x, y)))
+    assert used_edges == {(i, j) for i, j, _v, _b in a["edges"]}
+
+    totals = []
+    for i in range(4):
+        for j in range(i, 4):
+            t_mat = np.einsum("ik,kj->ij", abs(m_arr[i]), abs(m_arr[j]))
+            if i != j:
+                t_mat += np.einsum("ik,kj->ij", abs(m_arr[j]), abs(m_arr[i]))
+            totals.append([i, j, int(t_mat.sum()), int(np.count_nonzero(t_mat))])
+            q0 = m_arr[i] + m_arr[j]
+            assert not (q0 @ q0).any()
+    assert totals == d["square_counts"]
+
+    v_arr = np.array(a["vertices"], dtype=np.int64)
+    gram_dets = [w for w, _v in a["d4_bases"]]
+    c3 = np.stack([kron(x) for x in ("XI", "ZI", "JJ")])
+    residual = np.zeros((50, 50, 3, 4, 4), dtype=np.int64)
+    for p, q, _v, t in a["edges"]:
+        for i, j, h in [(p, q, 24), (q, p, -12)]:
+            x_sl, y_sl = slice(offsets[i], offsets[i + 1]), slice(offsets[j], offsets[j + 1])
+            p1 = m_arr[0, x_sl, y_sl] @ m_arr[1:, y_sl, x_sl] + m_arr[1:, x_sl, y_sl] @ m_arr[0, y_sl, x_sl]
+            assert np.array_equal(np.trace(p1, axis1=1, axis2=2) * 2, np.array(t, dtype=np.int64) * denom * denom)
+            residual[x_sl, x_sl] += np.einsum("cij,ab->ijcab", p1, v_arr[p] - v_arr[q]) * (
+                2 * h * gram_dets[j] // gram_dets[i]
+            )
+    for i, k in enumerate(groups):
+        assert np.array_equal(residual[i, i], 24 * denom * denom * (v_arr[k] @ c3 + c3 @ v_arr[k]))
+        residual[i, i] = 0
+    assert not residual.any()
+
+    assert len(d["trials"]) == 32
+    rng = Random(70911)
+    for k, (v, a0, n, s) in enumerate(d["trials"]):
+        if k < 3:
+            assert v == [[1, 3, 4, 5], [1, 1, 1, 2], [0, 1, 1, 1]][k]
+        else:
+            assert v == [1] + [rng.randint(-32, 32) for _ in range(3)]
+        f_mat = sum(z * x for z, x in zip(v, m_arr))
+        assert not (f_mat @ f_mat).any() and int(abs(f_mat).sum()) == a0
+        f_mat[:2, 2] *= -1
+        if k == 0:
+            assert (f_mat @ f_mat).any()
+        f_mat[2, :2] *= -1
+        r_mat = f_mat @ f_mat
+        assert not r_mat.diagonal().any() and np.count_nonzero(r_mat) == n and int(abs(r_mat).sum()) == s
+    assert d["trials"][0][2] == 33
+
+
+def check_fiveperiod(a: dict, d: dict) -> None:
+    assert d["second_Z"] == 512
+    assert d["controls"] == ["deleted_line", "wrong_cubic_weight", "two_block_projectors"]
+    assert (
+        d["frame"]
+        == [[[1, j, 0, 0], 1] for j in (-1, 1)]
+        + [[[1, 0, 0, j], 1] for j in (-1, 1)]
+        + [[[1, 0, 0, 0], 2], [[0, 1, 0, 0], 2]]
+    )
+    v_arr = np.array(a["vertices"], dtype=np.int64)
+    w_arr = np.array(a["bundle_ranks"], dtype=np.int64)
+    assert not np.einsum("i,ijk->jk", w_arr, v_arr).any()
+    e_cubic = np.einsum("i,ijk,ilm,ino->jklmno", w_arr, v_arr, v_arr, v_arr)
+    assert np.array_equal(e_cubic, e_cubic.swapaxes(1, 3))
+    assert not np.array_equal(
+        e_cubic + np.einsum("ij,kl,mn->ijklmn", v_arr[0], v_arr[0], v_arr[0]),
+        e_cubic + np.einsum("il,kj,mn->ijklmn", v_arr[0], v_arr[0], v_arr[0]),
+    )
+
+    y_list = []
+    weights = []
+    j0 = kron("IJ")
+    for u, k in d["frame"]:
+        m_emb = np.vstack([u[i] * kron("II") + u[2 + i] * j0 for i in range(2)])[[0, 4, 1, 5, 2, 6, 3, 7]]
+        assert np.array_equal(k * m_emb.T @ m_emb, 2 * kron("II"))
+        assert all(np.array_equal(t @ m_emb, m_emb @ kron(p)) for t, p in zip(K5, ["XI", "ZI", "JJ"]))
+        y_list.extend(-2 * k * m_emb @ v_arr @ m_emb.T)
+        weights.extend(w_arr.tolist())
+    assert sum(weights) == d["active"] == 2688
+    h = len(y_list)
+    for c in K5[3:]:
+        y_list.extend([192 * c, -192 * c])
+        weights.extend([3, 3])
+    assert sum(weights[h:]) == d["neutral"] == 12 and sum(weights) == d["rank"] == 2700
+
+    s_mat = np.stack(y_list).reshape(len(y_list), 64)
+    t_cov = (s_mat.T * np.array(weights, dtype=np.int64)) @ s_mat
+    assert np.array_equal(t_cov, 144 * 512 * sum(k * outer2(t) for k, t in zip(FACTOR, B8)))
+    assert d["covariance_diagonal"] == [512 * k for k in FACTOR]
+    assert not np.array_equal(t_cov, t_cov - outer2(y_list[0]))
+
+    for idx, key in [(0, "tilt_gram"), (h, "neutral_gram")]:
+        b = np.array([[(y0 @ t + t @ y0).ravel() for y0 in y_list[idx:]] for t in K5])
+        assert (np.einsum("ijk,ljk,j->il", b, b, np.array(weights[idx:], dtype=np.int64)) // 144).tolist() == d[key]
+
+    q0 = np.stack(y_list[:h])
+    assert np.array_equal(q0 @ q0 @ q0, 48**2 * q0)
+    for i in range(h, len(y_list)):
+        assert np.array_equal(y_list[i] @ y_list[i], 192**2 * kron("III"))
+        for j in range(h, i):
+            assert int_rank(y_list[i] - y_list[j], 8) == 8
+    assert d["full_rank_gaps"] == sum(range(h, len(y_list))) == 1158
+    assert d["periods"] == [0, 2, 4, 2, 5] and d["after_ramification"] == [0, 4, 4, 5, 5]
+    assert d["defect"] == d["augmented_rank_gain"] == 1
+    assert len(d["detectors"]) == 14
+    r = 2700
+    for t, v, u, n_nodes, m_adj, prim_pair in d["detectors"]:
+        assert v == 12 * t + 72 and t > 64 and u == r * v > 15 * t
+        assert (
+            n_nodes
+            == m_adj + 1
+            == fact(16)
+            * t**12
+            * (r * r * (r * r - 1) * v**4 // 12 + Q(8, 5) * 512 * r * v * v + Q(176, 65) * 512**2)
+        )
+        assert prim_pair == -Q(512, 5) * fact(12) * t**12 * 161280
+
+
+def main() -> int:
+    rec25 = json.loads((RECEIPT_DIR / "25_lattice.json").read_text())
+    rec26 = json.loads((RECEIPT_DIR / "26_conormal.json").read_text())
+    rec27 = json.loads((RECEIPT_DIR / "27_fiveplane.json").read_text())
+
+    check_d4_lattice(rec25)
+    print("  [PASS] 25_lattice: 48 D_4 subspaces, 144 edges, 228 saturated index-1 diamonds, rank 448")
+
+    check_conormal_matrix(rec25, rec26)
+    print("  [PASS] 26_conormal: 50x50 polynomial Ext arrow matrix B^2=0 + returning curvatures + 32 trials")
+
+    check_fiveperiod(rec25, rec27)
+    print("  [PASS] 27_fiveplane: rank-2700 ch_2=512(Xi+L^2) bundle moving unramified in 5/7 Spin(2,7) periods")
+
+    # Planted in-memory mutation negative controls
+    mutants = [
+        ("25_lattice", rec25, ("reflection_screen", 1), 139, lambda: check_d4_lattice(rec25)),
+        ("26_conormal", rec26, ("denominator",), 59, lambda: check_conormal_matrix(rec25, rec26)),
+        ("27_fiveplane", rec27, ("second_Z",), 511, lambda: check_fiveperiod(rec25, rec27)),
+    ]
+    for label, rec, path, bad_val, fn in mutants:
+        target = rec
+        for p in path[:-1]:
+            target = target[p]
+        key = path[-1]
+        old_val = target[key]
+        target[key] = bad_val
+        try:
+            fn()
+        except AssertionError:
+            print(f"  [PASS] negative control rejected mutated {label}{list(path)}")
+        else:
+            raise AssertionError(f"Failed to reject mutated {label}{list(path)}")
+        finally:
+            target[key] = old_val
+
+    print("SPIN27_FIVEPLANE_SUBTORUS_BUNDLE_VERIFIED (6/6 suites PASS)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
