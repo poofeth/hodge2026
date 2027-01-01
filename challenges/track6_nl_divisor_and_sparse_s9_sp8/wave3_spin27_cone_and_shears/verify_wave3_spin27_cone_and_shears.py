@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`26 / 26` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`30 / 30` pure-stdlib exact rational/integer suites +
 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -62,6 +62,16 @@ planted-fault negative controls) for `poofeth/hodge2026`:
   26_extension:   4-round monotone outgoing-normal Clifford span pruning (`28 -> 14 -> 6 -> 2 -> 0` plane orbits across
                   all `92,020` allowed 2-shell `{|v|^2 in {2, 4}}` `E_8` planes), closing pure 2-shell conormal flags
                   at Level `2 -> 3` for arbitrary edge labels, matrix loops, and multiplicities.
+  27_singlets:    `B_4 x SU(2)`-color Weyl-character singlet decomposition across all exterior degrees `0..32`,
+                  isolating a single extra invariant beyond `Q[Z, h]` in character degree `8` (`6` vs `5`).
+  28_balance:     Exact `10 : 107` quaternionic triple-product cancellation (`-41088/5887` vs `+3840/5887`) eliminating
+                  the degree-8 extra invariant so `Phi in Q[Z, h^2]` with `b = -73/26912 < 0` supplying positive `Z^2` variance.
+  29_cubature:    `2,584`-point degree-16 rational quaternion cubature (`M = 25740`) and strictly positive `11 x 17`
+                  tensor-power / twist grid giving a positive-rank 6-plane perfect complex with `ch / rk = exp(lambda Z)`
+                  horizontal across all `7 / 7` directions in all degrees `0..16`!
+  30_bundle:      9-node positive rational scalar mixture (`(5,10,11,12,13,14,15,17,18)/21`) invariant under Clifford
+                  Lefschetz rotation (`45` pairings, mass `256`) + inverse transform returning **every** corner to an
+                  ordinary filtered holomorphic vector bundle on `E_i^{16}` with exact full character `F_{2a}(Z)`!
 """
 from __future__ import annotations
 
@@ -102,6 +112,10 @@ SUITES = [
     "verify_24_six.py",
     "verify_25_product.py",
     "verify_26_extension.py",
+    "verify_27_singlets.py",
+    "verify_28_balance.py",
+    "verify_29_cubature.py",
+    "verify_30_bundle.py",
 ]
 
 
@@ -182,6 +196,11 @@ def verify_receipt_invariants() -> None:
     assert r26["total_planes"] == 92020
     assert [rnd["after"] for rnd in r26["stages"]] == [14, 6, 2, 0]
 
+    r30 = load_json("30_bundle.json")
+    assert r30["numerators"] == [5, 10, 11, 12, 13, 14, 15, 17, 18] and r30["denominator"] == 21
+    assert r30["transform"]["pairings"] == 45 and r30["transform"]["mass"] == 256
+    assert r30["transform"]["second_over_rank"] == "1/48"
+
 
 def main() -> int:
     t0 = time.time()
@@ -202,7 +221,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_26_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_30_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0
