@@ -1,0 +1,3 @@
+   attempt 0 trial 0 p=251: smooth=True dims12=1751 x5-odd 730 (tower 38.1s)
+   attempt 0 trial 0 p=1009: smooth=True dims12=1751 x5-odd 730 (tower 39.3s)
+WROTE w6_grid21_construction_Q.json: content 1, max |coeff| 83454, 296 monomials, F(P5) = -1 (81.7s)

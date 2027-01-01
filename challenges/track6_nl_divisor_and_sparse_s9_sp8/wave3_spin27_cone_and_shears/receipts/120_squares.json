@@ -1,0 +1,35 @@
+{
+  "projectors": {
+    "normalized_pairs": 3,
+    "difference_tests": 182,
+    "nonclifford_local_minimum": 6,
+    "failed_deletions": 6,
+    "diagonal_fault_detected": true
+  },
+  "minors": {
+    "by_degree": [
+      1,
+      16,
+      36,
+      16,
+      1
+    ],
+    "independent": 70,
+    "deleted_corner": 69,
+    "wrong_direction_detected": true
+  },
+  "packing": {
+    "possible_pairs": 100,
+    "possible_triples": 0,
+    "rank_one_neighbors": 24,
+    "rank_two_paths": 360,
+    "triple_path_cap": 144,
+    "rank_two_neighbors": 78,
+    "one_less_capacity": 356,
+    "projection_tests": 81,
+    "extra": 10,
+    "parity_cases": 64,
+    "centralizer_tests": 78,
+    "regular_slope_lower_bound": 138
+  }
+}

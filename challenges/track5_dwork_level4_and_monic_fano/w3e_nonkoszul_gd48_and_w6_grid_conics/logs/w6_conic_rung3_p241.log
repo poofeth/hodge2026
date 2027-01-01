@@ -1,0 +1,24 @@
+rung n=3 p=241 source=random: point [1, 198, 90], y=104; a_1=12, a_2=210, N(formula)=138; terms {'5': 24, '6': 41, '7': 64, '8': 89}
+  jacobian: length 27 (expected 27), Artinian True
+  builder: mismatches 0, chart mismatches 0, initial forms are the two line systems: True (0.0s)
+  line system: Hilbert function [1, 2, 3, 3, 2, 1], length 12 (a_1 = 12), Artinian True
+  a = 0 locus: length 12; with (beta)^6: 12 (a single point of multiplicity a_1: True)
+  Artinian reduction to degree 23: equals the complete-intersection series True, complete True, sum 420 (2 a_2 = 420) (0.0s)
+  local T=1: stable (even, odd) = (1, 0), predicted (1, 0), 2-periodic from degree 0 of 23 (0.0s)
+  local T=2: stable (even, odd) = (3, 2), predicted (3, 2), 2-periodic from degree 1 of 25 (0.0s)
+  local T=3: stable (even, odd) = (9, 6), predicted (9, 6), 2-periodic from degree 3 of 27 (0.0s)
+  local T=4: stable (even, odd) = (18, 15), predicted (18, 15), 2-periodic from degree 5 of 29 (0.0s)
+  local T=5: stable (even, odd) = (32, 26), predicted (32, 26), 2-periodic from degree 7 of 31 (0.0s)
+  local T=6: stable (even, odd) = (46, 40), predicted (46, 40), 2-periodic from degree 9 of 33 (0.0s)
+  local T=7: stable (even, odd) = (60, 51), predicted (60, 51), 2-periodic from degree 10 of 35 (0.5s)
+  local T=8: stable (even, odd) = (69, 60), predicted (69, 60), 2-periodic from degree 12 of 37 (0.7s)
+  local T=9: stable (even, odd) = (75, 64), predicted (75, 64), 2-periodic from degree 14 of 39 (0.6s)
+  local T=10: stable (even, odd) = (77, 66), predicted (77, 66), 2-periodic from degree 16 of 41 (0.7s)
+  local T=11: stable (even, odd) = (78, 66), predicted (78, 66), 2-periodic from degree 16 of 43 (0.8s)
+  local T=12: stable (even, odd) = (78, 66), predicted (78, 66), 2-periodic from degree 16 of 45 (0.9s)
+  local algebra of the degenerate point: dimension 144 (a_1^2 = 144), even 78, odd 66
+  full quotient to degree 46: equals the complete-intersection series True (1.5s)
+  chain of multiplications by a generic linear form in a: ranks [196, 188, 171, 165, 153, 150, 143, 142, 139, 139, 138, 138, 138, 138] (N = 138); characteristic polynomial: x^78 times a squarefree factor of degree 138: True
+  plain Macaulay matrices to degree 12: same Hilbert function True (0.0s)
+  conclusions: {'bezout_total': 210, 'complete_intersection_certified': True, 'orbifold_degree': 210, 'degenerate_local_multiplicity': 144, 'N_by_subtraction': 138, 'N_direct': 138}; all_ok = True (6.0s)
+wrote data/w6_conic_rung_n3_p241.json

@@ -1,0 +1,5 @@
+blocks: 17 (with R: 6) (73.3s)
+dim R12 = 1751, x5-odd 730; rank(surfaces) = 13, rank(all) = 14; complete lines sum to zero: {'a1': True, 'a2': True, 'b1': True} (131.4s)
+kernel --eval (R): {'status': 'PASS', 'total_rank': 6, 'c_scale': 1, 'r12_mismatches': 0, 'num_blocks': 1} (161.0s)
+pairing: scale 174, surface block matches the predicted intersection matrix: True, rank of the predicted matrix over Q 13, rank of the full Gram matrix 14 (275.3s)
+WROTE data/w6_grid16_construction_Q_p251_classes.json (275.3s)

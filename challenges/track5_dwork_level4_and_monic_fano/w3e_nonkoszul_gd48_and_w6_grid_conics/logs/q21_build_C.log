@@ -1,0 +1,8 @@
+   attempt 0 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 33.7s)
+   attempt 0 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 0 trial 1 p=251: smooth=True dims12=1751 x5-odd 730 (tower 27.7s)
+   attempt 0 trial 1 p=1009: smooth=False dims12=1751 x5-odd 0 (tower 44.9s)
+   attempt 0 trial 1: p=1009 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1007, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 0 trial 2 p=251: smooth=True dims12=1751 x5-odd 730 (tower 26.6s)
+   attempt 0 trial 2 p=1009: smooth=True dims12=1751 x5-odd 730 (tower 39.0s)
+WROTE w6_grid21_construction_Q.json: content 1, max |coeff| 9084, 296 monomials, F(P5) = -1 (182.6s)

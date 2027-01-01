@@ -1,0 +1,573 @@
+{
+ "rmax": 22,
+ "source": "src/gd_enum_md.cpp",
+ "source_sha256": "182b3d46fcf4f351c61c9f8bbefbb0a84976244a386464947a3612b0970d3458",
+ "n_methods": 1,
+ "methods": [
+  {
+   "log": "msets_r22_b2_maxd1.log",
+   "log_sha256": "396b9d32b8b5666e1e2e5346903572af51a3e459456a81d28b59373104b4deba",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 22,
+    "fault": 0,
+    "ss": 1,
+    "branch": 2,
+    "maxd": 1,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 6,
+    "cases": 271265,
+    "seeds": 271265,
+    "nodes": 6983832,
+    "wcases": 2089290,
+    "wseeds": 2089290,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 9.23
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 691,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 1776657,
+    "rule6": 1749951,
+    "rule7": 1141556,
+    "rule8": 0,
+    "rule9": 26,
+    "rule10": 0,
+    "rule11": 970129,
+    "rule12": 2104,
+    "demand_branches": 0
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 7570,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 224156,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 3339343,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 1906015,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 239437,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 488116,
+     "wcases": 630630,
+     "wseeds": 630630
+    },
+    "6": {
+     "cases": 129860,
+     "seeds": 129860,
+     "nodes": 779195,
+     "wcases": 1051050,
+     "wseeds": 1051050
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "complete_range": true,
+   "wcases_matches_closed_form": true,
+   "node_totals_consistent": true,
+   "heaviest_degree_vector": {
+    "index": 94,
+    "d": [
+     1,
+     2,
+     3,
+     3,
+     4,
+     5
+    ],
+    "cases": 5325,
+    "seeds": 5325,
+    "nodes": 111412,
+    "found": 0
+   },
+   "run_on": "shared validation node (address in the workspace manifest, not recorded here)"
+  }
+ ],
+ "methods_agree": true,
+ "n_configs": 1,
+ "configs": [
+  {
+   "key": [
+    [
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ]
+    ],
+    [
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ]
+    ]
+   ],
+   "is_kummer_biplane": true,
+   "describe": {
+    "n_row_types": 16,
+    "n_col_types": 16,
+    "rank": 16,
+    "rank_cols": 16,
+    "row_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "col_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "n_power_cells": 96,
+    "power_degrees": [
+     3
+    ],
+    "n_jacobian": 0,
+    "n_prodx": 0,
+    "prodx_everywhere": false
+   }
+  }
+ ],
+ "repeat_free_by": "Wave 3c Theorem 7 (a repeat forces rank >= 32) and Wave 3b Theorem 1 (multiplicity n forces rank >= 16 n): ranks <= 31 are repeat-free and multiplicity-free",
+ "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 22 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 23",
+ "all_ok": true,
+ "ingested_at": "2027-01-01 11:30:59"
+}

@@ -1,0 +1,8 @@
+rung n=4 p=251 source=random: point [1, 27, 245, 24], y=36; a_1=60, a_2=9450, N(formula)=7650; terms {'5': 78, '6': 152, '7': 266, '8': 443, '9': 699, '10': 980}
+  local T=9: stable (even, odd) = (791, 761), predicted (791, 761), 2-periodic from degree 15 of 55 (16.1s)
+  local T=10: stable (even, odd) = (1039, 1009), predicted (1039, 1009), 2-periodic from degree 17 of 57 (32.3s)
+  local T=11: stable (even, odd) = (1279, 1238), predicted (1279, 1238), 2-periodic from degree 18 of 59 (73.6s)
+  local T=12: stable (even, odd) = (1477, 1436), predicted (1477, 1436), 2-periodic from degree 20 of 61 (168.1s)
+  local T=13: stable (even, odd) = (1630, 1580), predicted (1630, 1580), 2-periodic from degree 22 of 63 (247.7s)
+  conclusions: {'bezout_total': 9450}; all_ok = True (537.9s)
+wrote data/w6_conic_rung_n4_p251_T9_10_11_12_13.json

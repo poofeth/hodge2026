@@ -1,0 +1,1 @@
+rung 4 p 251 chart a1=1: no result after 70 minutes of wall time on a heavily loaded machine; stopped (expected vdim 7650; the engine's direct count is 7650)

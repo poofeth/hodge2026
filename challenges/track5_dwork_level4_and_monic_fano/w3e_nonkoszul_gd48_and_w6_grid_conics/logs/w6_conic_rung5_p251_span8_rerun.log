@@ -1,0 +1,18 @@
+rung n=5 p=251 source=span8: point [1, 233, 146, 219, 250], y=92; a_1=360, a_2=623700, N(formula)=558900; terms {'5': 195, '6': 416, '7': 818, '8': 1499, '9': 2612, '10': 4382, '11': 7083, '12': 10785}
+  jacobian: length 6250 (expected 6250), Artinian True
+  builder: mismatches 0, chart mismatches 0, initial forms are the two line systems: True (0.5s)
+  line system: Hilbert function [1, 4, 10, 19, 30, 41, 49, 52, 49, 41, 30, 19, 10, 4, 1], length 360 (a_1 = 360), Artinian True
+  a = 0 locus: length 360; with (beta)^15: 360 (a single point of multiplicity a_1: True)
+  Artinian reduction to degree 16: equals the complete-intersection series True, complete False, sum 65305 (2 a_2 = 1247400) (60.7s)
+  local T=1: stable (even, odd) = (1, 0), predicted (1, 0), 2-periodic from degree 0 of 24 (0.6s)
+  local T=2: stable (even, odd) = (5, 4), predicted (5, 4), 2-periodic from degree 1 of 24 (0.9s)
+  local T=3: stable (even, odd) = (25, 20), predicted (25, 20), 2-periodic from degree 3 of 24 (0.9s)
+  local T=4: stable (even, odd) = (84, 79), predicted (84, 79), 2-periodic from degree 5 of 24 (2.2s)
+  local T=5: stable (even, odd) = (245, 230), predicted (245, 230), 2-periodic from degree 7 of 26 (5.1s)
+  local T=6: stable (even, odd) = (596, 581), predicted (596, 581), 2-periodic from degree 9 of 28 (11.1s)
+  local T=7: stable (even, odd) = (1299, 1265), predicted (1299, 1265), 2-periodic from degree 11 of 30 (28.6s)
+  local T=8: stable (even, odd) = (2527, 2493), predicted (2527, 2493), 2-periodic from degree 13 of 32 (128.4s)
+  full quotient to degree 12: equals the complete-intersection series True (2.1s)
+  plain Macaulay matrices to degree 11: same Hilbert function True (0.2s)
+  conclusions: {'bezout_total': 623700}; all_ok = True (246.4s)
+wrote data/w6_conic_rung_n5_p251_span8_rerun.json

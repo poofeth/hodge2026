@@ -120,3 +120,15 @@ On the flag side a jump by two dimensions is an Ext in degree two in the unshift
 ## Result 111 on 2027-01-01
 
 [The compatible classes](TOWER.md) give a single integral multiple on the seven full branches joined to the full seven-variable jet at every order. Restriction of the classes between these schemes is exact. This deals with a possible derived-limit error. [Check 111](receipts/111_tower.json) tests the weight polynomial including this term, the truncations and the first mixed monomial. One can choose the actual determinant once with a full lift through degree thirteen, so the first mixed obstruction vanishes for this choice.
+
+## Results 112 to 116 on 2027-01-01
+
+* [Degree bounds](DEGREE.md) isolate one polar integer whose boundedness would suffice for an actual family. [Check 112](receipts/112_degree.json) includes three projector averages attaining the ambient positivity threshold.
+* [The generic calculation](PERSISTENCE.md) recovers the two original ambient bundles from every equisingular deformation of the high-twist compression. [Check 113](receipts/113_persistence.json) detects mixed errors in a 212-column test. [The arbitrary-generator proof](KERNEL_LINE.md) gives the persistent positive line using a top pair of degrees. [Check 114](receipts/114_kernel_line.json) tests the determinant syzygy.
+* [The source calculation](SOURCE.md) proves singularity even after reduction for the old fixed determinant, despite the compatible period jets. [Check 115](receipts/115_source.json) gives the dimension 7,560 of the span of the bracket values. [The direct four by four presentation](ONE_BUNDLE.md) removes that source singularity and is formally smooth over deformation of one ambient bundle. [Check 116](receipts/116_one_bundle.json) verifies rank 17 with second character \(bZ\) independent of the extra twist.
+
+## Results 117 to 120 on 2027-01-01
+
+* [Separated twists](SEPARATED.md) avoid repeated source types throughout the rank-17 construction. The comparison of smoothness tests now starts with the original two ambient bundles. [Check 117](receipts/117_separated.json) includes the integer recurrence and the vanishing ranges.
+* [Orthogonality at the poles](CLUSTERS.md) imposes the five-neighbor test separately on each connected group at a pole. The two-step Fourier equivalence keeps multiplicities fixed during the limit. [Check 118](receipts/118_clusters.json) gives one global square component that splits into local groups of ranks four and one.
+* [The incidence proof](INCIDENCE.md) gives a signed coefficient at both ends of each edge. On each component of regular squares it forces the row and column pole moments and the regular covariance. [Check 119](receipts/119_incidence.json) certifies ranks 170 and 60. [The minimum size argument](REGULAR_SQUARES.md) gives a necessary 138 regular slopes in each component. The corrected last count uses the three-dimensional quaternion equation and the parity of the paths from each direction. A rank-one correction alone would not determine its direction. [Check 120](receipts/120_squares.json) tests the corrected count.

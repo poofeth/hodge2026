@@ -1,0 +1,38 @@
+   attempt 0 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 65.0s)
+   attempt 0 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 249, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 0 trial 1 p=251: smooth=False dims12=1751 x5-odd 0 (tower 64.7s)
+   attempt 0 trial 1: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 2, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 0 trial 2 p=251: smooth=False dims12=1751 x5-odd 0 (tower 64.2s)
+   attempt 0 trial 2: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 249, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 0 trial 3 p=251: smooth=False dims12=1751 x5-odd 0 (tower 73.2s)
+   attempt 0 trial 3: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 1 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 61.3s)
+   attempt 1 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 2, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 1 trial 1 p=251: smooth=False dims12=1751 x5-odd 0 (tower 61.3s)
+   attempt 1 trial 1: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 249, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 1 trial 2 p=251: smooth=False dims12=1751 x5-odd 0 (tower 60.9s)
+   attempt 1 trial 2: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 250, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 1 trial 3 p=251: smooth=False dims12=1751 x5-odd 0 (tower 61.0s)
+   attempt 1 trial 3: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 2 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 66.4s)
+   attempt 2 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 249, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 2 trial 1 p=251: smooth=False dims12=1751 x5-odd 0 (tower 35.1s)
+   attempt 2 trial 1: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 2 trial 2 p=251: smooth=False dims12=1751 x5-odd 0 (tower 26.4s)
+   attempt 2 trial 2: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 250, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 2 trial 3 p=251: smooth=False dims12=1751 x5-odd 0 (tower 34.7s)
+   attempt 2 trial 3: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 250, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 3 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 30.8s)
+   attempt 3 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 2, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 3 trial 1 p=251: smooth=False dims12=1751 x5-odd 0 (tower 34.8s)
+   attempt 3 trial 1: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 249, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 3 trial 2 p=251: smooth=False dims12=1751 x5-odd 0 (tower 36.0s)
+   attempt 3 trial 2: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 2, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 3 trial 3 p=251: smooth=False dims12=1751 x5-odd 0 (tower 28.6s)
+   attempt 3 trial 3: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 4 trial 0 p=251: smooth=False dims12=1751 x5-odd 0 (tower 40.6s)
+   attempt 4 trial 0: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 4 trial 1 p=251: smooth=False dims12=1751 x5-odd 0 (tower 33.6s)
+   attempt 4 trial 1: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 2, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}
+   attempt 4 trial 2 p=251: smooth=False dims12=1751 x5-odd 0 (tower 24.8s)
+   attempt 4 trial 2: p=251 rejected: {'deg_F': 6, 'h_nonzero': True, 'F_at_P5': 1, 'planes_general': True, 'F_in_u': False, 'F_in_w': False, 'F_in_v': False, 'Dh_in_w': False, 'surfaces_on_X': 21, 'unplanted_component_of_V(u)_on_X': False, 'smooth': False, 'x5_odd_dim_R12': 0, 'ok': False}

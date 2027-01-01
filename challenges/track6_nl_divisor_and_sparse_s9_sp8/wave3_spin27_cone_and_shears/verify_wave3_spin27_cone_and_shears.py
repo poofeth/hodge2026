@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`112 / 112` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`119 / 119` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -243,6 +243,13 @@ SUITES = [
     "verify_111_tower.py",
     "verify_112_degree.py",
     "verify_113_persistence.py",
+    "verify_114_kernel_line.py",
+    "verify_115_source.py",
+    "verify_116_one_bundle.py",
+    "verify_117_separated.py",
+    "verify_118_clusters.py",
+    "verify_119_incidence.py",
+    "verify_120_squares.py",
 ]
 
 
@@ -440,6 +447,27 @@ def verify_receipt_invariants() -> None:
     assert r113["polynomial_model"]["main"]["nullities"] == [0, 0, 0]
     assert r113["polynomial_model"]["mixed"]["nullities"] == [0, 0, 2]
 
+    r114 = load_json("114_kernel_line.json")
+    assert r114["wrong_syzygies_detected"] == 10 and r114["full_rank_mutations"] == 10
+
+    r115 = load_json("115_source.json")
+    assert r115["cases"][1]["independent_bracket_components"] == 7560
+
+    r116 = load_json("116_one_bundle.json")
+    assert r116["ambient"][0]["rank_17"] == [17, 0, 0, 1] and r116["sequence"]["source_tangent"] == 48
+
+    r117 = load_json("117_separated.json")
+    assert r117["central_rank"] == 17 and r117["checked"] == 162 and r117["wrong_recurrence_detected"] is True
+
+    r118 = load_json("118_clusters.json")
+    assert [ft["passes_at_Z"] for ft in r118["flag_tests"]] == [False, False, True]
+
+    r119 = load_json("119_incidence.json")
+    assert r119["moments"]["rank"] == 170 and r119["assignments"]["rank"] == 60
+
+    r120 = load_json("120_squares.json")
+    assert r120["minors"]["independent"] == 70 and r120["packing"]["regular_slope_lower_bound"] == 138
+
 
 def main() -> int:
     t0 = time.time()
@@ -460,7 +488,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_112_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_119_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

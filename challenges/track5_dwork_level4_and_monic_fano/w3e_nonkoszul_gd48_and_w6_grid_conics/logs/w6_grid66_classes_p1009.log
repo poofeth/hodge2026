@@ -1,0 +1,4 @@
+blocks: 36 (no R) (12.9s)
+dim R12 = 1751, x5-odd 730; rank(surfaces) = 25, rank(all) = 25; complete lines sum to zero: {'a1': True, 'a2': True, 'a3': True, 'a4': True, 'a5': True, 'a6': True, 'b1': True, 'b2': True, 'b3': True, 'b4': True, 'b5': True, 'b6': True} (107.1s)
+pairing: scale 40, surface block matches the predicted intersection matrix: True, rank of the predicted matrix over Q 25, rank of the full Gram matrix 25 (191.2s)
+WROTE data/w6_grid66_construction_Q_p1009_classes.json (191.2s)

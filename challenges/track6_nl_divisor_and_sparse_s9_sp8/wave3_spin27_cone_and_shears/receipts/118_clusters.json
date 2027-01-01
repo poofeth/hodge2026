@@ -1,0 +1,175 @@
+{
+  "flag_tests": [
+    {
+      "vertices": 12,
+      "edges": 16,
+      "global_edge_components": 1,
+      "all_regular_neighbor_rank": 5,
+      "links": [],
+      "components": [
+        [
+          "R0"
+        ],
+        [
+          "R1"
+        ],
+        [
+          "R2"
+        ],
+        [
+          "R3"
+        ],
+        [
+          "R4"
+        ]
+      ],
+      "ranks": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "affine_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "passes_at_Z": false
+    },
+    {
+      "vertices": 15,
+      "edges": 22,
+      "global_edge_components": 1,
+      "all_regular_neighbor_rank": 5,
+      "links": [
+        [
+          "R0",
+          "R1"
+        ],
+        [
+          "R0",
+          "R2"
+        ],
+        [
+          "R0",
+          "R3"
+        ]
+      ],
+      "components": [
+        [
+          "R0",
+          "R1",
+          "R2",
+          "R3"
+        ],
+        [
+          "R4"
+        ]
+      ],
+      "ranks": [
+        4,
+        1
+      ],
+      "affine_dimensions": [
+        3,
+        0
+      ],
+      "passes_at_Z": false
+    },
+    {
+      "vertices": 16,
+      "edges": 24,
+      "global_edge_components": 1,
+      "all_regular_neighbor_rank": 5,
+      "links": [
+        [
+          "R0",
+          "R1"
+        ],
+        [
+          "R0",
+          "R2"
+        ],
+        [
+          "R0",
+          "R3"
+        ],
+        [
+          "R0",
+          "R4"
+        ]
+      ],
+      "components": [
+        [
+          "R0",
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ]
+      ],
+      "ranks": [
+        5
+      ],
+      "affine_dimensions": [
+        4
+      ],
+      "passes_at_Z": true
+    }
+  ],
+  "loops": {
+    "positive_word_tests": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "fault_words": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "generated_dimensions": [
+      2,
+      2
+    ],
+    "wrong_moment_detected": true
+  },
+  "block_eliminations": 3
+}

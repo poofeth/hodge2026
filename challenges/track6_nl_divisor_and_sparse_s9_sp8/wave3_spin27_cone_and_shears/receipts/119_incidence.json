@@ -1,0 +1,45 @@
+{
+  "geometry": [
+    {
+      "samples": 5,
+      "orient": "row",
+      "adjugate_checks": 10,
+      "matched": 4,
+      "rejected": 8
+    },
+    {
+      "samples": 5,
+      "orient": "column",
+      "adjugate_checks": 10,
+      "matched": 4,
+      "rejected": 8
+    }
+  ],
+  "moments": {
+    "variables": 171,
+    "equations": 640,
+    "rank": 170,
+    "prime": 1009,
+    "eigenvalues": [
+      [
+        4,
+        12
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "total_mass_per_unit": 24,
+    "one_entry_faults": 4,
+    "example_rays": 12,
+    "deleted_ray_faults": 12
+  },
+  "assignments": {
+    "variables": 64,
+    "rank": 60,
+    "nullity": 4,
+    "prime": 1009,
+    "one_entry_faults": 64
+  }
+}

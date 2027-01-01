@@ -1,0 +1,512 @@
+{
+ "checks": {
+  "C1_engine_normal_form_mode_equals_plain_macaulay": {
+   "passed": true,
+   "detail": {
+    "cases": {
+     "ci_112": {
+      "nf_equals_plain": true,
+      "equals_ci_series": true
+     },
+     "ci_1122": {
+      "nf_equals_plain": true,
+      "equals_ci_series": true
+     },
+     "positive_dimensional": {
+      "nf_equals_plain": true,
+      "equals_ci_series": true
+     },
+     "overdetermined": {
+      "nf_equals_plain": true,
+      "equals_ci_series": false
+     },
+     "with_monomials": {
+      "nf_equals_plain": true,
+      "equals_ci_series": false
+     },
+     "sparse": {
+      "nf_equals_plain": true,
+      "equals_ci_series": false
+     }
+    },
+    "planted_fault_corrupted_generator": {
+     "common_zero_tail": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "corrupted_tail": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "corrupted_nf_equals_plain": true
+    }
+   }
+  },
+  "C2_formula_arithmetic": {
+   "passed": true,
+   "detail": {
+    "3": {
+     "a1": 12,
+     "a2": 210,
+     "bezout": 210,
+     "N": 138,
+     "stable_even": 216,
+     "stable_odd": 204,
+     "line_algebra_length": 12,
+     "sym2": 78,
+     "lambda2": 66,
+     "consistent": true
+    },
+    "4": {
+     "a1": 60,
+     "a2": 9450,
+     "bezout": 9450,
+     "N": 7650,
+     "stable_even": 9480,
+     "stable_odd": 9420,
+     "line_algebra_length": 60,
+     "sym2": 1830,
+     "lambda2": 1770,
+     "consistent": true
+    },
+    "5": {
+     "a1": 360,
+     "a2": 623700,
+     "bezout": 623700,
+     "N": 558900,
+     "stable_even": 623880,
+     "stable_odd": 623520,
+     "line_algebra_length": 360,
+     "sym2": 64980,
+     "lambda2": 64620,
+     "consistent": true
+    }
+   }
+  },
+  "C3_rung3_p251_complete_live_210_equals_138_plus_72": {
+   "passed": true,
+   "detail": {
+    "p": 251,
+    "point": [
+     1,
+     38,
+     196,
+     66
+    ],
+    "jacobian_length": 27,
+    "artinian_sum": 420,
+    "artinian_equals_ci_series": true,
+    "full_hf_stable": [
+     216,
+     204
+    ],
+    "line_hf": [
+     1,
+     2,
+     3,
+     3,
+     2,
+     1
+    ],
+    "a0_length": 12,
+    "local_even_odd_by_T": {
+     "1": [
+      1,
+      0
+     ],
+     "2": [
+      3,
+      2
+     ],
+     "3": [
+      9,
+      6
+     ],
+     "4": [
+      18,
+      15
+     ],
+     "5": [
+      32,
+      26
+     ],
+     "6": [
+      46,
+      40
+     ],
+     "7": [
+      60,
+      51
+     ],
+     "8": [
+      69,
+      60
+     ],
+     "9": [
+      75,
+      64
+     ],
+     "10": [
+      77,
+      66
+     ],
+     "11": [
+      78,
+      66
+     ],
+     "12": [
+      78,
+      66
+     ]
+    },
+    "local_multiplicity": 144,
+    "N_by_subtraction": 138,
+    "N_direct": 138,
+    "chain_ranks": [
+     196,
+     188,
+     171,
+     165,
+     153,
+     150,
+     143,
+     142,
+     139,
+     139,
+     138,
+     138,
+     138,
+     138
+    ],
+    "charpoly": {
+     "x_valuation": 78,
+     "cofactor_degree": 138,
+     "cofactor_squarefree": true
+    },
+    "plain_crosscheck": true,
+    "initial_forms_are_line_forms": true,
+    "planted_faults": {
+     "point_off_W_rejected": true,
+     "corrupted_equation": {
+      "chain_rank": 204,
+      "local_T3_tail": [
+       0,
+       0
+      ],
+      "predicted_T3": [
+       9,
+       6
+      ]
+     },
+     "corrupted_equation_detected": true,
+     "wrong_series_rejected": true,
+     "wrong_local_prediction_rejected": true
+    }
+   }
+  },
+  "C4_rung3_p241_complete_live": {
+   "passed": true,
+   "detail": {
+    "p": 241,
+    "point": [
+     1,
+     198,
+     90,
+     104
+    ],
+    "jacobian_length": 27,
+    "artinian_sum": 420,
+    "artinian_equals_ci_series": true,
+    "full_hf_stable": [
+     216,
+     204
+    ],
+    "line_hf": [
+     1,
+     2,
+     3,
+     3,
+     2,
+     1
+    ],
+    "a0_length": 12,
+    "local_even_odd_by_T": {
+     "1": [
+      1,
+      0
+     ],
+     "2": [
+      3,
+      2
+     ],
+     "3": [
+      9,
+      6
+     ],
+     "4": [
+      18,
+      15
+     ],
+     "5": [
+      32,
+      26
+     ],
+     "6": [
+      46,
+      40
+     ],
+     "7": [
+      60,
+      51
+     ],
+     "8": [
+      69,
+      60
+     ],
+     "9": [
+      75,
+      64
+     ],
+     "10": [
+      77,
+      66
+     ],
+     "11": [
+      78,
+      66
+     ],
+     "12": [
+      78,
+      66
+     ]
+    },
+    "local_multiplicity": 144,
+    "N_by_subtraction": 138,
+    "N_direct": 138,
+    "chain_ranks": [
+     196,
+     188,
+     171,
+     165,
+     153,
+     150,
+     143,
+     142,
+     139,
+     139,
+     138,
+     138,
+     138,
+     138
+    ],
+    "charpoly": {
+     "x_valuation": 78,
+     "cofactor_degree": 138,
+     "cofactor_squarefree": true
+    },
+    "plain_crosscheck": true,
+    "initial_forms_are_line_forms": true
+   }
+  },
+  "C5_rung4_p251_complete_intersection_9450_local_3600_N_7650": {
+   "passed": true,
+   "detail": {
+    "file": "w6_conic_rung_n4_p251.json",
+    "system_hash_matches": true,
+    "point_matches": true,
+    "artin": {
+     "maxdeg": 39,
+     "equals_ci_series": true,
+     "sum": 18900,
+     "complete": true
+    },
+    "full": {
+     "maxdeg": 14,
+     "equals_ci_series": true
+    },
+    "local": {
+     "tmax": 20,
+     "mismatching_T": [],
+     "runs_shorter_than_the_rigorous_stable_degree": [],
+     "shortest_two_periodic_window": 39,
+     "even_odd_at_tmax": [
+      1830,
+      1770
+     ],
+     "complete": {
+      "T_full": 19,
+      "multiplicity": 3600,
+      "nilpotent": true,
+      "a1_squared": 3600
+     }
+    },
+    "N_by_subtraction": 7650,
+    "direct_count": {
+     "stable_quotient_equals_ci_series_to_degree": 38,
+     "dimension": 9480,
+     "exponents": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+     ],
+     "ranks": [
+      8992,
+      8554,
+      7952,
+      7655,
+      7650,
+      7650
+     ],
+     "N_direct": 7650,
+     "stabilised": true
+    },
+    "line": {
+     "hf_ok": true
+    },
+    "a0_single_point_of_multiplicity_a1": true,
+    "jacobian_length": 384,
+    "live_light_parts": {
+     "jacobian": true,
+     "builder": true,
+     "line": true,
+     "a0": true
+    },
+    "live_line_hf_equals_stored": true,
+    "direct_count_present": true
+   }
+  },
+  "C6_rung5_W6_span8_sextic_hypotheses_local_structure_bounded_series": {
+   "passed": true,
+   "detail": {
+    "file": "w6_conic_rung_n5_p251_span8.json",
+    "system_hash_matches": true,
+    "point_matches": true,
+    "artin": {
+     "maxdeg": 18,
+     "equals_ci_series": true,
+     "sum": 114461,
+     "complete": false
+    },
+    "full": {
+     "maxdeg": 12,
+     "equals_ci_series": true
+    },
+    "local": {
+     "tmax": 9,
+     "mismatching_T": [],
+     "runs_shorter_than_the_rigorous_stable_degree": [],
+     "shortest_two_periodic_window": 19,
+     "even_odd_at_tmax": [
+      4518,
+      4454
+     ]
+    },
+    "line": {
+     "hf_ok": true
+    },
+    "a0_single_point_of_multiplicity_a1": true,
+    "jacobian_length": 6250,
+    "N_if_finite": 558900,
+    "artin_bound_reached": 18,
+    "theorem_hypotheses_at_the_point": {
+     "G_y_nonzero": true,
+     "smooth": true,
+     "line_algebra_length_360": true,
+     "a0_locus_single_point_of_multiplicity_360": true,
+     "initial_forms_are_line_forms": true
+    },
+    "live_light_parts": {
+     "line": true,
+     "a0": true
+    }
+   }
+  },
+  "C7_rung5_random_sextic_control": {
+   "passed": true,
+   "detail": {
+    "file": "w6_conic_rung_n5_p251_random.json",
+    "system_hash_matches": true,
+    "point_matches": true,
+    "artin": {
+     "maxdeg": 13,
+     "equals_ci_series": true,
+     "sum": 23557,
+     "complete": false
+    },
+    "full": {
+     "maxdeg": 11,
+     "equals_ci_series": true
+    },
+    "local": {
+     "tmax": 5,
+     "mismatching_T": [],
+     "runs_shorter_than_the_rigorous_stable_degree": [],
+     "shortest_two_periodic_window": 19,
+     "even_odd_at_tmax": [
+      245,
+      230
+     ]
+    },
+    "line": {
+     "hf_ok": true
+    },
+    "a0_single_point_of_multiplicity_a1": true,
+    "jacobian_length": 6250,
+    "N_if_finite": 558900,
+    "artin_bound_reached": 13,
+    "theorem_hypotheses_at_the_point": {
+     "G_y_nonzero": true,
+     "smooth": true,
+     "line_algebra_length_360": true,
+     "a0_locus_single_point_of_multiplicity_360": true,
+     "initial_forms_are_line_forms": true
+    }
+   }
+  },
+  "C8_rung4_p241_complete_intersection_9450_local_truncations": {
+   "passed": true,
+   "detail": {
+    "file": "w6_conic_rung_n4_p241.json",
+    "system_hash_matches": true,
+    "point_matches": true,
+    "artin": {
+     "maxdeg": 39,
+     "equals_ci_series": true,
+     "sum": 18900,
+     "complete": true
+    },
+    "full": {
+     "maxdeg": 14,
+     "equals_ci_series": true
+    },
+    "local": {
+     "tmax": 8,
+     "mismatching_T": [],
+     "runs_shorter_than_the_rigorous_stable_degree": [],
+     "shortest_two_periodic_window": 39,
+     "even_odd_at_tmax": [
+      551,
+      532
+     ]
+    },
+    "line": {
+     "hf_ok": true
+    },
+    "a0_single_point_of_multiplicity_a1": true,
+    "jacobian_length": 384,
+    "local_T_reached": 8
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "quick",
+ "threads": 4,
+ "elapsed_s": 156.3
+}

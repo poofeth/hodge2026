@@ -1,0 +1,2 @@
+rung 3 p 251 chart L=1: DIM 0 VDIM 420 (expected vdim 420) [0.1s]
+rung 3 p 251 chart a1=1: DIM 0 VDIM 138 (expected vdim 138) [0.0s]

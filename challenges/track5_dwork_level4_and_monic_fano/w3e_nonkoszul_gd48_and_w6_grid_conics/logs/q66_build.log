@@ -1,0 +1,4 @@
+   attempt 0 p=251: {'deg_F': 6, 'F_at_P5': 1, 'planes_general': False, 'ok': False}
+   attempt 1 p=251: {'deg_F': 6, 'F_at_P5': 2, 'planes_general': True, 'smooth': True, 'x5_odd_dim_R12': 730, 'ok': True}
+   attempt 1 p=1009: {'deg_F': 6, 'F_at_P5': 2, 'planes_general': True, 'smooth': True, 'x5_odd_dim_R12': 730, 'ok': True}
+WROTE w6_grid66_construction_Q.json: max |coeff| 648, 287 monomials (145.3s)

@@ -1,0 +1,426 @@
+{
+ "checks": {
+  "N1_gate_cxx_vs_exact_python": {
+   "passed": true,
+   "detail": {
+    "cases": {
+     "biplane": {
+      "n_vars": 192,
+      "n_constraints": 672,
+      "verdict": "no_P_term",
+      "python_verdict": "no_P_term",
+      "certificate_violations_python": null,
+      "agree": true
+     },
+     "K133335": {
+      "n_vars": 640,
+      "n_constraints": 3488,
+      "verdict": "gradable",
+      "python_verdict": "gradable",
+      "certificate_violations_python": 0,
+      "agree": true
+     },
+     "KumExt012": {
+      "n_vars": 448,
+      "n_constraints": 1792,
+      "verdict": "gradable",
+      "python_verdict": "gradable",
+      "certificate_violations_python": 0,
+      "agree": true
+     },
+     "F1_c123_123_k1234": {
+      "n_vars": 972,
+      "n_constraints": 5188,
+      "verdict": "NOT_GRADABLE",
+      "python_verdict": "NOT_GRADABLE",
+      "certificate_violations_python": null,
+      "agree": true
+     },
+     "F1_c114_411_k3333": {
+      "n_vars": 1328,
+      "n_constraints": 9440,
+      "verdict": "gradable",
+      "python_verdict": "gradable",
+      "certificate_violations_python": 0,
+      "agree": true
+     }
+    }
+   }
+  },
+  "N2_gate_planted_faults": {
+   "passed": true,
+   "detail": {
+    "fault1_corrupted_certificate": [
+     [
+      "unresolved",
+      26
+     ],
+     [
+      "unresolved",
+      42
+     ]
+    ],
+    "fault2_gate_without_prodx_constraints_on_a_non_gradable_configuration": [
+     [
+      "unresolved",
+      96
+     ]
+    ],
+    "python_check_of_corrupted_certificate_violations": 14
+   }
+  },
+  "N3_f1_family": {
+   "passed": true,
+   "detail": {
+    "n_configurations": 2380,
+    "n_classes": 440,
+    "ids_match_stored": true,
+    "classes_consistent": true,
+    "regated": 12,
+    "mismatches": [],
+    "census_matches": true,
+    "verdict_table": {
+     "in_class:gradable": 1422,
+     "in_class:gradable_after_slice": 510,
+     "in_class:no_P_term": 159,
+     "outside_class:gradable": 60,
+     "outside_class:gradable_after_slice": 104,
+     "outside_class:no_P_term": 125
+    },
+    "no_in_class_configuration_left_non_gradable": true,
+    "sample_not_koszul": true,
+    "exact_confirmation": {
+     "n_representatives": 104,
+     "all_NOT_GRADABLE": true
+    },
+    "duality_full_gate_checked": 2,
+    "duality_mismatches": [],
+    "duality_sliced_gate": {
+     "F1_c114_213_k1222": "gradable_after_slice"
+    }
+   }
+  },
+  "N4_sliced_gate_certificates": {
+   "passed": true,
+   "detail": {
+    "stored_certificates": 84,
+    "verified": 3,
+    "invalid": [],
+    "planted_faults_rejected": {
+     "corrupted_weight": true,
+     "forced_zero_with_wrong_equation": true,
+     "pivot_and_source_exchanged": true,
+     "grading_without_the_slice": true
+    }
+   }
+  },
+  "N5_torsion_certificates": {
+   "passed": true,
+   "detail": {
+    "certificates": {
+     "F1_c114_213_k2233": {
+      "valid": true,
+      "m": 6,
+      "n_rows": 56,
+      "corrupted_multiplier_rejected": true
+     }
+    },
+    "stored": 3
+   }
+  },
+  "N6_nsym_classification": {
+   "passed": true,
+   "detail": {
+    "live": {
+     "2": {
+      "rmax": 3,
+      "nodes": 460,
+      "classes": 53,
+      "other": 0
+     },
+     "3": {
+      "rmax": 6,
+      "nodes": 13970,
+      "classes": 124,
+      "other": 0
+     }
+    },
+    "stored_n4": {
+     "rank12_cycle3_tensor_koszul": 198,
+     "rank8_koszul": 20
+    },
+    "five_symbols_complete_rank_bounds": [
+     17,
+     18,
+     19,
+     20
+    ],
+    "five_symbols_only_koszul": true,
+    "five_symbol_nodes": {
+     "17": 19255149,
+     "18": 146872614,
+     "19": 794656533,
+     "20": 5119569618
+    },
+    "fault1_budget_too_small_n2_rmax3_raw_configurations": 15
+   }
+  },
+  "N7_f3_block_configurations": {
+   "passed": true,
+   "detail": {
+    "two_biplanes": {
+     "n_shifts": 800,
+     "n_shifts_modulo_stabiliser": 50,
+     "translation_classes_of_wave3c_extensions": 41,
+     "classes_reached": 35,
+     "shifts_not_a_wave3c_extension": 0,
+     "reached_by_min_size_of_U": {
+      "2": 15,
+      "3": 20
+     },
+     "expected": "the 15 + 20 translation classes of the extensions with |U| in {2, 4} and |U| = 3 (the extensions with |U| in {1, 5} have repeats)"
+    },
+    "biplane_plus_koszul": {
+     "n_koszul_repeat_free": 205,
+     "degree_vectors_with_unions": {
+      "122333": 6,
+      "123333": 32,
+      "123334": 6,
+      "133334": 32,
+      "133344": 6,
+      "223333": 6,
+      "223335": 6,
+      "233334": 6,
+      "233335": 32,
+      "233345": 6,
+      "333344": 6,
+      "333345": 32,
+      "333445": 6
+     },
+     "n_configurations": 182,
+     "n_invariant_classes": 3,
+     "verdicts": {
+      "gradable": 182
+     }
+    },
+    "three_biplanes": {
+     "n_configurations": 3295,
+     "n_invariant_classes": 4,
+     "verdicts": {
+      "gradable": 3295
+     }
+    },
+    "rebuilt_and_regated": 3,
+    "mismatches": [],
+    "fault_power_cell_shift_rejected": true
+   }
+  },
+  "N8_f4_seeded_searches": {
+   "passed": true,
+   "detail": {
+    "positive_controls": {
+     "recover_F1_c114_411_k2222_minus6": {
+      "nodes": 7,
+      "capped": false,
+      "recovered": true
+     },
+     "recover_F1_c123_123_k1234_minus6": {
+      "nodes": 7,
+      "capped": false,
+      "recovered": true
+     },
+     "recover_F1_c222_222_k1122_minus10": {
+      "nodes": 31,
+      "capped": false,
+      "recovered": true
+     },
+     "recover_F1_c114_213_k1244_minus16": {
+      "nodes": 49,
+      "capped": false,
+      "recovered": true
+     }
+    },
+    "complete_biplane_seed_searches": {
+     "biplane_plus_partner_T012_rmax32": 176404,
+     "biplane_plus_partner_T012_rmax34": 503738
+    },
+    "complete_biplane_seed_searches_find_only_the_rank32_extension": true,
+    "exploratory": {
+     "hexagon_c114_411_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c114_411_rmax40": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c114_411_rmax48": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c123_123_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c123_123_rmax40": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c123_123_rmax48": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c114_213_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c114_213_rmax40": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "hexagon_c114_213_rmax48": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d112345_01f2_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d112345_01f2_rmax36": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d123345_02f1_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d123345_02f1_rmax36": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d152244_01f3_rmax32": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "single_sharer_d152244_01f3_rmax36": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T01_rmax32": {
+      "nodes": 20000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T01_rmax34": {
+      "nodes": 20000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T01_rmax36": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T01_rmax40": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T012_rmax32": {
+      "nodes": 176404,
+      "capped": false,
+      "found": 1,
+      "ranks": [
+       32
+      ]
+     },
+     "biplane_plus_partner_T012_rmax34": {
+      "nodes": 503738,
+      "capped": false,
+      "found": 1,
+      "ranks": [
+       32
+      ]
+     },
+     "biplane_plus_partner_T012_rmax36": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     },
+     "biplane_plus_partner_T012_rmax40": {
+      "nodes": 2000000,
+      "capped": true,
+      "found": 0,
+      "ranks": []
+     }
+    },
+    "non_koszul_found": {
+     "n_configurations": 5,
+     "n_invariant_classes": 5,
+     "verdicts": {
+      "gradable_after_slice": 4,
+      "gradable": 1
+     }
+    }
+   }
+  },
+  "N9_coefficient_controls": {
+   "passed": true,
+   "detail": {
+    "n_objects": 15,
+    "by_type_verdict": {
+     "gradable": 5,
+     "gradable_after_slice": 10
+    },
+    "all_first_order_deformable_and_lam_zero": true,
+    "ext1_dimensions": [
+     0,
+     1
+    ],
+    "live": {
+     "id": "F1_c123_222_k1233",
+     "AB_eq_BA_eq_F": true,
+     "corrupted_entry_rejected": true
+    }
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "quick",
+ "elapsed_s": 282.0
+}

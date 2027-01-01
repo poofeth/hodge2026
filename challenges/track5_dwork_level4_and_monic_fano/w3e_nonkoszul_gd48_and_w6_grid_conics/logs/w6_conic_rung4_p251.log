@@ -1,0 +1,18 @@
+rung n=4 p=251 source=random: point [1, 27, 245, 24], y=36; a_1=60, a_2=9450, N(formula)=7650; terms {'5': 78, '6': 152, '7': 266, '8': 443, '9': 699, '10': 980}
+  jacobian: length 384 (expected 384), Artinian True
+  builder: mismatches 0, chart mismatches 0, initial forms are the two line systems: True (0.1s)
+  line system: Hilbert function [1, 3, 6, 9, 11, 11, 9, 6, 3, 1], length 60 (a_1 = 60), Artinian True
+  a = 0 locus: length 60; with (beta)^10: 60 (a single point of multiplicity a_1: True)
+  Artinian reduction to degree 39: equals the complete-intersection series True, complete True, sum 18900 (2 a_2 = 18900) (11.4s)
+  local T=1: stable (even, odd) = (1, 0), predicted (1, 0), 2-periodic from degree 0 of 39 (0.4s)
+  local T=2: stable (even, odd) = (4, 3), predicted (4, 3), 2-periodic from degree 1 of 41 (0.8s)
+  local T=3: stable (even, odd) = (16, 12), predicted (16, 12), 2-periodic from degree 3 of 43 (0.7s)
+  local T=4: stable (even, odd) = (43, 39), predicted (43, 39), 2-periodic from degree 5 of 45 (0.8s)
+  local T=5: stable (even, odd) = (102, 92), predicted (102, 92), 2-periodic from degree 7 of 47 (1.5s)
+  local T=6: stable (even, odd) = (200, 190), predicted (200, 190), 2-periodic from degree 9 of 49 (2.3s)
+  local T=7: stable (even, odd) = (353, 334), predicted (353, 334), 2-periodic from degree 11 of 51 (4.2s)
+  local T=8: stable (even, odd) = (551, 532), predicted (551, 532), 2-periodic from degree 13 of 53 (8.4s)
+  full quotient to degree 14: equals the complete-intersection series True (0.5s)
+  plain Macaulay matrices to degree 10: same Hilbert function True (0.0s)
+  conclusions: {'bezout_total': 9450, 'complete_intersection_certified': True, 'orbifold_degree': 9450}; all_ok = True (31.2s)
+wrote data/w6_conic_rung_n4_p251.json

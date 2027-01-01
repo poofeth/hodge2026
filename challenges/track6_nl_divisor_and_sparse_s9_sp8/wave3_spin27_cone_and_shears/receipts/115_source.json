@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "source_rank": 4,
+      "tracefree_dim": 15,
+      "spanning_liftable_vectors": 240,
+      "independent_bracket_components": 1800,
+      "flat_distinct_tangent": 48,
+      "planted_obstruction_diagonal": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "wrong_odd_sign_detected": true
+    },
+    {
+      "source_rank": 8,
+      "tracefree_dim": 63,
+      "spanning_liftable_vectors": 1008,
+      "independent_bracket_components": 7560,
+      "flat_distinct_tangent": 112,
+      "planted_obstruction_diagonal": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wrong_odd_sign_detected": true
+    }
+  ],
+  "resolution": {
+    "rank": 8,
+    "sl_pair_rank": 126,
+    "hom_rank": 64,
+    "vanishing_degrees_of_first_image": [
+      0,
+      1,
+      2
+    ]
+  }
+}

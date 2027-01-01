@@ -1,0 +1,184 @@
+{
+ "checks": {
+  "R1_rank25_run_ingested_biplane_only": {
+   "passed": true,
+   "detail": {
+    "nodes": 5955146697,
+    "cases": 730175,
+    "weighted_cases": 5843040,
+    "closed_form": 5843040,
+    "wall_s": 9310.64,
+    "threads": 24,
+    "configurations": 1,
+    "is_biplane": true,
+    "per_M_nodes": {
+     "0": 29965234,
+     "1": 767505574,
+     "2": 2058875168,
+     "3": 1565222912,
+     "4": 769685899,
+     "5": 634950149,
+     "6": 126174992,
+     "7": 998304,
+     "8": 988960,
+     "9": 779505
+    },
+    "host_strings": 0,
+    "log_sha256": "473321b2bfc809a6",
+    "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 25 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 26"
+   }
+  },
+  "R2_chain_21_to_25_biplane_only_psi_nonzero_needs_rank_26": {
+   "passed": true,
+   "detail": {
+    "chain": {
+     "21": {
+      "n_methods": 3,
+      "nodes": [
+       19021676,
+       19021676,
+       19021676
+      ],
+      "ok": true
+     },
+     "22": {
+      "n_methods": 4,
+      "nodes": [
+       628020801,
+       7621317,
+       654485364,
+       716040258
+      ],
+      "ok": true
+     },
+     "23": {
+      "n_methods": 2,
+      "nodes": [
+       113708292,
+       113806202
+      ],
+      "ok": true
+     },
+     "24": {
+      "n_methods": 1,
+      "nodes": [
+       652839430
+      ],
+      "ok": true
+     },
+     "25": {
+      "n_methods": 1,
+      "nodes": [
+       5955146697
+      ],
+      "ok": true
+     }
+    },
+    "rank_floor_for_psi_nonzero": 26
+   }
+  },
+  "R3_max_defect_rule_second_tree_at_22_to_25": {
+   "passed": true,
+   "detail": {
+    "22": {
+     "nodes_with_rule": 6983832,
+     "nodes_plain_tree": 7621317,
+     "ratio": 0.916,
+     "rule11": 970129,
+     "rule12": 2104,
+     "wall_s": 9.23,
+     "ok": true
+    },
+    "23": {
+     "nodes_with_rule": 108339945,
+     "nodes_plain_tree": 113708292,
+     "ratio": 0.953,
+     "rule11": 38792717,
+     "rule12": 767,
+     "wall_s": 108.0,
+     "ok": true
+    },
+    "24": {
+     "nodes_with_rule": 573754917,
+     "nodes_plain_tree": 652839430,
+     "ratio": 0.879,
+     "rule11": 160547798,
+     "rule12": 56420,
+     "wall_s": 602.02,
+     "ok": true
+    },
+    "25": {
+     "nodes_with_rule": 3649663819,
+     "nodes_plain_tree": 5955146697,
+     "ratio": 0.613,
+     "rule11": 1257571428,
+     "rule12": 149557,
+     "wall_s": 4379.92,
+     "ok": true,
+     "per_M_nodes_with_rule": {
+      "0": 653276,
+      "1": 17201836,
+      "2": 538799633,
+      "3": 1559874173,
+      "4": 769257371,
+      "5": 634935829,
+      "6": 126174932,
+      "7": 998304,
+      "8": 988960,
+      "9": 779505
+     },
+     "per_M_ratio": {
+      "0": 0.022,
+      "1": 0.022,
+      "2": 0.262,
+      "3": 0.997,
+      "4": 0.999,
+      "5": 1.0,
+      "6": 1.0,
+      "7": 1.0,
+      "8": 1.0,
+      "9": 1.0
+     }
+    }
+   }
+  },
+  "R4_live_controls_of_the_max_defect_rule": {
+   "passed": true,
+   "detail": {
+    "rmax18_nodes_wave3d_source": 5707,
+    "rmax18_nodes_maxd0": 5707,
+    "rmax18_nodes_maxd1": 5707,
+    "rmax19_nodes_maxd1": 122493,
+    "rmax19_rule11_prunes": 24,
+    "biplane_unique_16_to_19": true,
+    "fault8_rmax17_configurations": 0,
+    "koszul_rank32_recovery_MAXD0": {
+     "nodes": 29,
+     "found": 1,
+     "recovered": true
+    },
+    "rank48_control_recovery_MAXD1": {
+     "nodes": 6,
+     "found": 1,
+     "recovered": true
+    },
+    "rank48_control_MAXD0": {
+     "nodes": 1,
+     "found": 0,
+     "recovered": false
+    }
+   }
+  },
+  "R6_planted_faults_of_the_ingestion": {
+   "passed": true,
+   "detail": {
+    "log_with_an_address_refused": true,
+    "corrupted_configuration_accepted_as_biplane": false
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "quick",
+ "threads": 8,
+ "elapsed_s": 255.0
+}

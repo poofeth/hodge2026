@@ -1,0 +1,4 @@
+rung n=5 p=251 source=span8: point [1, 233, 146, 219, 250], y=92; a_1=360, a_2=623700, N(formula)=558900; terms {'5': 195, '6': 416, '7': 818, '8': 1499, '9': 2612, '10': 4382, '11': 7083, '12': 10785}
+  Artinian reduction to degree 18: equals the complete-intersection series True, complete False, sum 114461 (2 a_2 = 1247400) (373.1s)
+  conclusions: {'bezout_total': 623700}; all_ok = True (374.4s)
+wrote data/w6_conic_rung_n5_p251_span8_art18.json

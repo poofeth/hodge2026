@@ -1,0 +1,12 @@
+rung n=5 p=251 source=span8: point [1, 233, 146, 219, 250], y=92; a_1=360, a_2=623700, N(formula)=558900; terms {'5': 195, '6': 416, '7': 818, '8': 1499, '9': 2612, '10': 4382, '11': 7083, '12': 10785}
+  local T=1: stable (even, odd) = (1, 0), predicted (1, 0), 2-periodic from degree 0 of 24 (0.6s)
+  local T=2: stable (even, odd) = (5, 4), predicted (5, 4), 2-periodic from degree 1 of 24 (0.8s)
+  local T=3: stable (even, odd) = (25, 20), predicted (25, 20), 2-periodic from degree 3 of 24 (1.0s)
+  local T=4: stable (even, odd) = (84, 79), predicted (84, 79), 2-periodic from degree 5 of 24 (2.2s)
+  local T=5: stable (even, odd) = (245, 230), predicted (245, 230), 2-periodic from degree 7 of 26 (4.9s)
+  local T=6: stable (even, odd) = (596, 581), predicted (596, 581), 2-periodic from degree 9 of 28 (11.6s)
+  local T=7: stable (even, odd) = (1299, 1265), predicted (1299, 1265), 2-periodic from degree 11 of 30 (30.3s)
+  local T=8: stable (even, odd) = (2527, 2493), predicted (2527, 2493), 2-periodic from degree 13 of 32 (127.0s)
+  local T=9: stable (even, odd) = (4518, 4454), predicted (4518, 4454), 2-periodic from degree 15 of 34 (759.9s)
+  conclusions: {'bezout_total': 623700}; all_ok = True (939.6s)
+wrote data/w6_conic_rung_n5_p251_span8_loc9.json

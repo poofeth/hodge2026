@@ -1,0 +1,4 @@
+rung n=4 p=251 source=random: point [1, 27, 245, 24], y=36; a_1=60, a_2=9450, N(formula)=7650; terms {'5': 78, '6': 152, '7': 266, '8': 443, '9': 699, '10': 980}
+  stable quotient to degree 38: equals the series True; ranks of Op^(2^i) on the 9480-dimensional piece of degree 36: [8992, 8554, 7952, 7655, 7650, 7650] (N = 7650) (3226.3s)
+  conclusions: {'bezout_total': 9450, 'N_direct_periodic_chain': 7650}; all_ok = True (3226.4s)
+wrote data/w6_conic_rung_n4_p251_pchain.json

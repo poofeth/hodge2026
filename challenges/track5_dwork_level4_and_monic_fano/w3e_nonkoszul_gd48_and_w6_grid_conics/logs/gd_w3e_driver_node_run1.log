@@ -1,0 +1,18 @@
+[    4.1s] nsym=2 rmax=3: nodes=460 classes=53 {'rank2_koszul': 9, 'rank3_cycle3_tensor_koszul': 44}
+[    6.3s] nsym=3 rmax=6: nodes=13970 classes=124 {'rank4_koszul': 14, 'rank6_cycle3_tensor_koszul': 110}
+[   72.3s] nsym=4 rmax=12: nodes=4519462 classes=218 {'rank12_cycle3_tensor_koszul': 198, 'rank8_koszul': 20}
+[   73.3s] F1: 2380 configurations (34 rotation classes of 3-cycles x 70 sorted Koszul degree vectors)
+[   83.8s] F1: full gate done
+[   83.8s] F1: 614 configurations fail the full gate (104 classes); exact confirmation on the representatives
+[   91.0s] F1: sliced gate on every configuration that fails the full gate
+[   94.4s]    sliced gate 100/614
+[   97.1s]    sliced gate 200/614
+[   99.9s]    sliced gate 300/614
+[  102.6s]    sliced gate 400/614
+[  105.0s]    sliced gate 500/614
+[  107.1s]    sliced gate 600/614
+[  112.5s] F1: verdicts {'in_class:gradable': 1422, 'in_class:gradable_after_slice': 510, 'in_class:no_P_term': 159, 'outside_class:gradable': 60, 'outside_class:gradable_after_slice': 104, 'outside_class:no_P_term': 125}; classes {'in_class:gradable': 243, 'in_class:gradable_after_slice': 84, 'in_class:no_P_term': 34, 'outside_class:gradable': 22, 'outside_class:gradable_after_slice': 20, 'outside_class:no_P_term': 37}
+[  116.6s] F3a: {'n_shifts': 800, 'n_shifts_modulo_stabiliser': 50, 'translation_classes_of_wave3c_extensions': 41, 'classes_reached': 35, 'shifts_not_a_wave3c_extension': 0, 'reached_by_min_size_of_U': {'2': 15, '3': 20}, 'expected': 'the 15 + 20 translation classes of the extensions with |U| in {2, 4} and |U| = 3 (the extensions with |U| in {1, 5} have repeats)'}
+[  148.9s] F3c: 182 configurations, 3 invariant classes, verdicts {'gradable': 182}
+[  150.2s]    biplane_triples: 0/50 shift classes, 90 triples
+[  523.8s] F3b: 3295 configurations, 4 invariant classes, verdicts {'gradable': 3295}

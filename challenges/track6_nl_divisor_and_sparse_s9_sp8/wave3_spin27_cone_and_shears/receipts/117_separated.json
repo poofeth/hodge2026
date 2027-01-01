@@ -1,0 +1,61 @@
+{
+  "central_rank": 17,
+  "intermediate_rank": 32,
+  "exponents": [
+    15,
+    17
+  ],
+  "twist_pairs": [
+    [
+      2,
+      2
+    ],
+    [
+      240,
+      82
+    ],
+    [
+      16730,
+      5738
+    ],
+    [
+      1170792,
+      401578
+    ],
+    [
+      81938642,
+      28104722
+    ],
+    [
+      5734534080,
+      1966928962
+    ]
+  ],
+  "checked": 162,
+  "wrong_twist_controls": 486,
+  "wrong_recurrence_detected": true,
+  "needed_degrees": {
+    "Ext1_K_to_A": [
+      1,
+      2
+    ],
+    "Ext2_A_to_K": [
+      1,
+      2
+    ],
+    "Ext1_L_to_R": [
+      1,
+      2
+    ],
+    "Ext2_R_to_L": [
+      1,
+      2
+    ]
+  },
+  "chi": [
+    17,
+    0,
+    0,
+    1
+  ]
+}

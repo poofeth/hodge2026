@@ -1,0 +1,15 @@
+rung n=5 p=251 source=random: point [1, 233, 146, 219, 250], y=154; a_1=360, a_2=623700, N(formula)=558900; terms {'5': 196, '6': 418, '7': 818, '8': 1501, '9': 2614, '10': 4382, '11': 7083, '12': 10788}
+  jacobian: length 6250 (expected 6250), Artinian True
+  builder: mismatches 0, chart mismatches 0, initial forms are the two line systems: True (1.1s)
+  line system: Hilbert function [1, 4, 10, 19, 30, 41, 49, 52, 49, 41, 30, 19, 10, 4, 1], length 360 (a_1 = 360), Artinian True
+  a = 0 locus: length 360; with (beta)^15: 360 (a single point of multiplicity a_1: True)
+  Artinian reduction to degree 13: equals the complete-intersection series True, complete False, sum 23557 (2 a_2 = 1247400) (3.2s)
+  local T=1: stable (even, odd) = (1, 0), predicted (1, 0), 2-periodic from degree 0 of 24 (0.4s)
+  local T=2: stable (even, odd) = (5, 4), predicted (5, 4), 2-periodic from degree 1 of 24 (0.7s)
+  local T=3: stable (even, odd) = (25, 20), predicted (25, 20), 2-periodic from degree 3 of 24 (0.7s)
+  local T=4: stable (even, odd) = (84, 79), predicted (84, 79), 2-periodic from degree 5 of 24 (1.7s)
+  local T=5: stable (even, odd) = (245, 230), predicted (245, 230), 2-periodic from degree 7 of 26 (4.3s)
+  full quotient to degree 11: equals the complete-intersection series True (0.5s)
+  plain Macaulay matrices to degree 11: same Hilbert function True (0.2s)
+  conclusions: {'bezout_total': 623700}; all_ok = True (17.9s)
+wrote data/w6_conic_rung_n5_p251_random.json

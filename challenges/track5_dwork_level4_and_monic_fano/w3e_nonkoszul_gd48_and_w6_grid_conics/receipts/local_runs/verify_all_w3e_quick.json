@@ -1,0 +1,108 @@
+{
+ "verifiers": {
+  "verify_gd_r25_w3e.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 5,
+   "mode": "quick",
+   "elapsed_s": 257.1
+  },
+  "verify_gd_nonkoszul_w3e.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 9,
+   "mode": "quick",
+   "elapsed_s": 285.8
+  },
+  "verify_w6_span_w3e.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 9,
+   "mode": "quick",
+   "elapsed_s": 163.3
+  },
+  "verify_w6_conics_w3e.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 8,
+   "mode": "quick",
+   "elapsed_s": 158.3
+  }
+ },
+ "hygiene": {
+  "H1_no_em_or_en_dashes": {
+   "passed": true,
+   "detail": {
+    "files_scanned": 223,
+    "files_with_dashes": []
+   }
+  },
+  "H2_no_addresses_or_host_names": {
+   "passed": true,
+   "detail": {
+    "address_like_strings": [],
+    "files_with_manifest_host_values": [],
+    "manifest_reachable": true
+   }
+  },
+  "H3_report_plain_prose_and_tags": {
+   "passed": true,
+   "detail": {
+    "report_present": true,
+    "promotional_words": [],
+    "tag_counts": {
+     "T1": 23,
+     "T2": 5,
+     "T3": 8,
+     "T4": 5
+    }
+   }
+  }
+ },
+ "checks": {
+  "verify_gd_r25_w3e.py:R1_rank25_run_ingested_biplane_only": true,
+  "verify_gd_r25_w3e.py:R2_chain_21_to_25_biplane_only_psi_nonzero_needs_rank_26": true,
+  "verify_gd_r25_w3e.py:R3_max_defect_rule_second_tree_at_22_to_25": true,
+  "verify_gd_r25_w3e.py:R4_live_controls_of_the_max_defect_rule": true,
+  "verify_gd_r25_w3e.py:R6_planted_faults_of_the_ingestion": true,
+  "verify_gd_nonkoszul_w3e.py:N1_gate_cxx_vs_exact_python": true,
+  "verify_gd_nonkoszul_w3e.py:N2_gate_planted_faults": true,
+  "verify_gd_nonkoszul_w3e.py:N3_f1_family": true,
+  "verify_gd_nonkoszul_w3e.py:N4_sliced_gate_certificates": true,
+  "verify_gd_nonkoszul_w3e.py:N5_torsion_certificates": true,
+  "verify_gd_nonkoszul_w3e.py:N6_nsym_classification": true,
+  "verify_gd_nonkoszul_w3e.py:N7_f3_block_configurations": true,
+  "verify_gd_nonkoszul_w3e.py:N8_f4_seeded_searches": true,
+  "verify_gd_nonkoszul_w3e.py:N9_coefficient_controls": true,
+  "verify_w6_span_w3e.py:G1_grid16_exact_identities_over_Z": true,
+  "verify_w6_span_w3e.py:G2_grid16_reductions_nonKoszul_tests_recorded_smoothness": true,
+  "verify_w6_span_w3e.py:G3_grid16_span_13_plus_R_equals_14": true,
+  "verify_w6_span_w3e.py:G4_grid16_intersection_form_and_independence_over_Q": true,
+  "verify_w6_span_w3e.py:G5_grid66_exact_identities_reductions_span_25_intersection_form": true,
+  "verify_w6_span_w3e.py:G6_grid21_exact_identities_reductions_span_17_plus_R_equals_18": true,
+  "verify_w6_span_w3e.py:G6b_grid21_second_independent_sextic_same_span_and_same_intersection_numbers": true,
+  "verify_w6_span_w3e.py:G7_obstructions_forced_nodes_and_hidden_dependences": true,
+  "verify_w6_span_w3e.py:G8_planted_faults": true,
+  "verify_w6_conics_w3e.py:C1_engine_normal_form_mode_equals_plain_macaulay": true,
+  "verify_w6_conics_w3e.py:C2_formula_arithmetic": true,
+  "verify_w6_conics_w3e.py:C3_rung3_p251_complete_live_210_equals_138_plus_72": true,
+  "verify_w6_conics_w3e.py:C4_rung3_p241_complete_live": true,
+  "verify_w6_conics_w3e.py:C5_rung4_p251_complete_intersection_9450_local_3600_N_7650": true,
+  "verify_w6_conics_w3e.py:C6_rung5_W6_span8_sextic_hypotheses_local_structure_bounded_series": true,
+  "verify_w6_conics_w3e.py:C7_rung5_random_sextic_control": true,
+  "verify_w6_conics_w3e.py:C8_rung4_p241_complete_intersection_9450_local_truncations": true,
+  "hygiene:H1_no_em_or_en_dashes": true,
+  "hygiene:H2_no_addresses_or_host_names": true,
+  "hygiene:H3_report_plain_prose_and_tags": true
+ },
+ "n_checks": 34,
+ "n_passed": 34,
+ "platform": "Darwin arm64, python 3.12.7",
+ "all_passed": true,
+ "mode": "quick",
+ "elapsed_s": 897.7
+}
