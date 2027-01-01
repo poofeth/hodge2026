@@ -1,0 +1,82 @@
+{
+  "scalar": {
+    "corners": 2304,
+    "ascending_edges": 13824,
+    "prime": 1009,
+    "difference_span": 36,
+    "parameter_identification_rank": 8,
+    "scalar_assignment_dimension": 16,
+    "wrong_first_multiplier_failures": 6912
+  },
+  "two_slot": {
+    "source": [
+      [
+        681,
+        1676
+      ],
+      [
+        749,
+        1217
+      ]
+    ],
+    "other_corners": [
+      [
+        461,
+        1217
+      ],
+      [
+        749,
+        1203
+      ],
+      [
+        461,
+        1203
+      ]
+    ],
+    "individual_spatial_ranks": [
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "total_spatial_ranks": [
+      1,
+      1,
+      2
+    ],
+    "directions": [
+      [
+        1,
+        3,
+        2,
+        0,
+        -2,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        11,
+        -5,
+        21,
+        7,
+        5,
+        3,
+        13
+      ]
+    ],
+    "wedge_squared": 22496,
+    "separate_square_jump_rank": 4,
+    "separate_square_jump00": "10/3"
+  },
+  "rejected": [
+    "wrong first block graph multiplier",
+    "wrong corner in the additive coincidence",
+    "one path sign reversed"
+  ]
+}

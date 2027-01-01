@@ -1,0 +1,170 @@
+{
+  "sites": 120,
+  "arithmetic": {
+    "internal_states": 6559,
+    "central_interpolation_terms": 256,
+    "missing_last_term_degree_16": -48661191875666868481,
+    "endpoint_coefficients": [
+      17,
+      -136,
+      680,
+      -2380,
+      6188,
+      -12376,
+      19448,
+      -24310,
+      24310,
+      -19448,
+      12376,
+      -6188,
+      2380,
+      -680,
+      136,
+      -17,
+      1
+    ],
+    "coefficient_l1_per_end": 33554176,
+    "conditional_moments": 217627084544415
+  },
+  "tests": {
+    "frame": [
+      [
+        "101/102",
+        "-1/51",
+        "-1/34",
+        "-2/51",
+        "-5/102",
+        "-1/17",
+        "-7/102",
+        "-4/51"
+      ],
+      [
+        "-1/51",
+        "49/51",
+        "-1/17",
+        "-4/51",
+        "-5/51",
+        "-2/17",
+        "-7/51",
+        "-8/51"
+      ],
+      [
+        "-1/34",
+        "-1/17",
+        "31/34",
+        "-2/17",
+        "-5/34",
+        "-3/17",
+        "-7/34",
+        "-4/17"
+      ],
+      [
+        "-2/51",
+        "-4/51",
+        "-2/17",
+        "43/51",
+        "-10/51",
+        "-4/17",
+        "-14/51",
+        "-16/51"
+      ],
+      [
+        "-5/102",
+        "-5/51",
+        "-5/34",
+        "-10/51",
+        "77/102",
+        "-5/17",
+        "-35/102",
+        "-20/51"
+      ],
+      [
+        "-1/17",
+        "-2/17",
+        "-3/17",
+        "-4/17",
+        "-5/17",
+        "11/17",
+        "-7/17",
+        "-8/17"
+      ],
+      [
+        "-7/102",
+        "-7/51",
+        "-7/34",
+        "-14/51",
+        "-35/102",
+        "-7/17",
+        "53/102",
+        "-28/51"
+      ],
+      [
+        "-4/51",
+        "-8/51",
+        "-4/17",
+        "-16/51",
+        "-20/51",
+        "-8/17",
+        "-28/51",
+        "19/51"
+      ]
+    ],
+    "nonzero_basis_coordinates": [
+      36,
+      36,
+      35,
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "ends": [
+      {
+        "offset": "2",
+        "output": [
+          "3/2",
+          "-1/6"
+        ],
+        "obstruction": [
+          "-3",
+          "-1/3"
+        ]
+      },
+      {
+        "offset": "1/2",
+        "output": [
+          "-3/2",
+          "1/6"
+        ],
+        "obstruction": [
+          "3",
+          "1/3"
+        ]
+      }
+    ]
+  },
+  "multiplicities": {
+    "test_branches": 4,
+    "coefficient_dimension": 61,
+    "square_tests": 68,
+    "actual_matrix_unit_words_after_closure": 3721,
+    "head_generated": 61,
+    "socle_detected": 61
+  },
+  "closing_arrow": {
+    "offset_change_rank": 8,
+    "simultaneous_tail_count": 7,
+    "edge_complex_rank": 2,
+    "omitted_tail_complex_rank": 4,
+    "next_product_complex_rank": 4,
+    "independent_product_coefficient": 1
+  },
+  "detected_faults": [
+    "parity transfer law",
+    "one endpoint interpolation term omitted",
+    "one path omitted",
+    "one simultaneous change omitted",
+    "independent closing arrow has nonzero product"
+  ]
+}

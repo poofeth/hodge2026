@@ -1,0 +1,129 @@
+{
+  "rank": 6,
+  "bidirectional_pairs": 8,
+  "torsion_grid": 256,
+  "checks": {
+    "touched_components_on_returns": 0,
+    "nonzero_local_paths": 96,
+    "multiplicity_of_paths": {
+      "2": 48
+    },
+    "failed_sums": 0,
+    "ordered_endpoints": 14,
+    "site_histogram": {
+      "0": 104,
+      "2": 128,
+      "4": 16,
+      "8": 8
+    },
+    "nontrivial_fourth_order": 8
+  },
+  "second": {
+    "operator": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "centering": 2,
+    "coefficient_multiplier": "4/3",
+    "double_contraction_Z_X_I": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "wrong_pair_sign": {
+    "touched_components_on_returns": 0,
+    "nonzero_local_paths": 96,
+    "multiplicity_of_paths": {
+      "2": 48
+    },
+    "failed_sums": 24,
+    "ordered_endpoints": 14,
+    "site_histogram": {
+      "0": 104,
+      "2": 128,
+      "4": 16,
+      "8": 8
+    },
+    "nontrivial_fourth_order": 8
+  },
+  "wrong_coset": {
+    "touched_components_on_returns": 4,
+    "nonzero_local_paths": 96,
+    "multiplicity_of_paths": {
+      "1": 24,
+      "2": 36
+    },
+    "failed_sums": 24,
+    "ordered_endpoints": 14,
+    "site_histogram": {
+      "0": 104,
+      "1": 24,
+      "2": 80,
+      "3": 28,
+      "4": 8,
+      "5": 4,
+      "7": 4,
+      "9": 4
+    },
+    "nontrivial_fourth_order": 8
+  }
+}

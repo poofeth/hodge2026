@@ -6,7 +6,7 @@ This result concerns a particular way of coupling many sites. It allows the whol
 
 ## Hypotheses and the two central classes
 
-Write \(S\) for a real symmetric eight by eight matrix in the rank law. Slopes have class \(h_S\) in [the symmetric chart](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/SYMMETRIC.md). Put \(Q=C_5,\ h=h_Q\), and \(F(B)=q^t(J\otimes B)q/2\) for symmetric \(B\). The hypotheses at a centered node are
+Write \(S\) for a real symmetric eight by eight matrix in the rank law. Slopes have class \(h_S\) in [the symmetric chart](../../notes/SYMMETRIC.md). Put \(Q=C_5,\ h=h_Q\), and \(F(B)=q^t(J\otimes B)q/2\) for symmetric \(B\). The hypotheses at a centered node are
 
 * \(E S=0\), and the normalized second character is \(w(Z+(a-3)h^2/2)\), \(w>0\).
 * The character comes from an irreducible square-zero system, or an irreducible curved system with central square of zero \(\mathcal Q\) as in [the norm proof](TRACE_BOUND.md). Equivalently for the tests here one may supply a stable hyperholomorphic bundle with this normalized character.

@@ -1,6 +1,6 @@
-# Calculations 1 through 64
+# Calculations 1 through 75
 
-This log records the route to the results as of 2027-01-01 12:43 UTC. See [the brief](LAB_NOTES.md) for the current status and scope.
+This log records the route to the results as of 2027-01-01 14:23 UTC. See [the brief](LAB_NOTES.md) for the current status and scope.
 
 ## Main decisions and evidence
 
@@ -40,7 +40,7 @@ The [near-zero check](ZEROS.md) corrects the steering target. The returned matri
 
 ## Checks and lessons
 
-The requested Wave 2 checks 33 through 38 passed the targeted reader with the saved dependencies 25 and 26. These are the [earlier receipts](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/receipts/). The [Wave 2e audit](../../../20261231_hodge_special_edition_repo/docs/WAVE2E_GAUSSIAN_QI_SUBTORI_AND_ALL_M_CONIC_PLANE_CLOSURE.md) makes it important to keep Gaussian conjugation and the real structure in the chart comparison. The construction uses real symmetric spatial matrices and checks the chart map separately.
+The requested Wave 2 checks 33 through 38 passed the targeted reader with the saved dependencies 25 and 26. These are the [earlier receipts](../../notes/receipts/). The [Wave 2e audit](../../../20261231_hodge_special_edition_repo/docs/WAVE2E_GAUSSIAN_QI_SUBTORI_AND_ALL_M_CONIC_PLANE_CLOSURE.md) makes it important to keep Gaussian conjugation and the real structure in the chart comparison. The construction uses real symmetric spatial matrices and checks the chart map separately.
 
 The chart transfer uses the transpose of the matrix in [03](receipts/03_orbit.json). Omitting the square on the isogeny determinant changes the multiplicities and the mean slope. Changing the bit coordinates while leaving the weights fixed also fails [10](receipts/10_binary.json). The early discretized flow gave a slightly optimistic stationary estimate. The [exact two-variable evolution](receipts/09_limit.json) replaces that estimate. Sampling the larger shears gave inconsistent improvements. The [full Hessian calculation](receipts/11_shears.json) uses rational derivatives and a controlled convex interpolation after each step. These limit proofs give existence at a strict threshold without an explicit rank estimate for that threshold.
 
@@ -53,3 +53,22 @@ The [product reduction](REDUCTION.md) is the main new obstruction. The [local ca
 ## Scope as of the skew calculation
 
 The main unresolved question is to couple the pieces while retaining the exact character. The [steering note](STEERING_DIRECTIVE.md) prioritizes the coupled rank-448 sites. The direct pencil now has a strict bound. General skew kernels can have larger missing variance. The current calculation uses contraction of complementary minors to study those kernels with more than six sites. [The ring calculation](RING.md) reduces each contraction to 61 small matrices using the action of Spin(9). The example with 2,048 sites has variance between 1.794865842245 and 1.794865842246. A high variance inferred from a numerically ill-conditioned nested contraction disappeared in a 70-digit evaluation. The direct six-site calculation and the exact transfer calculation agree for a non-real phase, including the centering term. The new strict obstruction applies to all these skew couplings. The individual rank issue was subsequently settled for the original law in [the arbitrary projection argument](ARBITRARY.md).
+
+## Checks 65 through 75
+
+The small number in the [steering question](STEERING_DIRECTIVE.md) was the missing variance itself. The target for that quantity is 3. The [exact sign test](ZEROS.md) and [the direct bound](ANGULAR.md) exclude a zero of the defect with positive mass and weight. [The general result](ARBITRARY.md) excludes equality for **every finite real symplectic reduction of the original product laws**, including the skew networks, projections of deficient rank and vanishing individual denominators. The proof uses the original Ext algebra with a transported trace and takes care of [inactive sites](CUTS.md). The [regularity check](receipts/65_regular.json), [sections](receipts/66_sections.json), [rank-loss example](receipts/67_gates.json) and [one-coordinate compression](receipts/68_compress.json) cover the additional cases. No uniform gap in the number of sites follows.
+
+Changing the weights and all arrows can be tested separately. The [one-form argument](LINEAR.md) rules out additive projected sites with compatible steps, even with common axial changes of chart. For general coupled graphs, [the site argument](SITES.md) separates the local forms, allowing matrix loops and arbitrary flat types. [The Hamiltonian volume](VOLUME.md) would need a 16-dimensional real block. [Grouping](GROUPS.md) excludes that block for full 48-label sites even after individual ranks drop. This requires single-site transitions at noncoincident directions across sites. [Checks 72](receipts/72_volume.json), [73](receipts/73_linear.json) and [74](receipts/74_groups.json) verify the finite linear algebra.
+
+### Lessons
+
+On the flag side a jump by two dimensions is an Ext in degree two in the unshifted model. It cannot simply be added to the arrows. [The 45-degree diamond](DIAMOND.md) instead cancels two-step products with actual degree-one arrows. Its [sharp multiplicity bound](MINIMUM.md) allows arbitrary matrix loops. The [bridge test](BRIDGE.md) rules out the proposed coupling through one common line under its stated incidence assumptions. Positive sums with the target character, including [the common inverse](COMMON.md), still need an irreducible coupling.
+
+[The odd-degree test](ODD.md) extends the linear argument through a common symplectic change of coordinates, allowing simultaneous site steps where each component changes along the same line. [Verification 75](receipts/75_odd.json) computes the exterior multiplicities and the rank test. The updated steering then shifted the work to coupling and fourfolds.
+
+## Results 76 to 81 on 2027-01-01
+
+* The [four-level system](FLOW.md) realizes all 68 consecutive transitions by actual degree-one arrows of zero square. It balances the column traces under every real axial shift. The fourth ratio tends to \(0.7657493355916684\), strictly inside both intervals. [Checks 76](receipts/76_flow.json) and [77](receipts/77_steps.json) test the positive flows and the two-step products. Adding the old internal arrows to this choice fails a mixed product.
+* Using [traceless endomorphisms](ADJOINT.md) instead gives a connected system with **all mixed products correct and only scalar endomorphisms** at the full character. [Checks 78](receipts/78_adjoint.json) and [79](receipts/79_tree.json) verify the input and a repeated-root example. The odd nodes still form an invariant family. Separate factor translations give a nonzero obstruction to correcting the seventh direction infinitesimally.
+* A [nodal determinant](SLICE.md) carries the primitive pairing through six parameters. There is a first-order square obstruction even without high positivity. Removing that square by point quotients and three kernels gives a [four by four matrix](KERNEL_SLICE.md) with a 3,840-dimensional reverse group and defect one. The complementary presentation still freezes the seventh motion. [Checks 80](receipts/80_slice.json) and [81](receipts/81_kernel_slice.json) verify the two intersection calculations.
+

@@ -1,0 +1,136 @@
+{
+  "eigenvalue_partitions_by_possible_dimension": {
+    "0": 227,
+    "1": 2,
+    "15": 1,
+    "120": 1
+  },
+  "divisor_gram_tests": [
+    [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -2
+      ],
+      [
+        1,
+        0,
+        -2
+      ]
+    ]
+  ],
+  "koszul": {
+    "lowest_total_degree": {
+      "14": 2,
+      "15": 3,
+      "16": 4
+    },
+    "scalar_shift_survivor": [
+      [
+        0,
+        1
+      ]
+    ],
+    "surviving_step_signatures": [
+      [
+        1,
+        1,
+        14
+      ]
+    ],
+    "scalar_dimension": 120
+  },
+  "rejected": [
+    "false rank-three survivor",
+    "nonzero indefinite tail with null pair but a negative triple",
+    "nonzero polar shift admitted by the exterior test alone"
+  ]
+}

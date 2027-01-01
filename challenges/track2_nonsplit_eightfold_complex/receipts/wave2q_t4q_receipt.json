@@ -1,0 +1,922 @@
+{
+  "wave": "wave2q_t4q",
+  "title": "1-Component Biconnected Joint (ch_2, ch_4) 7/7 Witness on E_i^16 & Compact X_0 Monad + Weyl-Mumford K >= 8 Obstructions",
+  "all_checks_passed": true,
+  "total_runtime_sec": 75.19,
+  "frontier_1_h1_biconnected_joint77": {
+    "passed": true,
+    "runtime_sec": 74.6,
+    "section_1A_basis_controls_and_restricted_obstructions": {
+      "P_stab_projective_order": 4608,
+      "right_cosets_count": 16,
+      "N_C0_ch4_ranks": {
+        "rk_30": 9,
+        "rk_21": 15,
+        "rk_total": 15
+      },
+      "factored_vs_naive_full4608_max_diff": 6.252776074688882e-13,
+      "single_generic_orbit_N_Ck_ch4_norms": {
+        "XII": 936.9376,
+        "ZII": 936.9376,
+        "JJI": 936.9376,
+        "JXJ_P": 0.0,
+        "JZJ": 936.9376
+      },
+      "D4xD4_anchor_audit": {
+        "orbs": 32,
+        "verts": 48548,
+        "rk1_edges": 314880,
+        "comps": 1,
+        "artic_pts": 0,
+        "min_deg": 10,
+        "ch4_alone_phase1": -0.0,
+        "ch4_alone_max_eq": 0.0,
+        "joint_ch2_ch4_phase1_infeas": 0.1875
+      },
+      "B8_coord_anchor_audit": {
+        "orbs": 12,
+        "verts": 4868,
+        "rk1_edges": 21504,
+        "comps": 1,
+        "artic_pts": 0,
+        "min_deg": 6
+      },
+      "restricted_family_joint_ch2_ch4_obstructions": {
+        "P_stab_D4xD4_32orbs": {
+          "n_orbits": 32,
+          "joint_ch2_ch4_phase1_infeas": 0.1875
+        },
+        "Pure_B8_D8_440orbs": {
+          "n_orbits": 440,
+          "joint_ch2_ch4_phase1_infeas": 0.052734
+        },
+        "Pure_B8_D8_E8_440orbs": {
+          "n_orbits": 440,
+          "joint_ch2_ch4_phase1_infeas": 0.005859
+        },
+        "All_minus1_0_1_440orbs": {
+          "n_orbits": 440,
+          "joint_ch2_ch4_phase1_infeas": 0.029615
+        },
+        "Pure_Dyadic_denom2k_440orbs": {
+          "n_orbits": 440,
+          "joint_ch2_ch4_phase1_infeas": 0.02805
+        },
+        "B8_plus_2shears_flag_closed": {
+          "n_orbits": 54,
+          "joint_ch2_ch4_phase1_infeas": 0.1875
+        }
+      }
+    },
+    "section_1B_constructive_62orb_biconnected_witness": {
+      "V_gen_12": [
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -2,
+          1,
+          -2,
+          -2,
+          0,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          0,
+          2,
+          -1,
+          0,
+          0,
+          2,
+          -2
+        ],
+        [
+          0,
+          0,
+          -2,
+          0,
+          0,
+          1,
+          2,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          -2,
+          -1,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          -2,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2,
+          -2,
+          -2,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          -2,
+          1,
+          -1,
+          -1,
+          -2,
+          -2
+        ]
+      ],
+      "DENSE_GEN_12_total_orbits": 778,
+      "DENSE_GEN_12_active_subsets": [
+        [
+          0,
+          1,
+          8,
+          11
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          8,
+          9
+        ],
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          9
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          8,
+          11
+        ],
+        [
+          2,
+          3,
+          9,
+          11
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6,
+          8,
+          11
+        ],
+        [
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7,
+          10,
+          11
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          9,
+          10
+        ]
+      ],
+      "Steiner_2connected_H_size": 51,
+      "anchored_witness_orbits": 62,
+      "dim_breakdown_paired_reps": {
+        "2": 15,
+        "3": 27,
+        "4": 20
+      },
+      "strict_positive_weight_floor_eps": 0.0005,
+      "min_orbit_weight": 0.0005,
+      "max_orbit_weight": 0.13905469979504945,
+      "lp_phase1": -5.184171667474109e-17,
+      "lp_max_eq": 4.8183679268731794e-14,
+      "lp_min_ge": -4.163336342344337e-16,
+      "full_graph_verts": 446852,
+      "full_graph_rk1_edges": 593664,
+      "full_graph_connected_components": 1,
+      "full_graph_articulation_points": 0,
+      "full_graph_min_degree": 2,
+      "planted_fault_1B1_active21_alone": {
+        "orbs": 21,
+        "verts": 178560,
+        "comps": 120192,
+        "artic_pts": 37248,
+        "min_deg": 0
+      },
+      "planted_fault_1B2_H51_no_B8_anchor": {
+        "orbs": 51,
+        "verts": 442368,
+        "comps": 48,
+        "artic_pts": 0,
+        "min_deg": 2
+      },
+      "planted_fault_1B3_delete_DG_d3_368": {
+        "orbs": 61,
+        "verts": 437636,
+        "comps": 1,
+        "artic_pts": 36864,
+        "min_deg": 1
+      }
+    },
+    "section_1C_direct_full4608_5axes_and_tflow": {
+      "total_vertices_evaluated_directly": 446852,
+      "total_ch4_slots_evaluated_all5_axes": 1912960,
+      "direct_full4608_F_tot": 13.537596,
+      "direct_full4608_u_lo": 1.0,
+      "direct_full4608_max_ch2_err": 1.0662581928500003e-12,
+      "direct_full4608_all5_axes_N_Ck_ch4": {
+        "XII": {
+          "norm_30": 4.196573746420222e-12,
+          "norm_21": 1.3945796406314444e-11,
+          "norm_total": 1.4563532147645926e-11,
+          "max_slot": 1.5774048733874224e-12
+        },
+        "ZII": {
+          "norm_30": 3.719765152908318e-12,
+          "norm_21": 1.0528238940855219e-11,
+          "norm_total": 1.1166040837670766e-11,
+          "max_slot": 1.0409451078885468e-12
+        },
+        "JJI": {
+          "norm_30": 4.206487178586797e-12,
+          "norm_21": 1.3947155661229032e-11,
+          "norm_total": 1.4567693208678172e-11,
+          "max_slot": 1.5978329770405253e-12
+        },
+        "JXJ_P": {
+          "norm_30": 4.194071865126339e-12,
+          "norm_21": 1.2525563924710007e-11,
+          "norm_total": 1.3209087418964305e-11,
+          "max_slot": 1.4672707493446069e-12
+        },
+        "JZJ": {
+          "norm_30": 4.182729755015603e-12,
+          "norm_21": 1.3949375343348527e-11,
+          "norm_total": 1.4562977053923855e-11,
+          "max_slot": 1.5578649481540197e-12
+        }
+      },
+      "fourth_md_E_Dres2": 172.124012,
+      "fourth_md_rho": 0.626112,
+      "fourth_md_rho_in_valid_interval": true,
+      "input_cov_metrics": {
+        "ell_over_u": 19.286339,
+        "t3_over_u": 9.64317,
+        "e2_over_u": -0.0,
+        "trA": 5.311202
+      },
+      "t_gt_1_centered_TRIANGLE_flow": {
+        "t=1.0001": {
+          "m_P": 0.50006,
+          "trA": 6.0,
+          "ell_over_u": 4e-06,
+          "t3_over_u": 1e-06,
+          "e2_over_u": 3e-06,
+          "TRI_OK": true
+        },
+        "t=1.0010": {
+          "m_P": 0.50064,
+          "trA": 5.999984,
+          "ell_over_u": 0.000445,
+          "t3_over_u": 7.9e-05,
+          "e2_over_u": 0.000286,
+          "TRI_OK": true
+        },
+        "t=1.0100": {
+          "m_P": 0.50624,
+          "trA": 5.998426,
+          "ell_over_u": 0.044079,
+          "t3_over_u": 0.007871,
+          "e2_over_u": 0.028336,
+          "TRI_OK": true
+        },
+        "t=1.0500": {
+          "m_P": 0.52865,
+          "trA": 5.962595,
+          "ell_over_u": 1.047345,
+          "t3_over_u": 0.18715,
+          "e2_over_u": 0.673045,
+          "TRI_OK": true
+        },
+        "t=1.1000": {
+          "m_P": 0.55061,
+          "trA": 5.862033,
+          "ell_over_u": 3.863075,
+          "t3_over_u": 0.691603,
+          "e2_over_u": 2.479868,
+          "TRI_OK": true
+        },
+        "t=1.5000": {
+          "m_P": 0.5555,
+          "trA": 4.619644,
+          "ell_over_u": 38.649978,
+          "t3_over_u": 7.269472,
+          "e2_over_u": 24.111033,
+          "TRI_OK": true
+        },
+        "t=2.0000": {
+          "m_P": 0.45696,
+          "trA": 4.025847,
+          "ell_over_u": 55.276287,
+          "t3_over_u": 11.451442,
+          "e2_over_u": 32.373402,
+          "TRI_OK": true
+        }
+      },
+      "planted_fault_1C1_10pct_d2_perturbation": {
+        "perturbed_orbit": "DG_d2_79",
+        "ch4_norm_after_10pct": 4.081037,
+        "explosion_factor": 280223043787.23
+      }
+    },
+    "section_1D_local_sym2_clifford_and_P1_diamonds": {
+      "minimal_62orb_sym2_null_out_gt0": 6,
+      "minimal_62orb_sym2_null_in_gt0": 3,
+      "minimal_62orb_5clifford_out_ok": 3,
+      "minimal_62orb_5clifford_in_ok": 3,
+      "K24_coplanar_P1_identity_max_err": 2.220446049250313e-16,
+      "P1_enriched_74orb_witness": {
+        "orbs": 74,
+        "verts": 557444,
+        "rk1_edges": 824064,
+        "comps": 1,
+        "artic_pts": 0,
+        "min_deg": 2,
+        "strict_pos_eps_floor": 0.0005,
+        "lp_phase1": 8.814981030226868e-18,
+        "lp_max_eq": 7.294165271787278e-14,
+        "sym2_null_out_gt0": 10,
+        "sym2_null_in_gt0": 7,
+        "unlocked_active_d2_orbits": {
+          "DG_d2_36": {
+            "before_deg_out": 2,
+            "before_null_out": 0,
+            "after_deg_out": 4,
+            "after_sym2_rk": 3,
+            "after_null_out": 1
+          },
+          "DG_d2_46": {
+            "before_deg_out": 3,
+            "before_null_out": 0,
+            "after_deg_out": 5,
+            "after_sym2_rk": 4,
+            "after_null_out": 1
+          },
+          "DG_d2_78": {
+            "before_deg_out": 2,
+            "before_null_out": 0,
+            "after_deg_out": 4,
+            "after_sym2_rk": 3,
+            "after_null_out": 1
+          },
+          "DG_d2_79": {
+            "before_deg_out": 3,
+            "before_null_out": 0,
+            "after_deg_out": 5,
+            "after_sym2_rk": 4,
+            "after_null_out": 1
+          }
+        }
+      }
+    }
+  },
+  "frontier_2_h42_compact_monad_and_wm8": {
+    "passed": true,
+    "runtime_sec": 0.58,
+    "section_2A_17adic_nondegeneracy_and_census": {
+      "split_17_sqrt2_mod_p1": 6,
+      "legendre_minus3_mod_17": -1,
+      "v_p1_of_68": 1,
+      "exhaustive_box_minus2_2_A_a_effective": {
+        "(2, 0, 2)": 12,
+        "(4, 0, 0)": 14
+      },
+      "exhaustive_box_minus2_2_A_b_effective": {
+        "(4, 0, 0)": 1888
+      },
+      "planted_fault_68_to_64_rays": {
+        "b=(1,8,0)_true68": "(4, 0, 0)",
+        "b=(1,8,0)_fault64": "(2, 0, 2)",
+        "b=(1,4,4)_true68": "(4, 0, 0)",
+        "b=(1,4,4)_fault64": "(2, 0, 2)"
+      }
+    },
+    "section_2B_L_le_3_monad_obstruction": {
+      "kunneth_dolbeault_11_hits_true_X0": {
+        "r=1": [],
+        "r=2": [
+          [
+            2,
+            0,
+            2,
+            1,
+            "M_b=0"
+          ]
+        ],
+        "r=3": [
+          [
+            2,
+            0,
+            3,
+            1,
+            "M_b=0"
+          ]
+        ],
+        "r=4": [
+          [
+            0,
+            4,
+            1,
+            4,
+            "M_a=0"
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            "M_b=0"
+          ],
+          [
+            4,
+            0,
+            4,
+            1,
+            "M_b=0"
+          ]
+        ],
+        "r=5": [
+          [
+            2,
+            4,
+            2,
+            4,
+            "MIXED"
+          ]
+        ],
+        "r=6": [
+          [
+            2,
+            4,
+            3,
+            4,
+            "MIXED"
+          ]
+        ],
+        "r=7": [
+          [
+            2,
+            4,
+            4,
+            4,
+            "MIXED"
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            "MIXED"
+          ]
+        ]
+      },
+      "kunneth_dolbeault_11_hits_fault_68_to_64": {
+        "r=1": [],
+        "r=2": [
+          [
+            0,
+            2,
+            1,
+            2,
+            "M_a=0"
+          ],
+          [
+            2,
+            0,
+            2,
+            1,
+            "M_b=0"
+          ]
+        ],
+        "r=3": [
+          [
+            0,
+            2,
+            1,
+            3,
+            "M_a=0"
+          ],
+          [
+            2,
+            0,
+            3,
+            1,
+            "M_b=0"
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            "MIXED"
+          ]
+        ],
+        "r=4": [
+          [
+            0,
+            2,
+            1,
+            4,
+            "M_a=0"
+          ],
+          [
+            0,
+            4,
+            1,
+            4,
+            "M_a=0"
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            "M_b=0"
+          ],
+          [
+            2,
+            2,
+            2,
+            3,
+            "MIXED"
+          ],
+          [
+            2,
+            2,
+            3,
+            2,
+            "MIXED"
+          ],
+          [
+            4,
+            0,
+            4,
+            1,
+            "M_b=0"
+          ]
+        ],
+        "r=5": [
+          [
+            2,
+            2,
+            2,
+            4,
+            "MIXED"
+          ],
+          [
+            2,
+            2,
+            3,
+            3,
+            "MIXED"
+          ],
+          [
+            2,
+            2,
+            4,
+            2,
+            "MIXED"
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            "MIXED"
+          ],
+          [
+            4,
+            2,
+            4,
+            2,
+            "MIXED"
+          ]
+        ],
+        "r=6": [
+          [
+            2,
+            2,
+            3,
+            4,
+            "MIXED"
+          ],
+          [
+            2,
+            2,
+            4,
+            3,
+            "MIXED"
+          ],
+          [
+            2,
+            4,
+            3,
+            4,
+            "MIXED"
+          ],
+          [
+            4,
+            2,
+            4,
+            3,
+            "MIXED"
+          ]
+        ],
+        "r=7": [
+          [
+            2,
+            2,
+            4,
+            4,
+            "MIXED"
+          ],
+          [
+            2,
+            4,
+            4,
+            4,
+            "MIXED"
+          ],
+          [
+            4,
+            2,
+            4,
+            4,
+            "MIXED"
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            "MIXED"
+          ]
+        ]
+      },
+      "quotient_surface_S2_frobenius": [
+        2,
+        4
+      ],
+      "concrete_206_monad_16period_qp_err": 6.135047812558364e-15,
+      "planted_fault_semichar_flip_err": 2.000000000000003,
+      "concrete_monad_beta_alpha_err": 0.0,
+      "concrete_monad_b0_slice_str_d2_err": 5.551115123125783e-16
+    },
+    "section_2C_weyl_mumford_K_ge_8_and_cycle_witness": {
+      "random_Z12_cycles_tested": 21000,
+      "min_sum_q_b_observed": 4,
+      "min_sum_q_a_nondeg_observed": 4,
+      "min_sum_q_total_observed": 8,
+      "violations_count": 0,
+      "explicit_K8_710_cycle_ext0_empty": true,
+      "explicit_K8_710_cycle_ext8_empty": true,
+      "explicit_K8_710_cycle_pure_dist_k_Ext1_to_7": true
+    },
+    "section_2D_heisenberg_spreading_and_pos_control": {
+      "exact_frobenius_and_pfaffian_audit": {
+        "iso_Aa_206": {
+          "d_a": [
+            2,
+            4
+          ],
+          "d_b": [],
+          "total_chi": 8
+        },
+        "min_ample_Ab_nonHinv": {
+          "d_a": [],
+          "d_b": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "total_chi": 64
+        },
+        "min_ample_Ab_Hinv": {
+          "d_a": [],
+          "d_b": [
+            2,
+            4,
+            136,
+            272
+          ],
+          "total_chi": 295936
+        },
+        "min_L5_mixed_nonHinv": {
+          "d_a": [
+            2,
+            4
+          ],
+          "d_b": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "total_chi": 512
+        },
+        "min_L5_mixed_Hinv": {
+          "d_a": [
+            2,
+            4
+          ],
+          "d_b": [
+            2,
+            4,
+            136,
+            272
+          ],
+          "total_chi": 2367488
+        },
+        "K8_710_step_M0": {
+          "d_a": [
+            2,
+            4,
+            16,
+            32
+          ],
+          "d_b": [
+            2,
+            4,
+            136,
+            272
+          ],
+          "total_chi": 1212153856
+        },
+        "K8_710_step_M1": {
+          "d_a": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "d_b": [
+            2,
+            2,
+            20,
+            315820
+          ],
+          "total_chi": 1616998400
+        },
+        "K8_710_sum_M0_M1": {
+          "d_a": [
+            2,
+            2,
+            12,
+            276
+          ],
+          "d_b": [
+            2,
+            2,
+            4,
+            4782716
+          ],
+          "total_chi": 1013782745088
+        }
+      },
+      "minkowski_L4_unconditional_channel_floor": 16384,
+      "minkowski_L4_Hinv_channel_floor": 75759616,
+      "negative_claim_guardrail_deg2_pos_weight_cW": 24.0,
+      "negative_claim_guardrail_deg2_pos_weight_max_err": 3.552713678800501e-15
+    }
+  }
+}

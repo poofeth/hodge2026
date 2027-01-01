@@ -2,7 +2,7 @@
 
 ## Scope and input equations
 
-Take the rational eight-space and symmetric chart of [the direction argument](DIRECTIONS.md). Use finitely many rational subspaces \(U\), any multiplicities, and the primitive arrows for consecutive inclusions of \(U\) and their reverse annihilator inclusions. Use the full Ext products, without loops, on the original subtorus objects or their common transform. This is the model of Wave 2 [LAYERS](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/LAYERS.md). The conclusion applies also when loops act by scalar one-forms on each vertex and hence can just be deleted from the returning equations. The proof does not cover arbitrary matrix loops, extra intersection labels on covers, or an arbitrary abstract solution of only the diagonal equations.
+Take the rational eight-space and symmetric chart of [the direction argument](DIRECTIONS.md). Use finitely many rational subspaces \(U\), any multiplicities, and the primitive arrows for consecutive inclusions of \(U\) and their reverse annihilator inclusions. Use the full Ext products, without loops, on the original subtorus objects or their common transform. This is the model of Wave 2 [LAYERS](../../notes/LAYERS.md). The conclusion applies also when loops act by scalar one-forms on each vertex and hence can just be deleted from the returning equations. The proof does not cover arbitrary matrix loops, extra intersection labels on covers, or an arbitrary abstract solution of only the diagonal equations.
 
 **Claim.** No nonempty system in this model solves the square on the specified dense direction. No irreducible square-zero equality case with zero first character exists in it. This uses [independent variation](DIRECTIONS.md) together with the mixed-length and equal-length calculations of Wave 2. Here are details of how the hypotheses enter and of the exclusion after variation.
 
@@ -14,7 +14,7 @@ For clarity about products, a codimension-one inclusion uses the normal boundary
 
 For an unsaturated pair the two products vanish separately if their sum vanishes. In the rank-two quotient the index \(d>1\) of the two primitive generators gives \(d^2\) components of the Gaussian intersection. The two primitive annihilators have the same index, since in a lattice basis they are the primitive rows rotated by a quarter turn. The meet path is supported on the identity component in the first factor and is nonzero on every component in the second. The join path reverses these roles. This follows by restricting to each translated transverse coordinate chart, with the intermediate subtorus present or absent there. Testing a nonidentity component in just one factor proves the assertion. If a path is missing its coefficient is zero.
 
-For an edge with orthogonal lift \(v\) of the primitive quotient generator and \(r=v^tv\), the dual lift is \(v/r\). With \(P_e=vv^t/r\), the return has coefficient \(P_e/r\) at the larger vertex and \(-rP_e/h\) at the smaller, up to one common nonzero constant. The normal boundary followed by restriction gives infinitesimal normal motion on the smaller subtorus. In reverse order it gives the scalar boundary from the quotient elliptic curve. The Poincare transform interchanges translations and flat twists. On the block with polarization \(hI\) an infinitesimal flat twist before transform contributes the inverse polarization factor \(1/h\) after transform. The relative sign comes from interchanging the two odd factors. This gives the stated two coefficients, as in [FIVEPLANE, Sections 2 and 3](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/FIVEPLANE.md). All comparisons can absorb a single nonzero constant into the arrows.
+For an edge with orthogonal lift \(v\) of the primitive quotient generator and \(r=v^tv\), the dual lift is \(v/r\). With \(P_e=vv^t/r\), the return has coefficient \(P_e/r\) at the larger vertex and \(-rP_e/h\) at the smaller, up to one common nonzero constant. The normal boundary followed by restriction gives infinitesimal normal motion on the smaller subtorus. In reverse order it gives the scalar boundary from the quotient elliptic curve. The Poincare transform interchanges translations and flat twists. On the block with polarization \(hI\) an infinitesimal flat twist before transform contributes the inverse polarization factor \(1/h\) after transform. The relative sign comes from interchanging the two odd factors. This gives the stated two coefficients, as in [FIVEPLANE, Sections 2 and 3](../../notes/FIVEPLANE.md). All comparisons can absorb a single nonzero constant into the arrows.
 
 ## Why the coefficients can be treated as independent
 
@@ -65,7 +65,7 @@ The second assertion is where independent variation matters. Once a finite flag 
 
 ## From mixed lengths to one length
 
-We give the reduction to clarify how the scalar test in [MIXED](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/MIXED.md) applies over this field. The ordinary coefficient square is block diagonal and commutes with the arrow matrix. Decompose by its generalized eigenvalues. On each component meeting a line, the bottom occurs by (1). The trace there gives an eigenvalue \(a\cdot d\) for a rational vector \(d\). The trace at the line therefore gives \(s_v=m_v t_v+\sum m_WH_{W,v}=m_v d\) on this component. Spatial trace at the bottom gives \(\sum m_v p_v t_v=0\). Summing components yields \(\sum p_v t_v s_v^t=0\).
+We give the reduction to clarify how the scalar test in [MIXED](../../notes/MIXED.md) applies over this field. The ordinary coefficient square is block diagonal and commutes with the arrow matrix. Decompose by its generalized eigenvalues. On each component meeting a line, the bottom occurs by (1). The trace there gives an eigenvalue \(a\cdot d\) for a rational vector \(d\). The trace at the line therefore gives \(s_v=m_v t_v+\sum m_WH_{W,v}=m_v d\) on this component. Spatial trace at the bottom gives \(\sum m_v p_v t_v=0\). Summing components yields \(\sum p_v t_v s_v^t=0\).
 
 At one triangle corner with squared lengths \(p,q,r\) use
 \[
@@ -101,7 +101,7 @@ Apply the same plane reduction now with zero products between different lengths.
 
 ## The last contradiction
 
-Here we include the third-product argument of [FRAMES](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/FRAMES.md). Divide vectors by \(\sqrt p\) for their common original squared length \(p\). Use \(t_v,q_v,L,h_v\) for unit-vector versions and put \(P_v=M_v/p,\ \rho=h/p^2\). Then
+Here we include the third-product argument of [FRAMES](../../notes/FRAMES.md). Divide vectors by \(\sqrt p\) for their common original squared length \(p\). Use \(t_v,q_v,L,h_v\) for unit-vector versions and put \(P_v=M_v/p,\ \rho=h/p^2\). Then
 \[
   P_v^2=q_vP_v,\qquad \sum P_v=0,\qquad
   \sum P_v\otimes vv^t=\rho I\otimes C .

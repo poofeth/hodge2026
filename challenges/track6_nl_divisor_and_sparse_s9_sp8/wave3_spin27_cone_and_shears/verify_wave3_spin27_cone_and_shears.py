@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`80 / 80` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`86 / 86` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -196,6 +196,27 @@ SUITES = [
     "verify_63_orbit.py",
     "verify_64_response.py",
     "verify_65_regular.py",
+    "verify_66_sections.py",
+    "verify_67_gates.py",
+    "verify_68_compress.py",
+    "verify_69_diamond.py",
+    "verify_70_minimum.py",
+    "verify_71_bridge.py",
+    "verify_72_volume.py",
+    "verify_73_linear.py",
+    "verify_74_groups.py",
+    "verify_75_odd.py",
+    "verify_76_flow.py",
+    "verify_77_steps.py",
+    "verify_78_adjoint.py",
+    "verify_79_tree.py",
+    "verify_80_slice.py",
+    "verify_81_kernel_slice.py",
+    "verify_82_returns.py",
+    "verify_83_alignment.py",
+    "verify_84_fan.py",
+    "verify_85_grid.py",
+    "verify_86_branches.py",
 ]
 
 
@@ -339,6 +360,12 @@ def verify_receipt_invariants() -> None:
     assert r52["rows_one_zero"]["3"]["a"] == [["0", "0"], ["0", "0"]]
     assert "a=0 implies a=3I" in r52["rejected"]
 
+    r81 = load_json("81_kernel_slice.json")
+    assert r81["cohomology"]["reverse_H2"] == 3840 and r81["cohomology"]["bundle_rank"] == 4
+
+    r85 = load_json("85_grid.json")
+    assert r85["grid"]["total_factors"] == 119 and r85["grid"]["ordered_step_directions"] == 952
+
 
 def main() -> int:
     t0 = time.time()
@@ -359,7 +386,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_80_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_86_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

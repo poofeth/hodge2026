@@ -1,6 +1,6 @@
 # Sixteen labels recover the quadratic relation after a rank loss
 
-At a four-coordinate site call the 16 planes of lattice determinant three the selected labels. They are the \(A_2\) planes of [the original list](../w2_t1_astra_residual_spin27_q1_b4_and_x4_gysin/FIVEPLANE.md). Any two of them can be joined through the list by paths that alternate between selected labels and odd-dimensional neighbors. In fact the graph on these 16 labels with one edge for a common neighbor has degree nine and diameter two by [receipt 66](receipts/66_sections.json). All labels on such paths have multiplicity one.
+At a four-coordinate site call the 16 planes of lattice determinant three the selected labels. They are the \(A_2\) planes of [the original list](../../notes/FIVEPLANE.md). Any two of them can be joined through the list by paths that alternate between selected labels and odd-dimensional neighbors. In fact the graph on these 16 labels with one edge for a common neighbor has degree nine and diameter two by [receipt 66](receipts/66_sections.json). All labels on such paths have multiplicity one.
 
 Work in \(W=\mathbb R^8\) with \(J_0=JII,\ H=IIJ,\ T_0=J_0 H\) and \(R=x^tx-y^ty\). Use the rotations of [the denominator proof](DENOMINATORS.md). We need three facts for generic rotations \(g\).
 
