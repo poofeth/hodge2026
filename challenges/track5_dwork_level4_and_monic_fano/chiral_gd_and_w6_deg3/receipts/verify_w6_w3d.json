@@ -1,0 +1,288 @@
+{
+ "checks": {
+  "W1_mirror_residual_class_equals_R_span_stays_8": {
+   "passed": true,
+   "detail": {
+    "p": 251,
+    "Rv_reduced_rank": 6,
+    "Rv_units_cancelled": 1,
+    "Rv_entry_degrees": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "w_v_degrees": [
+     4,
+     3,
+     3
+    ],
+    "rank_8_planted": 8,
+    "rank_with_Rv": 8,
+    "rank_R_Rv": 1,
+    "identical_pairings": true,
+    "planted_fault_wrong_matrix": {
+     "builder_ran": false,
+     "error": "inhomogeneous polynomial"
+    }
+   }
+  },
+  "W2_family_room_at_most_two_extra_planted_CIs": {
+   "passed": true,
+   "detail": {
+    "p": 251,
+    "draws_per_combination": 3,
+    "none": {
+     "conditions": 0,
+     "rank": 0,
+     "kernel": 55,
+     "effective_sextics": 52,
+     "c0_free": true,
+     "x5^6_nonzero_on_kernel": true
+    },
+    "single": {
+     "CS4": {
+      "max_rank": 17,
+      "some_draw_usable": true
+     },
+     "CS5": {
+      "max_rank": 17,
+      "some_draw_usable": true
+     },
+     "GEN16": {
+      "max_rank": 23,
+      "some_draw_usable": true
+     },
+     "GEN23": {
+      "max_rank": 23,
+      "some_draw_usable": true
+     },
+     "BPL2": {
+      "max_rank": 23,
+      "some_draw_usable": true
+     }
+    },
+    "pairs": {
+     "CS4+CS5": {
+      "any_usable": true,
+      "ranks": [
+       34,
+       34,
+       34
+      ]
+     },
+     "CS4+GEN16": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       34,
+       40
+      ]
+     },
+     "CS4+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       40,
+       40
+      ]
+     },
+     "CS4+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       40,
+       40
+      ]
+     },
+     "CS5+GEN16": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       40,
+       40
+      ]
+     },
+     "CS5+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       40,
+       40
+      ]
+     },
+     "CS5+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       40,
+       26,
+       40
+      ]
+     },
+     "GEN16+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       44,
+       44,
+       44
+      ]
+     },
+     "GEN16+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       44,
+       44,
+       44
+      ]
+     },
+     "GEN23+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       44,
+       44,
+       44
+      ]
+     }
+    },
+    "triples": {
+     "CS4+CS5+GEN16": {
+      "any_usable": false,
+      "ranks": [
+       46,
+       50
+      ]
+     },
+     "CS4+CS5+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       50,
+       50
+      ]
+     },
+     "CS4+CS5+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       50,
+       50
+      ]
+     },
+     "CS4+GEN16+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       52
+      ]
+     },
+     "CS4+GEN16+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       44
+      ]
+     },
+     "CS4+GEN23+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       52
+      ]
+     },
+     "CS5+GEN16+GEN23": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       52
+      ]
+     },
+     "CS5+GEN16+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       52
+      ]
+     },
+     "CS5+GEN23+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       52
+      ]
+     },
+     "GEN16+GEN23+BPL2": {
+      "any_usable": false,
+      "ranks": [
+       52,
+       44
+      ]
+     }
+    },
+    "statement": "only pairs of conic-sharing CIs leave a member with c0 != 0 and P_5 off X; every other pair and every triple is dead"
+   }
+  },
+  "W3_double_hexahedron_is_structurally_singular": {
+   "passed": true,
+   "detail": {
+    "p": 251,
+    "c": "-1",
+    "kappa": "2",
+    "kappa2": "2",
+    "e_prime": "-4",
+    "dim_I2": 2,
+    "dim_I3": 10,
+    "decomposition_exact": true,
+    "corrupted_decomposition_rejected": true,
+    "Phi1_monomials": 85,
+    "surfaces_on_X_11_entries_10_distinct_surfaces": {
+     "face_1": true,
+     "face_2": true,
+     "face_3": true,
+     "face_4": true,
+     "face_5": true,
+     "face_6": true,
+     "face2_1_shared": true,
+     "face2_4": true,
+     "face2_5": true,
+     "face2_6": true,
+     "Sigma": true
+    },
+    "triple_conics": {
+     "C_14": {
+      "gcd_degree": 4,
+      "equals_Phi1_on_line": true
+     },
+     "C_15": {
+      "gcd_degree": 4,
+      "equals_Phi1_on_line": true
+     },
+     "C_16": {
+      "gcd_degree": 4,
+      "equals_Phi1_on_line": true
+     }
+    },
+    "control_conic_S1_S2_gcd_degree": 0,
+    "smooth_span8_sextic_S1_S2_gcd_degree": 0,
+    "F_at_P5": -8,
+    "tower": null
+   }
+  },
+  "W4_weighted_conic_incidence_system": {
+   "passed": true,
+   "detail": {
+    "face_conic_solves_system": true,
+    "jacobian_rank": 8,
+    "kernel_dim": 5,
+    "random_point_residuals_nonzero": true,
+    "n_unknowns": 12,
+    "n_equations": 12,
+    "script": "w6_conics_p251_seed1.sing",
+    "singular_result_p251_seed1": {
+     "n_equations": "13",
+     "done": false
+    }
+   }
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 250.7
+}

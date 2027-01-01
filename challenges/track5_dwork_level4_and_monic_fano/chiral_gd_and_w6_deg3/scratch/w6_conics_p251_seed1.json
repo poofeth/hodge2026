@@ -1,0 +1,20 @@
+{
+ "p": 251,
+ "seed": 1,
+ "point_x": [
+  115,
+  120,
+  166,
+  97,
+  201
+ ],
+ "point_y": 71,
+ "gauge_L": [
+  25,
+  125,
+  8,
+  229
+ ],
+ "n_unknowns_after_gauge": 12,
+ "n_G_monomials": 289
+}

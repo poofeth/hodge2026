@@ -1,0 +1,759 @@
+{
+ "rmax": 21,
+ "source": "src/gd_enum_ss.cpp",
+ "source_sha256": "63b77e1781b08604860c9e5c2f24c292e831e594d3eb7eab3baaec45417e437d",
+ "n_methods": 3,
+ "methods": [
+  {
+   "log": "msets_full_orbits_r21_ss0.log",
+   "log_sha256": "6e29032e1421d6664cf450df63d8070cbbf5a3227a59a1d44f36c0ce811bbe99",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 21,
+    "fault": 0,
+    "ss": 0,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 5,
+    "cases": 141405,
+    "seeds": 141405,
+    "nodes": 19021676,
+    "wcases": 1038240,
+    "wseeds": 1038240,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 30.39
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 0,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 3419573,
+    "rule6": 12980,
+    "rule7": 10852556,
+    "rule8": 0,
+    "rule9": 0,
+    "rule10": 0,
+    "demand_branches": 0
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 5905,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 31198,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 265645,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 1846954,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 6127650,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 10744324,
+     "wcases": 630630,
+     "wseeds": 630630
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 2684,
+    "seeds": 2684,
+    "nodes": 387440,
+    "found": 0
+   },
+   "host": "epyc9655"
+  },
+  {
+   "log": "msets_full_orbits_r21_ss1.log",
+   "log_sha256": "20ca86952856ab8dff9479cf2d1ba471360740e22f3e5f9a45ae94e6fcd812f2",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 21,
+    "fault": 0,
+    "ss": 1,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 5,
+    "cases": 141405,
+    "seeds": 141405,
+    "nodes": 19021676,
+    "wcases": 1038240,
+    "wseeds": 1038240,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 28.27
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 0,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 2374369,
+    "rule6": 12980,
+    "rule7": 10041170,
+    "rule8": 0,
+    "rule9": 1856590,
+    "rule10": 0,
+    "demand_branches": 0
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 5905,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 31198,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 265645,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 1846954,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 6127650,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 10744324,
+     "wcases": 630630,
+     "wseeds": 630630
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 2684,
+    "seeds": 2684,
+    "nodes": 387440,
+    "found": 0
+   },
+   "host": "epyc9655"
+  },
+  {
+   "log": "w3c_msets_full_orbits_r21_epyc.log",
+   "log_sha256": "7ba1b16ff31969c330d6f3c54552498b69ef22c27825d9f4f5a2179644a4fd16",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 21,
+    "fault": 0,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 5,
+    "cases": 141405,
+    "seeds": 141405,
+    "nodes": 19021676,
+    "wcases": 1038240,
+    "wseeds": 1038240,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 12,
+    "wall_s": 52.42
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 0,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 3419573,
+    "rule6": 12980,
+    "rule7": 10852556
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 5905,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 31198,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 265645,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 1846954,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 6127650,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 10744324,
+     "wcases": 630630,
+     "wseeds": 630630
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 2684,
+    "seeds": 2684,
+    "nodes": 387440,
+    "found": 0
+   },
+   "host": "epyc9655"
+  }
+ ],
+ "methods_agree": true,
+ "n_configs": 1,
+ "configs": [
+  {
+   "key": [
+    [
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ]
+    ],
+    [
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ]
+    ]
+   ],
+   "is_kummer_biplane": true,
+   "describe": {
+    "n_row_types": 16,
+    "n_col_types": 16,
+    "rank": 16,
+    "rank_cols": 16,
+    "row_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "col_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "n_power_cells": 96,
+    "power_degrees": [
+     3
+    ],
+    "n_jacobian": 0,
+    "n_prodx": 0,
+    "prodx_everywhere": false
+   }
+  }
+ ],
+ "repeat_free_by": "gd_repeat_rank32_lemma.py (Wave 3c Theorem 7: a repeat forces rank >= 32), so ranks <= 31 are repeat-free and multiplicity-free",
+ "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 21 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 22",
+ "all_ok": true,
+ "ingested_at": "2027-01-01 07:38:35"
+}

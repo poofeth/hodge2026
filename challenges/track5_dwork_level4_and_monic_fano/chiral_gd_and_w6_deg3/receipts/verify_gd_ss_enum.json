@@ -1,0 +1,406 @@
+{
+ "checks": {
+  "A1_single_sharer_rule_cxx_equals_python_reference": {
+   "passed": true,
+   "detail": {
+    "n_states": 360,
+    "fault0": {
+     "n": 360,
+     "verdict_mismatch": 0,
+     "ssraw_mismatch": 0,
+     "open_mismatch": 0,
+     "decided_pairs": 142,
+     "open_demands": 45,
+     "states_with_decided": 84,
+     "states_with_open": 31,
+     "invalid": 0,
+     "verdicts": {
+      "1": 37,
+      "3": 58,
+      "8": 27,
+      "9": 31,
+      "2": 97,
+      "4": 12,
+      "0": 59,
+      "6": 28,
+      "7": 8,
+      "5": 3
+     }
+    },
+    "fault6": {
+     "n": 360,
+     "verdict_mismatch": 0,
+     "ssraw_mismatch": 0,
+     "open_mismatch": 0,
+     "decided_pairs": 142,
+     "open_demands": 135,
+     "states_with_decided": 84,
+     "states_with_open": 81,
+     "invalid": 0,
+     "verdicts": {
+      "1": 37,
+      "3": 58,
+      "8": 3,
+      "0": 95,
+      "2": 97,
+      "4": 16,
+      "7": 12,
+      "6": 38,
+      "5": 4
+     }
+    },
+    "fault7": {
+     "n": 360,
+     "verdict_mismatch": 0,
+     "ssraw_mismatch": 0,
+     "open_mismatch": 0,
+     "decided_pairs": 284,
+     "open_demands": 153,
+     "states_with_decided": 112,
+     "states_with_open": 81,
+     "invalid": 0,
+     "verdicts": {
+      "1": 37,
+      "3": 58,
+      "8": 24,
+      "0": 69,
+      "2": 97,
+      "4": 12,
+      "7": 10,
+      "6": 28,
+      "9": 22,
+      "5": 3
+     }
+    }
+   }
+  },
+  "A2_rank48_single_sharer_positive_controls": {
+   "passed": true,
+   "detail": {
+    "cycle222": {
+     "complete_repeat_free": true,
+     "multiplicity_free": true,
+     "rows_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "cols_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "decided_mixed_demands": 0,
+     "verdicts_correct_rule": [
+      0
+     ],
+     "full_state_verdict_fault7": 8,
+     "fault7_prunes_some": true
+    },
+    "cycle444": {
+     "complete_repeat_free": true,
+     "multiplicity_free": true,
+     "rows_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "cols_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "decided_mixed_demands": 0,
+     "verdicts_correct_rule": [
+      0
+     ],
+     "full_state_verdict_fault7": 8,
+     "fault7_prunes_some": true
+    },
+    "cycle123": {
+     "complete_repeat_free": true,
+     "multiplicity_free": true,
+     "rows_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "cols_sharing_2_1_0": [
+      336,
+      48,
+      744
+     ],
+     "decided_mixed_demands": 0,
+     "verdicts_correct_rule": [
+      0
+     ],
+     "full_state_verdict_fault7": 8,
+     "fault7_prunes_some": true
+    }
+   }
+  },
+  "A3_equivalence_with_wave3c_and_branching_controls": {
+   "passed": true,
+   "detail": {
+    "rmax19_ss0_nodes": 595809,
+    "rmax19_ss1_nodes": 595809,
+    "rmax19_branch1_nodes": 605139,
+    "rmax19_branch2_nodes": 724163,
+    "rmax20_branch2_nodes": 2475313,
+    "rmax20_branch2_prune": {
+     "rule1": 0,
+     "rule2": 4876,
+     "rule3": 0,
+     "rule4": 15,
+     "rule5": 14641,
+     "rule6": 2041405,
+     "rule7": 662,
+     "rule8": 0,
+     "rule9": 0,
+     "rule10": 0,
+     "demand_branches": 0
+    },
+    "planted_faults_rmax16_branch2_configs_found": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 0
+    },
+    "rmax16_branch2_biplane": true,
+    "koszul_recovery_branch2": {
+     "(5, 5, 5, 5, 5, 5)": {
+      "nodes": 29,
+      "found": 1,
+      "recovered": true
+     },
+     "(1, 2, 3, 4, 5, 5)": {
+      "nodes": 29,
+      "found": 1,
+      "recovered": true
+     }
+    }
+   }
+  },
+  "A4_data_r21_biplane_only_methods_agree_logs_and_live_recomputation": {
+   "passed": true,
+   "detail": {
+    "n_methods": 3,
+    "methods_agree": true,
+    "n_configs": 1,
+    "statement_ok": true,
+    "logs_present_with_checksums": [
+     true,
+     true,
+     true
+    ],
+    "methods": {
+     "msets_full_orbits_r21_ss0.log": {
+      "nodes": 19021676,
+      "ss": 0,
+      "branch": null,
+      "wall_s": 30.39,
+      "closed_form": true
+     },
+     "msets_full_orbits_r21_ss1.log": {
+      "nodes": 19021676,
+      "ss": 1,
+      "branch": null,
+      "wall_s": 28.27,
+      "closed_form": true
+     },
+     "w3c_msets_full_orbits_r21_epyc.log": {
+      "nodes": 19021676,
+      "ss": null,
+      "branch": null,
+      "wall_s": 52.42,
+      "closed_form": true
+     }
+    },
+    "source_sha256_matches": true
+   }
+  },
+  "A4_data_r22_biplane_only_methods_agree_logs_and_live_recomputation": {
+   "passed": true,
+   "detail": {
+    "n_methods": 4,
+    "methods_agree": true,
+    "n_configs": 1,
+    "statement_ok": true,
+    "logs_present_with_checksums": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "methods": {
+     "msets_full_orbits_r22_ss1.log": {
+      "nodes": 628020801,
+      "ss": 1,
+      "branch": null,
+      "wall_s": 792.29,
+      "closed_form": true
+     },
+     "msets_full_orbits_r22_ss1_branch2.log": {
+      "nodes": 7621317,
+      "ss": 1,
+      "branch": 2,
+      "wall_s": 12.42,
+      "closed_form": true
+     },
+     "msets_full_orbits_r22_ss1_branch1.log": {
+      "nodes": 654485364,
+      "ss": 1,
+      "branch": 1,
+      "wall_s": 869.0,
+      "closed_form": true
+     },
+     "w3c_msets_full_orbits_r22_epyc.log": {
+      "nodes": 716040258,
+      "ss": null,
+      "branch": null,
+      "wall_s": 3418.15,
+      "closed_form": true
+     }
+    },
+    "source_sha256_matches": true,
+    "live_full_branch2": {
+     "nodes": 7621317,
+     "stored": 7621317,
+     "equal": true
+    }
+   }
+  },
+  "A4_data_r23_biplane_only_methods_agree_logs_and_live_recomputation": {
+   "passed": true,
+   "detail": {
+    "n_methods": 2,
+    "methods_agree": true,
+    "n_configs": 1,
+    "statement_ok": true,
+    "logs_present_with_checksums": [
+     true,
+     true
+    ],
+    "methods": {
+     "msets_full_orbits_r23_ss1_branch2.log": {
+      "nodes": 113708292,
+      "ss": 1,
+      "branch": 2,
+      "wall_s": 239.86,
+      "closed_form": true
+     },
+     "msets_full_orbits_r23_ss0_branch2.log": {
+      "nodes": 113806202,
+      "ss": 0,
+      "branch": 2,
+      "wall_s": 172.63,
+      "closed_form": true
+     }
+    },
+    "source_sha256_matches": true,
+    "live_slice_branch2": {
+     "degree_vectors": [
+      0,
+      6
+     ],
+     "node_counts_live_vs_stored": [
+      [
+       0,
+       59602,
+       59602
+      ],
+      [
+       1,
+       143721,
+       143721
+      ],
+      [
+       2,
+       143721,
+       143721
+      ],
+      [
+       3,
+       143721,
+       143721
+      ],
+      [
+       4,
+       143721,
+       143721
+      ],
+      [
+       5,
+       228186,
+       228186
+      ]
+     ],
+     "equal": true
+    }
+   }
+  },
+  "A4_data_r24_biplane_only_methods_agree_logs_and_live_recomputation": {
+   "passed": true,
+   "detail": {
+    "n_methods": 1,
+    "methods_agree": true,
+    "n_configs": 1,
+    "statement_ok": true,
+    "logs_present_with_checksums": [
+     true
+    ],
+    "methods": {
+     "msets_full_orbits_r24_ss1_branch2.log": {
+      "nodes": 652839430,
+      "ss": 1,
+      "branch": 2,
+      "wall_s": 1061.22,
+      "closed_form": true
+     }
+    },
+    "source_sha256_matches": true,
+    "live_slice_branch2": {
+     "degree_vectors": [
+      0,
+      6
+     ],
+     "node_counts_live_vs_stored": [
+      [
+       0,
+       270122,
+       270122
+      ],
+      [
+       1,
+       722131,
+       722131
+      ],
+      [
+       2,
+       722131,
+       722131
+      ],
+      [
+       3,
+       722131,
+       722131
+      ],
+      [
+       4,
+       722131,
+       722131
+      ],
+      [
+       5,
+       1247186,
+       1247186
+      ]
+     ],
+     "equal": true
+    }
+   }
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 935.0
+}

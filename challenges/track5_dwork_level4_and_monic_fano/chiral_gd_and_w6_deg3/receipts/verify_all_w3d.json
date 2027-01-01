@@ -1,0 +1,52 @@
+{
+ "verifiers": {
+  "verify_gd_ss_enum.py": {
+   "exit_code": 0,
+   "elapsed_s": 935.2,
+   "n_checks": 7,
+   "n_passed": 7,
+   "receipt": "receipts/verify_gd_ss_enum.json",
+   "finished_at": "2027-01-01 08:39:21",
+   "checks": {
+    "A1_single_sharer_rule_cxx_equals_python_reference": true,
+    "A2_rank48_single_sharer_positive_controls": true,
+    "A3_equivalence_with_wave3c_and_branching_controls": true,
+    "A4_data_r21_biplane_only_methods_agree_logs_and_live_recomputation": true,
+    "A4_data_r22_biplane_only_methods_agree_logs_and_live_recomputation": true,
+    "A4_data_r23_biplane_only_methods_agree_logs_and_live_recomputation": true,
+    "A4_data_r24_biplane_only_methods_agree_logs_and_live_recomputation": true
+   }
+  },
+  "verify_gd_mult2_r32.py": {
+   "exit_code": 0,
+   "elapsed_s": 698.6,
+   "n_checks": 5,
+   "n_passed": 5,
+   "receipt": "receipts/verify_gd_mult2_r32.json",
+   "finished_at": "2027-01-01 08:50:59",
+   "checks": {
+    "M1_partner_construction_cxx_equals_python": true,
+    "M5_multiplicity_profile_lemma": true,
+    "M2_complete_enumeration_one_viable_seed_one_configuration": true,
+    "M3_unique_configuration_is_the_K333333_fold_with_no_P_term": true,
+    "M4_planted_faults_find_nothing_and_wrong_total_rejected": true
+   }
+  },
+  "verify_w6_w3d.py": {
+   "exit_code": 0,
+   "elapsed_s": 473.8,
+   "n_checks": 4,
+   "n_passed": 4,
+   "receipt": "receipts/verify_w6_w3d.json",
+   "finished_at": "2027-01-01 08:58:53",
+   "checks": {
+    "W1_mirror_residual_class_equals_R_span_stays_8": true,
+    "W2_family_room_at_most_two_extra_planted_CIs": true,
+    "W3_double_hexahedron_is_structurally_singular": true,
+    "W4_weighted_conic_incidence_system": true
+   }
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 2107.5
+}

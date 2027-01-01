@@ -1,0 +1,891 @@
+{
+ "rmax": 22,
+ "source": "src/gd_enum_ss.cpp",
+ "source_sha256": "63b77e1781b08604860c9e5c2f24c292e831e594d3eb7eab3baaec45417e437d",
+ "n_methods": 4,
+ "methods": [
+  {
+   "log": "msets_full_orbits_r22_ss1.log",
+   "log_sha256": "db5b48acbe9a42e5ae6e66250b50af65fc2cea7bf36e71af3ce8c0b672ea7171",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 22,
+    "fault": 0,
+    "ss": 1,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 6,
+    "cases": 271265,
+    "seeds": 271265,
+    "nodes": 628020801,
+    "wcases": 2089290,
+    "wseeds": 2089290,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 792.29
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 1689347,
+    "rule3": 0,
+    "rule4": 16179,
+    "rule5": 130474343,
+    "rule6": 234744,
+    "rule7": 202133951,
+    "rule8": 5110,
+    "rule9": 134366280,
+    "rule10": 0,
+    "demand_branches": 3212652
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 21263,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 207683,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 1515245,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 10151145,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 59667251,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 197121827,
+     "wcases": 630630,
+     "wseeds": 630630
+    },
+    "6": {
+     "cases": 129860,
+     "seeds": 129860,
+     "nodes": 359336387,
+     "wcases": 1051050,
+     "wseeds": 1051050
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 5325,
+    "seeds": 5325,
+    "nodes": 14180455,
+    "found": 0
+   },
+   "host": "epyc9655"
+  },
+  {
+   "log": "msets_full_orbits_r22_ss1_branch2.log",
+   "log_sha256": "f3abfefbad4d463bc637d4353bf4a25748138825f86f03dc243722284f86b3a7",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 22,
+    "fault": 0,
+    "ss": 1,
+    "branch": 2,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 6,
+    "cases": 271265,
+    "seeds": 271265,
+    "nodes": 7621317,
+    "wcases": 2089290,
+    "wseeds": 2089290,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 12.42
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 4376,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 2287839,
+    "rule6": 2716038,
+    "rule7": 1142355,
+    "rule8": 0,
+    "rule9": 482,
+    "rule10": 0,
+    "demand_branches": 0
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 35022,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 827021,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 3346475,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 1906051,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 239437,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 488116,
+     "wcases": 630630,
+     "wseeds": 630630
+    },
+    "6": {
+     "cases": 129860,
+     "seeds": 129860,
+     "nodes": 779195,
+     "wcases": 1051050,
+     "wseeds": 1051050
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 94,
+    "d": [
+     1,
+     2,
+     3,
+     3,
+     4,
+     5
+    ],
+    "cases": 5325,
+    "seeds": 5325,
+    "nodes": 117932,
+    "found": 0
+   },
+   "host": "epyc9655"
+  },
+  {
+   "log": "msets_full_orbits_r22_ss1_branch1.log",
+   "log_sha256": "fa8dd25deb6d0bc41eea77afd896be7ac2a264c79e675d91ca9b75334b44cea2",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 22,
+    "fault": 0,
+    "ss": 1,
+    "branch": 1,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 6,
+    "cases": 271265,
+    "seeds": 271265,
+    "nodes": 654485364,
+    "wcases": 2089290,
+    "wseeds": 2089290,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 24,
+    "wall_s": 869.0
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 0,
+    "rule3": 0,
+    "rule4": 0,
+    "rule5": 142913797,
+    "rule6": 0,
+    "rule7": 211489351,
+    "rule8": 0,
+    "rule9": 136355766,
+    "rule10": 0,
+    "demand_branches": 0
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 21060,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 278203,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 2209121,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 10716974,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 63058834,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 206434208,
+     "wcases": 630630,
+     "wseeds": 630630
+    },
+    "6": {
+     "cases": 129860,
+     "seeds": 129860,
+     "nodes": 371766964,
+     "wcases": 1051050,
+     "wseeds": 1051050
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 5325,
+    "seeds": 5325,
+    "nodes": 14460234,
+    "found": 0
+   },
+   "host": "epyc9655"
+  },
+  {
+   "log": "w3c_msets_full_orbits_r22_epyc.log",
+   "log_sha256": "efd759bfed31caf6acd60c20b14c0de9d96816cb409ee82f2423a1b00398d927",
+   "summary": {
+    "mode": "msets",
+    "rules": "full",
+    "rmax": 22,
+    "fault": 0,
+    "orbits": 1,
+    "dlo": 0,
+    "dhi": 210,
+    "mmin": 0,
+    "mmax": 6,
+    "cases": 271265,
+    "seeds": 271265,
+    "nodes": 716040258,
+    "wcases": 2089290,
+    "wseeds": 2089290,
+    "found_raw": 1,
+    "unique_raw": 1,
+    "threads": 16,
+    "wall_s": 3418.15
+   },
+   "prune": {
+    "rule1": 0,
+    "rule2": 0,
+    "rule3": 0,
+    "rule4": 68049,
+    "rule5": 239397448,
+    "rule6": 9510,
+    "rule7": 297265051
+   },
+   "per_m": {
+    "0": {
+     "cases": 210,
+     "seeds": 210,
+     "nodes": 26033,
+     "wcases": 210,
+     "wseeds": 210
+    },
+    "1": {
+     "cases": 1050,
+     "seeds": 1050,
+     "nodes": 417438,
+     "wcases": 3150,
+     "wseeds": 3150
+    },
+    "2": {
+     "cases": 4425,
+     "seeds": 4425,
+     "nodes": 1744645,
+     "wcases": 22050,
+     "wseeds": 22050
+    },
+    "3": {
+     "cases": 15030,
+     "seeds": 15030,
+     "nodes": 12424350,
+     "wcases": 95550,
+     "wseeds": 95550
+    },
+    "4": {
+     "cases": 39650,
+     "seeds": 39650,
+     "nodes": 72448204,
+     "wcases": 286650,
+     "wseeds": 286650
+    },
+    "5": {
+     "cases": 81040,
+     "seeds": 81040,
+     "nodes": 229974256,
+     "wcases": 630630,
+     "wseeds": 630630
+    },
+    "6": {
+     "cases": 129860,
+     "seeds": 129860,
+     "nodes": 399005332,
+     "wcases": 1051050,
+     "wseeds": 1051050
+    }
+   },
+   "n_configs_raw": 1,
+   "n_configs_canonical": 1,
+   "all_biplane": true,
+   "wcases_matches_closed_form": true,
+   "heaviest_degree_vector": {
+    "index": 49,
+    "d": [
+     1,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "cases": 5325,
+    "seeds": 5325,
+    "nodes": 15979038,
+    "found": 0
+   },
+   "host": "epyc9655"
+  }
+ ],
+ "methods_agree": true,
+ "n_configs": 1,
+ "configs": [
+  {
+   "key": [
+    [
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      0,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ]
+    ],
+    [
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       0,
+       3,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       0,
+       3,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       0,
+       3,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       0,
+       3,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       0,
+       3
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       0,
+       3,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       0,
+       0
+      ],
+      1
+     ],
+     [
+      -3,
+      [
+       0,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      1
+     ]
+    ]
+   ],
+   "is_kummer_biplane": true,
+   "describe": {
+    "n_row_types": 16,
+    "n_col_types": 16,
+    "rank": 16,
+    "rank_cols": 16,
+    "row_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "col_mults": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "n_power_cells": 96,
+    "power_degrees": [
+     3
+    ],
+    "n_jacobian": 0,
+    "n_prodx": 0,
+    "prodx_everywhere": false
+   }
+  }
+ ],
+ "repeat_free_by": "gd_repeat_rank32_lemma.py (Wave 3c Theorem 7: a repeat forces rank >= 32), so ranks <= 31 are repeat-free and multiplicity-free",
+ "statement": "every reduced G_D-equivariant matrix factorisation of the Dwork sextic of rank <= 22 has the type configuration of the Kummer (16,6,2) biplane (rank 16, all power degrees 3, psi = 0); for psi != 0 the rank is >= 23",
+ "all_ok": true,
+ "ingested_at": "2027-01-01 08:03:38"
+}
