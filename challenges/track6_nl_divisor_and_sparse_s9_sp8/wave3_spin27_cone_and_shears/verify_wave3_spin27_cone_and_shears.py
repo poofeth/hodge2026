@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`25 / 25` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`26 / 26` pure-stdlib exact rational/integer suites +
 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -59,6 +59,9 @@ planted-fault negative controls) for `poofeth/hodge2026`:
                   period directions (`Spin(2, 6)` connected 6-plane, leaving only codimension 1 `X (x) Q` open!).
   25_product:     Moyal bidifferential star-product associativity (`216` triples), derivation (`72` pairs), and signed
                   left/right curvature transfer (`right = 13` vs wrong-sign `-15`, detecting first-order truncation).
+  26_extension:   4-round monotone outgoing-normal Clifford span pruning (`28 -> 14 -> 6 -> 2 -> 0` plane orbits across
+                  all `92,020` allowed 2-shell `{|v|^2 in {2, 4}}` `E_8` planes), closing pure 2-shell conormal flags
+                  at Level `2 -> 3` for arbitrary edge labels, matrix loops, and multiplicities.
 """
 from __future__ import annotations
 
@@ -98,6 +101,7 @@ SUITES = [
     "verify_23_pencil.py",
     "verify_24_six.py",
     "verify_25_product.py",
+    "verify_26_extension.py",
 ]
 
 
@@ -174,6 +178,10 @@ def verify_receipt_invariants() -> None:
     r25 = load_json("25_product.json")
     assert r25["local_product"]["associativity"] == 216 and r25["local_product"]["right_curvature"] == "13"
 
+    r26 = load_json("26_extension.json")
+    assert r26["total_planes"] == 92020
+    assert [rnd["after"] for rnd in r26["stages"]] == [14, 6, 2, 0]
+
 
 def main() -> int:
     t0 = time.time()
@@ -194,7 +202,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_25_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_26_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0
