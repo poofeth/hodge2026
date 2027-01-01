@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`149 / 149` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`153 / 153` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -282,6 +282,10 @@ SUITES = [
     "verify_148_crossing.py",
     "verify_149_split.py",
     "verify_150_divisor_lift.py",
+    "verify_151_escape.py",
+    "verify_152_line_cases.py",
+    "verify_153_two_blocks.py",
+    "verify_154_length.py",
 ]
 
 
@@ -592,6 +596,18 @@ def verify_receipt_invariants() -> None:
     r150 = load_json("150_divisor_lift.json")
     assert len(r150) >= 1
 
+    r151 = load_json("151_escape.json")
+    assert len(r151) >= 1
+
+    r152 = load_json("152_line_cases.json")
+    assert len(r152) >= 1
+
+    r153 = load_json("153_two_blocks.json")
+    assert len(r153) >= 1
+
+    r154 = load_json("154_length.json")
+    assert len(r154) >= 1
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -618,7 +634,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_149_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_153_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

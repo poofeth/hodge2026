@@ -1,0 +1,114 @@
+{
+  "integral": {
+    "single_intervals": 5600,
+    "last_beyond_u": 2625
+  },
+  "examples": [
+    {
+      "s": 1,
+      "u": 90001,
+      "square_blocks": 48,
+      "scalar_pairs": 30,
+      "first": [
+        5700,
+        5773,
+        5775,
+        5847
+      ],
+      "forced_curve_degrees": [
+        73,
+        72,
+        147
+      ]
+    },
+    {
+      "s": 3,
+      "u": 179314,
+      "square_blocks": 80,
+      "scalar_pairs": 62,
+      "first": [
+        11288,
+        11369,
+        11371,
+        11451
+      ],
+      "forced_curve_degrees": [
+        81,
+        80,
+        163
+      ]
+    },
+    {
+      "s": 5,
+      "u": 283956,
+      "square_blocks": 112,
+      "scalar_pairs": 94,
+      "first": [
+        17836,
+        17925,
+        17927,
+        18015
+      ],
+      "forced_curve_degrees": [
+        89,
+        88,
+        179
+      ]
+    },
+    {
+      "s": 17,
+      "u": 1234368,
+      "square_blocks": 304,
+      "scalar_pairs": 286,
+      "first": [
+        77284,
+        77421,
+        77423,
+        77559
+      ],
+      "forced_curve_degrees": [
+        137,
+        136,
+        275
+      ]
+    },
+    {
+      "s": 48,
+      "u": 6248959,
+      "square_blocks": 800,
+      "scalar_pairs": 782,
+      "first": [
+        390818,
+        391079,
+        391081,
+        391341
+      ],
+      "forced_curve_degrees": [
+        261,
+        260,
+        523
+      ]
+    }
+  ],
+  "linear": {
+    "binary": 512,
+    "constant_cross_corank": 1
+  },
+  "fault": {
+    "bins": [
+      -1,
+      2,
+      3,
+      4,
+      3,
+      4
+    ],
+    "u": 6,
+    "residual": [
+      0,
+      0,
+      0,
+      -144
+    ]
+  }
+}

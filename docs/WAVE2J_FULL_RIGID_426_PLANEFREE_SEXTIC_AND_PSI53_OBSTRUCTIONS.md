@@ -1,0 +1,17 @@
+# Wave 2j full-rigid 426 / 426 geometrically plane-free smooth sextic fourfold and Guillera psi = 5/3 obstructions
+
+Primary verifier and full report:
+
+- [verify_wave2j_t5j_amnesia.py](../challenges/track5_dwork_level4_and_monic_fano/w2j_rigid426_planefree_and_psi53_nonmonomial/verify_wave2j_t5j_amnesia.py) (rebuilds all certificates from scratch in C++20 and Python and rejects 9 planted faults)
+- [REPORT.md](../challenges/track5_dwork_level4_and_monic_fano/w2j_rigid426_planefree_and_psi53_nonmonomial/REPORT.md)
+
+## Summary of results
+
+1. **Full-rigid `426 / 426` smooth sextic fourfold with zero geometric 2-planes over `F_13`-bar (`[T1]` / `[T2]`):** Setting `y_i = x_i^2`, `(u_0, u_1, u_2, u_3)^t = M (y_0, y_1, y_2, y_3)^t` (`M = A^{-1}` over `F_13`), `u_4 = x_4^2`, and `u_5 = x_5^2` defines the smooth sextic fourfold `F_B = sum_{i=0}^5 u_i^3 = G(x_0, x_1, x_2, x_3) + x_4^6 + x_5^6`. Any `2`-plane on `V(F_B)` over `F_13`-bar would force `G = 0` to contain a projective line, mapping under `M` either to one of the `27` lines on the Fermat cubic surface (all `27` restrict the four rows of `A` to `3` or `4` distinct directions, whereas a `2`-dimensional span of binary squares admits at most `2`) or to a residual conic in one of the `27` plane pencils (where the four bordered tangency quartics have `gcd = 1` in every one of the `27` pencils). Hence `F_2(X_{F_13-bar})` is empty.
+2. **Fourteen geometrically integral surfaces achieving `rank(H_P) = 426 / 426` (`[T1]`):** Pulling back `14` cubic `2`-planes `u_i + w u_j = 0` with one or two linear splits `x_i = c x_j` produces `7` smooth `(1, 2, 2)` surfaces (`rank 54` each) and `7` `(1, 1, 2)` quadric surfaces (`rank 32` each). Their unit-weight sum `P_target` (`1,382` terms in `R(F_B)_12`) achieves full multiplication rank `426 / 426` (`Ann_6(P_target) = Jac(F_B)_6`), verified independently by direct C++20 Jacobian-quotient multiplication `R_6 -> R_18` (`68 + 52 + ... + 1 = 426` rows) and by the `462 x 462` Macaulay top-trace pairing (`nullity = 36 = dim Jac(F_B)_6`), while deleting any single surface drops the rank strictly below `426`.
+3. **Even-subgroup `A_4 subset A_6` and curve-times-curve obstructions on Guillera's sextic `X_{5/3}` (`[T1]` / `[T2]`):** On `F(x_0..x_5) = sum x_i^6 - 10 x_0...x_5 = 0` (in characteristic zero and at split primes `31, 61, 67, 73`), every complete-intersection ideal of type `(1, 1, 2)`, `(1, 2, 2)`, `(2, 2, 2)`, or `(2, 2, 3)` invariant under the even subgroup `V_4 rtimes C_3 ~= A_4 subset A_6` has zero `lam` projection. Furthermore, for any partition of the six coordinates into two triples, every integral surface meeting the coordinate torus whose projections to both `P^2` triples are curves has zero primitive `lam` projection (by Galois irreducibility of `T^3 + T^{-3} = 10 W V` when both `f / m^2` and `g / n^2` vary, or by a `det = -1` reciprocal sixth-root swap when `f = c m^2`), and dense `4 x 4` Vandermonde-conjugated polynomial factorizations (`>= 145` terms per entry) admit an explicit homotopy `K` for `(x_0 ... x_5) I_4`.
+
+## Remaining open boundaries (`[T3]`)
+
+- Test blind inverse Orlov recovery `(F_B, P_target) -> {S_1..S_14}` under dense `GL_6(F_13)` coordinate scrambles on the `426 / 426` plane-free witness `F_B`.
+- Search non-curve-product surfaces (whose projection to every coordinate `P^2` triple is dominant rather than a curve) and symmetry-breaking linked residuals on `X_{5/3}`.

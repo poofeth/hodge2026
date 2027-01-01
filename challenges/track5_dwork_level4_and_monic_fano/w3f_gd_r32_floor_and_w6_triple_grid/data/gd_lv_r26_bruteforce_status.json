@@ -1,0 +1,7 @@
+{
+ "status": "running_at_close",
+ "progress": "PROGRESS tasks=780000/811215 nodes=8323994323 wall_s=5224.2",
+ "configurations_reported": 0,
+ "log_bytes": 0,
+ "command": "gd_enum_md msets 26 24 --orbits=1 --ss=1 --branch=2 --maxd=1"
+}

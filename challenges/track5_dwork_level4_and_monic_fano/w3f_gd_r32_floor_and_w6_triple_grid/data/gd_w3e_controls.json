@@ -1,0 +1,581 @@
+{
+ "psi": "5/3",
+ "primes": [
+  61,
+  73
+ ],
+ "objects": [
+  {
+   "id": "F1_c222_222_k1233",
+   "type_verdict": "gradable",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 95,
+     "n_unknowns": 768,
+     "gauge_orbit_dim": 95,
+     "automorphism_lie_dim": 96,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 95,
+     "n_unknowns": 768,
+     "gauge_orbit_dim": 95,
+     "automorphism_lie_dim": 96,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_114_k2233",
+   "type_verdict": "gradable",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_141_k2233",
+   "type_verdict": "gradable",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c123_213_k2233",
+   "type_verdict": "gradable",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c123_222_k1233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c132_222_k1233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c222_123_k1233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c222_132_k1233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 864,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_213_k2233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_231_k2233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c123_114_k2233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c132_411_k2233",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 111,
+     "n_unknowns": 872,
+     "gauge_orbit_dim": 111,
+     "automorphism_lie_dim": 112,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_411_k3333",
+   "type_verdict": "gradable",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 208,
+     "n_unknowns": 1328,
+     "gauge_orbit_dim": 207,
+     "automorphism_lie_dim": 224,
+     "ext1_dim": 1,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 208,
+     "n_unknowns": 1328,
+     "gauge_orbit_dim": 207,
+     "automorphism_lie_dim": 224,
+     "ext1_dim": 1,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c114_213_k2222",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "cycle": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 188,
+     "n_unknowns": 1204,
+     "gauge_orbit_dim": 188,
+     "automorphism_lie_dim": 203,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 188,
+     "n_unknowns": 1204,
+     "gauge_orbit_dim": 188,
+     "automorphism_lie_dim": 203,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  },
+  {
+   "id": "F1_c123_123_k1234",
+   "type_verdict": "gradable_after_slice",
+   "split": {
+    "2": 1
+   },
+   "primes": {
+    "61": {
+     "p": 61,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 129,
+     "n_unknowns": 972,
+     "gauge_orbit_dim": 129,
+     "automorphism_lie_dim": 130,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    },
+    "73": {
+     "p": 73,
+     "rank": 48,
+     "AB_eq_BA_eq_F": true,
+     "types_match": true,
+     "first_order_psi_deformable": true,
+     "tangent_dim": 129,
+     "n_unknowns": 972,
+     "gauge_orbit_dim": 129,
+     "automorphism_lie_dim": 130,
+     "ext1_dim": 0,
+     "KL_support": 0,
+     "lam": 0
+    }
+   },
+   "blind": true
+  }
+ ],
+ "all_blind": true,
+ "n_objects": 15
+}

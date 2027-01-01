@@ -1,0 +1,821 @@
+{
+ "checks": {
+  "H1_lemma_identity_symbolic": {
+   "passed": true,
+   "detail": {
+    "n_cases": 14,
+    "n_identities_hold": 14,
+    "n_nonzero_polynomials": 14,
+    "cases": [
+     {
+      "case": "n2_rank1",
+      "p": 61,
+      "identity": true,
+      "terms": 8,
+      "degree": 7
+     },
+     {
+      "case": "n4_random_koszul2_t0",
+      "p": 61,
+      "is_mf": true,
+      "identity": true,
+      "terms": 164,
+      "degree": 8
+     },
+     {
+      "case": "n4_dwork_quartic_elliptic",
+      "p": 61,
+      "is_mf": true,
+      "identity": true,
+      "terms": 100,
+      "degree": 8
+     },
+     {
+      "case": "n4_dwork_quartic_single_product_remark",
+      "p": 61,
+      "identity": true,
+      "terms": 114,
+      "degree": 8,
+      "in_J": true
+     },
+     {
+      "case": "n6_fermat_plane_t0",
+      "p": 61,
+      "is_mf": true,
+      "identity": true,
+      "terms": 4063,
+      "degree": 18,
+      "in_J": true
+     },
+     {
+      "case": "n6_kummer_biplane_t0",
+      "p": 61,
+      "chi": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "cells": 192,
+      "identity": true,
+      "terms": 6,
+      "degree": 18,
+      "numeric_equals_symbolic": true,
+      "in_J": true
+     },
+     {
+      "case": "n6_kummer_biplane_t1",
+      "p": 61,
+      "chi": [
+       0,
+       3,
+       1,
+       2,
+       0,
+       1
+      ],
+      "cells": 32,
+      "identity": true,
+      "terms": 1,
+      "degree": 19,
+      "numeric_equals_symbolic": true,
+      "in_J": true
+     },
+     {
+      "case": "n2_rank1",
+      "p": 73,
+      "identity": true,
+      "terms": 8,
+      "degree": 7
+     },
+     {
+      "case": "n4_random_koszul2_t0",
+      "p": 73,
+      "is_mf": true,
+      "identity": true,
+      "terms": 162,
+      "degree": 8
+     },
+     {
+      "case": "n4_dwork_quartic_elliptic",
+      "p": 73,
+      "is_mf": true,
+      "identity": true,
+      "terms": 98,
+      "degree": 8
+     },
+     {
+      "case": "n4_dwork_quartic_single_product_remark",
+      "p": 73,
+      "identity": true,
+      "terms": 114,
+      "degree": 8,
+      "in_J": true
+     },
+     {
+      "case": "n6_fermat_plane_t0",
+      "p": 73,
+      "is_mf": true,
+      "identity": true,
+      "terms": 3763,
+      "degree": 18,
+      "in_J": true
+     },
+     {
+      "case": "n6_kummer_biplane_t0",
+      "p": 73,
+      "chi": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "cells": 192,
+      "identity": true,
+      "terms": 6,
+      "degree": 18,
+      "numeric_equals_symbolic": true,
+      "in_J": true
+     },
+     {
+      "case": "n6_kummer_biplane_t1",
+      "p": 73,
+      "chi": [
+       0,
+       4,
+       1,
+       0,
+       2,
+       0
+      ],
+      "cells": 32,
+      "identity": true,
+      "terms": 1,
+      "degree": 19,
+      "numeric_equals_symbolic": true,
+      "in_J": true
+     }
+    ],
+    "elapsed_s": 23.13
+   }
+  },
+  "H2_lemma_membership_on_objects": {
+   "passed": true,
+   "detail": {
+    "objects": [
+     {
+      "object": "kummer16_psi0",
+      "p": 61,
+      "rank": 16,
+      "is_mf": true,
+      "gauge_moves": 0,
+      "trials": 6,
+      "all_in_J": true,
+      "nonzero_polynomials": 5,
+      "nonzero_with_nonzero_quotient": 5,
+      "max_terms": 6,
+      "degrees": [
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "object": "kummer16_psi0",
+      "p": 73,
+      "rank": 16,
+      "is_mf": true,
+      "gauge_moves": 0,
+      "trials": 6,
+      "all_in_J": true,
+      "nonzero_polynomials": 2,
+      "nonzero_with_nonzero_quotient": 1,
+      "max_terms": 6,
+      "degrees": [
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "object": "koszul32_111111",
+      "p": 61,
+      "rank": 32,
+      "is_mf": true,
+      "gauge_moves": 0,
+      "trials": 6,
+      "all_in_J": true,
+      "nonzero_polynomials": 6,
+      "nonzero_with_nonzero_quotient": 6,
+      "max_terms": 82,
+      "degrees": [
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "object": "kummer32_U012",
+      "p": 61,
+      "rank": 32,
+      "is_mf": true,
+      "gauge_moves": 0,
+      "trials": 6,
+      "all_in_J": true,
+      "nonzero_polynomials": 6,
+      "nonzero_with_nonzero_quotient": 2,
+      "max_terms": 7,
+      "degrees": [
+       17,
+       18,
+       19
+      ]
+     },
+     {
+      "object": "rank48_c222_222_k1233",
+      "p": 61,
+      "rank": 48,
+      "is_mf": true,
+      "gauge_moves": 0,
+      "trials": 6,
+      "all_in_J": true,
+      "nonzero_polynomials": 6,
+      "nonzero_with_nonzero_quotient": 3,
+      "max_terms": 8,
+      "degrees": [
+       17,
+       18,
+       19
+      ]
+     }
+    ],
+    "total_trials": 30,
+    "total_nonzero": 25,
+    "total_nonzero_in_components_with_nonzero_quotient": 17,
+    "points_per_object": 112,
+    "elapsed_s": 32.53
+   }
+  },
+  "H3_linearity": {
+   "passed": true,
+   "detail": {
+    "cases": [
+     {
+      "p": 61,
+      "symbolic_quartic": true,
+      "numeric_biplane": true
+     },
+     {
+      "p": 73,
+      "symbolic_quartic": true,
+      "numeric_biplane": true
+     }
+    ],
+    "elapsed_s": 0.33
+   }
+  },
+  "H4_chain_at_psi_5_3": {
+   "passed": true,
+   "detail": {
+    "objects": [
+     {
+      "object": "koszul32_111111",
+      "p": 61,
+      "rank": 32,
+      "is_mf": true,
+      "tangent": {
+       "solvable": true,
+       "n_unknowns": 3052,
+       "n_equations": 7665,
+       "rank_homogeneous": 2246,
+       "rank_augmented": 2246,
+       "tangent_dim": 806
+      },
+      "from_store": true,
+      "str_theta_interpolated": true,
+      "ch_terms": 0,
+      "ch_in_J": true,
+      "lam": 0,
+      "P_ch_in_J18": true,
+      "exact_QQp_plus_QpQ_eq_P_id": true,
+      "Qp_monomials": 40,
+      "alpha_equals_P_id_at_all_points": true,
+      "tau_of_homotopy_equals_P_tau_id_as_polynomials": true,
+      "tau_of_homotopy_in_J18": true,
+      "pointwise_rhs_equal": true,
+      "passed": true
+     },
+     {
+      "object": "kummer32_U012",
+      "p": 61,
+      "rank": 32,
+      "is_mf": true,
+      "tangent": {
+       "solvable": true,
+       "n_unknowns": 448,
+       "n_equations": 1792,
+       "rank_homogeneous": 385,
+       "rank_augmented": 385,
+       "tangent_dim": 63
+      },
+      "from_store": true,
+      "str_theta_interpolated": true,
+      "ch_terms": 0,
+      "ch_in_J": true,
+      "lam": 0,
+      "P_ch_in_J18": true,
+      "exact_QQp_plus_QpQ_eq_P_id": true,
+      "Qp_monomials": 224,
+      "alpha_equals_P_id_at_all_points": true,
+      "tau_of_homotopy_equals_P_tau_id_as_polynomials": true,
+      "tau_of_homotopy_in_J18": true,
+      "pointwise_rhs_equal": true,
+      "passed": true
+     },
+     {
+      "object": "rank48_c222_222_k1233",
+      "p": 61,
+      "rank": 48,
+      "is_mf": true,
+      "tangent": {
+       "solvable": true,
+       "n_unknowns": 768,
+       "n_equations": 3456,
+       "rank_homogeneous": 673,
+       "rank_augmented": 673,
+       "tangent_dim": 95
+      },
+      "from_store": true,
+      "str_theta_interpolated": true,
+      "ch_terms": 0,
+      "ch_in_J": true,
+      "lam": 0,
+      "P_ch_in_J18": true,
+      "exact_QQp_plus_QpQ_eq_P_id": true,
+      "Qp_monomials": 192,
+      "alpha_equals_P_id_at_all_points": true,
+      "tau_of_homotopy_equals_P_tau_id_as_polynomials": true,
+      "tau_of_homotopy_in_J18": true,
+      "pointwise_rhs_equal": true,
+      "passed": true
+     }
+    ],
+    "all_ch_polynomials_identically_zero": true,
+    "note": "on every explicit object available at psi = 5/3 the Kapustin-Li polynomial vanishes identically (also after unipotent gauge moves), so P ch = 0 holds there in its trivial form; the chain with ch != 0 is exercised in H5 and the contrapositive in H7",
+    "elapsed_s": 0.64
+   }
+  },
+  "H5_chain_with_nonzero_class": {
+   "passed": true,
+   "detail": {
+    "cases": [
+     {
+      "case": "dwork_quartic_elliptic_curve",
+      "p": 61,
+      "psi": 2,
+      "is_mf": true,
+      "family_derivative_is_homotopy_of_P": true,
+      "tangent_system": {
+       "solvable": true,
+       "n_unknowns": 80,
+       "n_equations": 280,
+       "rank_homogeneous": 73,
+       "rank_augmented": 73,
+       "tangent_dim": 7
+      },
+      "solved_homotopy_checks": true,
+      "ch_terms": 4,
+      "ch_in_J4": false,
+      "noninvariant_part_nonzero_in_R4": true,
+      "invariant_part_zero_in_R4 (lam = 0)": true,
+      "tau_of_homotopy_equals_P_ch_as_polynomials": true,
+      "P_ch_in_J8": true,
+      "P_squared_nonzero_in_socle_R8": true,
+      "dim_R4_invariant": 1,
+      "dim_R4": 19,
+      "dim_R8": 1,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_m_eq_u0_times_g",
+      "p": 61,
+      "homotopy_exact": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "m_terms": 23,
+      "tau_of_homotopy_equals_m_ch_as_polynomials": true,
+      "m_ch_in_J18": true,
+      "m_ch_nonzero_polynomial": true,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_m_eq_v0_times_g",
+      "p": 61,
+      "homotopy_exact": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "m_terms": 31,
+      "tau_of_homotopy_equals_m_ch_as_polynomials": true,
+      "m_ch_in_J18": true,
+      "m_ch_nonzero_polynomial": true,
+      "passed": true
+     },
+     {
+      "case": "dwork_quartic_elliptic_curve",
+      "p": 73,
+      "psi": 2,
+      "is_mf": true,
+      "family_derivative_is_homotopy_of_P": true,
+      "tangent_system": {
+       "solvable": true,
+       "n_unknowns": 80,
+       "n_equations": 280,
+       "rank_homogeneous": 73,
+       "rank_augmented": 73,
+       "tangent_dim": 7
+      },
+      "solved_homotopy_checks": true,
+      "ch_terms": 4,
+      "ch_in_J4": false,
+      "noninvariant_part_nonzero_in_R4": true,
+      "invariant_part_zero_in_R4 (lam = 0)": true,
+      "tau_of_homotopy_equals_P_ch_as_polynomials": true,
+      "P_ch_in_J8": true,
+      "P_squared_nonzero_in_socle_R8": true,
+      "dim_R4_invariant": 1,
+      "dim_R4": 19,
+      "dim_R8": 1,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_m_eq_u0_times_g",
+      "p": 73,
+      "homotopy_exact": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "m_terms": 31,
+      "tau_of_homotopy_equals_m_ch_as_polynomials": true,
+      "m_ch_in_J18": true,
+      "m_ch_nonzero_polynomial": true,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_m_eq_v0_times_g",
+      "p": 73,
+      "homotopy_exact": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "m_terms": 31,
+      "tau_of_homotopy_equals_m_ch_as_polynomials": true,
+      "m_ch_in_J18": true,
+      "m_ch_nonzero_polynomial": true,
+      "passed": true
+     }
+    ],
+    "elapsed_s": 3.79
+   }
+  },
+  "H6_invariant_ring": {
+   "passed": true,
+   "detail": {
+    "cases": [
+     {
+      "p": 61,
+      "psi": "5/3",
+      "psi^6 - 1 mod p": 57,
+      "dims_invariant_part_degrees_0_6_12_18_24_30": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "P^k_nonzero_k_0_to_5": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "invariant_monomials_of_degree_12": 28,
+      "degree_12_reductions_match_lam_formula": true,
+      "hessian_equals_30^6_(1 - psi^6)_P^4_mod_J": true,
+      "hessian_terms": 57,
+      "hilbert_function_by_characters_degrees_6_12_18_24_25": [
+       426,
+       1751,
+       426,
+       1,
+       0
+      ],
+      "character_orbits_degree_12": 14,
+      "passed": true
+     },
+     {
+      "p": 61,
+      "psi": "2",
+      "psi^6 - 1 mod p": 2,
+      "dims_invariant_part_degrees_0_6_12_18_24_30": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "P^k_nonzero_k_0_to_5": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "invariant_monomials_of_degree_12": 28,
+      "degree_12_reductions_match_lam_formula": true,
+      "hessian_equals_30^6_(1 - psi^6)_P^4_mod_J": true,
+      "hessian_terms": 57,
+      "passed": true
+     },
+     {
+      "p": 61,
+      "psi": "1 (singular, control)",
+      "dims_invariant_part_degrees_0_to_36": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "P^5_nonzero": true,
+      "hessian_in_J (socle generator vanishes)": true,
+      "control_detected": true
+     },
+     {
+      "p": 73,
+      "psi": "5/3",
+      "psi^6 - 1 mod p": 69,
+      "dims_invariant_part_degrees_0_6_12_18_24_30": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "P^k_nonzero_k_0_to_5": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "invariant_monomials_of_degree_12": 28,
+      "degree_12_reductions_match_lam_formula": true,
+      "hessian_equals_30^6_(1 - psi^6)_P^4_mod_J": true,
+      "hessian_terms": 57,
+      "hilbert_function_by_characters_degrees_6_12_18_24_25": [
+       426,
+       1751,
+       426,
+       1,
+       0
+      ],
+      "character_orbits_degree_12": 14,
+      "passed": true
+     },
+     {
+      "p": 73,
+      "psi": "2",
+      "psi^6 - 1 mod p": 63,
+      "dims_invariant_part_degrees_0_6_12_18_24_30": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       0
+      ],
+      "P^k_nonzero_k_0_to_5": [
+       true,
+       true,
+       true,
+       true,
+       true,
+       false
+      ],
+      "invariant_monomials_of_degree_12": 28,
+      "degree_12_reductions_match_lam_formula": true,
+      "hessian_equals_30^6_(1 - psi^6)_P^4_mod_J": true,
+      "hessian_terms": 57,
+      "passed": true
+     },
+     {
+      "p": 73,
+      "psi": "1 (singular, control)",
+      "dims_invariant_part_degrees_0_to_36": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "P^5_nonzero": true,
+      "hessian_in_J (socle generator vanishes)": true,
+      "control_detected": true
+     }
+    ],
+    "elapsed_s": 14.38
+   }
+  },
+  "H7_controls_lam_nonzero": {
+   "passed": true,
+   "detail": {
+    "cases": [
+     {
+      "case": "kummer_biplane_psi0",
+      "p": 61,
+      "is_mf": true,
+      "ch": {
+       "(2, 2, 2, 2, 2, 2)": 19
+      },
+      "lam_0": 19,
+      "lam_0_recorded_wave3": 19,
+      "twist_decoupling_holds_on_sampled_twists": true,
+      "twist_decoupling_entries_checked": 756,
+      "general_graded_unknowns_shift_0": 28672,
+      "symbolic_ch_equals_numeric": true,
+      "tangent": {
+       "solvable": false,
+       "n_unknowns": 192,
+       "n_equations": 704,
+       "rank_homogeneous": 161,
+       "rank_augmented": 162,
+       "tangent_dim": 31
+      },
+      "tangent_inconsistent_rank_certificate": true,
+      "P_ch_in_J18": false,
+      "P_ch_remainder": {
+       "(3, 3, 3, 3, 3, 3)": 19
+      },
+      "P_ch_equals_lam0_P3": true,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_koszul_rank4",
+      "p": 61,
+      "is_mf": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "tau_id_equals_dwork_kl_kl_class_as_polynomials": true,
+      "lam_0_of_invariant_part": 3,
+      "P_ch_in_J18": false,
+      "P_ch_remainder_terms": 27,
+      "P_not_in_(u,v): P restricted to the plane is a nonzero multiple of x_1^2 x_3^2 x_5^2 and (u, v) restricts to (x_1^5, x_3^5, x_5^5)": true,
+      "passed": true
+     },
+     {
+      "case": "kummer_biplane_psi0",
+      "p": 73,
+      "is_mf": true,
+      "ch": {
+       "(2, 2, 2, 2, 2, 2)": 61
+      },
+      "lam_0": 61,
+      "lam_0_recorded_wave3": 61,
+      "twist_decoupling_holds_on_sampled_twists": true,
+      "twist_decoupling_entries_checked": 1073,
+      "general_graded_unknowns_shift_0": 28672,
+      "symbolic_ch_equals_numeric": true,
+      "tangent": {
+       "solvable": false,
+       "n_unknowns": 192,
+       "n_equations": 704,
+       "rank_homogeneous": 161,
+       "rank_augmented": 162,
+       "tangent_dim": 31
+      },
+      "tangent_inconsistent_rank_certificate": true,
+      "P_ch_in_J18": false,
+      "P_ch_remainder": {
+       "(3, 3, 3, 3, 3, 3)": 61
+      },
+      "P_ch_equals_lam0_P3": true,
+      "passed": true
+     },
+     {
+      "case": "fermat_plane_koszul_rank4",
+      "p": 73,
+      "is_mf": true,
+      "ch_terms": 125,
+      "ch_in_J12": false,
+      "tau_id_equals_dwork_kl_kl_class_as_polynomials": true,
+      "lam_0_of_invariant_part": 65,
+      "P_ch_in_J18": false,
+      "P_ch_remainder_terms": 27,
+      "P_not_in_(u,v): P restricted to the plane is a nonzero multiple of x_1^2 x_3^2 x_5^2 and (u, v) restricts to (x_1^5, x_3^5, x_5^5)": true,
+      "passed": true
+     },
+     {
+      "case": "line_on_fermat_quartic_n4",
+      "p": 73,
+      "is_mf": true,
+      "ch_in_J4": false,
+      "P_ch_in_J8": false,
+      "homotopy_system (all graded h, no equivariance)": {
+       "solvable": false,
+       "n_unknowns": 96,
+       "n_equations": 304,
+       "rank_homogeneous": 81,
+       "rank_augmented": 82,
+       "tangent_dim": 15
+      },
+      "passed": true
+     },
+     {
+      "case": "line_on_fermat_quartic_n4",
+      "p": 97,
+      "is_mf": true,
+      "ch_in_J4": false,
+      "P_ch_in_J8": false,
+      "homotopy_system (all graded h, no equivariance)": {
+       "solvable": false,
+       "n_unknowns": 96,
+       "n_equations": 304,
+       "rank_homogeneous": 81,
+       "rank_augmented": 82,
+       "tangent_dim": 15
+      },
+      "passed": true
+     }
+    ],
+    "elapsed_s": 2.9
+   }
+  },
+  "H8_planted_faults": {
+   "passed": true,
+   "detail": {
+    "a1_symmetrised_sum_in_place_of_Theta": {
+     "fermat_plane_true_tau_id_equals_kl_class": true,
+     "fermat_plane_faulty_tau_id_equals_kl_class": false,
+     "fermat_plane_difference_in_J12": false,
+     "biplane_faulty_lam_0": 0,
+     "biplane_true_lam_0": 19,
+     "detected": true
+    },
+    "a2_trace_instead_of_supertrace": {
+     "object": "koszul32_111111",
+     "trials": 4,
+     "failed_membership_or_interpolation": 2,
+     "detected": true
+    },
+    "b1_wrong_sign_Qh_minus_hQ": {
+     "object": "koszul32_111111",
+     "trials": 4,
+     "failed_membership_or_interpolation": 4,
+     "detected": true
+    },
+    "b2_corrupted_Qprime": {
+     "object": "koszul32_111111",
+     "original_passes": true,
+     "corrupted_passes": false,
+     "detected": true
+    },
+    "c_corrupted_factorisation_entry": {
+     "object": "kummer16_psi0",
+     "corrupted_is_mf": false,
+     "detected": true
+    },
+    "d_wrong_psi_in_the_jacobian_ideal": {
+     "object": "koszul32_111111",
+     "trials": 4,
+     "not_in_J_of_wrong_psi": 4,
+     "detected": true
+    },
+    "elapsed_s": 4.12
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "quick",
+ "n_checks": 8,
+ "n_passed": 8,
+ "primes": [
+  61,
+  73
+ ],
+ "platform": "Darwin arm64, python 3.12.7, numpy 2.2.6",
+ "elapsed_s": 81.84,
+ "cpu_s": 9.07
+}

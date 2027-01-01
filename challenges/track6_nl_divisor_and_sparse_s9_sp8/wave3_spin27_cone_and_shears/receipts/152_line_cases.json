@@ -1,0 +1,34 @@
+{
+  "test_identities": 180,
+  "diagonal": {
+    "tests": 128,
+    "through_three": 16,
+    "only_two": 112
+  },
+  "errors": {
+    "growing": 33,
+    "fixed": 3
+  },
+  "degeneracies": [
+    {
+      "target": 5,
+      "rank": 3,
+      "codimension": 2
+    },
+    {
+      "target": 6,
+      "rank": 3,
+      "codimension": 3
+    },
+    {
+      "target": 7,
+      "rank": 3,
+      "codimension": 4
+    },
+    {
+      "target": 4,
+      "rank": 2,
+      "codimension": 4
+    }
+  ]
+}

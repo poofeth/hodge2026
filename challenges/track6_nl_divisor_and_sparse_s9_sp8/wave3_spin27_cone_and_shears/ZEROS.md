@@ -1,6 +1,6 @@
 # What the small eigenvalues measure
 
-The small eigenvalues in the three, four and five site searches of the [steering note](LAB_NOTES.md) are reproducible. They approach a regular locus with positive weight. The two directions there have the largest defect in this normalization. They do not give propagation.
+The small eigenvalues in the three, four and five site searches of the [steering note](STEERING_DIRECTIVE.md) are reproducible. They approach a regular locus with positive weight. The two directions there have the largest defect in this normalization. They do not give propagation.
 
 ## Identify the matrix first
 

@@ -1,10 +1,10 @@
 # Current checkpoint
 
-Updated 2027-01-01 22:24 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
+Updated 2027-01-01 22:55 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
 
 ## Current question
 
-[The steering note](LAB_NOTES.md) asks for bounded maximal slope, or a proof that it diverges, for representatives over arbitrarily high joined orders. The [compatible integral classes](TOWER.md) admit [rank-five bundles](INTERLEAVE.md) on one fourfold and rank 17 on the ambient family with fixed full character. Compatibility of the bundles is missing. [One curve](CURVE.md) suffices to test boundedness. A bound would give a single analytic family in all seven variables.
+[The steering note](STEERING_DIRECTIVE.md) asks for bounded maximal slope, or a proof that it diverges, for representatives over arbitrarily high joined orders. The [compatible integral classes](TOWER.md) admit [rank-five bundles](INTERLEAVE.md) on one fourfold and rank 17 on the ambient family with fixed full character. Compatibility of the bundles is missing. [One curve](CURVE.md) suffices to test boundedness. A bound would give a single analytic family in all seven variables.
 
 ## Decisions and findings
 
@@ -12,9 +12,9 @@ Updated 2027-01-01 22:24 UTC. The objective is to reach \((2,-7,21,0)\) on the m
 * [The explicit monad](EULER.md) has nonzero positive columns and exact product over the joined base. It retains the positive line. [The extension inequalities](CUT_LEVELS.md) remove entire high levels, including consecutive powers, with bounds depending on each nonpolar block separately.
 * [One divisor change](DIVISOR_TEST.md) cannot bound the interleaved examples at sufficiently large twists. [The Pfaffian method](PFAFFIAN.md) does recover a given bounded bundle from other unbounded examples. The unconditional examples have zero primitive coefficient.
 * For very general cuts of degree at least six, [the surface bound](MOVING_CUTS.md) and [the conormal proof](RESOLVED_SURFACES.md) exclude a normal local complete intersection pure zero surface in the lifted Pfaffian equations. [The fourth Chern test](QUARTIC.md) excludes an everywhere rank-two plane which lifts in all seven variables.
-
 * [Five sections](FIVE_SECTIONS.md) of a fixed twist of a rank-four quotient suffice, even if generation fails on a surface. Its ideal gives a divisor of bounded degree by [the Hilbert function estimate](SLICE_LENGTH.md) and [the incidence count](SLICE_LIFT.md). A bounded rank-five bundle then lifts, with [an integral correction](FLAT_CORRECTION.md).
+* [A polar divisor](ANY_LINE.md) may have unbounded degree and any quotient line if the modified rank-four kernel has one generating twist off a finite set. For the [specified negative line](SMALL_DIVISOR.md), five sections spanning off codimension two suffice. The [interleaved examples](DIVISOR_GAP.md) span at a general point but have a large fixed divisor.
 
 ## Next questions
 
-The nonzero primitive case still needs a uniformly bounded construction or an obstruction independent of the presentation. Test generation along a divisor, and constructions of the five sections that do not presuppose a bounded rank-five bundle. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 146.
+The nonzero primitive case still needs a uniformly bounded construction or an obstruction independent of the presentation. Test the quotient sheaf on the fixed divisor in the interleaved examples and how far the line and generation conditions can be weakened. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 152.

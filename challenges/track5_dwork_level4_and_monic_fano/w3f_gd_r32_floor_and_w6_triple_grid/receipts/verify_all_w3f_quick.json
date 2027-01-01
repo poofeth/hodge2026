@@ -1,0 +1,102 @@
+{
+ "verifiers": {
+  "verify_gd_levels_w3f.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 15,
+   "mode": "quick",
+   "elapsed_s": 324.9
+  },
+  "verify_gd_nullhomotopy_w3f.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 8,
+   "mode": "quick",
+   "elapsed_s": 83.0
+  },
+  "verify_w6_twoquadric_w3f.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 10,
+   "mode": "quick",
+   "elapsed_s": 47.7
+  }
+ },
+ "hygiene": {
+  "H1_no_em_or_en_dashes": {
+   "passed": true,
+   "detail": {
+    "files_scanned": 106,
+    "files_with_dashes": []
+   }
+  },
+  "H2_no_addresses_or_host_names": {
+   "passed": true,
+   "detail": {
+    "address_like_strings": [],
+    "files_with_manifest_values": [],
+    "manifest_reachable": true
+   }
+  },
+  "H3_report_plain_prose_and_tags": {
+   "passed": true,
+   "detail": {
+    "report_present": true,
+    "promotional_words": [],
+    "tag_counts": {
+     "T1": 24,
+     "T2": 5,
+     "T3": 10,
+     "T4": 5
+    }
+   }
+  }
+ },
+ "checks": {
+  "verify_gd_levels_w3f.py:L1_theorem18_on_known_configurations": true,
+  "verify_gd_levels_w3f.py:L2_rank_sets": true,
+  "verify_gd_levels_w3f.py:L3_level_rule_against_python_reference": true,
+  "verify_gd_levels_w3f.py:L4_live_six_symbol_searches_with_level_rule": true,
+  "verify_gd_levels_w3f.py:L5_stored_record_runs": true,
+  "verify_gd_levels_w3f.py:L6_live_small_symbol_cross_check": true,
+  "verify_gd_levels_w3f.py:L7_planted_faults_of_the_level_rule": true,
+  "verify_gd_levels_w3f.py:L8_state_mode_positive_controls_with_level_rule": true,
+  "verify_gd_levels_w3f.py:L9_five_symbol_complete_searches": true,
+  "verify_gd_levels_w3f.py:L10_seeded_searches": true,
+  "verify_gd_levels_w3f.py:L11_new_configurations_of_rank_32_and_40": true,
+  "verify_gd_levels_w3f.py:L12_tensor_products_of_new_small_configurations": true,
+  "verify_gd_levels_w3f.py:L13_bruteforce_rank26_log": true,
+  "verify_gd_levels_w3f.py:L14_two_organisations_in_four_symbols": true,
+  "verify_gd_levels_w3f.py:L15_folds": true,
+  "verify_gd_nullhomotopy_w3f.py:H1_lemma_identity_symbolic": true,
+  "verify_gd_nullhomotopy_w3f.py:H2_lemma_membership_on_objects": true,
+  "verify_gd_nullhomotopy_w3f.py:H3_linearity": true,
+  "verify_gd_nullhomotopy_w3f.py:H4_chain_at_psi_5_3": true,
+  "verify_gd_nullhomotopy_w3f.py:H5_chain_with_nonzero_class": true,
+  "verify_gd_nullhomotopy_w3f.py:H6_invariant_ring": true,
+  "verify_gd_nullhomotopy_w3f.py:H7_controls_lam_nonzero": true,
+  "verify_gd_nullhomotopy_w3f.py:H8_planted_faults": true,
+  "verify_w6_twoquadric_w3f.py:Q1_tri108_exact_identities_over_Z": true,
+  "verify_w6_twoquadric_w3f.py:Q2_tri108_reductions_and_recorded_smoothness": true,
+  "verify_w6_twoquadric_w3f.py:Q3_tri108_span_50_line_sums_and_ranks_by_quadric": true,
+  "verify_w6_twoquadric_w3f.py:Q4_tri108_intersection_form_and_exact_rank_50": true,
+  "verify_w6_twoquadric_w3f.py:Q5_two_quadrics_alone_span_50": true,
+  "verify_w6_twoquadric_w3f.py:Q6_grid16tt_with_R_span_26_plus_1": true,
+  "verify_w6_twoquadric_w3f.py:Q6_grid16t_with_R_span_23_plus_1": true,
+  "verify_w6_twoquadric_w3f.py:Q7_obstructions_forced_singular_points": true,
+  "verify_w6_twoquadric_w3f.py:Q8_planted_faults": true,
+  "verify_w6_twoquadric_w3f.py:Q10_quad132_ruled_grid_fourth_quadric_span_65": true,
+  "hygiene:H1_no_em_or_en_dashes": true,
+  "hygiene:H2_no_addresses_or_host_names": true,
+  "hygiene:H3_report_plain_prose_and_tags": true
+ },
+ "n_checks": 36,
+ "n_passed": 36,
+ "platform": "Darwin arm64, python 3.12.7",
+ "all_passed": true,
+ "mode": "quick",
+ "elapsed_s": 461.4
+}

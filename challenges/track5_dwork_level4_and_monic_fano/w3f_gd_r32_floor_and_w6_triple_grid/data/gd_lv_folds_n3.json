@@ -1,0 +1,139 @@
+{
+ "mode": "classes",
+ "arg": "data/gd_lv_classes_n3_r8.json",
+ "n_candidates": 1929,
+ "n_folds": 3,
+ "n_classes": 2,
+ "ranks": [
+  [
+   16,
+   1
+  ],
+  [
+   32,
+   1
+  ]
+ ],
+ "verdicts": {
+  "no_P_term": 2
+ },
+ "slice_verdicts": {},
+ "slice_replays_valid": 0,
+ "items": [
+  {
+   "rank": 32,
+   "labels": [
+    "n3_r8_c357",
+    "n3_r8_c367"
+   ],
+   "n_labels": 2,
+   "rep": "CFG 32 R -1 0 0 2 0 0 3 R -1 0 0 2 0 3 0 R -1 0 0 2 3 0 0 R -1 0 0 2 3 3 3 R -1 0 2 0 0 0 3 R -1 0 2 0 0 3 0 R -1 0 2 0 3 0 0 R -1 0 2 0 3 3 3 R -1 0 3 5 0 0 3 R -1 0 3 5 0 3 0 R -1 0 3 5 3 0 0 R -1 0 3 5 3 3 3 R -1 0 5 3 0 0 3 R -1 0 5 3 0 3 0 R -1 0 5 3 3 0 0 R -1 0 5 3 3 3 3 R 0 0 0 0 0 0 0 R 0 0 0 0 0 3 3 R 0 0 0 0 3 0 3 R 0 0 0 0 3 3 0 R 0 0 3 3 0 0 0 R 0 0 3 3 0 3 3 R 0 0 3 3 3 0 3 R 0 0 3 3 3 3 0 R 1 0 2 5 0 0 0 R 1 0 2 5 0 3 3 R 1 0 2 5 3 0 3 R 1 0 2 5 3 3 0 R 1 0 5 2 0 0 0 R 1 0 5 2 0 3 3 R 1 0 5 2 3 0 3 R 1 0 5 2 3 3 0 C -4 0 0 2 0 0 0 C -4 0 0 2 0 3 3 C -4 0 0 2 3 0 3 C -4 0 0 2 3 3 0 C -4 0 2 0 0 0 0 C -4 0 2 0 0 3 3 C -4 0 2 0 3 0 3 C -4 0 2 0 3 3 0 C -4 0 3 5 0 0 0 C -4 0 3 5 0 3 3 C -4 0 3 5 3 0 3 C -4 0 3 5 3 3 0 C -4 0 5 3 0 0 0 C -4 0 5 3 0 3 3 C -4 0 5 3 3 0 3 C -4 0 5 3 3 3 0 C -3 0 0 0 0 0 3 C -3 0 0 0 0 3 0 C -3 0 0 0 3 0 0 C -3 0 0 0 3 3 3 C -3 0 3 3 0 0 3 C -3 0 3 3 0 3 0 C -3 0 3 3 3 0 0 C -3 0 3 3 3 3 3 C -2 0 2 5 0 0 3 C -2 0 2 5 0 3 0 C -2 0 2 5 3 0 0 C -2 0 2 5 3 3 3 C -2 0 5 2 0 0 3 C -2 0 5 2 0 3 0 C -2 0 5 2 3 0 0 C -2 0 5 2 3 3 3",
+   "theorem18_ok": true,
+   "level_profiles": [
+    [
+     [
+      8,
+      8,
+      8,
+      8
+     ],
+     9
+    ],
+    [
+     [
+      16,
+      16
+     ],
+     6
+    ]
+   ],
+   "degree_census": [
+    [
+     1,
+     16
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     3,
+     128
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "rows_with_a_jacobian_cell": 24,
+   "n_components": 1,
+   "gate": {
+    "id": "f0",
+    "rank": 32,
+    "n_vars": 480,
+    "n_eqs": 1984,
+    "n_terms": 3456,
+    "n_constraints": 1920,
+    "n_power": 192,
+    "n_jacobian": 32,
+    "n_prodx": 0,
+    "n_onesided_A": 32,
+    "n_onesided_B": 32,
+    "duplicate_types": 0,
+    "complete_repeat_free": true,
+    "unsat_one": 0,
+    "unsat_psi": 16,
+    "verdict": "no_P_term"
+   }
+  },
+  {
+   "rank": 16,
+   "labels": [
+    "n3_r4_c0"
+   ],
+   "n_labels": 1,
+   "rep": "CFG 16 R 0 0 0 0 0 0 0 R 0 0 0 0 0 3 3 R 0 0 0 0 3 0 3 R 0 0 0 0 3 3 0 R 0 0 0 3 0 0 3 R 0 0 0 3 0 3 0 R 0 0 0 3 3 0 0 R 0 0 0 3 3 3 3 R 0 0 3 0 0 0 3 R 0 0 3 0 0 3 0 R 0 0 3 0 3 0 0 R 0 0 3 0 3 3 3 R 0 0 3 3 0 0 0 R 0 0 3 3 0 3 3 R 0 0 3 3 3 0 3 R 0 0 3 3 3 3 0 C -3 0 0 0 0 0 3 C -3 0 0 0 0 3 0 C -3 0 0 0 3 0 0 C -3 0 0 0 3 3 3 C -3 0 0 3 0 0 0 C -3 0 0 3 0 3 3 C -3 0 0 3 3 0 3 C -3 0 0 3 3 3 0 C -3 0 3 0 0 0 0 C -3 0 3 0 0 3 3 C -3 0 3 0 3 0 3 C -3 0 3 0 3 3 0 C -3 0 3 3 0 0 3 C -3 0 3 3 0 3 0 C -3 0 3 3 3 0 0 C -3 0 3 3 3 3 3",
+   "theorem18_ok": true,
+   "level_profiles": [
+    [
+     [
+      8,
+      8
+     ],
+     15
+    ]
+   ],
+   "degree_census": [
+    [
+     3,
+     96
+    ]
+   ],
+   "rows_with_a_jacobian_cell": 0,
+   "n_components": 1,
+   "gate": {
+    "id": "f1",
+    "rank": 16,
+    "n_vars": 192,
+    "n_eqs": 704,
+    "n_terms": 1152,
+    "n_constraints": 672,
+    "n_power": 96,
+    "n_jacobian": 0,
+    "n_prodx": 0,
+    "n_onesided_A": 0,
+    "n_onesided_B": 0,
+    "duplicate_types": 0,
+    "complete_repeat_free": true,
+    "unsat_one": 0,
+    "unsat_psi": 32,
+    "verdict": "no_P_term"
+   }
+  }
+ ],
+ "elapsed_s": 8.0
+}
