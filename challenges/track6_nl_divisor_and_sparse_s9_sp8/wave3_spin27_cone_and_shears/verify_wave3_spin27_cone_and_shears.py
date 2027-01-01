@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`94 / 94` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`98 / 98` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -225,6 +225,10 @@ SUITES = [
     "verify_92_coordinates.py",
     "verify_93_exchange.py",
     "verify_94_fourspaces.py",
+    "verify_95_lists.py",
+    "verify_96_indices.py",
+    "verify_97_pairing.py",
+    "verify_98_hyperplanes.py",
 ]
 
 
@@ -394,7 +398,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_94_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_98_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

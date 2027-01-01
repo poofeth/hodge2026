@@ -1,0 +1,95 @@
+{
+  "ambient": 3,
+  "factors": 3,
+  "columns_per_factor": 6,
+  "selections_per_mask": 216,
+  "grids": [
+    {
+      "mask": 0,
+      "mass": 89752,
+      "scalar": [
+        49376,
+        17664,
+        3072
+      ],
+      "distinct": 36
+    },
+    {
+      "mask": 1,
+      "mass": 97896,
+      "scalar": [
+        52320,
+        18176,
+        3072
+      ],
+      "distinct": 52
+    },
+    {
+      "mask": 2,
+      "mass": 104272,
+      "scalar": [
+        54176,
+        18432,
+        3072
+      ],
+      "distinct": 52
+    },
+    {
+      "mask": 3,
+      "mass": 113712,
+      "scalar": [
+        57312,
+        18944,
+        3072
+      ],
+      "distinct": 60
+    },
+    {
+      "mask": 4,
+      "mass": 106912,
+      "scalar": [
+        56096,
+        18944,
+        3072
+      ],
+      "distinct": 52
+    },
+    {
+      "mask": 5,
+      "mass": 116576,
+      "scalar": [
+        59360,
+        19456,
+        3072
+      ],
+      "distinct": 60
+    },
+    {
+      "mask": 6,
+      "mass": 124192,
+      "scalar": [
+        61376,
+        19712,
+        3072
+      ],
+      "distinct": 60
+    },
+    {
+      "mask": 7,
+      "mass": 135392,
+      "scalar": [
+        64832,
+        20224,
+        3072
+      ],
+      "distinct": 64
+    }
+  ],
+  "isolated_atoms": 8,
+  "signed_mass": 240,
+  "before_mass": 60024,
+  "common_mass": 504496,
+  "common_support": 98,
+  "nonpolar_fault": true,
+  "wrong_mask_atoms": 15
+}
