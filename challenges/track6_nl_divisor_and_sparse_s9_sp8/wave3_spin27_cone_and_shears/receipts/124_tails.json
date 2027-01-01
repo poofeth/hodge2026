@@ -1,0 +1,38 @@
+{
+  "rows": {
+    "second_only": 2260,
+    "through_fourth": 624
+  },
+  "sharp": {
+    "indices": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "signed_ranks": [
+      1,
+      -5,
+      10,
+      -5,
+      5,
+      -1
+    ],
+    "tails": [
+      1,
+      -3,
+      3,
+      -1
+    ],
+    "comparisons": 7,
+    "lower": "3/4",
+    "smaller_rejected": true
+  },
+  "offsets": {
+    "inside_tests": 8,
+    "straddling_detected": true
+  },
+  "product_error": true
+}

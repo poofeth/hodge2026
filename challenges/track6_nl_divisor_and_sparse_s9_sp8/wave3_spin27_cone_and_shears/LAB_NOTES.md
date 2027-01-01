@@ -1,10 +1,14 @@
 # Current checkpoint
 
-Updated 2027-01-01 20:15 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or give the exact convex bound with the two escape tests. [The trace inequality](TRACE_BOUND.md) gives the second result. [The single-ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) calculations specify its scope. A seven-direction construction remains open. The strongest finite stable example here has six simultaneous directions and an averaged squared projection above 99.897973399 percent. These are different measurements. See [the integral construction](INTEGRAL.md) and [the finite calculation](receipts/45_finite.json).
+Updated 2027-01-01 20:55 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or give the exact convex bound with the two escape tests. [The trace inequality](TRACE_BOUND.md) gives the second result. [The single-ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) calculations specify its scope. A seven-direction construction remains open. The strongest finite stable example here has six simultaneous directions and an averaged squared projection above 99.897973399 percent. These are different measurements. See [the integral construction](INTEGRAL.md) and [the finite calculation](receipts/45_finite.json).
 
 ## Latest decisions and verified results
 
-The [steering note](STEERING_DIRECTIVE.md) fixes the central rank. We stopped enlarging the set of planes with a growing rank. The [earlier log](HISTORY.md) covers checks through 120.
+The [latest steering note](LAB_NOTES.md) asks whether the rank-five bundles at unbounded orders can have bounded maximal slope. We stopped enlarging the set of planes with a growing rank. The [detailed log](HISTORY.md) covers checks through 125.
+
+* [Interleaving the twists](INTERLEAVE.md) gives a rank-five bundle on the fourfold and rank 17 on the ambient family, with the full class at each joined level. There is still a positive subsheaf of unbounded degree when the auxiliary twists grow.
+* [One curve](CURVE.md) suffices to test the needed bound. [The ambient semistable obstruction](SEMISTABLE.md) uses the full fourth character and does not apply to the fourfold.
+* [The slope inequalities](TAILS.md) and [the monad equation](MONAD.md) force maximal slope at least \(a-L\) for the specified polar presentations at scale \(a\) with a nonzero signed rank off the zero level. The quantity \(L\) counts all absolute slopes on the low terms. The calculation allows arbitrary multiplicities at the polar levels.
 
 * For the critical inverse, [local orthogonal subspaces](CLUSTERS.md) separate the active regular neighbors at each pole. The [common edge coefficients](INCIDENCE.md) force each component of regular squares to have its own full regular covariance, with isotropic fourth moments of the row and column directions. [The size proof](REGULAR_SQUARES.md) requires at least 138 different regular matrices in every such component. [Check 120](receipts/120_squares.json) tests the counting argument.
 * [Separated twists and flat lines](SEPARATED.md) retain the rank-17 result while transferring the lifting problem from the original ambient pair without extra obstructions from repeated auxiliary summands. This presentation contains a persistent positive line.
@@ -20,4 +24,4 @@ The [steering note](STEERING_DIRECTIVE.md) fixes the central rank. We stopped en
 
 ## Next questions
 
-The seven motions have compatible tangent vectors. The first mixed obstruction vanishes for the center chosen through degree thirteen. The old center is singular for a vertical reason. Smoothness for the revised presentation and extension to all orders remain open. It remains to lift the individual ambient bundle jets or to bound the degrees of the generated halves of the fixed-rank representatives. A bound on the sum of the Hilbert polynomials alone does not suffice.
+The seven motions have compatible tangent vectors and a full jet through degree thirteen at one center. A complete formal section remains open. Test exact cancellation when all nonzero signed ranks vanish and the possible role of extensions at nearby twists. A bound or a proof of divergence for arbitrary representatives of \(5+y_h|_X\) is missing.

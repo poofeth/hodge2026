@@ -116,7 +116,15 @@ A [revised presentation](ONE_BUNDLE.md) starts directly with four distinct flat 
 
 [The degree criterion](DEGREE.md) identifies a sufficient bound to obtain a single analytic family by finite type parameter spaces. It suffices to keep the polar degree \(d\) of the generated halves of the rank-eight presentation bounded at arbitrarily high orders. The necessary inequality is \(d^2>3.895145378334b\), strengthened to \(d^2\ge24b\) for ambient generation or \(2d<t\). The latter is sharp for the positivity test alone. The [generic](PERSISTENCE.md) and [arbitrary generator](KERNEL_LINE.md) arguments explain why a small deformation of the high-twist compression cannot uniformly reduce the large positive slopes. An upper bound remains open.
 
-## 6. Reproduction and limits of the checks
+## 6. Fixed rank, slope and the monad test
+
+[The rank formula](INTERLEAVE.md) gives a **rank-five** bundle of exact class \(5+y_h|_X\) on the fourfold at every joined level and a **rank-17** bundle of exact class \(17+y_h\) on the sixteenfold. The central Hilbert polynomials stay fixed. The representatives at different orders need not agree as bundles. The explicit construction has a line \(H^{pa}\) mapping into it and does not give a uniform bound as the twists grow.
+
+[The curve criterion](CURVE.md) shows that a uniform upper bound for the maximal slope of any such sequence on the fourfold would give a seven-variable analytic family, by boundedness and approximation. Equivalently one fixed negative twist on one fixed smooth test curve must have zero sections for all those central bundles. In the ambient version there is a separate [semistability obstruction](SEMISTABLE.md). For a full family with \(c_1=0,\ \operatorname{ch}_2=bZ\), slope semistability would require a fourth-character coefficient at least \(16b^2/r\) on a particular four-torus. The rank-17 polynomial construction has zero fourth character. This obstruction does not rule out a bounded positive maximal slope.
+
+[The slope inequalities](TAILS.md) apply to any three-term monad with actual zero composition. Normalize the degree of \(H\) to one. For nonzero twists in multiples of \(a\), under the stated centering and internal slope hypotheses, a signed rank difference at any nonzero level requires \(\mu_{\max}\ge 3a/4\) when the four polar moments vanish. The numerical extremizer meets every slope inequality. [The map argument](MONAD.md) excludes it for polar powers and general bundles at level zero. The lower bound there is \(a-L\), where \(L\) counts all absolute slopes at zero and the final zero-level bundle has a generating twist below \(3a\). These are restrictions on presentations. No divergence for arbitrary representatives has been established.
+
+## 7. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 
@@ -132,4 +140,4 @@ The runner copies the numbered scripts into an empty temporary tree and compares
 python3 -B verify_99_replay.py --wave2
 ~~~
 
-Individual scripts can be run on their own. The two large enumerations in 35 and 51 include optional local C++ acceleration and a Python fallback. The [replay receipt](receipts/99_replay.json) records the list of passed checks and the independent changes rejected across receipts.
+Individual scripts can be run on their own. The two large enumerations in 35 and 51 include optional local C++ acceleration and a Python fallback. The [replay receipt](verify_wave3_spin27_cone_and_shears.py) records the list of passed checks and the independent changes rejected across receipts.

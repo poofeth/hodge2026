@@ -1,0 +1,30 @@
+{
+  "pattern": {
+    "examined": 209,
+    "unique": [
+      1,
+      -3,
+      3,
+      -1
+    ],
+    "signed_ranks": [
+      1,
+      -5,
+      10,
+      -5,
+      5,
+      -1
+    ]
+  },
+  "costs": 600,
+  "cokernel": {
+    "first_rank": 5,
+    "first_degree": 0,
+    "second": -5,
+    "tested": 28
+  },
+  "fault": {
+    "five_pairs_hilbert_value": 3850,
+    "one_column_deficit": 4
+  }
+}

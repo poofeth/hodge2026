@@ -1,0 +1,76 @@
+{
+  "marking": {
+    "even_basis": 64,
+    "quaternion_norm_tests": 625,
+    "rational_rotations": 3
+  },
+  "restriction": {
+    "plane": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "indices": [
+      1,
+      9
+    ],
+    "trace_pair": -16,
+    "Z_squared_over_two": 96,
+    "wrong_sign_rejected": true
+  },
+  "cases": [
+    {
+      "ranks": [
+        17
+      ],
+      "coeff": [
+        1
+      ],
+      "needed": "16/17",
+      "lower": "16/17"
+    },
+    {
+      "ranks": [
+        4,
+        13
+      ],
+      "coeff": [
+        1,
+        0
+      ],
+      "needed": "4",
+      "lower": "16/17"
+    },
+    {
+      "ranks": [
+        3,
+        5,
+        9
+      ],
+      "coeff": [
+        2,
+        -1,
+        3
+      ],
+      "needed": "608/15",
+      "lower": "256/17"
+    },
+    {
+      "ranks": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "coeff": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "needed": "272",
+      "lower": "272"
+    }
+  ]
+}

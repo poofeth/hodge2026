@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`119 / 119` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`127 / 127` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -120,8 +120,10 @@ Unified Wave 3 Spin(2, 7) verifier (`119 / 119` pure-stdlib exact rational/integ
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from fractions import Fraction
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -250,6 +252,14 @@ SUITES = [
     "verify_118_clusters.py",
     "verify_119_incidence.py",
     "verify_120_squares.py",
+    "verify_121_interleave.py",
+    "verify_122_curve.py",
+    "verify_123_semistable.py",
+    "verify_124_tails.py",
+    "verify_125_monad.py",
+    "verify_126_vanishing.py",
+    "verify_127_outer.py",
+    "verify_128_euler.py",
 ]
 
 
@@ -468,27 +478,59 @@ def verify_receipt_invariants() -> None:
     r120 = load_json("120_squares.json")
     assert r120["minors"]["independent"] == 70 and r120["packing"]["regular_slope_lower_bound"] == 138
 
+    r121 = load_json("121_interleave.json")
+    assert r121["expanded"][1]["rank"] == 5 and r121["expanded"][1]["min_codimension"] == 5
+
+    r122 = load_json("122_curve.json")
+    assert len(r122["curves"]) >= 3 and r122["curves"][0]["deg_theta"] == 300219166283452416000
+
+    r123 = load_json("123_semistable.json")
+    assert r123["marking"]["even_basis"] == 64 and r123["restriction"]["Z_squared_over_two"] == 96
+    assert r123["restriction"]["wrong_sign_rejected"] is True
+
+    r124 = load_json("124_tails.json")
+    assert r124["sharp"]["lower"] == "3/4" and r124["sharp"]["smaller_rejected"] is True
+
+    r125 = load_json("125_monad.json")
+    assert r125["pattern"]["examined"] == 209 and r125["pattern"]["signed_ranks"] == [1, -5, 10, -5, 5, -1]
+
+    r126 = load_json("126_vanishing.json")
+    assert r126["restriction"] == [3125, "992/5"]
+
+    r127 = load_json("127_outer.json")
+    assert r127["block"]["mixed_cases"] == 81 and r127["block"]["lost_exactness_without_separation"] is True
+
+    r128 = load_json("128_euler.json")
+    assert r128["product"]["cohomology_rank"] == 5 and r128["product"]["mixed_faults"] == 56
+    assert r128["product"]["first_detected_h"] == 8 and r128["slopes"]["rank_tests"] == 216
+
+
+def _run_one(name: str) -> tuple[str, float, int, str, str]:
+    st = time.time()
+    proc = subprocess.run(
+        [sys.executable, "-B", str(HERE / name)],
+        cwd=str(HERE),
+        capture_output=True,
+        text=True,
+    )
+    return name, time.time() - st, proc.returncode, proc.stdout, proc.stderr
+
 
 def main() -> int:
     t0 = time.time()
-    for name in SUITES:
-        st = time.time()
-        proc = subprocess.run(
-            [sys.executable, "-B", str(HERE / name)],
-            cwd=str(HERE),
-            capture_output=True,
-            text=True,
-        )
-        if proc.returncode != 0:
-            print(f"FAILED {name}:\n{proc.stdout}\n{proc.stderr}", file=sys.stderr)
-            return proc.returncode
-        line = proc.stdout.strip().splitlines()[-1] if proc.stdout.strip() else "ok"
-        print(f"  [PASS {time.time() - st:5.2f}s] {name}: {line}", flush=True)
+    workers = min(8, max(1, os.cpu_count() or 4))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for name, dt, rc, out, err in pool.map(_run_one, SUITES):
+            if rc != 0:
+                print(f"FAILED {name}:\n{out}\n{err}", file=sys.stderr)
+                return rc
+            line = out.strip().splitlines()[-1] if out.strip() else "ok"
+            print(f"  [PASS {dt:5.2f}s] {name}: {line}", flush=True)
 
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_119_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_127_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

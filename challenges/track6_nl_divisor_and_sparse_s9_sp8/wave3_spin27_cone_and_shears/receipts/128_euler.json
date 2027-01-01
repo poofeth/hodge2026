@@ -1,0 +1,29 @@
+{
+  "product": {
+    "local_ranks": [
+      2,
+      11,
+      4
+    ],
+    "cohomology_rank": 5,
+    "exact_products": 14,
+    "missing_cross_rejected": 14,
+    "mixed_faults": 56,
+    "residual_exponent": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "first_detected_h": 8,
+    "full_branches_blind": 7
+  },
+  "slopes": {
+    "rank_tests": 216,
+    "euler_rank": 4,
+    "minimum_in_units_of_a": "4+s"
+  }
+}

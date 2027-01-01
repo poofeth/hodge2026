@@ -1,0 +1,15 @@
+{
+  "block": {
+    "mixed_cases": 81,
+    "rejected_cross_products": 81,
+    "low_rank": 5,
+    "lost_exactness_without_separation": true
+  },
+  "separation": {
+    "tests": 72,
+    "example": {
+      "N": 4066468607309362974720236,
+      "gap": 4066468607309362974720239
+    }
+  }
+}

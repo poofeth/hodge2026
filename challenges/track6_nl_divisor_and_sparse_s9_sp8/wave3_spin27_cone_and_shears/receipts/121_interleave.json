@@ -1,0 +1,132 @@
+{
+  "expanded": [
+    {
+      "d": 3,
+      "s": 1,
+      "terms": 76,
+      "target": 40,
+      "source": 36,
+      "rank": 4,
+      "min_codimension": 4,
+      "top": 4,
+      "bottom": -9184
+    },
+    {
+      "d": 4,
+      "s": 1,
+      "terms": 187,
+      "target": 96,
+      "source": 91,
+      "rank": 5,
+      "min_codimension": 5,
+      "top": 5,
+      "bottom": -90000
+    },
+    {
+      "d": 4,
+      "s": 3,
+      "terms": 311,
+      "target": 190,
+      "source": 185,
+      "rank": 5,
+      "min_codimension": 5,
+      "top": 7,
+      "bottom": -179313
+    },
+    {
+      "d": 4,
+      "s": 17,
+      "terms": 1179,
+      "target": 848,
+      "source": 843,
+      "rank": 5,
+      "min_codimension": 5,
+      "top": 21,
+      "bottom": -1234367
+    },
+    {
+      "d": 4,
+      "s": 48,
+      "terms": 3101,
+      "target": 2305,
+      "source": 2300,
+      "rank": 5,
+      "min_codimension": 5,
+      "top": 52,
+      "bottom": -6248958
+    },
+    {
+      "d": 5,
+      "s": 2,
+      "terms": 568,
+      "target": 319,
+      "source": 313,
+      "rank": 6,
+      "min_codimension": 6,
+      "top": 7,
+      "bottom": -1150784
+    },
+    {
+      "d": 7,
+      "s": 1,
+      "terms": 2296,
+      "target": 1152,
+      "source": 1144,
+      "rank": 8,
+      "min_codimension": 8,
+      "top": 8,
+      "bottom": -68795392
+    }
+  ],
+  "symbolic": [
+    {
+      "d": 16,
+      "s": 1,
+      "rank": 17,
+      "target": 1179648,
+      "source": 1179631,
+      "first_prefix": 16,
+      "top": 17,
+      "pairs": 1114095
+    },
+    {
+      "d": 16,
+      "s": 17,
+      "rank": 17,
+      "target": 4325360,
+      "source": 4325343,
+      "first_prefix": 16,
+      "top": 33,
+      "pairs": 3211215
+    },
+    {
+      "d": 16,
+      "s": 291,
+      "rank": 17,
+      "target": 58195678,
+      "source": 58195661,
+      "first_prefix": 16,
+      "top": 307,
+      "pairs": 39124395
+    }
+  ],
+  "faults": [
+    "moved_degree",
+    "prefix",
+    "short",
+    "overlap",
+    "reversed"
+  ],
+  "polynomial": {
+    "tests": 68,
+    "primitive_term": -384,
+    "example": [
+      281289096936087893452800,
+      227521604799215203276800,
+      182024780052505598208000,
+      143881286354537418086400,
+      112229383505793345792000,
+      86262927448660407244800
+    ]
+  }
+}
