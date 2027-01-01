@@ -44,7 +44,7 @@
     "violations": [],
     "planted_fake_component_rejected": true
    },
-   "elapsed_s": 0.0
+   "elapsed_s": 0.1
   },
   "T3_rectangle_lemma": {
    "passed": true,
@@ -57,7 +57,7 @@
     },
     "planted_noncomplementary_two_cycles_rejected": 8
    },
-   "elapsed_s": 0.2
+   "elapsed_s": 0.4
   },
   "T4_no_repeat_character": {
    "passed": true,
@@ -273,5 +273,5 @@
   "rank8_zero_hole_latin_squares": 32
  },
  "theorem": "No reduced G_D-equivariant matrix factorisation of the Dwork sextic has rank <= 11 (any psi); multiplicity-free ones have rank >= 16, with equality only on a (16,6,2) biplane of 2-cycle rectangles.",
- "elapsed_s": 0.5
+ "elapsed_s": 0.8
 }

@@ -681,5 +681,5 @@
   }
  ],
  "theorem_C": "For every (16,6,2) biplane the pair equations b_i + b_k - a_j - a_j' = 6 force all power degrees to be 3: summing over the 15 pairs through a row gives 14 u + U 1 = 5 N a (u = b - 3), dually 14 a + S 1 = 5 N^T u, and N N^T = 4 I + 2 J then gives 196 u' = 100 u' for the mean-zero parts, so u' = a' = 0.  Hence a multiplicity-free G_D-equivariant MF of rank 16 has no Jacobian cells and exists at most for the Fermat sextic; for psi != 0 the multiplicity-free rank is at least 17.",
- "elapsed_s": 3.1
+ "elapsed_s": 6.5
 }

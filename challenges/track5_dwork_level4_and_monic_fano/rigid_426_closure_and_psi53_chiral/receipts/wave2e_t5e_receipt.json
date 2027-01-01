@@ -1,0 +1,210 @@
+{
+  "thread": "w2e_t5e_carbon_rigid426_closure_and_rank8_psi53_mf",
+  "model": "Gemini 4 Carbon (High)",
+  "overall_status": "PASS",
+  "total_elapsed_s": 1249.9673,
+  "python_version": "3.12.7",
+  "frontier1_rigid426_closure_h4_1": {
+    "status": "PASS",
+    "elapsed_s": 1241.4079,
+    "prime": 13,
+    "field_extension": "F_13[t]/(t^3 - 2)",
+    "F_term_count": 419,
+    "orbit_count": 11,
+    "geometric_plane_count": 33,
+    "web_geometry": {
+      "geometric_planes": 33,
+      "max_planes_per_p3": 3,
+      "distinct_active_p3s": 42,
+      "pairs_1d_line": 60,
+      "pairs_0d_point": 210,
+      "pairs_skew": 258
+    },
+    "planted_fault_4plane_p3_caught": 4,
+    "catalecticant_ranks": [
+      6,
+      21,
+      56
+    ],
+    "planted_fault_fermat_catalecticants": [
+      6,
+      6,
+      6
+    ],
+    "lie_aut_dim": 0,
+    "covariant_centralizer_dim": 1,
+    "planted_fault_involution_centralizer_dim": 2,
+    "exhaustive_fp_plane_count": 0,
+    "exhaustive_gr36_f13_planes_tested": 11561414060,
+    "planted_fault_fp_plane_count": 1,
+    "weil_12x12_mf_count": 11,
+    "symbolic_12x12_mf_exact_count": 3,
+    "kl_24x24_supertrace_to_tr_det_ratio_mod13": 12,
+    "jacobian_ring_R0_to_R25": [
+      1,
+      6,
+      21,
+      56,
+      126,
+      246,
+      426,
+      666,
+      951,
+      1246,
+      1506,
+      1686,
+      1751,
+      1686,
+      1506,
+      1246,
+      951,
+      666,
+      426,
+      246,
+      126,
+      56,
+      21,
+      6,
+      1,
+      0
+    ],
+    "smooth_over_F13_bar": true,
+    "planted_fault_nodal_rejected": true,
+    "single_orbit0_H_P_rank": 57,
+    "planted_fault_truncated_3orbit_H_P_rank": 141,
+    "certified_rank_H_P": 426,
+    "target_ambient_R6_dim": 426,
+    "kernel_dim_H_P": 0,
+    "excess_projective_moduli_e_proj": 0
+  },
+  "frontier2_rank8_and_sp4_humbert_h2": {
+    "status": "PASS",
+    "elapsed_s": 3.715,
+    "lam53_jac12_generators_annihilated_Q": 4752,
+    "planted_fault_psi2_failures_caught": 42,
+    "inert_prime_109_caught": true,
+    "split_primes_1mod6_verified": {
+      "31": {
+        "sqrt_19_mod_p": 9,
+        "mod_4": 3,
+        "jac12_zeros": 4752
+      },
+      "61": {
+        "sqrt_19_mod_p": 18,
+        "mod_4": 1,
+        "jac12_zeros": 4752
+      },
+      "67": {
+        "sqrt_19_mod_p": 32,
+        "mod_4": 3,
+        "jac12_zeros": 4752
+      },
+      "73": {
+        "sqrt_19_mod_p": 26,
+        "mod_4": 1,
+        "jac12_zeros": 4752
+      }
+    },
+    "s6_chirality_superselection_verified": true,
+    "planted_fault_odd_s6_even_antisymmetric_verified": true,
+    "r6_r7_cubic_offdiag_2to1_pairs": 27,
+    "r6_r7_cubic_offdiag_singletons": 2,
+    "order8_hall_paige_complete_mappings": {
+      "(Z/2Z)^3": 48,
+      "C_4 x C_2": 48,
+      "C_8": 0,
+      "D_4": 48,
+      "Q_8": 48
+    },
+    "z2_cubed_realizable_8square_signatures_over_Z": [
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "z2_cubed_cl8_mf_supertrace_vanishing_p61_p73": "VERIFIED_IDENTICALLY_ZERO",
+    "c5_cubic_sym2_rank_miss": [
+      68,
+      69,
+      94
+    ],
+    "c3xc3_24_invariant_dims": [
+      5,
+      22,
+      70
+    ],
+    "c3xc3_24_bilinear_rank_miss": [
+      62,
+      63,
+      70
+    ],
+    "c3xc3_rank7_sig_5_2_collapse_at_psi_5_3": true,
+    "borsuk_ulam_positive_squares_lower_bound": 5,
+    "V0_det": 7776,
+    "V0_hasse_ramified_places": [
+      -1,
+      2
+    ],
+    "W4_det_sqfree": 19,
+    "W4_hasse_ramified_places": [
+      -1,
+      19
+    ],
+    "Cl0_W4_quaternion_pair_over_K": [
+      -1354,
+      611849582
+    ],
+    "Cl0_W4_ramified_places_over_Q": [],
+    "Cl0_W4_ramified_places_over_Q_sqrt19": [],
+    "Cl0_W4_global_isomorphism": "Mat_2(Q(sqrt(19)))",
+    "rational_diagonalizing_gram_on_V0": [
+      1,
+      -1,
+      1,
+      -19,
+      4104
+    ],
+    "sp4_humbert_H76_RM_matrix_R19": [
+      [
+        -5,
+        1,
+        0,
+        0
+      ],
+      [
+        -6,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        0,
+        -6,
+        -5
+      ]
+    ],
+    "asai_2x2_period_det_abs_residual": "4.1914e-24",
+    "asai_factor_ratios_tau1_tau2": [
+      [
+        "-0.426791682596318",
+        "0.015193222347422"
+      ],
+      [
+        "-5.827938939860529",
+        "14.567575783098387"
+      ]
+    ],
+    "kuga_satake_hodge_level_obstruction": "W_4 has Hodge level 4 (1,1,0,1,1) => Cl^0(W_4) has mixed level-2 bi-weights (-1,1)+(0,0)+(1,-1), not classical level-1 abelian surface H_{76}"
+  }
+}

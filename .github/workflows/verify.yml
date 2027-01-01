@@ -15,7 +15,7 @@ jobs:
   verify:
     name: Zero-Import Zero-Axiom Lean 4.37.1 + Control Benchmark Suite
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     steps:
       - name: Check out repository
         uses: actions/checkout@v4

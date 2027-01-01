@@ -1,0 +1,98 @@
+{
+ "checks": {
+  "A1_hypercube_flat_cochains_are_coboundaries": {
+   "passed": true,
+   "detail": {
+    "vertices": 64,
+    "edges": 192,
+    "squares": 240,
+    "rank_coboundary": 63,
+    "dim_flat_cochains": 63,
+    "H1_dim": 0,
+    "d1_d0_zero": true
+   }
+  },
+  "A2_koszul_P_coefficient_family_dim5": {
+   "passed": true,
+   "detail": {
+    "p13_psi5/3": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p13_psi0": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p13_psi7/2": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p31_psi5/3": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p31_psi0": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p31_psi7/2": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p1009_psi5/3": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p1009_psi0": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    },
+    "p1009_psi7/2": {
+     "solvable": true,
+     "unknowns": 192,
+     "rank": 187,
+     "affine_solution_dim": 5,
+     "expected_dim": 5
+    }
+   }
+  },
+  "B_kummer_extension_rank_ge_32": {
+   "passed": true,
+   "detail": {
+    "nonincident_kummer_cells": 160,
+    "empty": 160,
+    "column_types_tested": 992,
+    "serving_not_exactly_one_row": 0,
+    "row_types_tested": 992,
+    "serving_not_exactly_one_column": 0,
+    "conclusion": "psi != 0 extension of the Kummer biplane needs >= 16 new columns and >= 16 new rows: rank >= 32"
+   }
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 1.6
+}

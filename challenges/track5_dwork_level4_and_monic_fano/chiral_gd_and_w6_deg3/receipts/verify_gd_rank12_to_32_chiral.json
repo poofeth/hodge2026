@@ -1,0 +1,148 @@
+{
+ "checks": {
+  "A_slot_count_theorem": {
+   "passed": true,
+   "detail": {
+    "checks": {
+     "L1_slot_lemma_exhaustive": true,
+     "C_consequences": true,
+     "controls_kummer_koszul": true
+    },
+    "two_slot_coincidences": 750
+   },
+   "elapsed_s": 3.6
+  },
+  "B_corrected_no_repeat_lemma": {
+   "passed": true,
+   "detail": {
+    "allowed_pure_power_cells_in_j2": 60,
+    "all_same_symbol": true,
+    "wave3_T4_sign_error_noted": true,
+    "conclusion_unchanged": "repeat => r >= 11, r = 11 excluded by x_a^(6+delta); superseded by A"
+   },
+   "elapsed_s": 0.0
+  },
+  "C_exhaustive_enumeration_r_le_18": {
+   "passed": true,
+   "detail": {
+    "r17_live": {
+     "degree_vectors": 210,
+     "seeds": 50610,
+     "nodes": 50696,
+     "n_configs": 1,
+     "configs": [
+      {
+       "n_row_types": 16,
+       "n_col_types": 16,
+       "rank": 16,
+       "rank_cols": 16,
+       "row_mults": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "col_mults": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "n_power_cells": 96,
+       "power_degrees": [
+        3
+       ],
+       "n_jacobian": 0,
+       "n_prodx": 0,
+       "prodx_everywhere": false
+      }
+     ]
+    },
+    "r18_from_file": {
+     "seeds": 5695410,
+     "nodes": 5697173,
+     "n_configs": 1,
+     "elapsed_s": 1454.3
+    }
+   },
+   "elapsed_s": 13.3
+  },
+  "D_deformation_controls": {
+   "passed": true,
+   "detail": {
+    "kummer16_p13": {
+     "first_order_psi_deformable": false,
+     "tangent_dim": 31,
+     "gauge_dim": 31,
+     "lam_0": 4
+    },
+    "kummer16_p61": {
+     "first_order_psi_deformable": false,
+     "tangent_dim": 31,
+     "gauge_dim": 31,
+     "lam_0": 19
+    },
+    "koszul32_p13": {
+     "first_order_psi_deformable": true,
+     "tangent_dim": 806,
+     "gauge_dim": 63,
+     "P_KL_monomials": 0,
+     "lam_5_3": 0,
+     "asymmetric_deformable": true,
+     "asymmetric_lam_5_3": 0
+    },
+    "koszul32_p31": {
+     "first_order_psi_deformable": true,
+     "tangent_dim": 806,
+     "gauge_dim": 63,
+     "P_KL_monomials": 0,
+     "lam_5_3": 0,
+     "asymmetric_deformable": true,
+     "asymmetric_lam_5_3": 0
+    }
+   },
+   "elapsed_s": 250.5
+  },
+  "E_rank32_structures": {
+   "passed": true,
+   "detail": {
+    "A1_hypercube_flat_cochains_are_coboundaries": true,
+    "A2_koszul_P_coefficient_family_dim5": true,
+    "B_kummer_extension_rank_ge_32": true
+   },
+   "elapsed_s": 1.6
+  }
+ },
+ "all_passed": true,
+ "theorems": {
+  "T1_slot_count": "For a row type of multiplicity n_0: 5 sum m_K <= 2 (r - n_0) over its power columns, sum m_K >= 6 n_0, so r >= 16 n_0; rank 16 is the Fermat biplane; psi != 0 forces r >= 17, repeats force r >= 19, multiplicity 2 forces r >= 32.",
+  "T2_enumeration": "No reduced G_D-equivariant MF of F_psi with psi != 0 has rank <= 18 (complete enumeration of the repeat-free multiplicity-free type configurations, the only ones allowed below 19).",
+  "T3_deformation": "If a G_D-equivariant MF of F_psi extends to an algebraic family over a Zariski open set of psi then its V_0 functional lam_psi vanishes identically (no flat Hodge class in the irreducible rank-5 local system V_0); the Kummer MF is rigid, the Koszul family is not.",
+  "T4_rank32": "Koszul support => gauge-equivalent to the c_v Koszul family (lam = 0); a psi != 0 extension of the Kummer biplane has rank >= 32."
+ },
+ "elapsed_s": 269.1
+}

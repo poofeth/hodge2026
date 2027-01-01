@@ -1,0 +1,54 @@
+{
+ "checks": {
+  "kummer16_p13": {
+   "passed": true,
+   "mf_ok": true,
+   "first_order_psi_deformable": false,
+   "tangent_dim": 31,
+   "gauge_dim": 31,
+   "n_unknowns": 192,
+   "lam_0": 4
+  },
+  "kummer16_p61": {
+   "passed": true,
+   "mf_ok": true,
+   "first_order_psi_deformable": false,
+   "tangent_dim": 31,
+   "gauge_dim": 31,
+   "n_unknowns": 192,
+   "lam_0": 19
+  },
+  "koszul32_p13": {
+   "passed": true,
+   "mf_ok": true,
+   "first_order_psi_deformable": true,
+   "tangent_dim": 806,
+   "gauge_dim": 63,
+   "n_unknowns": 3052,
+   "P_KL_monomials": 0,
+   "lam_5_3": 0,
+   "asymmetric_mf_ok": true,
+   "asymmetric_deformable": true,
+   "asymmetric_tangent_dim": 806,
+   "asymmetric_P_KL_monomials": 0,
+   "asymmetric_lam_5_3": 0
+  },
+  "koszul32_p31": {
+   "passed": true,
+   "mf_ok": true,
+   "first_order_psi_deformable": true,
+   "tangent_dim": 806,
+   "gauge_dim": 63,
+   "n_unknowns": 3052,
+   "P_KL_monomials": 0,
+   "lam_5_3": 0,
+   "asymmetric_mf_ok": true,
+   "asymmetric_deformable": true,
+   "asymmetric_tangent_dim": 806,
+   "asymmetric_P_KL_monomials": 0,
+   "asymmetric_lam_5_3": 0
+  }
+ },
+ "all_passed": true,
+ "elapsed_s": 250.2
+}

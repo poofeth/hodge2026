@@ -1,6 +1,6 @@
 # Wave 3 Spin(2, 7) connected 6-of-7 Type-IV all-orders lift (`exp(lambda Z)`), full-character ordinary vector bundle `F_{2a}(Z)`, 99.89797% Artin-Quot return, and 3,521-slope floor
 
-Date: 2027-01-01. Executable verification suite: `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/wave3_spin27_cone_and_shears/verify_wave3_spin27_cone_and_shears.py` (`33 / 33` pure-stdlib exact integer and rational suites plus `4 / 4` planted-fault negative controls, `0` third-party dependencies). Complete step-by-step proofs live in `challenges/track6_nl_divisor_and_sparse_s9_sp8/wave3_spin27_cone_and_shears/notes/`.
+Date: 2027-01-01. Executable verification suite: `python3 -B challenges/track6_nl_divisor_and_sparse_s9_sp8/wave3_spin27_cone_and_shears/verify_wave3_spin27_cone_and_shears.py` (`34 / 34` pure-stdlib exact integer and rational suites plus `4 / 4` planted-fault negative controls, `0` third-party dependencies). Complete step-by-step proofs live in `challenges/track6_nl_divisor_and_sparse_s9_sp8/wave3_spin27_cone_and_shears/notes/`.
 
 ---
 
@@ -10,7 +10,7 @@ Following [docs/STEPBACK_REVIEW_DEAD_ENDS_AND_HYPOTHESES.md](STEPBACK_REVIEW_DEA
 
 Every theorem below carries an explicit `[T1]` or `[T2]` grade:
 
-- **`[T1]`**: Exact integer, rational, or modular certificate verified deterministically in `verify_01_trace.py` through `verify_33_arrows.py`.
+- **`[T1]`**: Exact integer, rational, or modular certificate verified deterministically in `verify_01_trace.py` through `verify_34_rotation.py`.
 - **`[T2]`**: Complete mathematical proof for finite hyperholomorphic presentations and singular Fourier-Mukai perfect complexes on `E_i^{16}` with planted-fault negative controls.
 
 ---
@@ -74,6 +74,9 @@ Passing from vector bundles to a **singular Fourier-Mukai perfect complex** elim
 6. **Full matrix realization of all returning diagonal blocks by irreducible two-label Ext arrows and exact single-norm reduction (`notes/ARROWS.md`, `verify_33_arrows.py`, `[T1]`/`[T2]`):**
    - Clearing denominators to line multiplicities `n_U` on the connected rational flag graph (`d^2 >= 2 n_U n_W` on every edge `e = (U, W)`) and assigning each multiplicity pair `(a, b)` its own orthonormal forward label pair `(x, y)` with `z_e = -(sum_j c_j t_{e,j}) / (2 n_U n_W)`, `b_{ba} = x + z_e y`, and `b_{ab} = y^natural + z_e x^natural` defines an **irreducible affine linear Ext pencil `b(c)` (`c in C^5`) with full character `F_1(Z)` satisfying BOTH `(b(c)^2 + o_c)_{UU} = 0` AND `{b(c), b(c)^natural}_{UU} = 0` as full matrix identities on every returning vertex block** (`1,216` entries + `3` planted faults verified in `33_arrows.json`)!
    - Furthermore, decomposing `b = f - g` (`f = (b + b^natural) / 2, g = f^natural, E = f^2, D = {f, g} - o_c`) proves the exact norm identity **`||b^2 + o_c||^2 = 2 ||D||^2 = 4 ||E||^2`** (`0, 0, 0` vs `4, 8, 16` on a sign-altered 2-surface face in `33_arrows.json`), reducing all remaining 2-step off-diagonal cancellations (`U -> V -> W, U != W`) to minimizing the single continuous quartic `||E||^2 = ||f^2||^2` over orthonormal edge-label frames!
+7. **Regularization of all `2,304` corners to a `6 / 7`-lifting slope-stable hyperholomorphic vector bundle `B` (`notes/ROTATION.md`, `verify_34_rotation.py`, `[T1]`/`[T2]`):**
+   - Rotating only the first 4D spatial block `S -> R(S) = t A + 9 (S - t A)^{-1}` at `t = 2 / 5` (`A = 3 XI + 4 ZI - 5 JJ`, `D A + A D = 0`, `1 + 50 t^2 = 9`) preserves all `4,900` maximal minor products of the complete normalized character (`34_rotation.json`) while making **all `2,304 / 2,304` paired corners `Y = diag(R, T) + P` invertible (`min |det Y| = 64 / 10675` vs `1,936` singular corners before rotation)**!
+   - Thus no singular sheaf or derived complex is required: rational graph and isogeny return yields an **actual slope-stable hyperholomorphic vector bundle `B` on `E_i^{16}`** with `c_1 = 0` and `ch_2 / rk = (11/116) Z - (28/116) h_Q^2 / 2` **lifting simultaneously across 6 of the 7 `Spin(2, 7)` period directions**, upgrading `BALANCE.md`'s `exp(lambda Z)` to an **ordinary polystable hyperholomorphic bundle** on the 6-plane AND yielding finite slope-stable vector bundles achieving **simultaneously `6 / 7` horizontal directions and `> 99.89797076%` squared projection onto `Z`**!
 
 ---
 

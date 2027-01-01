@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`33 / 33` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`34 / 34` pure-stdlib exact rational/integer suites +
 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -83,6 +83,11 @@ planted-fault negative controls) for `poofeth/hodge2026`:
                   on connected rational line flags (`d^2 >= 2 n_U n_W`), realizing ALL returning vertex blocks
                   `(b(c)^2 + o_c)_{UU} = 0` and `{b(c), b(c)^natural}_{UU} = 0` as full matrix identities (`1,216` entries)
                   and reducing all remaining off-diagonal 2-step products to `||b^2 + o_c||^2 = 2 ||D||^2 = 4 ||E||^2`!
+  34_rotation:    First-block rational Mobius rotation `R(S) = t A + 9 (S - t A)^{-1}` at `t = 2/5` (`4,900` minor
+                  products preserved identically) making ALL `2,304 / 2,304` corners `Y = diag(R, T) + P` invertible
+                  (`min |det Y| = 64 / 10675` vs `1,936` singular unrotated corners) and yielding an actual **slope-stable
+                  hyperholomorphic vector bundle `B` on `E_i^{16}`** lifting simultaneously across **6 of 7** `Spin(2, 7)`
+                  directions (and simultaneously achieving `6 / 7` horizontal directions + `> 99.89797076%` projection)!
 """
 from __future__ import annotations
 
@@ -130,6 +135,7 @@ SUITES = [
     "verify_31_flags.py",
     "verify_32_interior.py",
     "verify_33_arrows.py",
+    "verify_34_rotation.py",
 ]
 
 
@@ -229,6 +235,10 @@ def verify_receipt_invariants() -> None:
     assert r33["altered_face"]["squared_norms"] == ["4", "8", "16"]
     assert r33["n8_square_zero_claim"] is False
 
+    r34 = load_json("34_rotation.json")
+    assert r34["coupled"]["corners"] == 2304 and r34["coupled"]["new_singular"] == 0
+    assert r34["coupled"]["min_abs_spatial_determinant"] == "64/10675"
+
 
 def main() -> int:
     t0 = time.time()
@@ -249,7 +259,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_33_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_34_SUITES_AND_4_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

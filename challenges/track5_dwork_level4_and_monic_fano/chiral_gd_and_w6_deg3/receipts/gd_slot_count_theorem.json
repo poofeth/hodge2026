@@ -1,0 +1,87 @@
+{
+ "checks": {
+  "L1_slot_lemma_exhaustive": {
+   "passed": true,
+   "detail": {
+    "pairs_checked": 543750,
+    "two_slot_coincidences": 750,
+    "violations": [],
+    "same_column_two_symbols_coincidences": 0,
+    "monochromatic_slot_servers": 0
+   },
+   "elapsed_s": 3.5
+  },
+  "C_consequences": {
+   "passed": true,
+   "detail": {
+    "C1_rank_floor_16": true,
+    "C2_multiplicity_n_forces_16n": true,
+    "C3_max_power_columns_by_rank": {
+     "16": 6,
+     "17": 6,
+     "18": 6,
+     "19": 7,
+     "20": 7,
+     "21": 8,
+     "22": 8,
+     "23": 8,
+     "24": 9,
+     "25": 9,
+     "26": 10,
+     "27": 10,
+     "28": 10,
+     "29": 11,
+     "30": 11,
+     "31": 12,
+     "32": 12
+    },
+    "C3_no_repeats_r_le_18": true,
+    "C4_equality_forces_biplane": true,
+    "C6_identity": true
+   },
+   "elapsed_s": 0.0
+  },
+  "controls_kummer_koszul": {
+   "passed": true,
+   "detail": {
+    "kummer16": {
+     "rank": 16,
+     "row_sums": [
+      6
+     ],
+     "col_sums": [
+      6
+     ],
+     "pair_share_histogram": {
+      "2": 120
+     },
+     "slots_served_per_row": {
+      "30": 16
+     },
+     "demand_per_row": 30
+    },
+    "koszul32": {
+     "rank": 32,
+     "row_sums": [
+      6
+     ],
+     "col_sums": [
+      6
+     ],
+     "pair_share_histogram": {
+      "2": 240,
+      "0": 256
+     },
+     "slots_served_per_row": {
+      "30": 32
+     },
+     "demand_per_row": 30
+    }
+   },
+   "elapsed_s": 0.2
+  }
+ },
+ "all_passed": true,
+ "theorem": "Slot count: for a row type of multiplicity n_0 with power-adjacent column multiplicities m_K, 5 sum m_K <= 2 (r - n_0) and sum m_K >= 6 n_0, hence r >= 16 n_0.  Rank 16 forces a (16,6,2) biplane of 2-cycle rectangles (Fermat only); psi != 0 forces r >= 17; multiplicity 2 forces r >= 32; repeats force r >= 19.",
+ "elapsed_s": 3.6
+}
