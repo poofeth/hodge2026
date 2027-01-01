@@ -1,0 +1,113 @@
+{
+ "verifier": "verify_w6_conic_conte_murre.py",
+ "checks_total": 20,
+ "checks_passed": 20,
+ "data_sha256": {
+  "w6_construction.json": "f0a62421a54d5bec2e329006783fbc98f612c9e62c18ea67677fc9b9cd9eb91a",
+  "w6_checks.json": "4c440ca27abfa185612962bcb14e003ca413f99617aba5fabcb4f690db3b9d1c"
+ },
+ "conics_through_general_point": 558900,
+ "square_system": "12 x 12 after 2-dim gauge",
+ "results": [
+  {
+   "check": "P1_family_size_119_moduli_107",
+   "pass": true,
+   "detail": "119"
+  },
+  {
+   "check": "P1_concrete_X_non_fermat_non_dwork",
+   "pass": true,
+   "detail": "107 monomials, 64 with >= 3 variables, w^3 coefficient 393216"
+  },
+  {
+   "check": "P2_conic_on_W",
+   "pass": true,
+   "detail": "G(L(t), Q(t)) == 0 identically"
+  },
+  {
+   "check": "P3_incidence_rank_13_family_106",
+   "pass": true,
+   "detail": "13"
+  },
+  {
+   "check": "P4_square_12x12_system_rank_12",
+   "pass": true,
+   "detail": "rank 12"
+  },
+  {
+   "check": "P4_gauge_vectors_in_kernel",
+   "pass": true,
+   "detail": "Aut(P^1, 0) tangent vectors annihilated"
+  },
+  {
+   "check": "P4_gauge_slice_determinant_nonzero_and_matches",
+   "pass": true,
+   "detail": "105 digits"
+  },
+  {
+   "check": "P5_dim_T_equals_3",
+   "pass": true,
+   "detail": "rank 13"
+  },
+  {
+   "check": "P6_W_hodge_series",
+   "pass": true,
+   "detail": "(156, 730, 156)"
+  },
+  {
+   "check": "P6_main_X_p251_smooth_and_split",
+   "pass": true,
+   "detail": "dims R25 = 0, split {0: 351, 1: 246, 2: 246, 3: 178, 4: 246, 5: 178, 6: 178, 7: 128}"
+  },
+  {
+   "check": "P6_main_X_p241_smooth_and_split",
+   "pass": true,
+   "detail": "dims R25 = 0, split {0: 351, 1: 246, 2: 246, 3: 178, 4: 246, 5: 178, 6: 178, 7: 128}"
+  },
+  {
+   "check": "P7_tau_even_quadric_class_in_R12_tau_plus",
+   "pass": true,
+   "detail": "{'x3_odd_support': 306, 'x3_even_support': 420, 'x4_odd_support': 305, 'x4_even_support': 421, 'x5_odd_support': 726, 'x5_even_support': 0}"
+  },
+  {
+   "check": "N4_non_tau_invariant_plane_rejected",
+   "pass": true,
+   "detail": "{'plane_x5_minus_r': 1014, 'plane_x5_plus_r': 1014, 'sum_of_tau_pair': 0}"
+  },
+  {
+   "check": "P7b_original_kernel_quadric_class_x5_odd_only",
+   "pass": true,
+   "detail": "odd 726, even 0"
+  },
+  {
+   "check": "N4b_original_kernel_plane_class_has_x5_even_part",
+   "pass": true,
+   "detail": "odd 728, even 1014"
+  },
+  {
+   "check": "P8_quantum_period_558900",
+   "pass": true,
+   "detail": "['1', '0', '558900', '934562400']"
+  },
+  {
+   "check": "N1_e1_lines_do_not_cover",
+   "pass": true,
+   "detail": "6 equations, rank 5, line family dim 2, evaluation rank <= 3"
+  },
+  {
+   "check": "N2_nonfree_conic_rank_deficient",
+   "pass": true,
+   "detail": "rank 4"
+  },
+  {
+   "check": "N3_perturbed_conic_rejected",
+   "pass": true,
+   "detail": "G(L', Q) != 0"
+  },
+  {
+   "check": "N5_corrupted_determinant_rejected",
+   "pass": true,
+   "detail": "stored + 1 differs"
+  }
+ ]
+}

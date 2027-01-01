@@ -1,0 +1,69 @@
+{
+ "verifier": "verify_h4_asym_witness.py",
+ "checks_total": 11,
+ "checks_passed": 11,
+ "p": 251,
+ "rank_H_P": 304,
+ "target_rank": 426,
+ "gap_to_rigid": 122,
+ "capacity_bound": "rank <= h - 35 + s - e; here h = 447, s = 0, e = 108 (16 * 9 - 36), so rank <= 304",
+ "data_sha256": "7bfc62aeb4f57bf2b00931e540ad309475dab572ed26dbecf71bb2c01f0ca7bb",
+ "elapsed_s": 107.6,
+ "results": [
+  {
+   "check": "W1_eight_weil_restricted_blocks_are_MFs",
+   "pass": true,
+   "detail": "A B = B A = F I_8"
+  },
+  {
+   "check": "W1_weil_block_structure",
+   "pass": true,
+   "detail": "[[A_r, -A_i], [A_i, A_r]]"
+  },
+  {
+   "check": "W2_plane_pairs_non_rational_and_on_X",
+   "pass": true,
+   "detail": "span ranks [6, 6, 6, 6, 5, 6, 6, 6] (rank 5 = Pi meets conj(Pi) in one F_p-point, explaining 447 = 448 - 1 conditions); F|_Pi = 0"
+  },
+  {
+   "check": "W4_catalecticants_full",
+   "pass": true,
+   "detail": "[6, 21, 56]"
+  },
+  {
+   "check": "W5_aut_trivial_certificate",
+   "pass": true,
+   "detail": "{'mu_M': 201, 'trace_Y0_sq': 186, 'trace_Y0_cube': 186, 'nu': 197, 'F_q0': 249, 'factor_degrees_rest': [2, 3]}"
+  },
+  {
+   "check": "N1_symmetric_sextics_not_certified",
+   "pass": true,
+   "detail": "Fermat and x5 -> -x5 invariant"
+  },
+  {
+   "check": "W6_no_Fp_planes",
+   "pass": true,
+   "detail": "{'p': 251, 'S0_points': 63516, 'H0_tangent_points_on_S0': 0, 'line_direction_hits': 0, 'distinct_Fp_lines_in_Y0_through_S0': 0, 'lines_admitting_first_order_plane': 0, 'Fp_planes_certified_absent': True}"
+  },
+  {
+   "check": "N2_planted_Fp_plane_detected",
+   "pass": true,
+   "detail": "{'distinct_Fp_lines_in_Y0_through_S0': 993, 'lines_admitting_first_order_plane': 993}"
+  },
+  {
+   "check": "N3_corrupted_block_rejected",
+   "pass": true,
+   "detail": "A B != F I_8"
+  },
+  {
+   "check": "W3_original_kernel_eval_PASS",
+   "pass": true,
+   "detail": "{'status': 'PASS', 'challenge_id': 'h4', 'p': 251, 'num_blocks': 8, 'total_rank': 64, 'c_scale': 1, 'r12_mismatches': 0, 'elapsed_ms': 74953}"
+  },
+  {
+   "check": "W7_stored_smooth_rank_304",
+   "pass": true,
+   "detail": "{'rank': 304, 'pairs': [38, 38, 38, 38, 38, 38, 38, 38]}"
+  }
+ ]
+}

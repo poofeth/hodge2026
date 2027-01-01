@@ -113,5 +113,6 @@ roots = [
   "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeSixfoldConeAndSemiregularity",
   "w8_m4hub_wave2_falsify_stage2_and_stage4.RefereeStage4UnboundedAndGrading",
   "Hodge_v2_DworkFanoCensus",
-  "Hodge_v2_Spin27_CarrierTransfer"
+  "Hodge_v2_Spin27_CarrierTransfer",
+  "W6ConicArithmetic"
 ]

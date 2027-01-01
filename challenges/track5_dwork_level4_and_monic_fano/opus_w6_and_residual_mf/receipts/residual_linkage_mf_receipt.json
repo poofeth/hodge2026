@@ -1,0 +1,78 @@
+{
+ "verifier": "verify_residual_linkage_mf.py",
+ "checks_total": 11,
+ "checks_passed": 11,
+ "mechanism": "[Z1] + [Z2] = [R] in R(F)_12 with R = V(M^T u, det M) linked to Z1 through V(M^T u) in X; R survives on F + D b",
+ "mf_rank": 7,
+ "betti": [
+  1,
+  4,
+  6,
+  3
+ ],
+ "excess_dim": 6,
+ "rank_at_special_coupling": 186,
+ "data_sha256": {
+  "coupled_A4_disjoint_222_223_p251.json": "9c118774d32f4186dc288ccd09b6599e5ee05cf69cc97fd62dfbe0aee962a5a9",
+  "residual_mf_A4_disjoint_222_223_p251.json": "0c03536dcf7e5c37832a95bb46d7b4a0e78c5085cd70a9f6f481936e919c3300",
+  "residual_classes_A4_disjoint_222_223_p251.json": "ae49daaf79f19b44511790ba05695ae1dda64fe7f8375b853d2f47c20f532187"
+ },
+ "elapsed_s": 10.9,
+ "results": [
+  {
+   "check": "R1_bilinear_form_and_adjugate",
+   "pass": true,
+   "detail": "F = u^T M u' = w . u', adj(M^T) M^T = D I, deg D = 5"
+  },
+  {
+   "check": "R2_reduced_rank7_nonkoszul_MF",
+   "pass": true,
+   "detail": "entry degrees [1, 2, 3, 4, 5], d1 d2 = 0, d2 d3 = 0, d1 = (w, D)"
+  },
+  {
+   "check": "R3_eps_family_affine_A_quadratic_B",
+   "pass": true,
+   "detail": "finite differences vanish"
+  },
+  {
+   "check": "R3_order1_A0B1_plus_A1B0_equals_Db",
+   "pass": true,
+   "detail": "first order"
+  },
+  {
+   "check": "R3_order2_and_order3_vanish",
+   "pass": true,
+   "detail": "A0 B2 + A1 B1 = 0, A1 B2 = 0"
+  },
+  {
+   "check": "R4_deformed_sextic_contains_R_not_Z1_Z2",
+   "pass": true,
+   "detail": "in I_R True, in I_Z1 False, in I_Z2 False"
+  },
+  {
+   "check": "R5_excess_directions_are_D_times_S1",
+   "pass": true,
+   "detail": "dim J12 234, dim ker 240, dim span 240"
+  },
+  {
+   "check": "N_off_special_coupling_rank_differs",
+   "pass": true,
+   "detail": "rank(2 H1 + H2) = 192, rank(H1 + H2) = 186"
+  },
+  {
+   "check": "R6_stored_classes_and_ranks",
+   "pass": true,
+   "detail": "{'P_R_equals_s_times_P1_plus_P2': 1, 'rank_H_PR_on_X': 186, 'rank_H_PR1_on_X1': 186, 'X1_smooth': True}"
+  },
+  {
+   "check": "N_random_direction_not_in_I_R",
+   "pass": true,
+   "detail": "F + G not in (w, D)"
+  },
+  {
+   "check": "N_corrupted_MF_entry_rejected",
+   "pass": true,
+   "detail": "A B != F I_7"
+  }
+ ]
+}
