@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Wave 3 Spin(2, 7) verifier (`104 / 104` pure-stdlib exact rational/integer suites +
+Unified Wave 3 Spin(2, 7) verifier (`107 / 107` pure-stdlib exact rational/integer suites +
 5 planted-fault negative controls) for `poofeth/hodge2026`:
 
   01_trace:       Finite Ext SOS trace bound `8*(7*tau_0 + 2*tau_1 + tau_3) = sum_j ||o_j - d d' h_j||^2 >= 0`
@@ -235,6 +235,9 @@ SUITES = [
     "verify_103_turns.py",
     "verify_104_poles.py",
     "verify_105_periodic.py",
+    "verify_106_labels.py",
+    "verify_107_closure.py",
+    "verify_108_neighborhood.py",
 ]
 
 
@@ -402,6 +405,18 @@ def verify_receipt_invariants() -> None:
     r105 = load_json("105_periodic.json")
     assert r105["box"]["total"] == 43046721 and r105["box"]["true_ranks"]["1"] == 7411887
 
+    r106 = load_json("106_labels.json")
+    assert r106["exponents"]["distinct_cross_pairs"] == 24 and r106["independent"]["total_span"] == 18
+    assert r106["repeated_translation_directions"]["total_span"] == 17
+
+    r107 = load_json("107_closure.json")
+    assert r107["factors"]["quotient_lines"] == 77 and all(t["nullity"] == 1 for t in r107["tests"])
+
+    r108 = load_json("108_neighborhood.json")
+    assert r108["cross_cluster_coefficients"] == 86 and r108["transverse_rank"] == 85
+    assert r108["transverse_nullity"] == r108["gauge_rank"] == 1
+    assert r108["without_cross_equations_nullity"] == 17
+
 
 def main() -> int:
     t0 = time.time()
@@ -422,7 +437,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_104_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_107_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

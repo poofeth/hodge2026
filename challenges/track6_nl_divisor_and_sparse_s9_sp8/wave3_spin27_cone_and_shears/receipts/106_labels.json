@@ -1,0 +1,111 @@
+{
+  "exponents": {
+    "prime": 101,
+    "commutator_exponents": [
+      [
+        0,
+        0,
+        1,
+        49,
+        21,
+        99,
+        41,
+        8
+      ],
+      [
+        0,
+        0,
+        51,
+        1,
+        82,
+        21,
+        52,
+        41
+      ],
+      [
+        100,
+        50,
+        0,
+        0,
+        41,
+        30,
+        21,
+        50
+      ],
+      [
+        52,
+        100,
+        0,
+        0,
+        91,
+        41,
+        71,
+        21
+      ],
+      [
+        80,
+        19,
+        60,
+        10,
+        0,
+        0,
+        73,
+        6
+      ],
+      [
+        2,
+        80,
+        71,
+        60,
+        0,
+        0,
+        99,
+        73
+      ],
+      [
+        60,
+        49,
+        80,
+        30,
+        28,
+        2,
+        0,
+        0
+      ],
+      [
+        93,
+        60,
+        51,
+        80,
+        95,
+        28,
+        0,
+        0
+      ]
+    ],
+    "distinct_cross_pairs": 24,
+    "repeated_tag_fault": 0
+  },
+  "independent": {
+    "operators": 4,
+    "dimension": 25,
+    "projector_rank": 5,
+    "commuting_pair_dimensions": [
+      9,
+      9
+    ],
+    "polarized_sandwiches": 4,
+    "total_span": 18
+  },
+  "repeated_translation_directions": {
+    "operators": 4,
+    "dimension": 25,
+    "projector_rank": 5,
+    "commuting_pair_dimensions": [
+      9,
+      9
+    ],
+    "polarized_sandwiches": 0,
+    "total_span": 17
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "factors": {
+    "proper_plane_directions": 4,
+    "quotient_lines": 77,
+    "class_size_histogram": {
+      "1": 56,
+      "2": 15,
+      "5": 6
+    }
+  },
+  "tests": [
+    {
+      "bits": 3,
+      "states": 8,
+      "coefficients": 9,
+      "nonzero_rows": 24,
+      "nullity": 1,
+      "degree_zero_gauge": [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "missing_coordinate_nullity": 4,
+      "one_entry_failed_rows": 4
+    },
+    {
+      "bits": 4,
+      "states": 16,
+      "coefficients": 12,
+      "nonzero_rows": 48,
+      "nullity": 1,
+      "degree_zero_gauge": [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing_coordinate_nullity": 4,
+      "one_entry_failed_rows": 6
+    },
+    {
+      "bits": 5,
+      "states": 32,
+      "coefficients": 15,
+      "nonzero_rows": 80,
+      "nullity": 1,
+      "degree_zero_gauge": [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing_coordinate_nullity": 4,
+      "one_entry_failed_rows": 8
+    },
+    {
+      "bits": 6,
+      "states": 64,
+      "coefficients": 18,
+      "nonzero_rows": 120,
+      "nullity": 1,
+      "degree_zero_gauge": [
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "missing_coordinate_nullity": 4,
+      "one_entry_failed_rows": 10
+    }
+  ]
+}

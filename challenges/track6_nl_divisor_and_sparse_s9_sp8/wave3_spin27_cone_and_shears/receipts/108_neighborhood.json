@@ -1,0 +1,13 @@
+{
+  "offsets": 16,
+  "indices": 64,
+  "assigned_ratios": 12,
+  "zero_grade_entries": 1,
+  "cross_cluster_coefficients": 86,
+  "transverse_rank": 85,
+  "transverse_nullity": 1,
+  "gauge_rank": 1,
+  "loop_rank_per_elliptic_group": 2,
+  "without_cross_equations_nullity": 17,
+  "planted_terminal_entry_bad_rows": 6
+}
