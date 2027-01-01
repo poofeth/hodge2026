@@ -617,3 +617,52 @@ Choosing a globally generated positive twist at the central bundle with higher c
 ## 3. Field and rank-4 nilpotent Clifford properties (`28_singleray.json`)
 
 In the ordered basis \(1,\alpha,\alpha^2,\delta,\delta\alpha,\delta\alpha^2\) of \(K=\mathbb Q(\zeta_7)^+(\sqrt{-7})\), the rows \(\delta,a_1,\ldots,a_5\) have determinant \(-448\ne0\), and adjoining \(i\) and \(\sqrt2\) keeps all seven entries \(\mathbb Q(i)\)-independent. Moreover, \(a_1^2+a_2^2+a_3^2=91\) while \(a_4^2+a_5^2=-91\), so \(a_1^2+\cdots+a_5^2=0\) and the active \(8\times8\) Clifford matrix \(M_*=\sum_{j=1}^5 a_j C_j\) satisfies \(M_*^2=0\) with exact rank `4` (leading \(4\times4\) minor \(4417-1120\alpha-1904\alpha^2\ne0\)), while quadratic identities in \(a_1,\ldots,a_5\) over \(\mathbb Q\) (or \(\mathbb Q(i)\)) span only **6** dimensions (minimal for a 5D \(\mathbb Q\)-independent null vector, minor determinant `15,410,304`) instead of `15`.
+
+
+## 4. A sharper rational-independence criterion and a three-equation conic pencil (`31_conic.json`)
+
+For a nonisotropic seven-coordinate lowering line \(z\) (\(z\cdot z\ne0\)), **rational** linear independence of the seven entries already implies Zariski density. In the symmetric chart, complex conjugation of the lower block \(g(z)=\sum z_j g_j\) in the real Lie algebra gives the upper block \(-g(\bar z)\), and twice bracketing puts
+\[
+        g(z)g(\bar z)g(z)=(z\cdot z)g(\bar z)-2(z\cdot\bar z)g(z)
+\]
+inside any special tangent space containing \(g(z)\). When \(z\cdot z\ne0\), this forces \(g(\bar z)\) into the same tangent space, so any \(\mathbb Q(i)\)-linear relation yields a nonzero \(\mathbb Q\)-linear relation on \(z\).
+
+Put
+\[
+   a(t)=(t^2,\ it^2,\ 1-t^2,\ i(1+t^2),\ 2t),\qquad
+   z=(i\alpha,\ \sqrt2,\ a(\alpha)).
+\]
+Then \(a(t)\cdot a(t)=0\) identically, \(z\cdot z=2-\alpha^2\ne0\), and in the basis \(1,\alpha,\alpha^2,i,i\alpha,i\alpha^2\) of \(F(i)\) the determinant of \(i\alpha,a(\alpha)\) equals `2` (`\sqrt2 \notin F(i)` since \([F:\mathbb Q]=3\) is odd). Both the \(\mathbb Q(i)\)-span of \(a(\alpha)\) and the \(\mathbb Q(i)\)-span of its pairwise products achieve the minimal dimension **3**. Writing \(U=C_1+iC_2\), \(V=C_3+iC_4\), \(W=C_3-iC_4\), and \(D=C_5\),
+\[
+       C(a(t))=V+2tD+t^2(U-W)
+        =\bigl(I+\tfrac t2 DW\bigr)(V+t^2 U)\bigl(I-\tfrac t2 DW\bigr)
+\]
+squares to zero with rank `4` everywhere (\(\{C(a(t)),W\}=4I\)). Consequently, on any hyperholomorphic starting bundle \(E\) with both automatic obstructions zero and \(\operatorname{ch}_2(E)=c Z+c'\theta^2\) (\(c\ne0\)), finding **two** classes \(b,c\in\operatorname{Ext}^1(E,E)\) satisfying the **three equations**
+\[
+              b^2=-o_V,\qquad bc+cb=-2o_D,\qquad c^2=-o_{U-W}
+\]
+gives \((b+\alpha c)^2=-o_{C(a(\alpha))}\) and propagates \(\Xi\) across all `7 / 7` `Spin(2, 7)` period dimensions.
+
+---
+
+# Trace reduction and generalized-eigenspace PSD centrality on the `E_8` conormal flag (`29_layers.json`, `30_spectrum.json`)
+
+## 1. Reduction of plane operators to pairs and saturated triangles
+
+Move to eight spatial dimensions with the even unimodular lattice \(\Lambda=E_8\), polarizations \(I\) and \(hI\) (\(h=8\)), and consecutive inclusions \(0\subset v\subset W\) of lines and planes (`LAYERS.md`). At a plane \(W\) with oriented lattice basis and linear form \(\ell_v(x)=\det(v,x)\), the incoming equation from lines \(v\subset W\) is
+\[
+                   \sum_{v\subset W} D_v\otimes\ell_v^2=I_{m_W}\otimes C|_W,
+                   \qquad D_v=B_{Wv}A_{vW},
+\]
+with \(D_v D_w = D_w D_v = 0\) whenever \(|\det(v,w)|>1\). Choosing a ray \(v\) of maximum primitive Euclidean length in any auxiliary integral basis of \(W\cap E_8\) leaves at most two saturated neighbors \(w_0+nv\) (\(\det=+1\)) whose projections lie strictly between \(-1\) and \(1\); linear independence of three points on the Veronese conic forces all \(D_v\) to act by scalars on every simple subquotient. Hence trace sums decompose into orthogonal **pairs** (\(v\perp w\), \(v^t C w=0\)) and **saturated triangles** (\(v,w,u=w-v\)).
+
+## 2. Positive integer `E_8` trace witness through squared length six and the generalized-eigenspace PSD obstruction
+
+On the `120` shortest \(E_8\) rays alone, the `31` local columns have rank `30` (augmented rank `31`, infeasible). Enlarging to all `4,560` primitive \(E_8\) rays of squared lengths `2, 4, 6` (`5` symmetry orbits, `20,677,320` saturated pairs out of `20,789,040` ordered pairs, `1,285,900` candidate plane labels in `88` symmetry types; verified by `layer_replay.cpp`), `29_layers.json` gives an exact positive integer solution `W > 0` (`93` columns, `51` independent linear and null-quadratic moment equations, minimum capacity slack `8`).
+
+However, decomposing multiplicity spaces into generalized eigenspaces of the block-diagonal ordinary square \(R^2\) (`LAYERS.md` Section 5, `30_spectrum.json`) yields a basis-free rational positive-semidefinite centrality law: writing each generalized eigenvalue as \(\lambda = a\cdot d_\lambda\) (\(d_\lambda\in\mathbb Q^5\)) and \(s_v = m_v t_v + \sum_{W\ni v} m_W \operatorname{coeff}(h_{W,v})\), any true matrix realization must satisfy
+\[
+       \sum_v p_v\, t_v s_v^t = 0,\qquad
+       \sum_v t_v s_v^t = \sum_{\lambda} m_{0,\lambda}\, d_\lambda d_\lambda^t \succeq 0.
+\]
+On the `4,560`-ray integer witness of `29_layers.json`, these two \(5\times5\) rational matrices have traces `-24,375,168,000` and `-5,443,614,720 < 0`, ruling out matrix completion of that uncentered `3`-level witness before matrix search and supplying an exact linear+PSD screen for centered \(E_8\) flag designs.
