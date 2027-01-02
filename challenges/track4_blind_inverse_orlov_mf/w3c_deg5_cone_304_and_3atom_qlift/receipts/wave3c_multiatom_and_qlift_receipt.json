@@ -1,0 +1,1649 @@
+{
+ "thread": "w3c_t3_opus56_mixed_deg5_pencil_ciplusres_minrank_and_quartic_qlift",
+ "wave": "3c",
+ "model": "claude-opus-5-6",
+ "date": "2027-01-01",
+ "campaign": "poofeth/hodge2026",
+ "hypotheses": [
+  "H1",
+  "H3.2",
+  "H4.2"
+ ],
+ "geometry": "smooth degree 6 hypersurfaces in P^5, no elliptic curves",
+ "seed_thread": "w3b_t3_opus56_highrank_multiatom_and_qlift",
+ "fields": {
+  "multi_atom": "F_251",
+  "three_atom_lift": "Q, solved at 65521, 65519, 65497, checked at 65479",
+  "quartic_lift": "Q, solved at primes of a few hundred",
+  "kernel_evaluation": [
+   251,
+   1009
+  ]
+ },
+ "build": {
+  "cxx_flags": "-std=c++20 -O3 -pthread",
+  "binaries_dir": ".build_cache",
+  "scratch_dir": ".build_cache/scratch",
+  "sources": [
+   "src/hlab.cpp",
+   "src/blind_mf_eval_kernel.cpp"
+  ],
+  "kernel_changes_this_wave": "none, both C++20 sources are byte identical to the Wave 3b versions"
+ },
+ "host": {
+  "local": "macOS-26.6.2-arm64-arm-64bit",
+  "heavy_jobs": "shared RTX 5090 plus EPYC 9655 validation node, linux-x86_64-workdir, used because the local macOS host sat at load average 90 to 235 for the session"
+ },
+ "claims": {
+  "frontier_1_item_1_degree5_anchor_blind_solvers": {
+   "tier": "T1",
+   "result": "two of the three open families solved blind and exactly",
+   "instances": {
+    "k122_k5": {
+     "mechanism": "cone rank one",
+     "annihilator_dims": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 7,
+      "6": 192
+     },
+     "hessian_rank": 270,
+     "cone_tensor": {
+      "source_dim": 42,
+      "target_dim": 126,
+      "image_rank": 26,
+      "kernel_dim": 16,
+      "sym_solution_dim": 1,
+      "rank_one_points": 1,
+      "seconds": 0.0
+     },
+     "colon_dims": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 20,
+      "c_scale": 1,
+      "r12_mismatches": 0,
+      "blocks_verified": null
+     },
+     "fitted_weights": [
+      173,
+      171,
+      66,
+      210,
+      195
+     ],
+     "ideal_match_permutation": [
+      4,
+      0,
+      3,
+      1,
+      2
+     ],
+     "seconds": 3.8,
+     "status": "ok"
+    },
+    "k122_k5b": {
+     "mechanism": "cone rank one",
+     "annihilator_dims": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 7,
+      "6": 192
+     },
+     "hessian_rank": 270,
+     "cone_tensor": {
+      "source_dim": 42,
+      "target_dim": 126,
+      "image_rank": 26,
+      "kernel_dim": 16,
+      "sym_solution_dim": 1,
+      "rank_one_points": 1,
+      "seconds": 0.2
+     },
+     "colon_dims": [
+      8,
+      8,
+      8,
+      8,
+      8
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 20,
+      "c_scale": 1,
+      "r12_mismatches": 0,
+      "blocks_verified": null
+     },
+     "fitted_weights": [
+      161,
+      197,
+      241,
+      36,
+      66
+     ],
+     "ideal_match_permutation": [
+      4,
+      3,
+      1,
+      2,
+      0
+     ],
+     "seconds": 37.3,
+     "status": "ok"
+    },
+    "mix4_222_122x3": {
+     "mechanism": "degree 5 rank 2 quadratic syzygy",
+     "annihilator_dims": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 21,
+      "6": 208
+     },
+     "hessian_rank": 254,
+     "deg5_syzygies": {
+      "dim": 3,
+      "rank_profile": {
+       "2": 3
+      },
+      "seconds": 1.5,
+      "rank2_count": 3
+     },
+     "quadric_net_dim": 3,
+     "linear_product_degree": 3,
+     "colon_dims": [
+      8,
+      8,
+      8
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 16,
+      "c_scale": 1,
+      "r12_mismatches": 0,
+      "blocks_verified": null
+     },
+     "fitted_weights": [
+      50,
+      21,
+      236,
+      176
+     ],
+     "ideal_match_permutation": [
+      0,
+      3,
+      1,
+      2
+     ],
+     "seconds": 8.0,
+     "status": "ok"
+    },
+    "mix3_222_222_122": {
+     "status": "no rank 2 quadratic syzygy of the degree 5 anchor",
+     "hessian_rank": 237,
+     "annihilator_dims": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 43,
+      "6": 225
+     },
+     "deg5_syzygies": {
+      "dim": 329,
+      "rank_profile": {
+       "21": 329
+      },
+      "seconds": 2.7,
+      "rank2_count": 0
+     },
+     "boundary": "the structured rank 2 Koszul syzygy is in the module, measured, but the module has dimension 329 because the source Ann(P)_5 (x) S_2 of dimension 43 x 21 = 903 exceeds dim S_7 = 792, and every member of a reduced basis has the full rank 21. The mechanism applies exactly when dim Ann(P)_5 <= 37."
+    }
+   }
+  },
+  "frontier_1_item_2_rank_above_300": {
+   "tier": "T1",
+   "result": "rank(H_P) = 304 reached and measured on sixteen disjoint planes",
+   "closed_form": "rank(H_P) = 462 - dim(intersection_a (I_{Z_a} + I_{Z'_a} + Jac F)_6), equal to the measured Hessian rank on 14 of 14 Wave 3b fixtures and on every plane configuration",
+   "per_atom_contribution": {
+    "formula": "H_Z(6) - dim(image of I_{Z'} in H^0(O_Z(6))), bounded by H_Z(6) - sum_i H_Z(d_i)",
+    "(1,1,1)": 19,
+    "(1,1,2)": 32,
+    "(1,2,2)": 54,
+    "(2,2,2)": 92,
+    "(2,2,3)": 106,
+    "(3,3,3)": 141
+   },
+   "plane_ladder": [
+    {
+     "k": 1,
+     "common_degree6_dim": 434,
+     "status": "ok",
+     "rank_bound": 19,
+     "sum_of_single_bounds": 19
+    },
+    {
+     "k": 1,
+     "common_degree6_dim": 413,
+     "status": "ok",
+     "rank_bound": 32,
+     "sum_of_single_bounds": 32
+    },
+    {
+     "k": 4,
+     "common_degree6_dim": 350,
+     "status": "ok",
+     "rank_bound": 76,
+     "sum_of_single_bounds": 76
+    },
+    {
+     "k": 8,
+     "common_degree6_dim": 238,
+     "status": "ok",
+     "rank_bound": 152,
+     "sum_of_single_bounds": 152
+    },
+    {
+     "k": 12,
+     "common_degree6_dim": 126,
+     "status": "ok",
+     "rank_bound": 228,
+     "sum_of_single_bounds": 228
+    },
+    {
+     "k": 14,
+     "common_degree6_dim": 70,
+     "status": "ok",
+     "rank_bound": 266,
+     "sum_of_single_bounds": 266
+    },
+    {
+     "k": 15,
+     "common_degree6_dim": 42,
+     "status": "ok",
+     "rank_bound": 285,
+     "sum_of_single_bounds": 285
+    },
+    {
+     "k": 16,
+     "common_degree6_dim": 14,
+     "status": "ok",
+     "rank_bound": 304,
+     "sum_of_single_bounds": 304
+    },
+    {
+     "k": 17,
+     "common_degree6_dim": 0,
+     "status": "empty_common_system",
+     "rank_bound": null,
+     "sum_of_single_bounds": null
+    }
+   ],
+   "planes16": {
+    "atoms": 16,
+    "common_degree6_dim": 14,
+    "measured_hessian_rank": 304,
+    "build_seconds": 897.5
+   },
+   "planes17": "empty common degree 6 system, so sixteen is the end of the family",
+   "blind_fingerprint": {
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 6,
+     "6": 158
+    },
+    "hessian_rank": 304,
+    "anchor_degree": 5,
+    "anchor_dim": 6,
+    "hilbert_of_quotient": {
+     "0": 1,
+     "1": 6,
+     "2": 21,
+     "3": 56,
+     "4": 126,
+     "5": 246,
+     "6": 304
+    }
+   },
+   "blind_recovery": "not achieved, and the exact obstruction is measured: Ann(P)_5 equals Jac(F)_5 exactly, six dimensions computable from F alone, and the structured part of the 158 dimensional Ann(P)_6 is the 14 dimensional common sextic system"
+  },
+  "frontier_1_item_3_ciplusres_minrank": {
+   "tier": "T3",
+   "result": "not closed; the step is given an exact algebraic statement",
+   "fingerprint": {
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 1,
+     "4": 17,
+     "5": 88,
+     "6": 270
+    },
+    "hessian_rank": 192,
+    "anchor_degree": 3,
+    "anchor_dim": 1,
+    "hilbert_of_quotient": {
+     "0": 1,
+     "1": 6,
+     "2": 21,
+     "3": 55,
+     "4": 109,
+     "5": 164,
+     "6": 192
+    }
+   },
+   "tau_random_quadrics": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tau_on_222_generators": [
+    2,
+    2,
+    2
+   ],
+   "tau_on_223_quadric_generators": [
+    3,
+    3
+   ],
+   "solution_locus": "P^2 disjoint union P^1 inside P(S_2) = P^20, cut by corank 1 of a 109 x 21 matrix pencil in 21 variables",
+   "why_the_cone_linearization_does_not_transfer": {
+    "k122_k5": {
+     "space_dim": 16,
+     "minor_equations": 315,
+     "sym2_unknowns": 136,
+     "solution_space_dim": 1,
+     "verdict": "overdetermined, closes"
+    },
+    "ciplusres": {
+     "space_dim": 332,
+     "minor_equations": 44100,
+     "sym2_unknowns": 55278,
+     "smallest_reachable_after_generic_cuts": 329,
+     "threshold_needed": 296,
+     "verdict": "underdetermined, fails"
+    }
+   },
+   "stale_dim": 6,
+   "projected_anchor_dim": 11,
+   "full_quadratic_syzygy_dim": 96
+  },
+  "frontier_2_item_2_three_atom_Q_lift": {
+   "tier": "T1",
+   "result": "exact characteristic zero blind recovery of three (2,2,2) atoms, closed on two independent fixtures",
+   "change_required": "the Wave 3b partner pencil drew its two pencil members with rng.integers(1, p, ...), which is prime dependent; w3c.fixed_pencil_coeffs draws them once over Z",
+   "instances": {
+    "q3atom_222x3": {
+     "fixture": {
+      "F_height": 516,
+      "P_height": 60319779629163,
+      "trilinear_nonzero_terms": 23,
+      "planted_weights": [
+       "2",
+       "-3",
+       "5"
+      ]
+     },
+     "status": "ok",
+     "primes": [
+      65521,
+      65519,
+      65497
+     ],
+     "check_prime": 65479,
+     "check_prime_agrees": true,
+     "pivot_tuples_per_prime": {
+      "65521": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        4
+       ],
+       [
+        0,
+        2,
+        4
+       ]
+      ],
+      "65519": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        4
+       ],
+       [
+        0,
+        2,
+        4
+       ]
+      ],
+      "65497": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        4
+       ],
+       [
+        0,
+        2,
+        4
+       ]
+      ]
+     },
+     "hessian_rank_per_prime": {
+      "65521": 273,
+      "65519": 273,
+      "65497": 273
+     },
+     "mf_identity_over_Q": true,
+     "class_identity_over_Q": true,
+     "weights_over_Q": [
+      "2",
+      "-3",
+      "5"
+     ],
+     "ideal_match_over_Q": true,
+     "kernel": {
+      "251": {
+       "status": "PASS",
+       "total_rank": 12,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "1009": {
+       "status": "PASS",
+       "total_rank": 12,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      }
+     },
+     "seconds": 36.8
+    },
+    "q3atom2_222x3": {
+     "fixture": {
+      "F_height": 187,
+      "P_height": 271630118675,
+      "trilinear_nonzero_terms": 16,
+      "planted_weights": [
+       "1",
+       "4",
+       "-2"
+      ]
+     },
+     "status": "ok",
+     "primes": [
+      65521,
+      65519,
+      65497
+     ],
+     "check_prime": 65479,
+     "check_prime_agrees": true,
+     "pivot_tuples_per_prime": {
+      "65521": [
+       [
+        0,
+        1,
+        3
+       ],
+       [
+        0,
+        2,
+        4
+       ],
+       [
+        1,
+        2,
+        7
+       ]
+      ],
+      "65519": [
+       [
+        0,
+        1,
+        3
+       ],
+       [
+        0,
+        2,
+        4
+       ],
+       [
+        1,
+        2,
+        7
+       ]
+      ],
+      "65497": [
+       [
+        0,
+        1,
+        3
+       ],
+       [
+        0,
+        2,
+        4
+       ],
+       [
+        1,
+        2,
+        7
+       ]
+      ]
+     },
+     "hessian_rank_per_prime": {
+      "65521": 273,
+      "65519": 273,
+      "65497": 273
+     },
+     "mf_identity_over_Q": true,
+     "class_identity_over_Q": true,
+     "weights_over_Q": [
+      "4",
+      "-2",
+      "1"
+     ],
+     "ideal_match_over_Q": true,
+     "kernel": {
+      "251": {
+       "status": "PASS",
+       "total_rank": 12,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "1009": {
+       "status": "PASS",
+       "total_rank": 12,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      }
+     },
+     "seconds": 55.6
+    }
+   }
+  },
+  "frontier_2_item_1_quartic_commutant_wiring": {
+   "tier": "T1 for the wiring, T3 for the finding",
+   "result": "the commutant encoding is wired through and is required; the lift does not close because the certified answer is not unique",
+   "wiring": [
+    "anchor re-coordinatization replaced by multi.fixed_bases, integer matrices drawn once over Z, with the basis index scanned rather than randomized",
+    "the unordered pair of support planes replaced by the two dimensional commutant algebra span(I, e), which the swap e -> I - e fixes",
+    "primes at which the support rank drop scan returns no point are skipped",
+    "the Wave 3b colon certificate {q in S_2 : q F_1 in (w)_8} is required before a candidate is accepted"
+   ],
+   "commutant_is_necessary": "measured: at every good prime the two support planes share the reduced row echelon pivot tuple [0, 1, 2], so the pivot ordering that fixes the order of the nets in the three atom lift cannot distinguish them",
+   "good_primes": "251, 241, 229, 227, 223, 197, 193, 191 certify; 239, 233, 211, 199 are skipped because the support rank drop scan returns no point",
+   "hessian_rank_at_every_good_prime": 182,
+   "why_the_lift_fails": {
+    "reconstruction": "rational reconstruction of the net space fails identically at two primes and at eleven, which is an object mismatch and not a height problem",
+    "transversality": "the certified six dimensional net space meets the planted span(u) + span(u') in dimension zero, joint rank 12 out of 6 plus 6, at all of p = 251, 241, 229, 227, 223, 197",
+    "still_a_valid_solution": "for both of its support planes the residual generators have degrees [4,4,4], the colon certificate passes, the Eisenbud construction gives raw rank 7 reducing to 6 with entry degrees {2,4}, A B = B A = F_1 I_6 holds exactly modulo p, and the independent kernel returns PASS with total_rank 6 and r12_mismatches 0, at c_scale 126 modulo 251 and 121 modulo 241, both of which are 1/2",
+    "family_size": "ten fixed integer bases at p = 251 certify four distinct net spaces, every one transverse to the planted span and none equal to it"
+   },
+   "hypothesis_ruled_out": "that the Wave 3b certificate chain, a six dimensional linkage plane plus two support planes plus the colon space, determines the net space uniquely",
+   "cost_note": "the support rank drop step evaluates an interpolated minor on a whole p^3 chart grid, 1.6e7 points at p = 251 and 2.8e14 at p = 65521, so the cascade is affordable only at primes of a few hundred",
+   "detail": {
+    "primes_offered": [
+     251,
+     241,
+     239,
+     233,
+     229,
+     227,
+     223,
+     211,
+     199,
+     197,
+     193,
+     191
+    ],
+    "per_prime": {
+     "251": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "241": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "239": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "error": "no certified rank 6 net space at this prime"
+     },
+     "233": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "error": "no certified rank 6 net space at this prime"
+     },
+     "229": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "227": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "223": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "211": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "error": "no certified rank 6 net space at this prime"
+     },
+     "199": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "error": "no certified rank 6 net space at this prime"
+     },
+     "197": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "14": 1,
+        "15": 13
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "193": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     },
+     "191": {
+      "annihilator_dims": {
+       "1": 0,
+       "2": 0,
+       "3": 0,
+       "4": 15,
+       "5": 90,
+       "6": 280
+      },
+      "hessian_rank": 182,
+      "anchor_degree": 4,
+      "anchor_dim": 15,
+      "syzygies": {
+       "dim": 35,
+       "rank_profile": {
+        "6": 1,
+        "12": 20,
+        "15": 14
+       },
+       "basis_index": 2
+      },
+      "net_space_pivots": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "linkage_plane_dim": 6,
+      "support_rank_split": {
+       "generic_support_rank": [
+        5,
+        5,
+        5,
+        5
+       ],
+       "points_found": 2,
+       "distinct_nets": 2
+      },
+      "support_plane_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "residual_w_pivots": [
+       [
+        0,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        2
+       ]
+      ],
+      "colon_certified": true,
+      "minimal_syzygy_rank": 6
+     }
+    },
+    "basis_index": 2,
+    "primes": [
+     251,
+     241,
+     229,
+     227,
+     223,
+     197,
+     193,
+     191
+    ],
+    "primes_skipped": 4,
+    "net_space_lift": {
+     "error": "rational reconstruction failed"
+    },
+    "status": "rational reconstruction of the net space failed: {'error': 'rational reconstruction failed'}",
+    "basis_scan": [
+     {
+      "basis_index": 0,
+      "ok": false,
+      "error": "no certified rank 6 net space at this prime"
+     },
+     {
+      "basis_index": 1,
+      "ok": false,
+      "error": "no certified rank 6 net space at this prime"
+     },
+     {
+      "basis_index": 2,
+      "ok": true,
+      "error": null
+     }
+    ],
+    "total_seconds": 59.3
+   }
+  },
+  "negative_controls": {
+   "tier": "T1",
+   "result": "every planted fault is rejected: a corrupted block entry breaks the matrix factorization identity and the kernel refuses it, a random degree 12 target admits no weight vector, one atom alone against the five atom target fails, rotated weights give kernel FAIL, the cone mechanism on a random degree 5 subspace of the same dimension finds no cone at all, and the degree 5 syzygy cascade on a random target refuses before any block is built",
+   "detail": {
+    "N1_clean_block_mf": true,
+    "N1_corrupted_block_mf": false,
+    "N1_kernel_on_corrupted": "block 0 fails A B = B A = F I",
+    "N2_kernel_random_target": "no weight vector reproduces the target class",
+    "N3_random_anchor_cone": {
+     "kernel_dim": 0,
+     "image_rank": 42,
+     "sym_solution_dim": 0,
+     "rank_one_points": 0
+    },
+    "N4_kernel_single_atom": "no weight vector reproduces the target class",
+    "N5_kernel_rotated_weights": "FAIL",
+    "N6_mix4_random_target": "no rank 2 quadratic syzygy of the degree 5 anchor"
+   }
+  }
+ },
+ "artifacts": {
+  "report": "REPORT.md",
+  "verifier": "verify_wave3c_multiatom_and_qlift.py",
+  "generators": [
+   "gen_planes.py",
+   "gen_q3.py",
+   "gen_highrank.py"
+  ],
+  "new_modules": [
+   "scripts/deg5.py",
+   "scripts/ladder.py",
+   "scripts/w3c.py"
+  ]
+ },
+ "verifier_runs": {
+  "quick": {
+   "passed": 6,
+   "total": 6,
+   "seconds": 52.6,
+   "all_pass": true,
+   "checks": [
+    {
+     "id": "A1",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B1.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B2.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B3.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B4.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N3.k122_k5",
+     "tier": "T1",
+     "pass": true
+    }
+   ]
+  },
+  "full": {
+   "passed": 52,
+   "total": 52,
+   "seconds": 1423.5,
+   "all_pass": true,
+   "checks": [
+    {
+     "id": "A1",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B1.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B2.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B3.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B4.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N3.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.mix2_223_223",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B1.k122_k5b",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B2.k122_k5b",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B3.k122_k5b",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "B4.k122_k5b",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N3.k122_k5b",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "C1",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "C2",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "C3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "C4",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "C5",
+     "tier": "T2",
+     "pass": true
+    },
+    {
+     "id": "D1.tri3a_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.k122_k5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.mix4_222_122x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.mix3_222_222_122",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.k122_k3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.k122_k4",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.mix2_333_222",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.mix3_222_122_122",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.planes8",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "D1.planes16",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "E1",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "E2",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "E3",
+     "tier": "T2",
+     "pass": true
+    },
+    {
+     "id": "E4",
+     "tier": "T2",
+     "pass": true
+    },
+    {
+     "id": "F1",
+     "tier": "T3",
+     "pass": true
+    },
+    {
+     "id": "G1.q3atom_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G2.q3atom_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G3.q3atom_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G4.q3atom_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "Q6.q3atom_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G1.q3atom2_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G2.q3atom2_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G3.q3atom2_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "G4.q3atom2_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "Q6.q3atom2_222x3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "H1",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "H2",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "H3",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "H4",
+     "tier": "T3",
+     "pass": true
+    },
+    {
+     "id": "H5",
+     "tier": "T3",
+     "pass": true
+    },
+    {
+     "id": "H6",
+     "tier": "T3",
+     "pass": true
+    },
+    {
+     "id": "N2",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N4",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N5",
+     "tier": "T1",
+     "pass": true
+    },
+    {
+     "id": "N6",
+     "tier": "T1",
+     "pass": true
+    }
+   ]
+  }
+ },
+ "open_boundary": [
+  "surface a rank 5 member of the projected ciplusres syzygy module, equivalently one point of the P^2 disjoint union P^1 of the colon locus, without an oracle",
+  "solve mix3_222_222_122 at rank 237, where dim Ann(P)_5 = 43 exceeds the measured threshold 37 of the degree 5 syzygy mechanism",
+  "blind recovery of the sixteen plane configuration at rank 304",
+  "push rank(H_P) past about 313, which needs atoms that are not complete intersections",
+  "find a canonical condition that selects one member of the certified (4,4,4,6) family, without which no characteristic zero lift of that family can exist",
+  "lift the cone mechanism of the five atom cascade to Q"
+ ]
+}

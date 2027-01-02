@@ -1,0 +1,425 @@
+{
+ "mode": "full",
+ "checks": [
+  {
+   "id": "A1",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "hlab and blind_mf_eval_kernel built into .build_cache, Fermat sextic smooth = True",
+   "t": 5.2
+  },
+  {
+   "id": "B1.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "blind cone cascade: anchor dim 7, cone kernel dim 16, Sym^2 solution dim 1, 1 rank one point, Hessian rank 270, 5 atoms, status ok",
+   "t": 9.4
+  },
+  {
+   "id": "B2.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "A B = B A = F I_4 on all 5 recovered rank 4 blocks",
+   "t": 10.7
+  },
+  {
+   "id": "B3.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "independent C++20 kernel: PASS, total_rank 20, c_scale 1, r12_mismatches 0, weights [173, 171, 66, 210, 195]",
+   "t": 197.3
+  },
+  {
+   "id": "B4.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "every recovered ideal equals a planted one, permutation [4, 0, 3, 1, 2]",
+   "t": 197.4
+  },
+  {
+   "id": "N3.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, random degree 5 subspace of dimension 7: cone kernel dim 0, rank one points 0 (expected 0)",
+   "t": 198.6
+  },
+  {
+   "id": "D1.mix2_223_223",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 195 equals the measured Hessian rank 195; per atom contributions [106] over 2 atoms",
+   "t": 199.9
+  },
+  {
+   "id": "B1.k122_k5b",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "blind cone cascade: anchor dim 7, cone kernel dim 16, Sym^2 solution dim 1, 1 rank one point, Hessian rank 270, 5 atoms, status ok",
+   "t": 233.3
+  },
+  {
+   "id": "B2.k122_k5b",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "A B = B A = F I_4 on all 5 recovered rank 4 blocks",
+   "t": 234.4
+  },
+  {
+   "id": "B3.k122_k5b",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "independent C++20 kernel: PASS, total_rank 20, c_scale 1, r12_mismatches 0, weights [161, 197, 241, 36, 66]",
+   "t": 423.8
+  },
+  {
+   "id": "B4.k122_k5b",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "every recovered ideal equals a planted one, permutation [4, 3, 1, 2, 0]",
+   "t": 423.9
+  },
+  {
+   "id": "N3.k122_k5b",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, random degree 5 subspace of dimension 7: cone kernel dim 0, rank one points 0 (expected 0)",
+   "t": 425.3
+  },
+  {
+   "id": "C1",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "blind degree 5 syzygy cascade on mix4_222_122x3: anchor dim 21, syzygy module dim 3 rank profile {'2': 3}, quadric net dim 3, linear product degree 3, Hessian rank 254, status ok",
+   "t": 429.2
+  },
+  {
+   "id": "C2",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "A B = B A = F I_4 on all 4 blocks",
+   "t": 430.1
+  },
+  {
+   "id": "C3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "independent kernel: PASS, total_rank 16, c_scale 1, r12_mismatches 0",
+   "t": 579.5
+  },
+  {
+   "id": "C4",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "every recovered ideal equals a planted one, permutation [0, 3, 1, 2]",
+   "t": 579.5
+  },
+  {
+   "id": "C5",
+   "tier": "T2",
+   "pass": true,
+   "mode": "full",
+   "detail": "measured boundary on mix3_222_222_122: anchor dim 43, syzygy module dim 329 rank profile {'21': 329}, cascade refuses with status 'no rank 2 quadratic syzygy of the degree 5 anchor' (source 903 above target dim S_7 = 792)",
+   "t": 583.2
+  },
+  {
+   "id": "D1.tri3a_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 273 equals the measured Hessian rank 273; per atom contributions [92] over 3 atoms",
+   "t": 586.8
+  },
+  {
+   "id": "D1.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 270 equals the measured Hessian rank 270; per atom contributions [54] over 5 atoms",
+   "t": 593.5
+  },
+  {
+   "id": "D1.mix4_222_122x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 254 equals the measured Hessian rank 254; per atom contributions [54, 92] over 4 atoms",
+   "t": 597.1
+  },
+  {
+   "id": "D1.mix3_222_222_122",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 237 equals the measured Hessian rank 237; per atom contributions [54, 92] over 3 atoms",
+   "t": 599.8
+  },
+  {
+   "id": "D1.k122_k3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 162 equals the measured Hessian rank 162; per atom contributions [54] over 3 atoms",
+   "t": 602.2
+  },
+  {
+   "id": "D1.k122_k4",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 216 equals the measured Hessian rank 216; per atom contributions [54] over 4 atoms",
+   "t": 605.6
+  },
+  {
+   "id": "D1.mix2_333_222",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 198 equals the measured Hessian rank 198; per atom contributions [92, 141] over 2 atoms",
+   "t": 607.1
+  },
+  {
+   "id": "D1.mix3_222_122_122",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 200 equals the measured Hessian rank 200; per atom contributions [54, 92] over 3 atoms",
+   "t": 609.6
+  },
+  {
+   "id": "D1.planes8",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 152 equals the measured Hessian rank 152; per atom contributions [19] over 8 atoms",
+   "t": 619.4
+  },
+  {
+   "id": "D1.planes16",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "linkage pair closed form 304 equals the measured Hessian rank 304; per atom contributions [19] over 16 atoms",
+   "t": 639.3
+  },
+  {
+   "id": "E1",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "fixture: 16 disjoint planes, common degree 6 system dim 14, measured Hessian rank 304",
+   "t": 639.3
+  },
+  {
+   "id": "E2",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "re-measured blind: annihilator dims {1: 0, 2: 0, 3: 0, 4: 0, 5: 6, 6: 158}, Hessian rank 304",
+   "t": 640.6
+  },
+  {
+   "id": "E3",
+   "tier": "T2",
+   "pass": true,
+   "mode": "full",
+   "detail": "the degree 5 annihilator is exactly Jac(F)_5: dims 6 and 6, joint rank 6, so it carries no atom structure",
+   "t": 640.6
+  },
+  {
+   "id": "E4",
+   "tier": "T2",
+   "pass": true,
+   "mode": "full",
+   "detail": "the common degree 6 system has dimension 14 inside the 158 dimensional degree 6 annihilator: True",
+   "t": 649.6
+  },
+  {
+   "id": "F1",
+   "tier": "T3",
+   "pass": true,
+   "mode": "full",
+   "detail": "colon profile tau: [0, 0, 0, 0] on random quadrics, [2, 2, 2] on the (2,2,2) generators, [3, 3] on the (2,2,3) quadric generators; all 6 Segre products inside the anchor: True; planted net space dim 5; Hessian rank 192",
+   "t": 678.9
+  },
+  {
+   "id": "G1.q3atom_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "blind lift at [65521, 65519, 65497]: identical net pivot tuples [[0, 1, 2], [0, 1, 4], [0, 2, 4]], check prime 65479 agrees True, A B = B A = F I_4 over Q True, exact class identity True, status ok",
+   "t": 705.8
+  },
+  {
+   "id": "G2.q3atom_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "exact rational weights ['2', '-3', '5'] equal the planted ['2', '-3', '5'] as a multiset",
+   "t": 705.8
+  },
+  {
+   "id": "G3.q3atom_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "the three recovered nets equal the planted nets over Q, by canonical echelon form",
+   "t": 705.8
+  },
+  {
+   "id": "G4.q3atom_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "independent kernel on the rational blocks reduced at [251, 1009]: ['PASS', 'PASS'], total_rank [12, 12]",
+   "t": 765.8
+  },
+  {
+   "id": "Q6.q3atom_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault: one corrupted rational coefficient breaks A B = B A = F I_4 over Q",
+   "t": 766.6
+  },
+  {
+   "id": "G1.q3atom2_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "blind lift at [65521, 65519, 65497]: identical net pivot tuples [[0, 1, 3], [0, 2, 4], [1, 2, 7]], check prime 65479 agrees True, A B = B A = F I_4 over Q True, exact class identity True, status ok",
+   "t": 793.0
+  },
+  {
+   "id": "G2.q3atom2_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "exact rational weights ['4', '-2', '1'] equal the planted ['1', '4', '-2'] as a multiset",
+   "t": 793.0
+  },
+  {
+   "id": "G3.q3atom2_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "the three recovered nets equal the planted nets over Q, by canonical echelon form",
+   "t": 793.0
+  },
+  {
+   "id": "G4.q3atom2_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "independent kernel on the rational blocks reduced at [251, 1009]: ['PASS', 'PASS'], total_rank [12, 12]",
+   "t": 849.2
+  },
+  {
+   "id": "Q6.q3atom2_222x3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault: one corrupted rational coefficient breaks A B = B A = F I_4 over Q",
+   "t": 850.0
+  },
+  {
+   "id": "H1",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "prime independent quartic split at p = 251 with integer bases certifies at basis indices [2, 4, 5, 8] of 10",
+   "t": 899.0
+  },
+  {
+   "id": "H2",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "degree 4 anchor dim 15, Hessian rank 182, linkage plane dim 6, commutant algebra span(I, e) has dimension 2",
+   "t": 899.0
+  },
+  {
+   "id": "H3",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "the two support planes share the pivot tuple [0, 1, 2], so pivot ordering cannot order them and the commutant encoding is required",
+   "t": 899.0
+  },
+  {
+   "id": "H4",
+   "tier": "T3",
+   "pass": true,
+   "mode": "full",
+   "detail": "the certified six dimensional net space is transverse to the planted span(u) + span(u'): joint rank 12 out of 6 plus 6",
+   "t": 899.0
+  },
+  {
+   "id": "H5",
+   "tier": "T3",
+   "pass": true,
+   "mode": "full",
+   "detail": "that transverse answer is still a valid blind solution: reduced rank [6, 6], entry degrees [2, 4], A B = B A = F_1 I_6 [True, True], kernel ['PASS', 'PASS'] with c_scale [126, 126], which is 1/2 modulo 251",
+   "t": 992.6
+  },
+  {
+   "id": "H6",
+   "tier": "T3",
+   "pass": true,
+   "mode": "full",
+   "detail": "the certified answer is not unique: 4 distinct net spaces over 10 fixed integer bases at p = 251, so no rational representative exists to CRT and the lift cannot close on this family",
+   "t": 992.6
+  },
+  {
+   "id": "N2",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, random degree 12 target: no weight vector reproduces the target class",
+   "t": 1147.3
+  },
+  {
+   "id": "N4",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, one atom alone against the five atom target: no weight vector reproduces the target class",
+   "t": 1178.6
+  },
+  {
+   "id": "N5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, the five fitted weights rotated: FAIL",
+   "t": 1388.5
+  },
+  {
+   "id": "N6",
+   "tier": "T1",
+   "pass": true,
+   "mode": "full",
+   "detail": "planted fault, degree 5 syzygy cascade on a random target: 'no rank 2 quadratic syzygy of the degree 5 anchor'",
+   "t": 1423.5
+  }
+ ],
+ "passed": 52,
+ "total": 52,
+ "seconds": 1423.5,
+ "all_pass": true
+}

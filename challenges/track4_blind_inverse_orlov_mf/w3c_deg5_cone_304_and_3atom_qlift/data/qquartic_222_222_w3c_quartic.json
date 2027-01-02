@@ -1,0 +1,681 @@
+{
+ "primes_offered": [
+  251,
+  241,
+  239,
+  233,
+  229,
+  227,
+  223,
+  211,
+  199,
+  197,
+  193,
+  191
+ ],
+ "per_prime": {
+  "251": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "241": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "239": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "error": "no certified rank 6 net space at this prime"
+  },
+  "233": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "error": "no certified rank 6 net space at this prime"
+  },
+  "229": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "227": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "223": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "211": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "error": "no certified rank 6 net space at this prime"
+  },
+  "199": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "error": "no certified rank 6 net space at this prime"
+  },
+  "197": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "14": 1,
+     "15": 13
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "193": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  },
+  "191": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 15,
+    "5": 90,
+    "6": 280
+   },
+   "hessian_rank": 182,
+   "anchor_degree": 4,
+   "anchor_dim": 15,
+   "syzygies": {
+    "dim": 35,
+    "rank_profile": {
+     "6": 1,
+     "12": 20,
+     "15": 14
+    },
+    "basis_index": 2
+   },
+   "net_space_pivots": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "linkage_plane_dim": 6,
+   "support_rank_split": {
+    "generic_support_rank": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "points_found": 2,
+    "distinct_nets": 2
+   },
+   "support_plane_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "residual_w_pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "colon_certified": true,
+   "minimal_syzygy_rank": 6
+  }
+ },
+ "basis_index": 2,
+ "primes": [
+  251,
+  241,
+  229,
+  227,
+  223,
+  197,
+  193,
+  191
+ ],
+ "primes_skipped": 4,
+ "net_space_lift": {
+  "error": "rational reconstruction failed"
+ },
+ "status": "rational reconstruction of the net space failed: {'error': 'rational reconstruction failed'}",
+ "basis_scan": [
+  {
+   "basis_index": 0,
+   "ok": false,
+   "error": "no certified rank 6 net space at this prime"
+  },
+  {
+   "basis_index": 1,
+   "ok": false,
+   "error": "no certified rank 6 net space at this prime"
+  },
+  {
+   "basis_index": 2,
+   "ok": true,
+   "error": null
+  }
+ ],
+ "total_seconds": 59.3
+}

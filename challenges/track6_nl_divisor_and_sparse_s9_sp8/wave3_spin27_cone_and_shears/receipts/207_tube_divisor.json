@@ -1,0 +1,25 @@
+{
+  "polar": {
+    "tests": 6264,
+    "equalities": 52,
+    "missing_twist_faults": 6264
+  },
+  "cases": [
+    {
+      "d": 4,
+      "minimum": 4,
+      "threshold": 18,
+      "polar": 16,
+      "sufficient_twist": 3,
+      "tests": 303
+    },
+    {
+      "d": 16,
+      "minimum": 14,
+      "threshold": 66,
+      "polar": 56,
+      "sufficient_twist": 9,
+      "tests": 303
+    }
+  ]
+}

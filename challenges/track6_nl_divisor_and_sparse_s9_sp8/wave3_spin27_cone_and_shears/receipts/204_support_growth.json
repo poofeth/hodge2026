@@ -1,0 +1,15 @@
+{
+  "signs": {
+    "classes": 257,
+    "pairs": 66049,
+    "min": 560,
+    "max": 840,
+    "scaled_polar": 0,
+    "opposite": -700,
+    "normalization": "13! t^12"
+  },
+  "powers": {
+    "order_tests": 2970,
+    "dropped_power_faults": 495
+  }
+}

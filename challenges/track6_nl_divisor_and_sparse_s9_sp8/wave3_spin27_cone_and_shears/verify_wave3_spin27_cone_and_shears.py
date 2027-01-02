@@ -331,6 +331,20 @@ SUITES = [
     "verify_197_three_axes.py",
     "verify_198_dense_levels.py",
     "verify_199_second_interleave.py",
+    "verify_200_fixed_support.py",
+    "verify_201_surface_norms.py",
+    "verify_202_signed_surface.py",
+    "verify_203_quadratic_moments.py",
+    "verify_204_support_growth.py",
+    "verify_205_surface_tube.py",
+    "verify_206_rank_two_tube.py",
+    "verify_207_tube_divisor.py",
+    "verify_208_low_rank_hulls.py",
+    "verify_209_missing_pair.py",
+    "verify_210_effective_endpoint.py",
+    "verify_211_polar_line.py",
+    "verify_212_algebraic_field.py",
+    "verify_213_point_motion.py",
 ]
 
 
@@ -788,6 +802,48 @@ def verify_receipt_invariants() -> None:
     r199 = load_json("199_second_interleave.json")
     assert r199["polynomial"]["last_exponent"] == 131071 and r199["covers"] == 640
 
+    r200 = load_json("200_fixed_support.json")
+    assert r200["span"]["dimension"] == 256 and r200["elimination"]["pairs"] == 24
+
+    r201 = load_json("201_surface_norms.json")
+    assert r201["norm"]["modulus"] == 4913 and len(r201["cover"]) >= 4
+
+    r202 = load_json("202_signed_surface.json")
+    assert len(r202["signed"]) >= 4 and len(r202["faults"]) >= 1
+
+    r203 = load_json("203_quadratic_moments.json")
+    assert r203["rank"]["cases"] == 25 and r203["derivative"]["tests"] == 512
+
+    r204 = load_json("204_support_growth.json")
+    assert r204["signs"]["classes"] == 257 and r204["signs"]["pairs"] == 66049
+
+    r205 = load_json("205_surface_tube.json")
+    assert len(r205["layers"]) >= 2
+
+    r206 = load_json("206_rank_two_tube.json")
+    assert len(r206["cuts"]) >= 1
+
+    r207 = load_json("207_tube_divisor.json")
+    assert r207["polar"]["tests"] == 6264 and len(r207["cases"]) >= 2
+
+    r208 = load_json("208_low_rank_hulls.json")
+    assert r208["basis"] == 64 and len(r208["plane"]) == 6
+
+    r209 = load_json("209_missing_pair.json")
+    assert r209["kernel"]["cols"] == 6356 and r209["kernel"]["pivots"] == 6356
+
+    r210 = load_json("210_effective_endpoint.json")
+    assert r210["projections"]["threshold"] == 4 and r210["test"]["clifford_entries"] == 3136
+
+    r211 = load_json("211_polar_line.json")
+    assert r211["real_directions"] == 14 and r211["bounds"]["tests"] == 4000
+
+    r212 = load_json("212_algebraic_field.json")
+    assert r212["field"]["dimension"] == 136 and r212["powers"]["pic"] == 336
+
+    r213 = load_json("213_point_motion.json")
+    assert r213["motion"]["cases"] == 539 and r213["motion"]["nonzero_cross_terms_outside_I"] == 360
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -814,7 +870,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_198_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_212_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

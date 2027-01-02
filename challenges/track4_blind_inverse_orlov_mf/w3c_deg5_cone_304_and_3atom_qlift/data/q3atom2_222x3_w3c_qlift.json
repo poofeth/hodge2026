@@ -1,0 +1,239 @@
+{
+ "primes": [
+  65521,
+  65519,
+  65497
+ ],
+ "k": 3,
+ "per_prime": {
+  "65521": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 9,
+    "5": 54,
+    "6": 189
+   },
+   "hessian_rank": 273,
+   "anchor_degree": 4,
+   "anchor_dim": 9,
+   "partner_pencil": {
+    "syzygy_dim": 2,
+    "pencil_roots": {
+     "9999": 3,
+     "41444": 3,
+     "42072": 3
+    },
+    "pencil_cofactor_degree": 0,
+    "left_kernel_dims": [
+     3,
+     3,
+     3
+    ],
+    "rank_at_roots": [
+     6,
+     6,
+     6
+    ],
+    "error": null
+   },
+   "pivots": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     7
+    ]
+   ]
+  },
+  "65519": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 9,
+    "5": 54,
+    "6": 189
+   },
+   "hessian_rank": 273,
+   "anchor_degree": 4,
+   "anchor_dim": 9,
+   "partner_pencil": {
+    "syzygy_dim": 2,
+    "pencil_roots": {
+     "6985": 3,
+     "37243": 3,
+     "45211": 3
+    },
+    "pencil_cofactor_degree": 0,
+    "left_kernel_dims": [
+     3,
+     3,
+     3
+    ],
+    "rank_at_roots": [
+     6,
+     6,
+     6
+    ],
+    "error": null
+   },
+   "pivots": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     7
+    ]
+   ]
+  },
+  "65497": {
+   "annihilator_dims": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 9,
+    "5": 54,
+    "6": 189
+   },
+   "hessian_rank": 273,
+   "anchor_degree": 4,
+   "anchor_dim": 9,
+   "partner_pencil": {
+    "syzygy_dim": 2,
+    "pencil_roots": {
+     "19305": 3,
+     "33981": 3,
+     "52718": 3
+    },
+    "pencil_cofactor_degree": 0,
+    "left_kernel_dims": [
+     3,
+     3,
+     3
+    ],
+    "rank_at_roots": [
+     6,
+     6,
+     6
+    ],
+    "error": null
+   },
+   "pivots": [
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     7
+    ]
+   ]
+  }
+ },
+ "net1_lift": {
+  "pivots": [
+   0,
+   1,
+   3
+  ],
+  "shape": [
+   3,
+   21
+  ]
+ },
+ "net2_lift": {
+  "pivots": [
+   0,
+   2,
+   4
+  ],
+  "shape": [
+   3,
+   21
+  ]
+ },
+ "net3_lift": {
+  "pivots": [
+   1,
+   2,
+   7
+  ],
+  "shape": [
+   3,
+   21
+  ]
+ },
+ "check_prime": 65479,
+ "check_prime_info": {
+  "pivots": [
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    2,
+    4
+   ],
+   [
+    1,
+    2,
+    7
+   ]
+  ],
+  "hessian_rank": 273
+ },
+ "check_prime_agrees": true,
+ "mf_identity_over_Q": true,
+ "weights_over_Q": [
+  "4",
+  "-2",
+  "1"
+ ],
+ "class_identity_over_Q": true,
+ "status": "ok",
+ "total_seconds": 55.6,
+ "kernel": {
+  "251": {
+   "status": "PASS",
+   "total_rank": 12,
+   "c_scale": 1,
+   "r12_mismatches": 0
+  },
+  "1009": {
+   "status": "PASS",
+   "total_rank": 12,
+   "c_scale": 1,
+   "r12_mismatches": 0
+  }
+ },
+ "ideal_match_over_Q": true
+}

@@ -1,0 +1,29 @@
+{
+ "tag": "planes16",
+ "fingerprint": {
+  "annihilator_dims": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 6,
+   "6": 158
+  },
+  "hessian_rank": 304,
+  "anchor_degree": 5,
+  "anchor_dim": 6,
+  "hilbert_of_quotient": {
+   "0": 1,
+   "1": 6,
+   "2": 21,
+   "3": 56,
+   "4": 126,
+   "5": 246,
+   "6": 304
+  }
+ },
+ "common_degree6_dim": 14,
+ "common_system_inside_a6": true,
+ "atoms": 16,
+ "measured_hessian_rank": 304
+}

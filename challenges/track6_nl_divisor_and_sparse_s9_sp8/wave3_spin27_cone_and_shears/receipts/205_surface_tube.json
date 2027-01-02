@@ -1,0 +1,58 @@
+{
+  "layers": [
+    {
+      "d": 4,
+      "p": 2,
+      "vanish": [
+        2,
+        3
+      ],
+      "curve_fault": 4,
+      "exceptional": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "full_order_6": 2002
+    },
+    {
+      "d": 16,
+      "p": 14,
+      "vanish": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "curve_fault": 16,
+      "exceptional": [
+        1,
+        14,
+        105,
+        560,
+        2380
+      ],
+      "full_order_6": 65780
+    }
+  ],
+  "cofinal": {
+    "tests": 28900,
+    "one_short": 289
+  },
+  "lost": {
+    "degree": 0,
+    "squared_norm": "48/13"
+  }
+}

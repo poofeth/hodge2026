@@ -1,0 +1,36 @@
+{
+  "signed": [
+    {
+      "t": 0,
+      "rank": 2,
+      "max_tail": 2,
+      "length": 7
+    },
+    {
+      "t": 1,
+      "rank": 4,
+      "max_tail": 3,
+      "length": 7
+    },
+    {
+      "t": 2,
+      "rank": 4,
+      "max_tail": 3,
+      "length": 7
+    },
+    {
+      "t": 5,
+      "rank": 4,
+      "max_tail": 3,
+      "length": 7
+    }
+  ],
+  "faults": {
+    "tail_faults": [
+      5,
+      5
+    ],
+    "linear_false_positive_rank": 20,
+    "quadratic_tail": 7
+  }
+}

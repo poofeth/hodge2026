@@ -1,0 +1,57 @@
+{
+ "mode": "quick",
+ "checks": [
+  {
+   "id": "A1",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "hlab and blind_mf_eval_kernel built into .build_cache, Fermat sextic smooth = True",
+   "t": 9.2
+  },
+  {
+   "id": "B1.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "blind cone cascade: anchor dim 7, cone kernel dim 16, Sym^2 solution dim 1, 1 rank one point, Hessian rank 270, 5 atoms, status ok",
+   "t": 16.9
+  },
+  {
+   "id": "B2.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "A B = B A = F I_4 on all 5 recovered rank 4 blocks",
+   "t": 18.0
+  },
+  {
+   "id": "B3.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "independent C++20 kernel: PASS, total_rank 20, c_scale 1, r12_mismatches 0, weights [173, 171, 66, 210, 195]",
+   "t": 51.2
+  },
+  {
+   "id": "B4.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "every recovered ideal equals a planted one, permutation [4, 0, 3, 1, 2]",
+   "t": 51.3
+  },
+  {
+   "id": "N3.k122_k5",
+   "tier": "T1",
+   "pass": true,
+   "mode": "quick",
+   "detail": "planted fault, random degree 5 subspace of dimension 7: cone kernel dim 0, rank one points 0 (expected 0)",
+   "t": 52.6
+  }
+ ],
+ "passed": 6,
+ "total": 6,
+ "seconds": 52.6,
+ "all_pass": true
+}

@@ -1,0 +1,15 @@
+{
+  "log": {
+    "denominator": 12,
+    "omitted_mixed": "-1/4"
+  },
+  "span": {
+    "dimension": 256,
+    "tests": 768
+  },
+  "elimination": {
+    "tests": 1536,
+    "pairs": 24,
+    "missing_unit": 1000
+  }
+}

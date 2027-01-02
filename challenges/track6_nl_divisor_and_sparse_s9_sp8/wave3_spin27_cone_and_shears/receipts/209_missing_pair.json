@@ -1,0 +1,28 @@
+{
+  "kernel": {
+    "cols": 6356,
+    "rows": 17920,
+    "pivots": 6356,
+    "prime": 101,
+    "zero_columns_after_loss": 35
+  },
+  "color": {
+    "gram": [
+      [
+        1,
+        48
+      ],
+      [
+        48,
+        4032
+      ]
+    ],
+    "det_at_three": -288,
+    "dropped_normal": 36
+  },
+  "line": [
+    135,
+    204,
+    287
+  ]
+}

@@ -265,7 +265,34 @@ with a nonflat factor present. The constant term may be nonzero. [A minimizing c
 
 For a fourfold monad assume it extends at the center to the product, with first self-Ext surjective and second self-Ext injective under restriction. Suppose its central terms are filtered in decreasing order by polar twists of hyperholomorphic stable bundles. [The split version](POLAR_LEVELS.md) already forces an individual corrected stable solution at first order when each level splits. [The extension version](FILTERED_LEVELS.md) gives a full stable solution if the output maximal slope stays bounded at arbitrarily high orders. **No bound on the ranks of the terms is needed for this implication.** Strong Artin approximation retains the actual center of each sufficiently high bounded lift, so its particular presentation can be tested to any finite order. Neither the polar filtrations nor the Ext comparison have been proved for arbitrary rank-five lifts.
 
-## 11. Reproduction and limits of the checks
+## 11. Reducing the bound to rank two near one surface
+
+The [surface neighborhood argument](SURFACE_TUBE.md) now reduces the ordinary problem to line subsheaves on **one fixed surface**. This applies either to the fourfold or to the sixteenfold. Take \(d-2\) sufficiently ample cuts to a smooth surface \(S\). Keep the first normal derivatives of the transition functions, since the ordinary degree on \(S\) forgets the primitive class.
+
+At every joined order there is a [rank-two bundle](RANK_TWO_TUBE.md) of exact integral class \(2+y_h\) on a neighborhood of \(S\). This replaces a global rank-five or rank-17 bundle while allowing arbitrary failure in codimension at least three. A bounded version on successively thicker neighborhoods, even just on the point jets and allowing one fixed positive multiplier, is equivalent to the ordinary class criterion of [the Gaussian projection](GAUSSIAN_PROJECTOR.md). The proof recovers a formal bundle, then blows up the relative surface. The exceptional divisor is ample relative to the projective space of the normal directions. [SGA 2, Expose XII, Theorem 3.1](https://arxiv.org/pdf/math/0511279#page=125) applies since the divisor fibers have depth two. Pushforward recovers the specified normal derivatives.
+
+For the explicit rank-two bundles the normalized maximal slopes in units of \(H\) are \(4a\) and \(14a\), respectively, with \(a\) a sufficiently large input twist at that order. [A single polar quotient](TUBE_DIVISOR.md) on any polar divisor cannot bound this construction as \(a\) grows. Preserving the second character forces the divisor degree to be four times the exponent of the quotient line. Either the original line remains or the divisor map extends and gives another positive line. A quotient given only on the test curve without the polar condition must have divisor degree at least \(18a-o(a)\) or \(66a-o(a)\) under the indicated choice of scales.
+
+On the **product**, there is also a bound independent of construction. For central second character \(bZ\), the maximal surface slope in units of \(\theta\) at all sufficiently high orders satisfies
+\[
+                       \boxed{\ \mu_{\max}\ge \lfloor2\sqrt b\rfloor+1.\ }
+\]
+In fact [a polar line of at least that degree](POLAR_LINE.md), up to flat twist, maps nontrivially to each sufficiently high member of every bounded sequence. Two facts enter here.
+
+* No [semistable reflexive sheaf of rank at most three](LOW_RANK_HULLS.md) on the marked product has zero first class and second character \(bZ,\ b>0\). Higher characters are unrestricted. The proof uses normal translations on a smooth subtorus avoiding the singularities. For rank three, [the restricted obstruction kernel](MISSING_PAIR.md) still has 6,356 pivots. The surviving pairing has determinant \(-288b^2\).
+* The effective class \(m^2\theta^2-bZ\) requires \(m^2\ge4b\). The [endpoint](EFFECTIVE_ENDPOINT.md) is attained by three types of Gaussian subtori but is impossible on a simple period. All conormals at equality miss a common open set of covectors. That would give a nonzero invariant form vanishing on a curve generating the simple variety.
+
+[Checks 205](receipts/205_surface_tube.json), [206](receipts/206_rank_two_tube.json), [207](receipts/207_tube_divisor.json), [208](receipts/208_low_rank_hulls.json), [209](receipts/209_missing_pair.json), [210](receipts/210_effective_endpoint.json) and [211](receipts/211_polar_line.json) test these calculations. The uniform lower bound is finite. It does not imply divergence for all representatives, or transfer unchanged to rank five on the fourfold.
+
+## 12. What must grow if support is fixed
+
+There is a separate criterion by surface cycles on the fourfold. [Positive flat sheaves](SURFACE_NORMS.md) on the point jets suffice with just a fixed surface class \(aZ+c\theta^2,\ a\ne0\). There is no need to bound the genus or smaller embedded sets. [Signed perfect complexes](SIGNED_SURFACE.md) work too, provided the **sum** of the positive and negative lengths at generic surface points, weighted by degree, stays bounded. A projection to the plane records traces of monomials. Over the limiting function field, rationality of the determinant series of [one generic quadratic](QUADRATIC_MOMENTS.md) recovers the entire signed configuration with integral weights. The ordered finite cover gives the ordinary class.
+
+After one fixed multiplier the tower can be represented by [compatible supported classes](FIXED_SUPPORT.md) on a single union of smooth surfaces. Even their signed central multiplicities are fixed. Yet the [support obstruction](SUPPORT_GROWTH.md) can force their absolute lengths to tend to infinity. Take all the defining ample classes close to a common nonpolar class. Every surface in the union has strictly positive pairing with \(\theta(T_2-T_1)\) for the two indicated elliptic factors. The pairing vanishes on every ordinary lift. Finite rank of the monomial matrix would produce a nonempty effective specialization in that union, a contradiction. The obstruction depends on the imposed support, so it cannot rule out a bounded construction with moving supports.
+
+[Checks 200](receipts/200_fixed_support.json), [201](receipts/201_surface_norms.json), [202](receipts/202_signed_surface.json), [203](receipts/203_quadratic_moments.json) and [204](receipts/204_support_growth.json) include the congruence and moment calculations, a false positive with linear tests alone, and all 66,049 ordered products in an explicit separating family.
+
+## 13. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

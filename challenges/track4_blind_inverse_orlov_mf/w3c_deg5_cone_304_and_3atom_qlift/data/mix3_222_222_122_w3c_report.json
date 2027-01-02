@@ -1,0 +1,34 @@
+{
+ "p": 251,
+ "mode": "mix_deg5_syzygy",
+ "annihilator_dims": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 43,
+  "6": 225
+ },
+ "hessian_rank": 237,
+ "anchor_degree": 5,
+ "anchor_dim": 43,
+ "hilbert_of_quotient": {
+  "0": 1,
+  "1": 6,
+  "2": 21,
+  "3": 56,
+  "4": 126,
+  "5": 209,
+  "6": 237
+ },
+ "annihilator_seconds": 1.6,
+ "deg5_syzygies": {
+  "dim": 329,
+  "rank_profile": {
+   "21": 329
+  },
+  "seconds": 2.7,
+  "rank2_count": 0
+ },
+ "status": "no rank 2 quadratic syzygy of the degree 5 anchor"
+}

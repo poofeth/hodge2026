@@ -18,6 +18,7 @@
 #include <cstdio>
 #include <cstring>
 #include <chrono>
+#include <functional>
 #include <string>
 #include <map>
 #include <set>

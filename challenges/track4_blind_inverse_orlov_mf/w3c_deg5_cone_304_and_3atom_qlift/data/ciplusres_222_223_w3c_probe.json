@@ -1,0 +1,37 @@
+{
+ "tag": "ciplusres_222_223",
+ "p": 251,
+ "fingerprint": {
+  "annihilator_dims": {
+   "1": 0,
+   "2": 0,
+   "3": 1,
+   "4": 17,
+   "5": 88,
+   "6": 270
+  },
+  "hessian_rank": 192,
+  "anchor_degree": 3,
+  "anchor_dim": 1,
+  "hilbert_of_quotient": {
+   "0": 1,
+   "1": 6,
+   "2": 21,
+   "3": 55,
+   "4": 109,
+   "5": 164,
+   "6": 192
+  }
+ },
+ "tau_random": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stale_dim": 6,
+ "projected_anchor_dim": 11,
+ "syzygy_dim_full": 96
+}

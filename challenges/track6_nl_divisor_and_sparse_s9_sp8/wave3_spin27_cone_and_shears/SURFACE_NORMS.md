@@ -1,0 +1,153 @@
+# A surface degree alone suffices for the positive problem
+
+Write \(A=\mathbb C[[t_0,\ldots,t_6]]\), \(A_h=A/\mathfrak m^h\),
+\(X_h=\mathcal X_{A_h}\), and \(X=\mathcal X_{\mathbb C}\) for the fixed
+family of fourfolds of [the tower](TOWER.md). Fix any relative very ample
+embedding with hyperplane \(H\), a power of the polar line. The following
+conditions are equivalent.
+
+1. [The ordinary class criterion](GAUSSIAN_PROJECTOR.md) holds. In
+   particular one obtains a rank-five bundle with the exact integral
+   point-jet classes \(5+m y_h^0|_{X_h}\) at every order for one fixed \(m>0\).
+2. At arbitrarily high orders there exist coherent sheaves on \(X_h\),
+   flat over \(A_h\), supported in dimension at most two, with **bounded
+   central surface degree** and central surface class
+   \(aZ|_X+c\theta^2|_X\) for fixed \(a\ne 0,c\).
+3. At arbitrarily high orders there exist flat families \(F\) of rank-one
+   torsion-free sheaves on \(X_h\) with
+   \[
+       c_1(F_0)^2/2-\operatorname{ch}_2(F_0)=aZ|_X+c\theta^2|_X
+   \]
+   for fixed \(a\ne0,c\).
+
+Here the surface class includes ordinary lengths at generic points of
+surfaces in the central fiber. The degree is its pairing with \(H^2\),
+so a fixed class already fixes the degree. The two constants can differ
+between conditions. No bound on the determinant, genus, embedded curves
+or points, Hilbert polynomial or generating twist of those sheaves is
+required. The argument also works with the central class chosen from any
+fixed finite list.
+
+## Rank one
+
+From the first condition take the rank-five bundle on \(\mathcal X_A\).
+Use a sufficiently large fixed twist \(kH\) and four general sections.
+On the center these have rank four off codimension at least two, by
+generation and the codimension of rank drop. Their cokernel is
+torsion-free by the resolution of length one and the depth bound at
+codimension at least two. On the jets the maps are injective with flat
+cokernel by the flatness criterion over an Artin local ring. Its displayed
+class in condition 3 is
+\(10 k^2 H^2-m b Z|_X\), by the formula for the second Chern class.
+
+For condition 3 take the determinant of the perfect sheaf \(F\). Perfection
+follows by resolving locally and lifting the last free syzygy of the
+central resolution by flatness and Nakayama. Off codimension at least two,
+\(F\) is a line and agrees with its determinant. The map from \(F\) to
+this determinant extends by depth of the target, using the same extension
+of functions as in [the support argument](FIXED_SUPPORT.md). Its central
+reduction is injective since the source is torsion-free. The cokernel is
+therefore flat over \(A_h\). It is supported in dimension at most two,
+with central character in degree two given by the displayed difference.
+This proves condition 2.
+
+## Retaining only the cycle
+
+Here is a direct proof from condition 2. It explains how little of a sheaf
+needs to be retained in the signed version below. Fix an unbounded sequence
+of orders and choose a common linear projection to \(\mathbb P^2\) whose
+center misses all their central supports. This is possible since a countable
+union of proper closed subsets cannot exhaust the Grassmannian over
+\(\mathbb C\). The complement of the projection center is the total space
+of \(V=\mathcal O(1)^{N-2}\) over \(\mathbb P^2\), for ambient projective
+dimension \(N\). Write \(X'\) for the intersection with that complement,
+a closed subscheme of the vector bundle over the base. Projection \(p\)
+is affine there and finite on each support by properness.
+
+For a sheaf \(M_h\) in condition 2, \(p_*M_h\) is perfect on
+\(\mathbb P^2_{A_h}\) by flatness over \(A_h\) and smoothness of the
+reduction. At the generic point of the reduced plane it is free of rank
+\(D\), the degree of the central surface cycle. Write \(z_j\) for the fiber
+coordinates of weight one. Each power sum
+\[
+        s_\alpha=\operatorname{Tr}\big(z^\alpha:p_*M_h
+                        \longrightarrow (p_*M_h)(|\alpha|)\big)
+              \in H^0(\mathbb P^2_{A_h},\mathcal O(|\alpha|))
+\]
+is a homogeneous polynomial. The trace used here is the perfect complex
+trace, computed by alternating traces of local free resolutions.
+These polynomials give a section over the plane in the relative symmetric
+product of \(D\) copies of \(X'\) over the plane. The assertion includes
+the nilpotent coefficients.
+
+In fact on the generic Artin ring the commuting matrices give the norm
+of every function \(f\) by the determinant of its action. This defines a
+homomorphism from symmetric tensors of order \(D\) on the coordinate
+algebra to that ring. Polarize the homogeneous determinant polynomial,
+with \(f^{\otimes D}\) going to \(\det(f)\). Pure powers span symmetric
+tensors in characteristic zero, and multiplicativity follows on pure
+powers. Taking the linear coefficient for \(1+u f\) gives the ordinary
+trace for the sum of \(f\) on the factors.
+
+The invariant algebra on the affine space is generated by sums of
+monomials of degrees at most \(D\). To see this, products of sums give
+all distinct-slot sums by induction subtracting repeated slots. Newton
+identities on an arbitrary linear form and polarization then give the
+degree bound. On a closed subscheme the invariants are a quotient by
+averaging over permutations. Hence the polynomials \(s_\alpha\) of these
+bounded degrees give the section everywhere. All the relations hold
+generically and extend by injectivity of localization of a polynomial
+ring over \(A_h\) at the generic point of the reduced plane. Indeed filter
+by powers of \(\mathfrak m\). On each graded piece this is ordinary
+localization of a free module over a domain.
+
+The sections just obtained satisfy finitely many polynomial equations
+over \(A\) in finitely many coefficients. On each standard chart of the
+plane, substitute the polynomials for the finitely many invariant
+generators into defining equations of the symmetric product. Equate
+coefficients in the two affine coordinates. The prescribed homogeneities
+ensure gluing. By [strong approximation as used for monads](FILTERED_LEVELS.md)
+there is such a section over \(A\) with the same center as one of the
+actual sections at a sufficiently high order.
+
+## Returning to a class on the fourfold
+
+For clarity, let the base now be \(\operatorname{Spec} A\), or a smooth
+complex parameter variety. Given a section as above, take its finite
+ordered cover over the plane by pulling back \(V^D\to V^D/\mathfrak S_D\)
+over the plane. Use a reduced irreducible component dominating the
+plane, working on each irreducible base separately. Its generic degree
+is \(d>0\). Every evaluation morphism lands in \(X'\), since this holds
+on geometric points by the finite quotient, and we used a reduced cover.
+The cover is proper over the base. Push its structure sheaf by each of
+the \(D\) evaluations to the fourfold family, sum and divide by \(d\).
+This gives an ordinary rational perfect class since the total fourfold
+family is regular.
+
+The degree-two character on a fiber is the cycle of the specialized
+unordered tuple closed up in the fourfold. To check this even at a
+nonflat fiber, take the derived restriction of the structure sheaf of
+the cover. It computes restriction of each push by proper base change
+with the smooth target over the base, or directly by a Koszul resolution
+of the base point. The support on the fiber has dimension at most two
+by finiteness over the plane. At the generic point of the fiber plane
+the sum of the alternating lengths, including residue degrees, is \(d\).
+Indeed the finite push to the regular plane over the base has a finite
+locally free resolution of alternating rank \(d\). At every geometric
+point there the \(D\) evaluations give exactly the same tuple up to
+permutation. This proves the assertion by additivity of generic lengths,
+including along a collision. In particular the central class from
+condition 2 is recovered. [The Gaussian projection](GAUSSIAN_PROJECTOR.md)
+now gives condition 1.
+
+One consequence used in [the signed argument](SIGNED_SURFACE.md) is that
+the central cohomology class of the tuple is constant on a smooth connected
+locally closed stratum in the space of sections with fixed central fourfold.
+Indeed use the preceding construction over the stratum and restrict
+its cohomology class on the product. There is a finite partition into
+such strata by noetherian induction and the smooth locus in characteristic
+zero.
+
+[Check 201](receipts/201_surface_norms.json) verifies the determinant and
+power-sum computations over nonreduced rings, the rank-five coefficient
+and a nonflat cover with a change in its ordinary fiber length.

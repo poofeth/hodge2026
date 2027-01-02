@@ -1,0 +1,22 @@
+{
+  "rank": {
+    "cases": 25,
+    "wrong_origin": 15
+  },
+  "derivative": {
+    "tests": 512,
+    "wrong_k": 512
+  },
+  "confluent": {
+    "ranks": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "linear_only_fault": "-1/2"
+  }
+}

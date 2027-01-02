@@ -1,0 +1,8 @@
+{
+  "real_directions": 14,
+  "bounds": {
+    "tests": 4000,
+    "strict_square_faults": 63,
+    "other_eigenvalues": 15
+  }
+}
