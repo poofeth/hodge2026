@@ -4,7 +4,7 @@
  "all_checks_pass": true,
  "checks_total": 8,
  "checks_failed": 0,
- "seconds_total": 61.79,
+ "seconds_total": 32.37,
  "platform": {
   "system": "Darwin",
   "release": "25.6.0",
@@ -12,9 +12,9 @@
   "python": "3.12.7",
   "compiler": "/usr/bin/c++",
   "loadavg": [
-   159.8232421875,
-   142.5556640625,
-   130.73095703125
+   62.4482421875,
+   65.99609375,
+   82.53857421875
   ],
   "cpu_count": 16
  },
@@ -22,7 +22,7 @@
   {
    "check": "build:lift256",
    "pass": true,
-   "seconds": 25.255,
+   "seconds": 11.769,
    "detail": {
     "compiler": "/usr/bin/c++",
     "stderr": ""
@@ -31,7 +31,7 @@
   {
    "check": "build:q426",
    "pass": true,
-   "seconds": 17.642,
+   "seconds": 9.036,
    "detail": {
     "compiler": "/usr/bin/c++",
     "stderr": ""
@@ -40,7 +40,7 @@
   {
    "check": "t1.2.lift.k64.compare_wave2p",
    "pass": true,
-   "seconds": 15.031,
+   "seconds": 9.009,
    "detail": {
     "rank": 664,
     "kernel": 133,
@@ -58,7 +58,7 @@
   {
    "check": "t1.2.lll_certificate",
    "pass": true,
-   "seconds": 0.473,
+   "seconds": 0.206,
    "detail": {
     "degrees": "1-8",
     "cross_ratios": 2,
@@ -103,7 +103,7 @@
   {
    "check": "t1.1.design_catalogue",
    "pass": true,
-   "seconds": 3.05,
+   "seconds": 2.031,
    "detail": {
     "hilbert": [
      1,
@@ -131,7 +131,7 @@
   {
    "check": "t1.1.chain_rule_identity",
    "pass": true,
-   "seconds": 0.17,
+   "seconds": 0.137,
    "detail": {
     "D_terms": 5,
     "pairings": 3,
@@ -141,7 +141,7 @@
   {
    "check": "t2.1.c5_223_closed_over_Qbar",
    "pass": true,
-   "seconds": 0.073,
+   "seconds": 0.084,
    "detail": {
     "previous_survivors": 17,
     "after_three_space": 18,
@@ -195,7 +195,7 @@
   {
    "check": "t2.2.stabiliser_parity",
    "pass": true,
-   "seconds": 0.095,
+   "seconds": 0.091,
    "detail": {
     "vandermonde_degree": 10,
     "pair_parity_degree6": 138,
@@ -216,7 +216,7 @@
   "src/f13.hpp": "88ec6999c0e2aa695f9514af955ef0a138fff15e6b7a81f9aed801e619051128",
   "src/jsonmin.hpp": "551d30381532a200ef58b7a766dc22021ea1e5fc6b1cc5faedf25fd82397be7e",
   "src/lift256.cpp": "4c7cb2126068797835a621e90ee4fefddee917e99441c08ebba65b725ac794d9",
-  "src/q426.cpp": "ad67f772c8a3a8e26050c51ebb76bdb0c3475b47c68086b939fc238c6fd54f23",
+  "src/q426.cpp": "430b92d559cc6084d3b35dcdd98f59671b44461418fa5d141a00ce485f1fa312",
   "tools/lll_cert.py": "1a3a3be41403fea0b5b1ca139c561847cf2eb90453bca1394faa20c8f174cb6b",
   "tools/q426_general.py": "58385a0961d1c22a8f7270b01effc8d2d286ed6d6cd2bc53e76199ab5e5d3622",
   "tools/q426_design.py": "850800261c72ec2c03d7e8e3981e084c28beea17d6d8acc3cfe88ec4a33dbb87",

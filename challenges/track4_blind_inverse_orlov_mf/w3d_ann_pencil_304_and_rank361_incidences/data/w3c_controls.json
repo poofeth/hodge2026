@@ -1,0 +1,15 @@
+{
+ "N1_clean_block_mf": true,
+ "N1_corrupted_block_mf": false,
+ "N1_kernel_on_corrupted": "block 0 fails A B = B A = F I",
+ "N2_kernel_random_target": "no weight vector reproduces the target class",
+ "N3_random_anchor_cone": {
+  "kernel_dim": 0,
+  "image_rank": 42,
+  "sym_solution_dim": 0,
+  "rank_one_points": 0
+ },
+ "N4_kernel_single_atom": "no weight vector reproduces the target class",
+ "N5_kernel_rotated_weights": "FAIL",
+ "N6_mix4_random_target": "no rank 2 quadratic syzygy of the degree 5 anchor"
+}

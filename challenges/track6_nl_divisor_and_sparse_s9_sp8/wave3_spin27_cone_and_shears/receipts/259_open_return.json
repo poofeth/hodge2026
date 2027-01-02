@@ -1,0 +1,37 @@
+{
+  "depth": {
+    "monomials": 124,
+    "codim_two_extra_H1": 1
+  },
+  "image_tests": [
+    {
+      "orders": [
+        1,
+        2,
+        4
+      ],
+      "stabilization": 4,
+      "tests": 78,
+      "premature": 39
+    },
+    {
+      "orders": [
+        3,
+        8
+      ],
+      "stabilization": 8,
+      "tests": 130,
+      "premature": 91
+    },
+    {
+      "orders": [
+        1,
+        17,
+        23
+      ],
+      "stabilization": 23,
+      "tests": 325,
+      "premature": 286
+    }
+  ]
+}

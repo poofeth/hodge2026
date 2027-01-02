@@ -121,7 +121,7 @@ Here are details of the moment factors.
 * The eighth harmonic has \(s=s_*{\bf E}\sum_{i<j} M_{ij}^4\). The sum of \(G_{ij}^4\) over unordered pairs is at most \(ab A\) by (5).
 * In the opposite-volume term, the coefficient of \(s_0\) after dividing by four uses \(B_{ij}^2\) times the cube of \(\sum_k (A_{ik}\overline{A_{jk}})^2s_k\). Multiplying this by \(s_i^2s_j^2/128\) gives \(N_{ij} K_{ij}^3\). The original cube involves neither \(s_i\) nor \(s_j\). Thus \(4\kappa H_o=\nu{\bf E}\sum_{i<j}\operatorname{Re}(N_{ij} K_{ij}^3)\). The matrix of these products is a Gram matrix, by tensoring the four vectors in each row. The sum of all its entries is nonnegative. Its diagonal is \(2p_i U_i^3\), giving the bound.
 
-[Verifier 54](verify_54_moments.py) evaluates these moment replacements in a different way. Signed five-point quadrature integrates the polynomial identities only. It is never used for a positivity argument. It checks the three traces of \(K\) separately and recovers the mass and common second derivative of the [110,592-corner test](receipts/48_pencil.json) and the four-column test. The [values](receipts/54_moments.json) include the separate terms \(-126464/49\) and \(-480000/49\) in the three-column derivative.
+`Verifier 54` evaluates these moment replacements in a different way. Signed five-point quadrature integrates the polynomial identities only. It is never used for a positivity argument. It checks the three traces of \(K\) separately and recovers the mass and common second derivative of the `110,592-corner test` and the four-column test. The `values` include the separate terms \(-126464/49\) and \(-480000/49\) in the three-column derivative.
 
 Both harmonics have zero Laplacian. Their second derivatives along \(Q\) at the unit shift are \(-24\operatorname{Re}r,-112\operatorname{Re}s\), respectively.
 
@@ -165,7 +165,7 @@ by \(5(1+|t|^2)\ell_i/4+5(t\cdot z_i)^2\). Use (5) and \(\sum_i(t\cdot z_i)^2=\s
 
 ## Six polynomial checks
 
-Write the radial polynomial of [verifier 48](verify_48_pencil.py) at \((e_1,e_2,e_3,e_4)=(0,-A,B,-C)\) as
+Write the radial polynomial of `verifier 48` at \((e_1,e_2,e_3,e_4)=(0,-A,B,-C)\) as
 \(\sum P_j |z|^{2j}\). Write \(P\) for the sum of its coefficients and \(P_1'\) for the derivative in \(e_1\) at the unit shift, with all other elementary functions fixed. Use \(P_A,P_B,P_C\) for derivatives of \(P\). The following formulas specify the whole certificate.
 \[
  \begin{split}
@@ -202,7 +202,7 @@ The checks are the following six polynomials, with one in the last line for each
 \]
 When \(L\ge0\), use \(R\le\min(R_0,J^2\sigma)\). The two linear pieces as functions of \(\sigma\) have their minimum at zero or at the intersection. These are the first two checks. If \(J=0\) then \(R=0\) and the first suffices. When \(L<0\), use \(R\le R_0\) and \(\sigma\le a^2 b/(a+b)\), giving the third. This proves (2).
 
-[Verifier 53](verify_53_angular.py) generates the radial table and the six polynomials using fractions. Substitute \(b=x+y+z,c=y+z,d=z\), with nonnegative \(x,y,z\). Then \(a=x+2y+3z\). Write \(x=aX_1,y=aX_2,z=aX_3\) with \(X_1+2X_2+3X_3=1\). Retain each power of \(a\), raising the degree in \(X_i\) to a common height by multiplying by powers of that last linear form. The heights in order are \(7,57,53,11,11,11\). It suffices for each coefficient in the \(X_i\) to be a nonnegative polynomial on the positive half-line in \(a\). The reader splits that half-line by \(a=1+t\) and \(a=1/(1+t)\), clearing a positive denominator in the second case. After at most eight such splits all coefficients are nonnegative. [The receipt](receipts/53_angular.json) gives the exact counts.
+`Verifier 53` generates the radial table and the six polynomials using fractions. Substitute \(b=x+y+z,c=y+z,d=z\), with nonnegative \(x,y,z\). Then \(a=x+2y+3z\). Write \(x=aX_1,y=aX_2,z=aX_3\) with \(X_1+2X_2+3X_3=1\). Retain each power of \(a\), raising the degree in \(X_i\) to a common height by multiplying by powers of that last linear form. The heights in order are \(7,57,53,11,11,11\). It suffices for each coefficient in the \(X_i\) to be a nonnegative polynomial on the positive half-line in \(a\). The reader splits that half-line by \(a=1+t\) and \(a=1/(1+t)\), clearing a positive denominator in the second case. After at most eight such splits all coefficients are nonnegative. `The receipt` gives the exact counts.
 
 For positivity of the mass, the shift-independent part is already a nonnegative direct determinant average. For the remaining terms the same verifier checks \(P_2\ge 6r_* B^2\), \(P_4\ge 2s_* A^2\) and nonnegative coefficients of the other \(P_j\) in \(x,y,z\). Use (7) with \(R\le\sum_i (G^3)_{ii}^2\le3B^2\). Indeed each diagonal is a subsum of \(B\) and their sum is \(3B\). Also \(P_8=1\). For \(16T-\Delta F\) use \(4j(8-j)P_j\), subtracting \(16\cdot24\cdot 3r_* B^2\) at \(j=2\) and \(16\cdot112 s_* A^2\) at \(j=4\). The same coefficient tests pass.
 

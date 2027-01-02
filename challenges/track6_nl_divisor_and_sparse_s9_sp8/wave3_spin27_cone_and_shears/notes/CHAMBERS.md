@@ -44,4 +44,4 @@ For projectively flat hyperholomorphic vertices of arbitrary slopes let \(P_i(a)
 \]
 The two suprema can come from different parameters. They recover the reflection bound since there the two indices are \(4+\sigma,4-\sigma\).
 
-[Verifier 20](verify_20_chambers.py) checks the polarized identities, the rank of the quadratic determinant and the grade intervals. Its [receipt](receipts/20_chambers.json) includes rational crossings at \(\lambda=16/25\). These illustrate the two signatures. The open-chamber conclusion uses the general polynomial argument, so no knowledge of the actual finite arrangement is required.
+`Verifier 20` checks the polarized identities, the rank of the quadratic determinant and the grade intervals. Its `receipt` includes rational crossings at \(\lambda=16/25\). These illustrate the two signatures. The open-chamber conclusion uses the general polynomial argument, so no knowledge of the actual finite arrangement is required.

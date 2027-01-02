@@ -1,6 +1,6 @@
 # Four layers of arrows between the centered columns
 
-Number the 21 columns of [the common inverse](COMMON.md) from zero in the order of [receipt 56](receipts/56_common.json). The fourth character passes both [fourth-character tests](FOURTH.md). Write \(z_i\) for the coefficients of \(Z^i\) in the normalized output. The value for the Gaussian columns is
+Number the 21 columns of [the common inverse](COMMON.md) from zero in the order of `receipt 56`. The fourth character passes both [fourth-character tests](FOURTH.md). Write \(z_i\) for the coefficients of \(Z^i\) in the normalized output. The value for the Gaussian columns is
 \[
                 \rho=11z_2/(6z_1^2)=0.7657493355916684\ldots .
 \]
@@ -40,7 +40,7 @@ at the target and the negative at the source. The adjugate applied to \(u\) is t
 
 ## Why four levels
 
-[Verifier 76](verify_76_flow.py) independently solves the common inverse equations and computes (1) by fractions. All coefficients at even powers through 14 are nonzero. They give this partition.
+`Verifier 76` independently solves the common inverse equations and computes (1) by fractions. All coefficients at even powers through 14 are nonzero. They give this partition.
 
 | Level | Columns | Number of positive coefficients, starting from degree zero |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ For the two middle rows \(p(0)>0\) and the coefficient at 14 is negative. The la
 
 Consider an assignment of **whole columns** to consecutive grades with arrows raising the grade by one. The middle rows have to have both incoming and outgoing arrows. With only three grades both rows must be in the middle. At \(t=1\) the maximum supply of the bottom grade is \(1.525631765374287\ldots\), while the positive needs of the two middle rows sum to \(1.614223155057627\ldots\). These are totals with the overall input rank set to one. This excludes three grades in this assignment problem, including the finite perturbations. It does not impose a grading on unrestricted systems.
 
-For four grades the following solution works coefficient by coefficient. At one grade write \(m_i\) for the required divergences and \(c\) for the total arriving from the preceding grade. Distribute \(c\) by giving \(\max(m_i,0)\) to each and dividing the surplus equally. Subtract \(m_i\) to get its outgoing weight. At the first and last grade use zero incoming and zero outgoing respectively. On the complete bipartite graph multiply the two endpoint allocations and divide by the total across that cut. [The fraction check](receipts/76_flow.json) verifies every one of the 168 divergences. Each of the 68 edge polynomials has every coefficient in the open interval
+For four grades the following solution works coefficient by coefficient. At one grade write \(m_i\) for the required divergences and \(c\) for the total arriving from the preceding grade. Distribute \(c\) by giving \(\max(m_i,0)\) to each and dividing the surplus equally. Subtract \(m_i\) to get its outgoing weight. At the first and last grade use zero incoming and zero outgoing respectively. On the complete bipartite graph multiply the two endpoint allocations and divide by the total across that cut. `The fraction check` verifies every one of the 168 divergences. Each of the 68 edge polynomials has every coefficient in the open interval
 \[
                     (3.2\cdot10^{-10},2).
 \]
@@ -63,7 +63,7 @@ These bounds give room for the next construction.
 
 A finite set of rational symmetric slopes can be put inside **each** input column, before the common inverse, up to the same small change of scale on the whole list. Moreover each request can occupy its own copy of a product, and at its selected corner we can prescribe the flat part freely.
 
-To see this, take the low and high factors approximating each Gaussian in opposite pairs. At matching indices they give a zero slope. This has the same Gaussian limit. Fix the small triple from the correction in [the common inverse proof](COMMON.md). Use its coincident version at the identity color, which has positive weight by [the color quadrature](receipts/29_cubature.json). Fix a corner of that triple. Subtract its slope from every requested slope. Each difference is a rational combination of differences \(S_i-S_j\) of corners of the low factor. Indeed the latter have rank-weighted mean zero and span all 36 dimensions by [the integral construction](INTEGRAL.md).
+To see this, take the low and high factors approximating each Gaussian in opposite pairs. At matching indices they give a zero slope. This has the same Gaussian limit. Fix the small triple from the correction in [the common inverse proof](COMMON.md). Use its coincident version at the identity color, which has positive weight by `the color quadrature`. Fix a corner of that triple. Subtract its slope from every requested slope. Each difference is a rational combination of differences \(S_i-S_j\) of corners of the low factor. Indeed the latter have rank-weighted mean zero and span all 36 dimensions by [the integral construction](INTEGRAL.md).
 
 Insert \(m\) additional opposite pairs of that factor at scale \(1/n^2\) before color averaging. Take \(n\) divisible by the denominators of the combinations. Realize the combinations by \(n^2\) times their coefficients in copies, reversing a pair when necessary and padding by matching indices. The same \(m=O(n^2)\) works for all requests. This changes the second character by \(O(n^{-2})\) and tends to the identity in every character degree, by expanding the truncated logarithm. Insert these factors throughout the correction, then average, cancel the middle coefficient and solve for the positive column ranks as before. The two strict sign choices are made at fixed triple scale before taking the approximations. A final common rational square near one makes all inverses regular. This changes every requested slope by that same factor. All the open margins used here persist.
 
@@ -87,9 +87,9 @@ Use separate sectors for the rest. Vary just one coordinate, with values \(2,3/2
 \[
                         (t^2+N^{-2})^j(1+t^2/N^2)^{7-j}.
 \]
-Their coefficient matrix is invertible. [Verifier 77](verify_77_steps.py) bounds each row of its inverse on the entire remaining coefficient box. The resulting 8 weights are positive on every edge, so we may choose the norms separately. The same conclusion holds after a sufficiently small common change of slope scale by continuity of the matrix inverse. Use copies averaged over permutations of the eight coordinate positions to get the full matrix \(p I\) in each column, adjusting the scalar by the trace convention. The signs of \(Q_{ii}\) do not affect (2). All these requests are finite. The actual rank of the sum is absorbed into the common scale on the squared arrow norms.
+Their coefficient matrix is invertible. `Verifier 77` bounds each row of its inverse on the entire remaining coefficient box. The resulting 8 weights are positive on every edge, so we may choose the norms separately. The same conclusion holds after a sufficiently small common change of slope scale by continuity of the matrix inverse. Use copies averaged over permutations of the eight coordinate positions to get the full matrix \(p I\) in each column, adjusting the scalar by the trace convention. The signs of \(Q_{ii}\) do not affect (2). All these requests are finite. The actual rank of the sum is absorbed into the common scale on the squared arrow norms.
 
-Thus there are simultaneous arrows \(f\) on the finite columns, involving coincident directions and independent directions. They have square zero and the right column returns for every \(t\). The [step receipt](receipts/77_steps.json) tests the signed averages at 15 shifts and the products on the cube. Reversing the sign on one edge breaks two squares.
+Thus there are simultaneous arrows \(f\) on the finite columns, involving coincident directions and independent directions. They have square zero and the right column returns for every \(t\). The `step receipt` tests the signed averages at 15 shifts and the products on the cube. Reversing the sign on one edge breaks two squares.
 
 ## The missing mixed equation
 

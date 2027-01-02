@@ -15,7 +15,7 @@ These lower bounds hold separately for every active direction. They concern the 
 
 Use the [independent parameter test](DIRECTIONS.md) and the traced equations of the [layer proof](LAYER_MASSES.md). Write \(p_U>0\) for the ranks including all multiplicities and all vertices at the same slope. The mean of \(2P_U-I\) is \(M\), by centering. All returns at one vertex are supported separately in \(U\) or \(U^\perp\). The loops disappear on taking trace. Therefore \(\{M,C_j\}\) commutes with each \(P_U\). The covariance of the centered slopes is a positive multiple of the diagonal matrix of variances \(3,1\) in the [minor calculation](MINORS.md), since the opposite blocks of each slope recover every product of two entries. In particular the centered slopes span all real symmetric matrices. A matrix commuting with all their differences is scalar, since the mean is zero. Hence \(\{M,C_j\}=2m_j I\).
 
-The only such symmetric \(M\) are \(M=\sum m_j C_j\). Indeed subtract this combination. The remainder anticommutes with all five, whose ordered product is \(I\) up to sign. The [matrix check](receipts/22_shift.json) also computes rank 31 for these conditions on the 36 symmetric words. Put \(c=1-|m|^2\). We have \(\mathbb E S_U^2=I-M^2=c I\), so \(c>0\). In particular no centered matrix is zero.
+The only such symmetric \(M\) are \(M=\sum m_j C_j\). Indeed subtract this combination. The remainder anticommutes with all five, whose ordered product is \(I\) up to sign. The `matrix check` also computes rank 31 for these conditions on the 36 symmetric words. Put \(c=1-|m|^2\). We have \(\mathbb E S_U^2=I-M^2=c I\), so \(c>0\). In particular no centered matrix is zero.
 
 In the common normalization the traced equations are
 \[
@@ -32,7 +32,7 @@ Fix the direction \(C\). On \(U\), each term from a lower neighbor is a multiple
 \[
                  \sum_j (b^t C_j d)^2=(1-x_b\cdot x_d)/2>0
 \]
-by the [polarization check](receipts/20_chambers.json). The scalar shift has no mixed entry. The first part of (1) now requires a normal with both projections nonzero.
+by the `polarization check`. The scalar shift has no mixed entry. The first part of (1) now requires a normal with both projections nonzero.
 
 Suppose the normal has components in exactly the blocks of eigenvalues \(y_1<\dots<y_h\), with squared lengths \(q_i>0\). The compression to the lower neighbor keeps every old eigenvalue with its multiplicity, except for **one deletion from each selected block**. In place of the deleted values it has one new value strictly in each of the \(h-1\) intervening open intervals. In fact, split off the old eigenvectors perpendicular to all the chosen components. In the remaining space the characteristic polynomial on the perpendicular hyperplane is the cofactor
 \[
@@ -52,7 +52,7 @@ where \(s(i)\) is the multiplicity. The complementary compression has the negati
 
 Take the union of original profiles and their complements in these two index conventions. It is closed under the complement rule. For every profile and each unordered pair of its distinct blocks, including a block paired with itself, enumerate the possible deletions whose support contains that pair. Enumerate all ways of inserting one index strictly between successive selected indices. If there is no resulting profile left for any one required pair, remove the profile and its complement. Repeat to a fixed point. No member of a true union can be deleted, by (1) and the cofactor rule. Accidental extra possibilities from taking the union only weaken the check.
 
-[Verifier 21](verify_21_angles.py) enumerates the ordered positions, without choosing a spacing. The [receipt](receipts/21_angles.json) gives all rounds.
+`Verifier 21` enumerates the ordered positions, without choosing a spacing. The `receipt` gives all rounds.
 
 | Interior values | Profiles left | Possible line indices |
 |---:|---:|---|
@@ -86,7 +86,7 @@ For \(e:U\subset W\) with unit normal \(v\), both \(X_W v\) and \(Y_U v\) are on
 \[
                        r_W a = r_U/(ca).
 \]
-This proves the unshifted traced equations after the invertible change \(Q\mapsto Q'\). [Verifier 22](verify_22_shift.py) checks 180 compressed equations and all 16 edges of two rational flags. Omitting the square on the determinant fails on 12 edges.
+This proves the unshifted traced equations after the invertible change \(Q\mapsto Q'\). `Verifier 22` checks 180 compressed equations and all 16 edges of two rational flags. Omitting the square on the determinant fails on 12 edges.
 
 These transformed equations already imply full character horizontality in the real exterior algebra. Sum the lowerings of \(p'_{U'}\exp(h_{2P_{U'}-I})\) using the two traced equations with their opposite signs. At each edge the scalar two-form of the return wedges to zero with the difference of the slopes, since both use the same complex surface, with the scalar return already of top antiholomorphic degree there. Thus the two exponentials cancel against this return. The two automatic directions and the quaternionic lowering still vanish. Reality and the invariant counts give zero first character, a positive multiple of \(Z\) at index two and the full set of moment conditions. This justification uses no integrality of the new subspaces or weights.
 

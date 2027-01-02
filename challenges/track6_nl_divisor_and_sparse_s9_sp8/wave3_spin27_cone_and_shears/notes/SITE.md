@@ -2,7 +2,7 @@
 
 An independent calculation determines the symmetry available before coupling the rank-448 sites. Work in two eight-dimensional spaces with ordered coordinates. For each spatial reflection \(S\), form the wedge of the four columns of \(\binom{I}{S}\) in the first space and of \(\binom{-S}{I}\) in the second. Weight this eight-vector by the original rank and sum. Call the result \(\phi\). This is the same two-minor encoding of the character as in [the rotation argument](ROTATION.md), with a fixed swap of the rows on the second copy.
 
-There are **21** independent trace-zero infinitesimal matrices fixing \(\phi\). There are **seven** independent two-forms whose contraction with \(\phi\) vanishes. These are dimensions of two particular linear maps. In particular the second count is not a period count. The [exact reader](verify_39_site.py) finds 346 nonzero entries after summation. It gets the upper bounds on the kernels from ranks 234 and 113 modulo 1009. It gets the matching lower bounds by displaying the full lists of Pauli words over the integers in [receipt 39](receipts/39_site.json). The contraction words are
+There are **21** independent trace-zero infinitesimal matrices fixing \(\phi\). There are **seven** independent two-forms whose contraction with \(\phi\) vanishes. These are dimensions of two particular linear maps. In particular the second count is not a period count. The `exact reader` finds 346 nonzero entries after summation. It gets the upper bounds on the kernels from ranks 234 and 113 modulo 1009. It gets the matching lower bounds by displaying the full lists of Pauli words over the integers in `receipt 39`. The contraction words are
 \[
    IJII,\quad JIII,\quad JXII,\quad JZJJ,\quad JZXI,\quad JZZI,\quad ZJII .
 \]

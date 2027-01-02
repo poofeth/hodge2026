@@ -71,7 +71,7 @@ Prescribe the compression of \(B\) to these \(2k\) coordinates. Use \(K_{ee}\) o
 
 Change it independently by the \(k\) steps \(s_e(v_e-v'_e)(v_e-v'_e)^\dagger\), where \(v_e,v'_e\) are the two distinguished coordinate vectors. These differences lie in the kernels. In the alternating sum of the \(2^k\) lists, any selection omitting the distinguished pair in some factor cancels. Every other selection has the same \(X_I=Y\), and its \(B_I\) changes exactly by the indicated diagonal steps. Thus \(2^k\) copies of (3) vanish. Clearing \(Y\) by \(b\) and scaling \(K\) and the steps by \(b^2\) proves (3) for rational \(Y\).
 
-[Check 95](receipts/95_lists.json) works in three complex dimensions with three factors of six columns each. It compares all the actual rational atoms before applying a functional. The mixed sum has eight terms of signed total mass 240. One extra cross entry and its conjugate change this to 15 terms and give nonscalar minors.
+`Check 95` works in three complex dimensions with three factors of six columns each. It compares all the actual rational atoms before applying a functional. The mixed sum has eight terms of signed total mass 240. One extra cross entry and its conjugate change this to 15 terms and give nonscalar minors.
 
 ## Why finite differences imply a polynomial here
 

@@ -14,7 +14,7 @@ There are three different measurements of progress.
 | How many spin-period directions lift simultaneously for the stable example before averaging? | **Six of seven**. The seventh fails already on the second character. | [Regular transform](ROTATION.md), [stable return](RETURN.md) |
 | Can one fixed nodal determinant on a fourfold have compatible first-order motions in all seven directions? | **Yes**. One choice agrees through degree thirteen on seven analytic hyperplane families. The original center is singular for a separate reason. A full seven-parameter family remains open. | [Normal sections](JETS.md), [compatible classes](TOWER.md) |
 
-For the [rank-five follow-up](STEERING_DIRECTIVE.md) Sections 16 and 17 give [a quantitative test](LINEAR_COST.md) and [a compatible integral tower](WHOLE_TOWER.md) on the entire intersections of the seven thickened branches. If the central maximal slope grows more slowly than the fourth root of \(\log h\) along a subsequence of the joined orders, the seven-variable ordinary class follows. For the new choice of tower this would recover the exact integral classes over every joined base after one fixed multiplier. Unconditional boundedness or divergence for all lifts remains open.
+For the [rank-five follow-up](STEERING_DIRECTIVE.md) Sections 16 through 18 give [a quantitative test](LINEAR_COST.md) and [a compatible integral tower](WHOLE_TOWER.md) on the entire intersections of the seven thickened branches. If the central maximal slope grows more slowly than the fourth root of \(\log h\) along a subsequence of the joined orders, the seven-variable ordinary class follows. For the new choice of tower this would recover the exact integral classes over every joined base after one fixed multiplier. It now suffices to use [rank two off any curve](OPEN_RATE.md). Unconditional boundedness or divergence for all lifts remains open.
 
 The first number measures a squared angle between averaged characters. It counts neither lifted dimensions nor a fraction of an algebraic class.
 
@@ -417,7 +417,26 @@ There is also a [central test](CORANK_CURVE.md) for a bounded sequence. Allow fi
 \]
 in units of \(H\). The twists themselves need no advance bound. The proof keeps the Euler term of the scheme cut out by the four-row minors. Replacing that scheme by its reduction can change the answer. Conversely a bounded family has such frames with bounded determinant by taking general sections after one common twist. [Checks 252](receipts/252_corank_curve.json) and [253](receipts/253_transverse_curve.json) cover 625 curve examples and 15,390 weighted matrix presentations.
 
-## 18. Reproduction and limits of the checks
+## 18. A rank-two test off arbitrary curves
+
+The central determinant test now allows **any singular locus of dimension at most one**. For five generically independent columns as above the [surface calculation](JACOBIAN_SURFACE.md) gives
+\[
+                       \mu_{\max,H}(V)<10(m+\kappa+1).
+\]
+Two lifted derivatives cut an integral surface containing the entire scheme of four-row minors. On this surface both the kernel of the cofactor map and its dual inject into the same split bundle. This controls the Euler correction even for points embedded on the curves. [Check 258](receipts/258_jacobian_surface.json) tests the constants and 480 Koszul computations.
+
+There is a further reduction in the required rank. For each order, write \(V\) for the rank-five representative and choose \(a\) sufficiently large for it. Take [the cokernel](OPEN_TWO.md) of a general map
+\[
+          \mathcal O(-10a)^3\oplus\mathcal O(-11a)
+                    \longrightarrow V(-9a)\oplus\mathcal O(4a).
+\]
+It is a rank-two bundle off a relative curve, has trivial determinant and central second character \(bZ\). Its maximal slope is exactly \(4a\). The positive line [persists in actual deformations](OPEN_SQUARE.md) even on this open. The proof uses a local square that can vanish on a nonzero class for a nonreduced curve.
+
+For a positive result it suffices to find **any** rank-two bundles off curves at arbitrarily high orders with central first class zero, fixed second character \(bZ|_X\) for some \(b>0\), and bounded maximal slope of the central reflexive extensions. The curves may vary without a degree bound. [The return proof](OPEN_RETURN.md) stabilizes the images of the pushforwards. Conversely the ordinary class would give one rank-five bundle and hence one such presentation at all orders with fixed \(a\).
+
+There is a [finite version](FINITE_IMAGE.md). From one length \(h\) bundle off a curve, one recovers a flat perfect extension off finitely many points at length at least \(\lceil h/(L+1)\rceil\), with \(L=O((1+M)^4)\) in the maximal slope \(M\). The extra codimension restores the ambient two-form class and gives [the same fourth-power test](OPEN_RATE.md) as in Section 16. [Checks 259](receipts/259_open_return.json), [260](receipts/260_open_two.json), [261](receipts/261_open_square.json), [262](receipts/262_finite_image.json) and [263](receipts/263_open_rate.json) cover the images, Chern classes, local square, interval length and order estimate.
+
+## 19. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

@@ -53,6 +53,6 @@
    {"surface": 5, "factor": 0, "marked": 11, "kinds": [1,1,1,1], "kappa": [175800832,631337607,88488261,424106780,471487681,618873627,473411323,604517485]}
   ],
   "cross_ratio_count": 40,
-  "seconds": 15.0226,
+  "seconds": 9.00218,
   "all_checks_pass": true
 }

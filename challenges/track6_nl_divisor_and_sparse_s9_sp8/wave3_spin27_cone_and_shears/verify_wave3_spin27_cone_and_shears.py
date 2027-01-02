@@ -390,6 +390,16 @@ SUITES = [
     "verify_256_whole_union.py",
     "verify_257_whole_tower.py",
     "verify_258_jacobian_surface.py",
+    "verify_259_open_return.py",
+    "verify_260_open_two.py",
+    "verify_261_open_square.py",
+    "verify_262_finite_image.py",
+    "verify_263_open_rate.py",
+    "verify_264_row_rescue.py",
+    "verify_265_two_gaps.py",
+    "verify_266_double_curve.py",
+    "verify_267_opposite.py",
+    "verify_268_sharp_opposite.py",
 ]
 
 

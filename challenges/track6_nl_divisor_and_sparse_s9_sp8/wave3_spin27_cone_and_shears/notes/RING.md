@@ -1,6 +1,6 @@
 # An exact calculation for long coupled rings
 
-The following family uses \(2n\) of the original rank-448 sites, one interaction per pair and one common coordinate that returns to its starting point. It goes beyond [the direct pencil](ANGULAR.md). The interaction matrices have size at most three after symmetry reduction. [Verifier 55](verify_55_ring.py) computes their entries and the answer using integers and fractions.
+The following family uses \(2n\) of the original rank-448 sites, one interaction per pair and one common coordinate that returns to its starting point. It goes beyond [the direct pencil](ANGULAR.md). The interaction matrices have size at most three after symmetry reduction. `Verifier 55` computes their entries and the answer using integers and fractions.
 
 | Pairs | Remaining variance |
 | ---: | ---: |
@@ -9,7 +9,7 @@ The following family uses \(2n\) of the original rank-448 sites, one interaction
 | 256 | 1.784078253903 |
 | 1,024 | 1.794865842246 |
 
-These values are rounded. The [receipt](receipts/55_ring.json) gives rational intervals of width \(10^{-12}\). They remain below the [finite symmetric result](INTEGRAL.md). These are character calculations, without an inference about irreducibility of the systems at these parameters.
+These values are rounded. The `receipt` gives rational intervals of width \(10^{-12}\). They remain below the [finite symmetric result](INTEGRAL.md). These are character calculations, without an inference about irreducibility of the systems at these parameters.
 
 ## Which matrices are being tested
 
@@ -116,4 +116,4 @@ To pass to (1), write \(J=16\operatorname{Im}(dz/(1-dz))\) and \(B_0=\operatorna
 \]
 The radial linear factors in the logarithm have no second derivatives. Since \(256B_0+64+J^2=64m^2\), both \(V\) and \(h+r\) scale by \(m^2\). This proves (3) including its centering correction.
 
-As a separate check, [verifier 51](verify_51_six_sites.py) contracts the 71,435 primary six-site patterns for \(c=3/5,z=i\) using Gaussian integers. [Its mass, weight and variance](receipts/51_six_sites.json) agree exactly with [the ring calculation](receipts/55_ring.json). At this phase the mean correction is nonzero. With one pair and \(z=1\) the ring recovers the original mass \(464/49\) and variance \(5/11\).
+As a separate check, `verifier 51` contracts the 71,435 primary six-site patterns for \(c=3/5,z=i\) using Gaussian integers. `Its mass, weight and variance` agree exactly with `the ring calculation`. At this phase the mean correction is nonzero. With one pair and \(z=1\) the ring recovers the original mass \(464/49\) and variance \(5/11\).

@@ -6,7 +6,7 @@ This extends the denominator part of [the skew result](REGULAR.md). Rank of the 
 
 ## Two independent groups of rotations
 
-In one site's real symplectic space of dimension eight put \(J_0=JII\) and \(H=IIJ\). The three skew operators \(J\otimes c\) for \(c=XI,ZI,JJ\) commute with \(J_0,H\), square to \(-I\) and anticommute in pairs. They and their three pair products preserve the Gram matrix of Plucker coordinates by [the six integer tests](receipts/65_regular.json). The multilinearity argument of [the skew result](REGULAR.md) shows that the entire exterior character is unchanged.
+In one site's real symplectic space of dimension eight put \(J_0=JII\) and \(H=IIJ\). The three skew operators \(J\otimes c\) for \(c=XI,ZI,JJ\) commute with \(J_0,H\), square to \(-I\) and anticommute in pairs. They and their three pair products preserve the Gram matrix of Plucker coordinates by `the six integer tests`. The multilinearity argument of [the skew result](REGULAR.md) shows that the entire exterior character is unchanged.
 
 Complexify and use the \(+i\) eigenspace \(X\) of \(J_0\), with the \(-i\) space identified with \(X^*\) by the symplectic pairing. Split \(X\) into the two two-dimensional spaces \(X_1,X_2\) for \(H\) with eigenvalues \(i,-i\). On each, the generators act as \(ic\) with \(c=X,Z,\pm iJ\) respectively. These generate the usual action of \(SU(2)\). The two actions are independent. The triple product of the generators is up to sign \(J_0 H\) and the pair products therefore give the same three actions with a relative sign between the two spaces.
 
@@ -29,7 +29,7 @@ by varying the \(j\)-th column. Thus the supports \(A,B_0\) of \(p,Rp\) are disj
 
 For any fixed such supports, the possibilities for the projective vector \(p\) have dimension at most \(\min(2|A|,2|B_0|)-1\) by invertibility. On \(A\) the lines are determined by \(p\). On \(B_0\) they are determined by the annihilators of the nonzero rows of \(Rp\). At most \(s-|A|-|B_0|\) lines remain free. The sum of these dimensions is at most \(s-1\). Finitely many such families cannot contain an open set of the \(s\)-dimensional space of choices. This proves the lemma.
 
-[Verifier 65](verify_65_regular.py) checks all 764 symmetric permutation matrices in dimension eight. It also tests two failure mechanisms. An entire mode can be in the radical of a singular form. An alternating nonsingular input gives singular compressions with an odd number of modes.
+`Verifier 65` checks all 764 symmetric permutation matrices in dimension eight. It also tests two failure mechanisms. An entire mode can be in the radical of a singular form. An alternating nonsingular input gives singular compressions with an odd number of modes.
 
 ## Application to a real Lagrangian
 

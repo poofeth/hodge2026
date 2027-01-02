@@ -27,7 +27,7 @@ where \(P\) runs over the 36 symmetric spatial Pauli matrices and \(w_P\) is 3 o
 \[
                        T(p)_{ij,k}+Q_{ij}v_k .                       \tag{4}
 \]
-These are exact finite rank statements. [Verifier 73](verify_73_linear.py) substitutes the proposed bases over the integers. Modulo 1009 they have ranks 8 and 16 and the equation matrices on the 288 entries have ranks 280 and 272. This certifies both kernels in characteristic zero. Any orthogonal change of Clifford axes gives the corresponding statement with the omitted unit axis as \(Q\). Indeed products of unit axes act by conjugation on the five-space and contain the plane rotations, by anticommutation.
+These are exact finite rank statements. `Verifier 73` substitutes the proposed bases over the integers. Modulo 1009 they have ranks 8 and 16 and the equation matrices on the 288 entries have ranks 280 and 272. This certifies both kernels in characteristic zero. Any orthogonal change of Clifford axes gives the corresponding statement with the omitted unit axis as \(Q\). Indeed products of unit axes act by conjugation on the five-space and contain the plane rotations, by anticommutation.
 
 If \(T_{ij,k}x_k=0\) after contraction with a fixed \(x\ne0\), then \(p=0\), even in (4). To see this, the operator on symmetric matrices
 \[

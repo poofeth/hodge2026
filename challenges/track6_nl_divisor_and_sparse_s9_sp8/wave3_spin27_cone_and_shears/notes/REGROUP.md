@@ -18,7 +18,7 @@ Use these three words, respectively on the first configuration, the second and t
 \]
 Exchange positions 2 and 3, add any residue modulo seven to all letters, then apply the permutation with values \(0,1,2,6,4,3,5\). For each resulting word move \(0,1,\ldots,6\) to that order by putting each entry in place from left to right. Exchanging letters \(i,j\) acts by \(I+g_i g_j\) on vectors, up to projective scale, with \(i\) the old letter at the current slot. Use the primitive wedge for each plane.
 
-[Check 89](receipts/89_frames.json) finds sixteen unit entries in every primitive wedge. The eight vectors per configuration are an orthogonal basis on eight axes of the [bivector basis](TRACE_BOUND.md). Each grade-zero axis occurs seven times, each grade-two axis twice, and each grade-three axis once. The grade-one axes are absent. The script also reconstructs every ordinary matrix entry and applies the seven periods. Replacing one joining plane with another base plane of the same degree breaks six directions.
+`Check 89` finds sixteen unit entries in every primitive wedge. The eight vectors per configuration are an orthogonal basis on eight axes of the [bivector basis](TRACE_BOUND.md). Each grade-zero axis occurs seven times, each grade-two axis twice, and each grade-three axis once. The grade-one axes are absent. The script also reconstructs every ordinary matrix entry and applies the seven periods. Replacing one joining plane with another base plane of the same degree breaks six directions.
 
 This short list has no elliptic contacts. For every pair of distinct planes the sum of the two squared principal cosines is at most \(1/2\). We therefore enlarge the list and allow a positive increment of the polar term. The next construction uses all the needed contact types on isogenous coordinates.
 
@@ -35,7 +35,7 @@ Let \(D_x\) be the product of the increasing spatial generators in \(s\) and the
 \[
                   (-1)^{a_j(x)},\qquad a_j(x)=q(x)+s_j .
 \]
-These statements include the conjugation of \(i^{q(x)}\). [The matrix check](receipts/92_coordinates.json) uses all 256 signed matrices. In the following, \(A_j\) also denotes the linear map from the conjugate space.
+These statements include the conjugation of \(i^{q(x)}\). `The matrix check` uses all 256 signed matrices. In the following, \(A_j\) also denotes the linear map from the conjugate space.
 
 For any three-dimensional \(b\)-isotropic subspace \(L\) take the eight simultaneous eigenspaces of three basis involutions. Each is a complex plane. Indeed every nonidentity word is traceless and the eight projectors have trace two. A change of basis just relabels the eigenspaces. Write \(\pi_U\) for the orthogonal projector of a plane \(U\) and \(p_U\) for its **unit** wedge for the rest of this note. We will realize the normalized projectors by isogenies, so primitive lattice norms do not intervene as extra weights.
 
@@ -60,7 +60,7 @@ The 47,880 unit wedges sum as projectors to \(315I+(105/4)T(Z)\). Fix \(j\). If 
 \[
              (6)\mid(2,2,2),\quad(2)\mid(1,1),\quad(1,1)\mid(1,1)
 \]
-in 120, 540 and 135 cases, respectively. Pair copies across the sides in numerical order. [Check 90](receipts/90_regroup.json) checks orthogonality across each actual pair and all totals independently on all seven axes. The two-type law with weights 3 and 1 that gives zero grade one instead misses 540 groups per axis.
+in 120, 540 and 135 cases, respectively. Pair copies across the sides in numerical order. `Check 90` checks orthogonality across each actual pair and all totals independently on all seven axes. The two-type law with weights 3 and 1 that gives zero grade one instead misses 540 groups per axis.
 
 For a pair \(x,y\) take \(K=R+\langle x,y\rangle\). The four eigenspaces after fixing signs on \(R\) are lines, indexed by two more signs. The period velocity flips both. The two planes from the first label are the rows of the square and those from the other are the columns. Each row or column is the span of one line from each diagonal. Thus the four planes are precisely the product choices for two pairs interchanged by the velocity. This gives 8,280 squares and 14,760 fixed planes per axis. The next partition includes generalizations of these products.
 
@@ -79,7 +79,7 @@ Each restriction is linear, by isotropy of \(K\). The cosets of \(D\) group the 
 
 Both descriptions follow simply by taking the difference of the two line labels. The group sizes \(h\) used here are \(2,4,8\). A product of two curve families realizes either case, including the second case where coincident coordinate factors have to be removed.
 
-Here is how to reproduce the integer certificate in [verifier 91](verify_91_triples.py). Divide the labels \(L\) into the sixteen orbits under permutations of the seven spatial indices and of the three nonzero colors. Order orbits by their smallest label. The two multiplicity rows are
+Here is how to reproduce the integer certificate in `verifier 91`. Divide the labels \(L\) into the sixteen orbits under permutations of the seven spatial indices and of the three nonzero colors. Order orbits by their smallest label. The two multiplicity rows are
 \[
 \begin{split}
  &(24,12,16,12,16,24,16,12,36,18,18,24,20,14,18,14),\\
@@ -93,4 +93,4 @@ The first row has 1,607,040 unit planes and the second has 1,557,360. With \(W=\
               W_+=12960 I+135T(Z),\qquad
               W_-=13410 I-135T(Z).
 \]
-In particular their primitive parts are opposite. [Receipt 91](receipts/91_triples.json) also counts the geometric repetitions needed to keep a common central bundle as the coordinate choices change. The calculation uses the same marking on the two rows. Neither the finite mass equation nor the equality of projector sums would by itself lift the bundle.
+In particular their primitive parts are opposite. `Receipt 91` also counts the geometric repetitions needed to keep a common central bundle as the coordinate choices change. The calculation uses the same marking on the two rows. Neither the finite mass equation nor the equality of projector sums would by itself lift the bundle.

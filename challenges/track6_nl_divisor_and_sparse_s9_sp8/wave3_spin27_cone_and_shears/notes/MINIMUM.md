@@ -4,7 +4,7 @@ Consider any finite irreducible square-zero system of lines on the four slope ty
 \[
              n_a n_b=4 n_0 n_T,\qquad n_0 n_T\ge4 .                  \tag{1}
 \]
-Consequently the total multiplicity is at least 12, attained at \(2,4,4,2\). In particular the primitive vector \(1,2,2,1\) cannot give square zero even if the orthonormal entry prescription is abandoned. Nonzero curvature at that vector is possible by [the explicit example](receipts/69_diamond.json).
+Consequently the total multiplicity is at least 12, attained at \(2,4,4,2\). In particular the primitive vector \(1,2,2,1\) cannot give square zero even if the orthonormal entry prescription is abandoned. Nonzero curvature at that vector is possible by `the explicit example`.
 
 ## Turn the four slopes into products
 
@@ -82,4 +82,4 @@ Both directions of crossing have to occur by simplicity. By transitivity both oc
 
 We have proved \(a_0a_1/k_a\ge2\), and the identical argument gives \(b_0b_1/k_b\ge2\). Multiplying (3) and using (4) proves (1). Taking arithmetic means of the endpoint pair and the middle pair gives the stated rank minimum.
 
-[Verifier 70](verify_70_minimum.py) computes the restriction of the pairing for all 4,489 pairs of subgroups at level two, tests three levels of the signed cocycle calculation and checks 19,321 combinations of small orbit counts. Removing one coordinate pairing drops the full level-two character count from 16 to four. These finite tests supplement the argument for all \(D\).
+`Verifier 70` computes the restriction of the pairing for all 4,489 pairs of subgroups at level two, tests three levels of the signed cocycle calculation and checks 19,321 combinations of small orbit counts. Removing one coordinate pairing drops the full level-two character count from 16 to four. These finite tests supplement the argument for all \(D\).

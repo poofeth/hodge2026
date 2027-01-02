@@ -20,13 +20,13 @@ Here is the explicit transport. Let
  X_i=\begin{pmatrix}F+WS_i&K\\ K^t(W-FS_i)&T_i\end{pmatrix},\quad
  V_i=P-2Z_iX_i^{-1},
 \]
-where \(W=IJ\,(XI+ZI+JJ), F=JJ-XI, K=JX\) in Pauli notation. We use the site order of [verifier 83](verify_83_alignment.py), with \(P\) off diagonal. Since \(V_i\) is symmetric,
+where \(W=IJ\,(XI+ZI+JJ), F=JJ-XI, K=JX\) in Pauli notation. We use the site order of `verifier 83`, with \(P\) off diagonal. Since \(V_i\) is symmetric,
 \[
  X_i^t(V_j-V_i)X_j
    =2(Z_i^t X_j-X_i^t Z_j)
    =2\operatorname{diag}(5I_4,I_4)(R_j-R_i).
 \]
-All first rows are invertible. On an edge the image on the right is the original line, and \(X_j-X_i\) is a fixed left multiple of \(R_j-R_i\). Hence \(X_i^t f_i\) gives an isomorphism of the two assignment spaces. The new slopes span the full 36-dimensional affine space. Thus their constants and translations in (1) are independent and exhaust the space. The [integer check](receipts/83_alignment.json) uses all 13,824 ascending edges. The assignment dimension here is for **one** elliptic group.
+All first rows are invertible. On an edge the image on the right is the original line, and \(X_j-X_i\) is a fixed left multiple of \(R_j-R_i\). Hence \(X_i^t f_i\) gives an isomorphism of the two assignment spaces. The new slopes span the full 36-dimensional affine space. Thus their constants and translations in (1) are independent and exhaust the space. The `integer check` uses all 13,824 ascending edges. The assignment dimension here is for **one** elliptic group.
 
 The same fact holds for \(G(D)=\operatorname{End}_0 D\) of this input. Lift an assignment to the labels \(V_i-V_j\), letting \(i,j\) vary separately. Every edge in either copy survives on these labels. For a step matrix \(B:D_i\to D_k\) use a matrix unit in \(\operatorname{Hom}(D_j,D_i)\) whose product with \(B\) is nonzero. For \(j=i\) one can instead use a traceless diagonal acting by different scalars at \(i,k\). For \(j=k\) the commutator has nonzero blocks on the two different diagonals. The other cases and the dual step follow from the same multiplication. Here the letters denote whole multiplicity spaces of a line. Work on the actual slope graph, ignoring repetitions of an edge.
 
@@ -63,7 +63,7 @@ The inserted centered products approach character one since \(m/n^4\to0\), by ex
 
 ## One simultaneous square and what it changes
 
-Write \(V_i\) for the 2,304 regular matrices in site order, numbered from zero. The [exact coincidence](receipts/83_alignment.json) is
+Write \(V_i\) for the 2,304 regular matrices in site order, numbered from zero. The `exact coincidence` is
 \[
        V_{681}+V_{1676}= V_{749}+V_{1217}.
 \]

@@ -489,7 +489,7 @@ int main(int argc, char** argv) {
         for (int i = 0; i < 4; ++i) for (int j = 0; j < 4; ++j) N[i][j] = vals[i * 4 + j];
     }
     // ---- surfaces supplied by the designer ---------------------------------------------------
-    std::vector<i64> jF, jdeg, jg, jh;
+    std::vector<long long> jF, jdeg, jg, jh;
     int jn = 0;
     if (!design.empty()) {
         std::string ds = jm::slurp(design);

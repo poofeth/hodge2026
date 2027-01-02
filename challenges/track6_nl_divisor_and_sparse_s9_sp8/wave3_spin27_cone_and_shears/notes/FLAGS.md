@@ -111,7 +111,7 @@ Let \(E_x\) mean appending \(x\) by exterior multiplication. From level \(k\) to
 \[
           A_C=\sum_{a,b} C_{ab} E_{e_a}\otimes E_{e_b}.
 \]
-The reverse move is \(-A_C^t\). One sees this by moving one row index from the bottom block to the top and using the complement sign. The sign and each coefficient on all 12,870 basis wedges for each \(C_j\) are also checked in [31](receipts/31_flags.json). With \(q_k=u\otimes u\), use \(M_k\) as a matrix \(\sum p_U q_k q_k^t\). The \((k+1,k)\) block of the derivative of the tensor square gives
+The reverse move is \(-A_C^t\). One sees this by moving one row index from the bottom block to the top and using the complement sign. The sign and each coefficient on all 12,870 basis wedges for each \(C_j\) are also checked in `31`. With \(q_k=u\otimes u\), use \(M_k\) as a matrix \(\sum p_U q_k q_k^t\). The \((k+1,k)\) block of the derivative of the tensor square gives
 \[
                            A_C M_k=M_{k+1} A_C .                       \tag{5}
 \]
@@ -125,7 +125,7 @@ Use the notation \(P=C_4\). Write a symmetric matrix anticommuting with \(P\) as
 \[
                       R=\begin{pmatrix}0&B^t\\ B&0\end{pmatrix}
 \]
-on \(P^+\oplus P^-\). Before the final inverse, the invertible corners of [the critical transform](SIX.md) have this form. [Verifier 32](verify_32_interior.py) selects 17 of them that are affinely independent in the 16 entries of \(B\). In orthogonal bases of equal length the determinant with a leading column of ones is 65,536. It also checks two corank-one corners, one with kernel in each \(P\)-eigenspace. Each has a nonzero complementary minor and the quaternionic translates of its kernel vector span that entire four-space. The [receipt](receipts/32_interior.json) gives indices in the integer corner table starting at zero.
+on \(P^+\oplus P^-\). Before the final inverse, the invertible corners of [the critical transform](SIX.md) have this form. `Verifier 32` selects 17 of them that are affinely independent in the 16 entries of \(B\). In orthogonal bases of equal length the determinant with a leading column of ones is 65,536. It also checks two corank-one corners, one with kernel in each \(P\)-eigenspace. Each has a nonzero complementary minor and the quaternionic translates of its kernel vector span that entire four-space. The `receipt` gives indices in the integer corner table starting at zero.
 
 In the positive sum of [the correction](BALANCE.md) fix one node, one count and one twist. There are more than 20 independent triples. Use the unrotated type of triple with positive weight, and choose the identity color in at least 16 triples. Both this type and this color have strictly positive probability. In each of those 16 triples, vary one factor among the 17 invertible choices, leaving the other two fixed and invertible. This adds to the resulting \(B\) an affine image of every integer point
 \[
@@ -133,7 +133,7 @@ In the positive sum of [the correction](BALANCE.md) fix one node, one count and 
 \]
 by an invertible linear part. Indeed \(r_i\) counts replacements of the reference choice by choice \(i\), with a common nonzero scale. These points interpolate all polynomials of total degree at most 16. The products \(\prod_i\binom{r_i}{a_i}\) for \(\sum a_i\le16\) give a triangular evaluation matrix with diagonal one.
 
-For \(k\le4\), put \(c=4-k\). In \(c\) further triples choose a corank-one factor whose kernel is in \(P^+\), keeping the other two invertible. Vary the color of each such triple independently over the [positive quaternion rule](receipts/29_cubature.json). If the normals \(n_1,\ldots,n_c\) are independent, the support is transverse with spatial part
+For \(k\le4\), put \(c=4-k\). In \(c\) further triples choose a corank-one factor whose kernel is in \(P^+\), keeping the other two invertible. Vary the color of each such triple independently over the `positive quaternion rule`. If the normals \(n_1,\ldots,n_c\) are independent, the support is transverse with spatial part
 \[
               V=A\oplus P^-,\qquad A=P^+\cap\langle n_i\rangle^\perp .
 \]
@@ -149,6 +149,6 @@ Include this original finite list and any desired extra vertices in the starting
 
 There is also a terminating search prescription. Start with the original finite list, enlarge as in Section 2, and at each finite stage check for the span in Section 3 by rational elimination. After success, the last paragraph gives positive weights and one solves the linear systems for the edges. No cutoff on the lengths of primitive vectors enters.
 
-The existence proof does not require executing that very large search. [Verifier 31](verify_31_flags.py) tests a complete finite example for \(n=3,k=1\). Use lines \((1,b,d)\) and planes with covectors \((-c,-a,1)\), with \(|a|,|b|\le4\), \(|c|,|d|\le7\). The flags have \(d=c+ab\). On their 819 incidences the 810 coefficients of the two lists have 783 independent equations modulo 1009. The products (3) restrict with rank 27 modulo the same prime. Since these products give actual quadratic lists on the two fibers, the two rank lower bounds add to 810. This certifies completeness over the rationals. With height six instead, the number of rows alone leaves at least 37 degrees of freedom. The reader also checks the triangular generators and the degree-two interpolation ranks through dimension eight.
+The existence proof does not require executing that very large search. `Verifier 31` tests a complete finite example for \(n=3,k=1\). Use lines \((1,b,d)\) and planes with covectors \((-c,-a,1)\), with \(|a|,|b|\le4\), \(|c|,|d|\le7\). The flags have \(d=c+ab\). On their 819 incidences the 810 coefficients of the two lists have 783 independent equations modulo 1009. The products (3) restrict with rank 27 modulo the same prime. Since these products give actual quadratic lists on the two fibers, the two rank lower bounds add to 810. This certifies completeness over the rationals. With height six instead, the number of rows alone leaves at least 37 degrees of freedom. The reader also checks the triangular generators and the degree-two interpolation ranks through dimension eight.
 
 The proof resolves the simultaneous linear problem in the unrestricted rational marking. Passing to actual arrows requires, among other conditions, cancellation of the products at distinct endpoints and matrix identities before taking trace. The construction does not assume that the primitive arrows in [the conormal model](CONORMAL.md) have these properties.

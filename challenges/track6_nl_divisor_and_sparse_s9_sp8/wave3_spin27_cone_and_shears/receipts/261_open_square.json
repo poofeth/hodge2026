@@ -1,0 +1,11 @@
+{
+  "residues": {
+    "classes": 90,
+    "nonreduced_isotropic": 36
+  },
+  "pairing": {
+    "units": 729,
+    "orientation_faults": 729
+  },
+  "oversteps": 79
+}

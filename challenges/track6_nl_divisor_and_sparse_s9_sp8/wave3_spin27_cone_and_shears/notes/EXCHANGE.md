@@ -45,7 +45,7 @@ Thus modulo the right hand side of (2) the defect \(D\) is symmetric in all thre
                  &+4K(x,z,2y)-K(x,2z,2y).
  \end{split}                                                            \tag{3}
 \]
-This is the whole exchange identity. [Check 93](receipts/93_exchange.json) tests the coefficients on the free plane space itself, before taking the integration tensor. It includes dependent inputs, a sign error that fails on all 115 nonzero Gaussian test defects, and a positive completion using eight product lists.
+This is the whole exchange identity. `Check 93` tests the coefficients on the free plane space itself, before taking the integration tensor. It includes dependent inputs, a sign error that fails on all 115 nonzero Gaussian test defects, and a positive completion using eight product lists.
 
 To finish the proof, let \(f\) be a rational functional on \(P\) killing the products in (2). By (3), \(F(x,y)=f([x\wedge y])\) obeys the parallelogram law in each variable. Polarization by \((F(x+y,z)-F(x-y,z))/4\) gives a symmetric bilinear form in \(x,y\) over \(\mathbb Q\) for fixed \(z\). Indeed splitting the numerator with the parallelogram law gives the midpoint identity and the expression is odd and zero at the origin. Invariance under multiplication by \(i\) makes the corresponding quadratic form Hermitian. Doing this in both variables gives a polynomial with one entry each from \(x,\bar x,y,\bar y\).
 

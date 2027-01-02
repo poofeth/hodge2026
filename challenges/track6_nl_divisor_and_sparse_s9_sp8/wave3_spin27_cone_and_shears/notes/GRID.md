@@ -2,7 +2,7 @@
 
 There is an actual finite choice of split hyperholomorphic lines and arrows on the marked torus with the following properties.
 
-1. Before inversion, the empirical characters of the **21 separate groups** are exactly the 21 Gaussian characters of [the common calculation](COMMON.md). The groups are disjoint on slopes. After the common operation the total first character vanishes and the normalized character is the same polynomial in \(Z\) as in [56](receipts/56_common.json), up to common units. In particular the second coefficient is strictly positive and
+1. Before inversion, the empirical characters of the **21 separate groups** are exactly the 21 Gaussian characters of [the common calculation](COMMON.md). The groups are disjoint on slopes. After the common operation the total first character vanishes and the normalized character is the same polynomial in \(Z\) as in `56`, up to common units. In particular the second coefficient is strictly positive and
    \[
                       \rho=0.7657493355916684\ldots .
    \]
@@ -51,7 +51,7 @@ since each column has forty overrides. The definition uses the total slope only.
 
 ## Exact positive moment correction
 
-Let \(\mu_i>0\) be the rational input weights of [56](receipts/56_common.json), summing to one. Let \(\mathcal G_i\) be the degree-at-most-16 moment functional on the 36 symmetric coordinates of a centered Gaussian with variances, in Pauli coefficients,
+Let \(\mu_i>0\) be the rational input weights of `56`, summing to one. Let \(\mathcal G_i\) be the degree-at-most-16 moment functional on the 36 symmetric coordinates of a centered Gaussian with variances, in Pauli coefficients,
 \[
        3w_i\ \text{on } I,C_1,\ldots,C_4,\qquad
        a_i w_i\ \text{on } Q,\qquad w_i\ \text{on the other 30}.
@@ -70,7 +70,7 @@ First ignore the vanishingly small displacements \(V_t/p\) and use (2). Invertin
 \]
 Each is strictly positive on every nonzero polynomial of degree at most 16 nonnegative on all of \(\mathbb R^{36}\). Here are effective bounds for this step.
 
-Let \(l,u\) be the minimum and maximum ratios of the variances of column \(j\) to those of column \(i\). At a scale \(t>0\) with \(tu\le1\), the density of column \(j\) with covariance multiplied by \(t\) is bounded by \((tl)^{-18}\) times that of \(i\), by comparing determinants and quadratic exponents. Use \(t=1\) when \(u\le1\). Otherwise interpolate the expectation at 1 from the nine nodes \(t_k=(8+k)/(16u)\), \(0\le k\le8\). Indeed it is a polynomial of degree at most eight in \(t\). Drop all negative interpolation coefficients in an upper bound for a nonnegative polynomial. Let \(C_{ij}\) be the resulting bound for \(\mathcal G_j(f)/\mathcal G_i(f)\). The [fraction computation](verify_85_grid.py) checks
+Let \(l,u\) be the minimum and maximum ratios of the variances of column \(j\) to those of column \(i\). At a scale \(t>0\) with \(tu\le1\), the density of column \(j\) with covariance multiplied by \(t\) is bounded by \((tl)^{-18}\) times that of \(i\), by comparing determinants and quadratic exponents. Use \(t=1\) when \(u\le1\). Otherwise interpolate the expectation at 1 from the nine nodes \(t_k=(8+k)/(16u)\), \(0\le k\le8\). Indeed it is a polynomial of degree at most eight in \(t\). Drop all negative interpolation coefficients in an upper bound for a nonnegative polynomial. Let \(C_{ij}\) be the resulting bound for \(\mathcal G_j(f)/\mathcal G_i(f)\). The `fraction computation` checks
 \[
                       1-\eta\sum_j \mu_j C_{ij}/\mu_i>0.28
 \]
@@ -116,4 +116,4 @@ As in [the adjoint proof](ADJOINT.md), the endomorphism algebra on the splitting
 
 The sink family is preserved by the intertwiners and remains nonzero and proper on each primitive summand. Moreover the simple subquotients after splitting are among the simple constituents of the pulled back \(F\)'s with the offset twists. Indeed the composition filtration pulls back, and these individual factors are semisimple on the cover by the deck argument for irreducibles. Every one of their simple constituents retains all its slope types and all its steps, again by deck translates. This proves the column assertion after inversion as well.
 
-For clarity, even one sink near offset zero keeps a nonzero normalized first character after the operation. For example take \(h\) the first coordinate vector and \(p\) large. On that fiber the output slopes tend to \(Q/2\) in normalized units. Thus the construction does not permit dropping the multiplicity-space test in [the trace theorem](TRACE_BOUND.md). [Receipt 85](receipts/85_grid.json) gives the finite parameters of the fan product and the exact moment and residue checks. The unrestricted step still needed here is to mix the offset multiplicities while retaining the mixed products.
+For clarity, even one sink near offset zero keeps a nonzero normalized first character after the operation. For example take \(h\) the first coordinate vector and \(p\) large. On that fiber the output slopes tend to \(Q/2\) in normalized units. Thus the construction does not permit dropping the multiplicity-space test in [the trace theorem](TRACE_BOUND.md). `Receipt 85` gives the finite parameters of the fan product and the exact moment and residue checks. The unrestricted step still needed here is to mix the offset multiplicities while retaining the mixed products.

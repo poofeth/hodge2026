@@ -1,6 +1,6 @@
 # A two-variable determinant for any number of sites
 
-The entire normalized character of one rank-448 site has a short formula involving eight ordinary variables and two volume forms. This gives a way to vary the coupling through complex coefficients while keeping both missing directions visible. The [four-site example](receipts/48_pencil.json) does not improve the critical pair.
+The entire normalized character of one rank-448 site has a short formula involving eight ordinary variables and two volume forms. This gives a way to vary the coupling through complex coefficients while keeping both missing directions visible. The `four-site example` does not improve the critical pair.
 
 ## One site
 
@@ -21,7 +21,7 @@ with the empty product one. Expectations here just contract polynomials of bound
           \qquad\Omega(x)=\sum_j x_j\Omega_j .\quad}               \tag{1}
 \]
 Indeed the coefficient of \((\sum \Omega_j^2)^k\) from the Gaussian is
-\(1/(4^k k!(7)_{\rm falling,k})\). [Verifier 47](verify_47_triality.py) forms the scaled minors of each of the 48 spatial matrices in the original basis and compares all exterior coefficients with (1). The terms on both sides in exterior degrees \(0,4,8,12,16\) have respectively \(1,68,208,68,1\) nonzero entries. In the original basis the sum of the volumes has 128 nonzero entries. Each takes one index in every consecutive pair and has coefficient \((-1)^{j/2}/8\) if the number \(j\) of second indices is even.
+\(1/(4^k k!(7)_{\rm falling,k})\). `Verifier 47` forms the scaled minors of each of the 48 spatial matrices in the original basis and compares all exterior coefficients with (1). The terms on both sides in exterior degrees \(0,4,8,12,16\) have respectively \(1,68,208,68,1\) nonzero entries. In the original basis the sum of the volumes has 128 nonzero entries. Each takes one index in every consecutive pair and has coefficient \((-1)^{j/2}/8\) if the number \(j\) of second indices is even.
 
 In the eigenbasis \(\Omega(x)\) is mixed between the two eight-spaces. Its upper right block \(A(x)\) satisfies
 \[
@@ -46,7 +46,7 @@ The next formulas concern the centered inverse without the extra factor of two i
                  -\frac{\nabla F(\nabla F)^t}{256F}\right).
  \end{split}                                                       \tag{2}
 \]
-These entries read the component \(wZ+(w/2)\sum_{ij}(a-3I)_{ij}h_i h_j\) after centering. To check this, pair with the squares of the ten axes in [the metric calculation](verify_44_metric.py). The eight retained directions have equal second derivative \(H\) by the common Clifford action. In the eigenbasis used here they rotate the \(x\) in (1) and preserve both volumes. Inversion conjugates this rotation action into itself, with the same two exceptions. The ten squared axes have Gram diagonal 480 and off-diagonal 32. Thus before centering their derivative sum is \(8H+\Delta F\). Subtracting the average in the eight retained directions removes the common trace contribution. The coefficient of the exceptional square divided by two is the corresponding derivative difference divided by 224. Subtract the mean square to obtain (2). The same identity for a rotated exceptional axis determines the cross entry. This argument only needs the orthogonal projection onto these quadratic forms.
+These entries read the component \(wZ+(w/2)\sum_{ij}(a-3I)_{ij}h_i h_j\) after centering. To check this, pair with the squares of the ten axes in `the metric calculation`. The eight retained directions have equal second derivative \(H\) by the common Clifford action. In the eigenbasis used here they rotate the \(x\) in (1) and preserve both volumes. Inversion conjugates this rotation action into itself, with the same two exceptions. The ten squared axes have Gram diagonal 480 and off-diagonal 32. Thus before centering their derivative sum is \(8H+\Delta F\). Subtracting the average in the eight retained directions removes the common trace contribution. The coefficient of the exceptional square divided by two is the corresponding derivative difference divided by 224. Subtract the mean square to obtain (2). The same identity for a rotated exceptional axis determines the cross entry. This argument only needs the orthogonal projection onto these quadratic forms.
 
 ## Radial contribution
 
@@ -69,7 +69,7 @@ Here the sign is fixed by the leading coefficient one. To see this, reduce \(M\)
 \]
 where \(\sigma_j\) are the three Hermitian Pauli matrices and the \(\gamma_j\) anticommute and square to minus one. The three tensor products commute. All joint eigenvalues \((\pm i,\pm i,\pm i)\) have multiplicity two, since every nonempty product has zero trace by Clifford anticommutation. Conjugation by \(J\) in the site factor takes \(T^t\) to \(T\). Block elimination now gives the squared Pfaffian as \(\det(|z|^2 I+T^2)\), which gives (3) with eigenvalues \(l_0^2,-l_1^2,-l_2^2,-l_3^2\). Polynomial continuation handles singular columns.
 
-For completeness [verifier 48](verify_48_pencil.py) computes the radial polynomial without drawing Gaussian samples. Its variables are \(e_j=\sum_{|I|=j}\det(G_{II})\prod_{i\in I}s_i\) and \(|z|^2\). Only terms of degree at most one in \(e_1=s_0\) are needed. The routine first expands (3) by the logarithmic derivative of the product. At total power \(k\) in the \(\lambda\)'s, the recurrence for a fixed exponent vector \(a\) strips every \(0<b\le a\) with multiplier \(-8(2|b|)!/\prod_j(2b_j)!\), divides by \(k\), then accounts for \((i|z|)^{-2k}\). Inclusion and exclusion of coinciding indices converts the result to products of power sums.
+For completeness `verifier 48` computes the radial polynomial without drawing Gaussian samples. Its variables are \(e_j=\sum_{|I|=j}\det(G_{II})\prod_{i\in I}s_i\) and \(|z|^2\). Only terms of degree at most one in \(e_1=s_0\) are needed. The routine first expands (3) by the logarithmic derivative of the product. At total power \(k\) in the \(\lambda\)'s, the recurrence for a fixed exponent vector \(a\) strips every \(0<b\le a\) with multiplier \(-8(2|b|)!/\prod_j(2b_j)!\), divides by \(k\), then accounts for \((i|z|)^{-2k}\). Inclusion and exclusion of coinciding indices converts the result to products of power sums.
 
 For an eight by eight symmetric test matrix \(T\) the moment generating function of \(Y\eta Y^t\) is
 \[
@@ -80,7 +80,7 @@ where \(p_j\) are the power sums from \(e_1,\ldots,e_4\). This follows by diagon
 \[
      f\left(kT^{k-1}+\sum_{b=0}^{k-1}\operatorname{tr}(T^b)T^{k-1-b}\right).
 \]
-The 26 nonzero coefficients are in [receipt 48](receipts/48_pencil.json) in the order of the four elementary powers, the power of \(|z|^2\), and the integer coefficient.
+The 26 nonzero coefficients are in `receipt 48` in the order of the four elementary powers, the power of \(|z|^2\), and the integer coefficient.
 
 ## The volume terms
 

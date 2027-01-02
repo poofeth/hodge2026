@@ -14,7 +14,7 @@ In the last-bit-first order write \(P=C_4\) and \(D=3C_1+4C_2+5C_3\). Let
 \[
     H_1=(XI-2ZI+JJ)/2,\qquad E=\operatorname{diag}(H_1,0).
 \]
-One has \(H_1^2=3I/2\) and \(DE+ED=0\). For a pair of reflections \(S,T\) in the [original list](verify_16_pair.py), put
+One has \(H_1^2=3I/2\) and \(DE+ED=0\). For a pair of reflections \(S,T\) in the `original list`, put
 \[
   S'=(S-H_1)^{-1}(I+S H_1),\qquad
   Y=\operatorname{diag}(S',T)+P,\qquad V=P-2Y^{-1}.                   \tag{2}
@@ -23,11 +23,11 @@ We want slopes \(H\otimes V\) with the usual \(H=\operatorname{diag}(1,-1)\), up
 \[
        w_{ST}=r_S r_T\, \det(Y)^2\,\det(S-H_1)^2/(5/2)^4 .            \tag{3}
 \]
-The [exact verifier](verify_41_kernel.py) checks all 2,304 inverses and the 4,900 minor products as in [34](verify_34_rotation.py), using \(2H_1\) instead of its earlier numerator. The integer stacks now use \(24(S-H_1),24(I+S H_1)\). Their paired minors agree in weighted sum with those of \(12\binom I S\) multiplied by \(10^4\). Consequently the law proportional to (3) gives exactly \(\chi\). In particular it is centered. Its 36 slope coordinates are independent, with unequal extreme magnitudes in the first coordinate. The step from \((0,1)\) to \((1,1)\) has an isolated difference.
+The `exact verifier` checks all 2,304 inverses and the 4,900 minor products as in `34`, using \(2H_1\) instead of its earlier numerator. The integer stacks now use \(24(S-H_1),24(I+S H_1)\). Their paired minors agree in weighted sum with those of \(12\binom I S\) multiplied by \(10^4\). Consequently the law proportional to (3) gives exactly \(\chi\). In particular it is centered. Its 36 slope coordinates are independent, with unequal extreme magnitudes in the first coordinate. The step from \((0,1)\) to \((1,1)\) has an isolated difference.
 
 ## A single transformation
 
-Use the original [subtorus arrows of Wave 2](../../notes/FIVEPLANE.md) on each of two sites, before the individual transforms. Their exterior product has supports
+Use the original `subtorus arrows of Wave 2` on each of two sites, before the individual transforms. Their exterior product has supports
 \[
                 A_L\times\widehat A_{L^\perp},\qquad
                 L=\ker(S-I)\oplus\ker(T-I),
@@ -60,7 +60,7 @@ For the determinant sign use the Hermitian signature \((4,4)\) of \(R\), also ch
 
 Denote orthogonal projection onto \(L\) by \(\Pi\). The image of \(L\oplus L^\perp\) under
 \(\left(\begin{smallmatrix}A_0&B_0\\-B_0&A_0\end{smallmatrix}\right)\)
-is the graph of (2). Indeed first take the orthogonal sum and difference of the two inputs to get the graph of \(\operatorname{diag}(S,T)\). Next apply the two block rows \((U,-UE),(UE,U)\). This produces \(\operatorname{diag}(S',T)\), since \((S+H_1)(I-H_1 S)^{-1}=S'\). Finally apply \((P,I),(-I,P)\), both divided by \(\sqrt 2\). The two factors \(1/\sqrt2\) give the displayed \(A_0,B_0\). [The reader](receipts/41_kernel.json) also checks the graph identity by direct multiplication for each corner.
+is the graph of (2). Indeed first take the orthogonal sum and difference of the two inputs to get the graph of \(\operatorname{diag}(S,T)\). Next apply the two block rows \((U,-UE),(UE,U)\). This produces \(\operatorname{diag}(S',T)\), since \((S+H_1)(I-H_1 S)^{-1}=S'\). Finally apply \((P,I),(-I,P)\), both divided by \(\sqrt 2\). The two factors \(1/\sqrt2\) give the displayed \(A_0,B_0\). `The reader` also checks the graph identity by direct multiplication for each corner.
 
 The first row on \(L\oplus L^\perp\) is invertible. Hence \(R|_L\) is nondegenerate, by factoring out \(B_0\). Denote by \(T_L\) the inverse of this restriction padded by zero on \(L^\perp\). Block elimination gives
 \[
@@ -110,11 +110,11 @@ Here is why the calculation allows passage to simple arrows. On the first cover,
 
 ## Transport of the curved square
 
-At a source support, in the first group a flat class is a vector \(u\in L\), and a normal translation is \(v\in L^\perp\). In the second group these roles are exchanged. The two diagonal relations of [the original arrow calculation](../../notes/FIVEPLANE.md) give the mixed products
+At a source support, in the first group a flat class is a vector \(u\in L\), and a normal translation is \(v\in L^\perp\). In the second group these roles are exchanged. The two diagonal relations of `the original arrow calculation` give the mixed products
 \[
             \tfrac12\Pi D\Pi,\qquad -(I-\Pi)D(I-\Pi)                  \tag{6}
 \]
-before twisting, up to a common nonzero constant. The first uses a flat class on the first group and a normal translation on the second. The second uses the opposite types. The \(1/2\) is the coefficient in the first returning identity, and the minus is the exterior interchange. The [input verifier](verify_16_pair.py) checks these two identities for the chosen generator. They apply at each copy, so also after restriction to the chosen subrepresentation.
+before twisting, up to a common nonzero constant. The first uses a flat class on the first group and a normal translation on the second. The second uses the opposite types. The \(1/2\) is the coefficient in the first returning identity, and the minus is the exterior interchange. The `input verifier` checks these two identities for the chosen generator. They apply at each copy, so also after restriction to the chosen subrepresentation.
 
 Ignoring common units, the map to scalar degree-one classes after the new transform and target pullback is
 \[

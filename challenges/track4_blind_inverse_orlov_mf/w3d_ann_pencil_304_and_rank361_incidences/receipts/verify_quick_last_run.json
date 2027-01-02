@@ -1,0 +1,369 @@
+{
+ "mode": "quick",
+ "checks": 7,
+ "passed": 7,
+ "seconds": 120.7,
+ "tags": [
+  "T1"
+ ],
+ "results": [
+  {
+   "name": "closed form contribution ratio of the complete intersection profiles",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "profiles": [
+     {
+      "profile": [
+       1,
+       1,
+       1
+      ],
+      "H_Z(6)": 28,
+      "contribution": 19,
+      "ratio": 0.6786
+     },
+     {
+      "profile": [
+       1,
+       1,
+       2
+      ],
+      "H_Z(6)": 49,
+      "contribution": 32,
+      "ratio": 0.6531
+     },
+     {
+      "profile": [
+       1,
+       2,
+       2
+      ],
+      "H_Z(6)": 85,
+      "contribution": 54,
+      "ratio": 0.6353
+     },
+     {
+      "profile": [
+       2,
+       2,
+       2
+      ],
+      "H_Z(6)": 146,
+      "contribution": 92,
+      "ratio": 0.6301
+     },
+     {
+      "profile": [
+       2,
+       2,
+       3
+      ],
+      "H_Z(6)": 187,
+      "contribution": 106,
+      "ratio": 0.5668
+     },
+     {
+      "profile": [
+       3,
+       3,
+       3
+      ],
+      "H_Z(6)": 297,
+      "contribution": 138,
+      "ratio": 0.4646
+     }
+    ],
+    "plane_ratio": 0.6786,
+    "plane_is_maximal": true
+   }
+  },
+  {
+   "name": "incidence configurations: codim = 28k - m, dim C_6 = 462 - codim, rank = 19k",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.1,
+   "detail": {
+    "configurations": [
+     {
+      "fixture": "inc17_cycle",
+      "planes": 17,
+      "incidences_recorded": 17,
+      "incidences_recomputed": 17,
+      "any_pair_meeting_in_more_than_a_point": false,
+      "predicted_codim": 459,
+      "common_degree6_dim_recorded": 3,
+      "predicted_common_degree6_dim": 3,
+      "ladder_bound": 323,
+      "predicted_rank": 323,
+      "measured_hessian_rank": 323,
+      "atom_class_rank": 17,
+      "ok": true
+     },
+     {
+      "fixture": "inc18_hub3",
+      "planes": 18,
+      "incidences_recorded": 48,
+      "incidences_recomputed": 48,
+      "any_pair_meeting_in_more_than_a_point": false,
+      "predicted_codim": 456,
+      "common_degree6_dim_recorded": 6,
+      "predicted_common_degree6_dim": 6,
+      "ladder_bound": 342,
+      "predicted_rank": 342,
+      "measured_hessian_rank": 342,
+      "atom_class_rank": 18,
+      "ok": true
+     },
+     {
+      "fixture": "inc19_hub6",
+      "planes": 19,
+      "incidences_recorded": 80,
+      "incidences_recomputed": 80,
+      "any_pair_meeting_in_more_than_a_point": false,
+      "predicted_codim": 452,
+      "common_degree6_dim_recorded": 10,
+      "predicted_common_degree6_dim": 10,
+      "ladder_bound": 361,
+      "predicted_rank": 361,
+      "measured_hessian_rank": 361,
+      "atom_class_rank": 19,
+      "ok": true
+     }
+    ],
+    "measured_ranks_above_315": [
+     323,
+     342,
+     361
+    ]
+   }
+  },
+  {
+   "name": "recorded planes16 solution: every recovered triple cuts a plane inside X",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 13.0,
+   "detail": {
+    "fixture": "planes16",
+    "checked": 4,
+    "total_recovered": 16,
+    "atoms": [
+     {
+      "atom": 0,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 6
+     },
+     {
+      "atom": 1,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 4
+     },
+     {
+      "atom": 2,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 5
+     },
+     {
+      "atom": 3,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 7
+     }
+    ]
+   }
+  },
+  {
+   "name": "recorded mix3 solution: every recovered triple cuts an atom inside X",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 7.3,
+   "detail": {
+    "fixture": "mix3_222_222_122",
+    "checked": 3,
+    "total_recovered": 3,
+    "atoms": [
+     {
+      "atom": 0,
+      "degrees": [
+       2,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 1
+     },
+     {
+      "atom": 1,
+      "degrees": [
+       1,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 2
+     },
+     {
+      "atom": 2,
+      "degrees": [
+       2,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "planted fault: a corrupted recovered generator loses the Koszul factorization",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 1.1,
+   "detail": {
+    "clean_block_built": true,
+    "corrupted_block_built": false,
+    "corrupted_monomial": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "pencil block decomposition re-derived from the recorded Hessian dump",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 99.2,
+   "detail": {
+    "hessian_rank": 304,
+    "nprime_dim": 16,
+    "every_nprime_class_kills_Ann6": true,
+    "pencil_status": "ok",
+    "block_dims": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "blocks_sum_to_A6": 304
+   }
+  },
+  {
+   "name": "non complete intersection atoms stay below the plane ratio 19/28",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "plane_ratio": 0.6786,
+    "measured": [
+     {
+      "fixture": "ciplusres_222_223",
+      "atom": "rank 7 determinantal residual V(w, det N)",
+      "generator_degrees": [
+       3,
+       4,
+       4,
+       5
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 358,
+      "contribution": 186,
+      "ratio": 0.5196
+     },
+     {
+      "fixture": "ciplusres_222_223",
+      "atom": "Koszul (2,2,2) control",
+      "generator_degrees": [
+       2,
+       2,
+       2
+      ],
+      "complete_intersection": true,
+      "codimension_deg6": 146,
+      "contribution": 92,
+      "ratio": 0.6301
+     },
+     {
+      "fixture": "qquartic_222_222",
+      "atom": "rank 6 Eisenbud residual V(w, D), generators (4,4,4,6)",
+      "generator_degrees": [
+       4,
+       4,
+       4,
+       6
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 398,
+      "contribution": 182,
+      "ratio": 0.4573
+     },
+     {
+      "fixture": "rank6a_223_123",
+      "atom": "rank 6 determinantal residual V(w, det N)",
+      "generator_degrees": [
+       3,
+       4,
+       5,
+       5
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 373,
+      "contribution": 158,
+      "ratio": 0.4236
+     }
+    ],
+    "non_ci_atoms": 3
+   }
+  }
+ ]
+}

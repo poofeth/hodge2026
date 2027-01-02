@@ -1,6 +1,6 @@
 # Extending the six-class witness
 
-The [Wave 2h six-class solution](../w2h_t4h_neon_distinct_ray_eightfold_complex_and_nonbinary_spin27/REPORT.md) reaches the plane layer with the prescribed masses. It fails at the very next step. The problem already occurs at **one plane of positive weight**. Allowing every possible plane from both shells still fails at that same step. Hence the four-space layer is never reached.
+The `Wave 2h six-class solution` reaches the plane layer with the prescribed masses. It fails at the very next step. The problem already occurs at **one plane of positive weight**. Allowing every possible plane from both shells still fails at that same step. Hence the four-space layer is never reached.
 
 Use the [two traced equations](LAYER_MASSES.md) on real orthogonal reflections and the same two-shell marking. In particular each incoming normal at \(W\) lies in \(W\), and the rank-one matrices on those normals have to span all five compressed Clifford matrices on \(W\). Their common kernel is zero, since \(\sum_j(v^t C_j v)^2=|v|^4\). Thus the normals span \(W\). The identical facts apply to the outgoing normals from \(U\) in \(U^\perp\).
 
@@ -19,7 +19,7 @@ Both have zero first coordinate. Yet \(e_1\) in one-based numbering lies in the 
 
 ## Changing the plane weights
 
-The [standalone calculation](verify_26_extension.py) also tries all allowed planes in these two shells. It works on the doubled \(E_8\) coordinates, which are all of the same parity with sum divisible by four. Keep one sign per nonzero ray. For planes with exactly two rays \(u,v\), the incoming equation across \(u,v\) requires \(u^t C_j v=0\) for every \(j\). Retain all such planes, and all with at least three rays. This gives 89,860 planes from the earlier census and 2,160 extra two-ray planes.
+The `standalone calculation` also tries all allowed planes in these two shells. It works on the doubled \(E_8\) coordinates, which are all of the same parity with sum divisible by four. Keep one sign per nonzero ray. For planes with exactly two rays \(u,v\), the incoming equation across \(u,v\) requires \(u^t C_j v=0\) for every \(j\). Retain all such planes, and all with at least three rays. This gives 89,860 planes from the earlier census and 2,160 extra two-ray planes.
 
 To organize the enumeration the reader uses 18 scaled orthogonal matrices. It checks that they permute the rays, preserve both lengths after normalization and conjugate the five \(C_j\) by signed permutation. Their actions cover all rays starting at three representatives. At each representative group all remaining rays by projected direction in its perpendicular space. Expand these planes by the permutations to obtain 28 orbits. This is only for counting and running identical local tests once. No symmetry of proposed weights or labels is required.
 
@@ -32,4 +32,4 @@ Through a representative plane group additional rays by projected direction once
 | 3 | 6 | 2 | 1,120 |
 | 4 | 2 | 0 | 0 |
 
-All tests use integer elimination. [Receipt 26](receipts/26_extension.json) records the outgoing counts, ranks and deficiencies. The calculation allows arbitrary edge labels, matrix loops and multiplicities consistent with the two traced equations. It makes no assumption of saturation in the two-ray orbits. It applies to the five active Clifford forms and the two specified shells of **line directions**. Changing the allowed line directions or transferring one equation to a transform changes the test.
+All tests use integer elimination. `Receipt 26` records the outgoing counts, ranks and deficiencies. The calculation allows arbitrary edge labels, matrix loops and multiplicities consistent with the two traced equations. It makes no assumption of saturation in the two-ray orbits. It applies to the five active Clifford forms and the two specified shells of **line directions**. Changing the allowed line directions or transferring one equation to a transform changes the test.

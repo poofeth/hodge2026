@@ -6,7 +6,7 @@ If the real symmetric slopes in [the layer calculation](LAYER_MASSES.md) give no
 
 Use the notation \(G,V_k,\alpha_k\) of [the minor calculation](MINORS.md), including the definition of \(\alpha_4\) by averaging the color action. Write \(S=c(2P_U-I_8)\) in the units with \(\alpha_1=1\). Since \(\mathbb E\operatorname{tr}(G^2)=384\), we have \(c^2=48\). Reverse the sign and complement all subspaces if necessary.
 
-The sum of squares of all order \(k\) minors of \(S\) is \(48^k\binom8k\), by orthogonality on the exterior power. This sum is invariant under color, so these equations determine every scalar coefficient. The [integer Wick calculation](verify_18_reflections.py) gives the corresponding Gaussian sums, from order zero to order eight,
+The sum of squares of all order \(k\) minors of \(S\) is \(48^k\binom8k\), by orthogonality on the exterior power. This sum is invariant under color, so these equations determine every scalar coefficient. The `integer Wick calculation` gives the corresponding Gaussian sums, from order zero to order eight,
 \[
  1,\ 384,\ 59136,\ 4730880,\ 212889600,\ 5449973760,\ 
  76299632640,\ 523197480960,\ 1307993702400 .
@@ -44,7 +44,7 @@ The layers are disjoint. The sum is 3,708. If the actual middle character is col
 
 The products of four coordinates of a unit first-layer vector \(v\), extended by zero to other layers, belong to the Gram just considered. The same holds for a last-layer normal. Each character in the original list is invariant under the compact spatial brackets \(C_i C_j\) for \(1\le i<j\le5\), by the lowering equations and reality. So the fourth moment of either layer is invariant under these brackets. One may instead use the color-averaged moment here because the first-layer space has only spins 0 and 1.
 
-There is only one invariant quartic on the spatial eight-space. For a direct check, [18](receipts/18_reflections.json) computes the joint action of the ten brackets on the 330 monomials. Its kernel modulo 1009 has dimension one, an upper bound in characteristic zero, and \(|z|^4\) is invariant. Trace twice with the Euclidean metric using total layer mass 40. Thus
+There is only one invariant quartic on the spatial eight-space. For a direct check, `18` computes the joint action of the ten brackets on the 330 monomials. Its kernel modulo 1009 has dimension one, an upper bound in characteristic zero, and \(|z|^4\) is invariant. Trace twice with the Euclidean metric using total layer mass 40. Thus
 \[
                \sum_v p_v(v^t z)^4=\tfrac32 |z|^4 .
 \]

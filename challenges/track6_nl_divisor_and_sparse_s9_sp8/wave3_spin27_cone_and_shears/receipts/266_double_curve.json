@@ -1,0 +1,15 @@
+{
+  "local": {
+    "tests": 3125,
+    "admissible": 3080,
+    "sign_faults": 2000
+  },
+  "nilpotent": {
+    "tests": 16,
+    "wrong_sign": 10
+  },
+  "divisor": {
+    "tests": 144,
+    "single_instead_of_double": 144
+  }
+}

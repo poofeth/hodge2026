@@ -20,12 +20,12 @@ Take the 496 vectors
 \]
 including all sixteen coordinate vectors. Their frame operator is \(61I\). Put two copies of each unordered wedge in the list, with its actual Gaussian norm factor when converting to primitive coordinates. This contributes \(2\cdot61^2I=7442I\).
 
-For the rest, use the 31 traceless Hermitian involutions \(M_\nu\) from [the preceding determinant calculation](../../notes/DETERMINANT.md). These are the three color words, the seven Clifford generators and their 21 pair products, multiplied by \(i\) when skew. Their respective weights \(m_\nu\) are 2, 3 and 1. The sum of weights is 48 and \(T(Z)=-\sum m_\nu\Lambda^2 M_\nu\). Each involution has an orthonormal eigenbasis obtained by normalizing members of \(\mathcal L\). Give each wedge of two basis vectors of the same sign the weight \(10\cdot7442m_\nu\) before converting to primitive coordinates. This adds
+For the rest, use the 31 traceless Hermitian involutions \(M_\nu\) from `the preceding determinant calculation`. These are the three color words, the seven Clifford generators and their 21 pair products, multiplied by \(i\) when skew. Their respective weights \(m_\nu\) are 2, 3 and 1. The sum of weights is 48 and \(T(Z)=-\sum m_\nu\Lambda^2 M_\nu\). Each involution has an orthonormal eigenbasis obtained by normalizing members of \(\mathcal L\). Give each wedge of two basis vectors of the same sign the weight \(10\cdot7442m_\nu\) before converting to primitive coordinates. This adds
 \[
  5\cdot7442\sum_\nu m_\nu(I+\Lambda^2 M_\nu)
      =7442(224I-P).
 \]
-Squared normalization denominators divide four. All weights are integral. [Check 87](receipts/87_surfaces.json) constructs the list, independently recovers \(T(Z)\) from the four eigenspaces, checks every matrix entry and applies each period lowering. Removing just one coordinate surface gives two nonzero entries for every lowering. A purely polar list passes every lowering and has zero pairing.
+Squared normalization denominators divide four. All weights are integral. `Check 87` constructs the list, independently recovers \(T(Z)\) from the four eigenspaces, checks every matrix entry and applies each period lowering. Removing just one coordinate surface gives two nonzero entries for every lowering. A purely polar list passes every lowering and has zero pairing.
 
 There are 56,509,440 copies and 103,160 directions. The directions comprise 120 coordinate planes, 6,720 spanned by a singleton and a disjoint pair, 8,960 from pairs overlapping at one coordinate and 87,360 from two disjoint pairs. These four kinds contain 6, 2, 3 and 2 rays of \(\mathcal L\), respectively.
 
@@ -73,7 +73,7 @@ There is another way to impose the last 20 equations. Keep two generating rays i
 \[
  B_x(y,t)-\bar s B_y(x,t)+B_z(t,y)-\bar h B_t(z,y)=0.
 \]
-These 192 equations also have rank 20 per four-set. [Check 88](receipts/88_contacts.json) records both pivot sets and independently eliminates the direct 664-variable system on four coordinates. Replacing the conjugate phases by the original phases violates 128 global tests. Restricting the crossings to real signs drops their rank to nine.
+These 192 equations also have rank 20 per four-set. `Check 88` records both pivot sets and independently eliminates the direct 664-variable system on four coordinates. Replacing the conjugate phases by the original phases violates 128 global tests. Restricting the crossings to real signs drops their rank to nine.
 
 ## What can be realized on a smooth fourfold
 

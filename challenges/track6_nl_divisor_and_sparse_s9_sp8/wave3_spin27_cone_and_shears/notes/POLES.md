@@ -76,7 +76,7 @@ The four rows on the left are independent. Indeed \(Ck\) form a basis of the opp
 
 By [the partition proof](TURNS.md), all used edges belong to one component. On any of the smaller components every vertex has degree below eight, so at most one invertible vertex can occur. That precludes a rank-seven neighbor by (4).
 
-[Check 104](verify_104_poles.py) regenerates the largest component independently using its thirteen named representatives, the signed Pauli action, and both signs. It finds 6,020 vertices with 23,808 internal edges. Those counts equal the number of vertices and edges in the component of [check 103](receipts/103_turns.json), so even the full induced graph suffices here. Among all thirteen orbits only two contain rank-seven vertices. The [two-sign calculation](receipts/104_poles.json) gives the following exact bounds.
+`Check 104` regenerates the largest component independently using its thirteen named representatives, the signed Pauli action, and both signs. It finds 6,020 vertices with 23,808 internal edges. Those counts equal the number of vertices and edges in the component of `check 103`, so even the full induced graph suffices here. Among all thirteen orbits only two contain rank-seven vertices. The `two-sign calculation` gives the following exact bounds.
 
 | Rank-seven orbit | Regular neighbors with full degree at least eight | Regular neighbors with full degree below eight | Maximum compatible regular neighbors |
 | --- | ---: | ---: | ---: |

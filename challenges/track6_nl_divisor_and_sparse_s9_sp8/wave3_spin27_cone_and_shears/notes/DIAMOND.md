@@ -6,7 +6,7 @@ There is an irreducible square-zero system on the slopes
 \]
 in two spatial dimensions, of line multiplicities **\(2,4,4,2\)**. Here \(X\) exchanges the coordinates and \(Z=\operatorname{diag}(1,-1)\) denotes the matrix in a Pauli word. The middle subspaces are the lines through \((1,0)\) and \((1,1)\). We use the usual \(H\otimes S\) slopes on \(E_i^4\), with \(H=\operatorname{diag}(1,-1)\). The uncentered scale is 4, and scale 36 allows the common shift to zero first character. The same construction with **\(1,2,2,1\)** gives irreducible arrows with a nonzero prescribed diagonal curvature for \(C=Z-X\). The crossed products cancel there too.
 
-This tests a proposed repair of [the flag arrows](ARROWS.md). The [Wave 2l bound, Section 2.2](../w2l_harvest/REPORT.md) treats the orthonormal lists per edge entry in that model. In its minimal diamond the two end multiplicities are also fixed at one. The square-zero construction here changes both the multiplicity choice and the construction of the labels. It uses the same surface arrows along opposite edges before transformation. The result shows why one cannot extend the lower bound to **all** adjacent arrows on nonorthogonal flags.
+This tests a proposed repair of [the flag arrows](ARROWS.md). The `Wave 2l bound, Section 2.2` treats the orthonormal lists per edge entry in that model. In its minimal diamond the two end multiplicities are also fixed at one. The square-zero construction here changes both the multiplicity choice and the construction of the labels. It uses the same surface arrows along opposite edges before transformation. The result shows why one cannot extend the lower bound to **all** adjacent arrows on nonorthogonal flags.
 
 ## Why there is no direct degree-one jump
 
@@ -53,7 +53,7 @@ Pull back by \(\operatorname{diag}(2A,2Y)\). These are Gaussian integral matrice
 \[
                      -4\bar\gamma\,\overline{B^t F_{jk}^{-1} B}.
 \]
-Subtract its integral value at \(00\) and \(2I\). [Verifier 69](verify_69_diamond.py) verifies that the result is \(2S_{jk}\) for all four labels. The final pullback by \(\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\otimes I_2\) gives precisely \(4H\otimes S_{jk}\). The two rank vectors are \(2(1,2,2,1)\) and \((1,2,2,1)\). In either case the mean of the \(S\) matrices is \(\mu=(Z+X)/3\). Multiplication by three followed by the common integral twist gives \(36H\otimes(S_{jk}-\mu)\). These are hyperholomorphic lines of degree zero. Only the final slopes need be in this real chart.
+Subtract its integral value at \(00\) and \(2I\). `Verifier 69` verifies that the result is \(2S_{jk}\) for all four labels. The final pullback by \(\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\otimes I_2\) gives precisely \(4H\otimes S_{jk}\). The two rank vectors are \(2(1,2,2,1)\) and \((1,2,2,1)\). In either case the mean of the \(S\) matrices is \(\mu=(Z+X)/3\). Multiplication by three followed by the common integral twist gives \(36H\otimes(S_{jk}-\mu)\). These are hyperholomorphic lines of degree zero. Only the final slopes need be in this real chart.
 
 ## Irreducibility after splitting
 
@@ -82,4 +82,4 @@ The exact signed sums in the four positions are
 \]
 These are the anticommutators \(\{C,S_{jk}-\mu\}\), since \(\{C,\mu\}=0\). A common nonzero scalar is absorbed in the arrows. This yields the curved equation with a nonzero parameter on the primitive rank vector. It does not give a square-zero arrow system at these smaller multiplicities.
 
-The [receipt](receipts/69_diamond.json) also checks a sign fault producing four mixed failures, a wrong reverse pairing and the failure of integral centering at the smaller scale. In the centered axial norm calculation the sum with weights \(1,2,2,1\) vanishes on \(Z-X\) and equals \(64/3\) on \(Z+X\). This is a local model for two-step cancellation. Its character and the product nature of its construction preclude using it alone as the seven-direction solution.
+The `receipt` also checks a sign fault producing four mixed failures, a wrong reverse pairing and the failure of integral centering at the smaller scale. In the centered axial norm calculation the sum with weights \(1,2,2,1\) vanishes on \(Z-X\) and equals \(64/3\) on \(Z+X\). This is a local model for two-step cancellation. Its character and the product nature of its construction preclude using it alone as the seven-direction solution.

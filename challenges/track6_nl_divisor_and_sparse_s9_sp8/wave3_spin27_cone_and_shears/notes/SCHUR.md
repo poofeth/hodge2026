@@ -2,7 +2,7 @@
 
 This completes the [axial obstruction](AXIAL.md). At a centered split node of line rank \(r\) with positive definite Gram \(G\), every nonconstant irreducible Schur representation on the coefficients has positive definite Gram again. Here a power of the determinant counts as constant because the input mean is zero. The statement concerns the resulting character even if a separate check is needed for irreducibility of the arrows.
 
-The centered law has covariance rank at least 35. Thus \(r\ge36\), as the \(r\) slope vectors sum to zero. The calculation uses this rank bound in just one estimate. The [exact tests](receipts/58_schur.json) include the self-dual case of the middle exterior power, where the cubic trace vanishes and the single fourth-trace coefficient is negative.
+The centered law has covariance rank at least 35. Thus \(r\ge36\), as the \(r\) slope vectors sum to zero. The calculation uses this rank bound in just one estimate. The `exact tests` include the self-dual case of the middle exterior power, where the cubic trace vanishes and the single fourth-trace coefficient is negative.
 
 ## Four scalar indices
 
@@ -50,7 +50,7 @@ For a real nonzero traceless diagonal \(X=\operatorname{diag}(x_i)\) put \(T_{ij
 \]
 On the standard representation \(J_X=X\). The trace pairing \(\tau(J_X T(X))\) is \(v\tau X^2\), since reversing the first two letters is already included and the trace is cyclic. The ratio \(j=\tau J_X^2/\tau X^2\) is linear in \(u,f,b\). It is one on the standard module. On the two squares \(J_X=(v/u)T(X)\). To verify this on occupation numbers \(n_i\), the off-diagonal product has entry \(n_i(1+\sigma n_l)\) and the diagonal product has entry \((n_i-2/r)^2\). Substitution gives the displayed factor. Evaluation on the three modules now gives the last formula of (2) by Cauchy-Schwarz.
 
-[Verifier 58](verify_58_schur.py) checks the two matrix-unit tests, diagonal operator and all four traces by actual weights. It also tests the adjoint and the representation of partition \((2,1)\), using the weights of the standard tensor symmetric square with those of the symmetric cube removed. These examples test both nonzero coefficients at once.
+`Verifier 58` checks the two matrix-unit tests, diagonal operator and all four traces by actual weights. It also tests the adjoint and the representation of partition \((2,1)\), using the weights of the standard tensor symmetric square with those of the symmetric cube removed. These examples test both nonzero coefficients at once.
 
 ## Transfer of the Gram
 

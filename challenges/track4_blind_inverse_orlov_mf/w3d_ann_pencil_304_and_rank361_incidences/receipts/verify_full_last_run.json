@@ -1,0 +1,911 @@
+{
+ "mode": "full",
+ "checks": 16,
+ "passed": 16,
+ "seconds": 5074.8,
+ "tags": [
+  "T1",
+  "T2"
+ ],
+ "results": [
+  {
+   "name": "closed form contribution ratio of the complete intersection profiles",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "profiles": [
+     {
+      "profile": [
+       1,
+       1,
+       1
+      ],
+      "H_Z(6)": 28,
+      "contribution": 19,
+      "ratio": 0.6786
+     },
+     {
+      "profile": [
+       1,
+       1,
+       2
+      ],
+      "H_Z(6)": 49,
+      "contribution": 32,
+      "ratio": 0.6531
+     },
+     {
+      "profile": [
+       1,
+       2,
+       2
+      ],
+      "H_Z(6)": 85,
+      "contribution": 54,
+      "ratio": 0.6353
+     },
+     {
+      "profile": [
+       2,
+       2,
+       2
+      ],
+      "H_Z(6)": 146,
+      "contribution": 92,
+      "ratio": 0.6301
+     },
+     {
+      "profile": [
+       2,
+       2,
+       3
+      ],
+      "H_Z(6)": 187,
+      "contribution": 106,
+      "ratio": 0.5668
+     },
+     {
+      "profile": [
+       3,
+       3,
+       3
+      ],
+      "H_Z(6)": 297,
+      "contribution": 138,
+      "ratio": 0.4646
+     }
+    ],
+    "plane_ratio": 0.6786,
+    "plane_is_maximal": true
+   }
+  },
+  {
+   "name": "incidence configurations: codim = 28k - m, dim C_6 = 462 - codim, rank = 19k",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.4,
+   "detail": {
+    "configurations": [
+     {
+      "fixture": "inc17_cycle",
+      "planes": 17,
+      "incidences_recorded": 17,
+      "incidences_recomputed": 17,
+      "any_pair_meeting_in_more_than_a_point": false,
+      "predicted_codim": 459,
+      "common_degree6_dim_recorded": 3,
+      "predicted_common_degree6_dim": 3,
+      "ladder_bound": 323,
+      "predicted_rank": 323,
+      "measured_hessian_rank": 323,
+      "atom_class_rank": 17,
+      "ok": true
+     },
+     {
+      "fixture": "inc18_hub3",
+      "planes": 18,
+      "incidences_recorded": 48,
+      "incidences_recomputed": 48,
+      "any_pair_meeting_in_more_than_a_point": false,
+      "predicted_codim": 456,
+      "common_degree6_dim_recorded": 6,
+      "predicted_common_degree6_dim": 6,
+      "ladder_bound": 342,
+      "predicted_rank": 342,
+      "measured_hessian_rank": 342,
+      "atom_class_rank": 18,
+      "ok": true
+     }
+    ],
+    "measured_ranks_above_315": [
+     323,
+     342
+    ]
+   }
+  },
+  {
+   "name": "recorded planes16 solution: every recovered triple cuts a plane inside X",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 19.8,
+   "detail": {
+    "fixture": "planes16",
+    "checked": 4,
+    "total_recovered": 16,
+    "atoms": [
+     {
+      "atom": 0,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 6
+     },
+     {
+      "atom": 1,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 4
+     },
+     {
+      "atom": 2,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 5
+     },
+     {
+      "atom": 3,
+      "degrees": [
+       1,
+       1,
+       1
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 7
+     }
+    ]
+   }
+  },
+  {
+   "name": "recorded mix3 solution: every recovered triple cuts an atom inside X",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 12.0,
+   "detail": {
+    "fixture": "mix3_222_222_122",
+    "checked": 3,
+    "total_recovered": 3,
+    "atoms": [
+     {
+      "atom": 0,
+      "degrees": [
+       2,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 1
+     },
+     {
+      "atom": 1,
+      "degrees": [
+       1,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 2
+     },
+     {
+      "atom": 2,
+      "degrees": [
+       2,
+       2,
+       2
+      ],
+      "regular_sequence": true,
+      "koszul_factorization": true,
+      "matches_planted_ideal": 0
+     }
+    ]
+   }
+  },
+  {
+   "name": "planted fault: a corrupted recovered generator loses the Koszul factorization",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 2.6,
+   "detail": {
+    "clean_block_built": true,
+    "corrupted_block_built": false,
+    "corrupted_monomial": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "pencil block decomposition re-derived from the recorded Hessian dump",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 30.3,
+   "detail": {
+    "hessian_rank": 304,
+    "nprime_dim": 16,
+    "every_nprime_class_kills_Ann6": true,
+    "pencil_status": "ok",
+    "block_dims": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19,
+     19
+    ],
+    "blocks_sum_to_A6": 304
+   }
+  },
+  {
+   "name": "non complete intersection atoms stay below the plane ratio 19/28",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "plane_ratio": 0.6786,
+    "measured": [
+     {
+      "fixture": "ciplusres_222_223",
+      "atom": "rank 7 determinantal residual V(w, det N)",
+      "generator_degrees": [
+       3,
+       4,
+       4,
+       5
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 358,
+      "contribution": 186,
+      "ratio": 0.5196
+     },
+     {
+      "fixture": "ciplusres_222_223",
+      "atom": "Koszul (2,2,2) control",
+      "generator_degrees": [
+       2,
+       2,
+       2
+      ],
+      "complete_intersection": true,
+      "codimension_deg6": 146,
+      "contribution": 92,
+      "ratio": 0.6301
+     },
+     {
+      "fixture": "qquartic_222_222",
+      "atom": "rank 6 Eisenbud residual V(w, D), generators (4,4,4,6)",
+      "generator_degrees": [
+       4,
+       4,
+       4,
+       6
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 398,
+      "contribution": 182,
+      "ratio": 0.4573
+     },
+     {
+      "fixture": "rank6a_223_123",
+      "atom": "rank 6 determinantal residual V(w, det N)",
+      "generator_degrees": [
+       3,
+       4,
+       5,
+       5
+      ],
+      "complete_intersection": false,
+      "codimension_deg6": 373,
+      "contribution": 158,
+      "ratio": 0.4236
+     }
+    ],
+    "non_ci_atoms": 3
+   }
+  },
+  {
+   "name": "blind replay of every pencil fixture from (F, P_target)",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 4097.3,
+   "detail": {
+    "fixtures": [
+     {
+      "fixture": "planes16",
+      "status": "solved",
+      "nprime_dim": 16,
+      "planted_atoms": 16,
+      "atom_count": 16,
+      "block_dims": [
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19,
+       19
+      ],
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 64,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "blocks_ok": null,
+       "verdict": null
+      },
+      "matched_planted_ideals": 16,
+      "ok": true
+     },
+     {
+      "fixture": "mix3_222_222_122",
+      "status": "solved",
+      "nprime_dim": 3,
+      "planted_atoms": 3,
+      "atom_count": 3,
+      "block_dims": [
+       91,
+       54,
+       1,
+       91
+      ],
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 12,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "blocks_ok": null,
+       "verdict": null
+      },
+      "matched_planted_ideals": 3,
+      "ok": true
+     },
+     {
+      "fixture": "mix4_222_122x3",
+      "status": "solved",
+      "nprime_dim": 4,
+      "planted_atoms": 4,
+      "atom_count": 4,
+      "block_dims": [
+       54,
+       54,
+       54,
+       92
+      ],
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 16,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "blocks_ok": null,
+       "verdict": null
+      },
+      "matched_planted_ideals": 4,
+      "ok": true
+     },
+     {
+      "fixture": "k122_k5",
+      "status": "solved",
+      "nprime_dim": 5,
+      "planted_atoms": 5,
+      "atom_count": 5,
+      "block_dims": [
+       54,
+       54,
+       54,
+       54,
+       54
+      ],
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 20,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "blocks_ok": null,
+       "verdict": null
+      },
+      "matched_planted_ideals": 5,
+      "ok": true
+     },
+     {
+      "fixture": "ciplusres_222_223",
+      "status": "solved",
+      "nprime_dim": 2,
+      "planted_atoms": 2,
+      "atom_count": 2,
+      "block_dims": [
+       6,
+       100,
+       86
+      ],
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 8,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "blocks_ok": null,
+       "verdict": null
+      },
+      "matched_planted_ideals": 2,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "dim N' equals the number of planted atoms on every fixture",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 158.5,
+   "detail": {
+    "fixtures": [
+     {
+      "fixture": "planes16",
+      "planted_atoms": 16,
+      "nprime_dim": 16,
+      "cond_rank": 1735,
+      "r12": 1751,
+      "hessian_rank": 304,
+      "ok": true
+     },
+     {
+      "fixture": "mix3_222_222_122",
+      "planted_atoms": 3,
+      "nprime_dim": 3,
+      "cond_rank": 1748,
+      "r12": 1751,
+      "hessian_rank": 237,
+      "ok": true
+     },
+     {
+      "fixture": "mix4_222_122x3",
+      "planted_atoms": 4,
+      "nprime_dim": 4,
+      "cond_rank": 1747,
+      "r12": 1751,
+      "hessian_rank": 254,
+      "ok": true
+     },
+     {
+      "fixture": "k122_k5",
+      "planted_atoms": 5,
+      "nprime_dim": 5,
+      "cond_rank": 1746,
+      "r12": 1751,
+      "hessian_rank": 270,
+      "ok": true
+     },
+     {
+      "fixture": "ciplusres_222_223",
+      "planted_atoms": 2,
+      "nprime_dim": 2,
+      "cond_rank": 1749,
+      "r12": 1751,
+      "hessian_rank": 192,
+      "ok": true
+     },
+     {
+      "fixture": "tri3a_222x3",
+      "planted_atoms": 3,
+      "nprime_dim": 3,
+      "cond_rank": 1748,
+      "r12": 1751,
+      "hessian_rank": 273,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "negative control: the echelon kernel basis generates a strictly smaller degree 12 ideal",
+   "tag": "T2",
+   "quick": false,
+   "ok": true,
+   "seconds": 167.1,
+   "detail": {
+    "randomized_nprime_dim": 2,
+    "echelon_nprime_dim": 77,
+    "planted_atoms": 2,
+    "note": "generic combinations of Ann(P)_6 are required; the sparse echelon rows generate a proper subideal in degree 12"
+   }
+  },
+  {
+   "name": "negative control: the pencil refuses a random degree 12 target",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 275.3,
+   "detail": {
+    "status": "pencil_failed",
+    "nprime_dim": 1325,
+    "atom_count": null,
+    "block_dims": null
+   }
+  },
+  {
+   "name": "common degree 6 system of every incidence configuration, recomputed",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 74.1,
+   "detail": {
+    "configurations": [
+     {
+      "fixture": "inc17_cycle",
+      "recomputed_dim_C6": 3,
+      "predicted": 3,
+      "ok": true
+     },
+     {
+      "fixture": "inc18_hub3",
+      "recomputed_dim_C6": 6,
+      "predicted": 6,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "ladder bound of every incidence configuration equals 19k and the measured rank",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 103.1,
+   "detail": {
+    "configurations": [
+     {
+      "fixture": "inc17_cycle",
+      "planes": 17,
+      "ladder_bound": 323,
+      "sum_of_single_bounds": 323,
+      "predicted": 323,
+      "measured_hessian_rank": 323,
+      "ok": true
+     },
+     {
+      "fixture": "inc18_hub3",
+      "planes": 18,
+      "ladder_bound": 342,
+      "sum_of_single_bounds": 342,
+      "predicted": 342,
+      "measured_hessian_rank": 342,
+      "ok": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "every incidence configuration carries a smooth sextic",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 75.2,
+   "detail": {
+    "configurations": [
+     {
+      "fixture": "inc17_cycle",
+      "smooth": true
+     },
+     {
+      "fixture": "inc18_hub3",
+      "smooth": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "exact characteristic zero lift of the pencil, A B = B A = F I over Q",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "status": "ok",
+    "primes": [
+     65521,
+     65519,
+     65497
+    ],
+    "check_prime": 65479,
+    "check_prime_agrees": true,
+    "mf_identity_over_Q": true,
+    "weights_over_Q": [
+     "2",
+     "-3",
+     "5"
+    ],
+    "class_identity_over_Q": true,
+    "seconds": 667.9
+   }
+  },
+  {
+   "name": "replay of the full recorded planes16 and mix3 solutions, all atoms",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 59.2,
+   "detail": {
+    "planes16": {
+     "fixture": "planes16",
+     "checked": 16,
+     "total_recovered": 16,
+     "atoms": [
+      {
+       "atom": 0,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 6
+      },
+      {
+       "atom": 1,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 4
+      },
+      {
+       "atom": 2,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 5
+      },
+      {
+       "atom": 3,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 7
+      },
+      {
+       "atom": 4,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 10
+      },
+      {
+       "atom": 5,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 2
+      },
+      {
+       "atom": 6,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 11
+      },
+      {
+       "atom": 7,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 1
+      },
+      {
+       "atom": 8,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 14
+      },
+      {
+       "atom": 9,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 9
+      },
+      {
+       "atom": 10,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 12
+      },
+      {
+       "atom": 11,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 0
+      },
+      {
+       "atom": 12,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 3
+      },
+      {
+       "atom": 13,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 13
+      },
+      {
+       "atom": 14,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 15
+      },
+      {
+       "atom": 15,
+       "degrees": [
+        1,
+        1,
+        1
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 8
+      }
+     ]
+    },
+    "mix3": {
+     "fixture": "mix3_222_222_122",
+     "checked": 3,
+     "total_recovered": 3,
+     "atoms": [
+      {
+       "atom": 0,
+       "degrees": [
+        2,
+        2,
+        2
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 1
+      },
+      {
+       "atom": 1,
+       "degrees": [
+        1,
+        2,
+        2
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 2
+      },
+      {
+       "atom": 2,
+       "degrees": [
+        2,
+        2,
+        2
+       ],
+       "regular_sequence": true,
+       "koszul_factorization": true,
+       "matches_planted_ideal": 0
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

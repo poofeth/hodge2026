@@ -31,7 +31,7 @@ The pullback uses the same matrix on both elliptic groups. In particular it comm
 
 The trace (1) is graded cyclic. To see this for a pair of endpoints \(S,T\), set \(L=\operatorname{im}(T-S)\) of dimension \(l\). A scalar trace of a product going between them and back contains the top exterior factor on the two copies of \(L\). On a common splitting cover the difference line has complex rank \(2l\), index \(l\) off its kernel. Pass to a product isogeny separating kernel and complement. A nontrivial flat restriction on the kernel gives zero cohomology. Otherwise the cohomology on the complement is concentrated in degree \(l\) by the nondegenerate line calculation. Each direction of the product uses degree \(l\) there, giving the top factor. The assertion descends by injectivity on scalar cohomology. All these assertions are on the **original** rational sites.
 
-Now \(Z_T=(I+X_S^{-1}b_0(T-S))^{-1}Z_S\). On covectors the transpose of the extra inverse preserves \(L\), acts trivially modulo \(L\), and has determinant \(\det X_S/\det X_T\) on \(L\). On the top factor it therefore gives the square of this ratio. Any extra covectors are unchanged modulo the occupied factor. This gives precisely (1) on both sides of the original cyclic identity. [Verifier 62](verify_62_trace.py) tests this transport including extra covectors, the square, and a collapsed rank-two projection.
+Now \(Z_T=(I+X_S^{-1}b_0(T-S))^{-1}Z_S\). On covectors the transpose of the extra inverse preserves \(L\), acts trivially modulo \(L\), and has determinant \(\det X_S/\det X_T\) on \(L\). On the top factor it therefore gives the square of this ratio. Any extra covectors are unchanged modulo the occupied factor. This gives precisely (1) on both sides of the original cyclic identity. `Verifier 62` tests this transport including extra covectors, the square, and a collapsed rank-two projection.
 
 ## Positivity in degrees one and two
 
@@ -70,4 +70,4 @@ For a unit Clifford axis \(C\) define \(H_C\) by averaging the second derivative
    H_C=E'\{4(\operatorname{tr} CV_S)^2-2\operatorname{tr}(CV_S CV_S)\},
    \qquad q(C)=2E'\operatorname{tr}(V_S^2)-H_C .                     \tag{2}
 \]
-The [integer reader](receipts/62_trace.json) checks the polarized signs. This is an identity for the centered output. The [regularity argument](REGULAR.md) uses it for the coupled skew matrices.
+The `integer reader` checks the polarized signs. This is an identity for the centered output. The [regularity argument](REGULAR.md) uses it for the coupled skew matrices.

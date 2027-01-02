@@ -4,11 +4,11 @@ The following finite choice improves the squared projection to
 \[
                  \boxed{\quad \cos^2_Z>0.99897973399.\quad}
 \]
-It still has six simultaneous directions before averaging. The new fact is that the first transformation does not need a cover to clear its source twists. Its rank vector has gcd one. Thus we can use the strongest row of [the finite symmetric calculation](receipts/45_finite.json).
+It still has six simultaneous directions before averaging. The new fact is that the first transformation does not need a cover to clear its source twists. Its rank vector has gcd one. Thus we can use the strongest row of `the finite symmetric calculation`.
 
 ## The data
 
-Use [the direct kernel](KERNEL.md), with the following changes. On each site use \(D=XI+ZI+JJ\), so that \(D^2=3I\). Specialize the original pencil at \((1,1,1,1)\). [The integer reader](verify_46_integral.py) verifies its ordinary products and the two return equations, including all blocks of multiplicity two. All 320 nonzero entries survive. The interior vertices are strongly connected, and the incoming and outgoing tests have full span at both ends. The source arrows are therefore irreducible. Use the same pencil on each site.
+Use [the direct kernel](KERNEL.md), with the following changes. On each site use \(D=XI+ZI+JJ\), so that \(D^2=3I\). Specialize the original pencil at \((1,1,1,1)\). `The integer reader` verifies its ordinary products and the two return equations, including all blocks of multiplicity two. All 320 nonzero entries survive. The interior vertices are strongly connected, and the incoming and outgoing tests have full span at both ends. The source arrows are therefore irreducible. Use the same pencil on each site.
 
 In the first site set \(W=IJ\,D\) and \(F=JJ-XI\). Write
 \[
@@ -38,11 +38,11 @@ The absolute squared determinant of the first graph row restricted to the origin
 \[
          10000\,r_S r_T\,\det(N)^2/(2^{16}5^4).
 \]
-They sum to 290,000, with gcd one. The final line splitting cannot change this by a common divisor. In fact the ranks agree with the minimum from the earlier five choices. The [exact receipt](receipts/46_integral.json) gives slope denominator 139,675,536, which is prime to 1009. It also gives slope span 36, unequal extreme magnitudes in entry \(00\), and the isolated step from index 22 to 70. The step changes the first reflection from 0 to 1. The corresponding arrow survives since the initial arrow is nonzero, the equivalence preserves it and the pullback on Ext is injective. These verifications give the hypotheses of [the Lie argument](LIE.md).
+They sum to 290,000, with gcd one. The final line splitting cannot change this by a common divisor. In fact the ranks agree with the minimum from the earlier five choices. The `exact receipt` gives slope denominator 139,675,536, which is prime to 1009. It also gives slope span 36, unequal extreme magnitudes in entry \(00\), and the isolated step from index 22 to 70. The step changes the first reflection from 0 to 1. The corresponding arrow survives since the initial arrow is nonzero, the equivalence preserves it and the pullback on Ext is injective. These verifications give the hypotheses of [the Lie argument](LIE.md).
 
 ## The finite output
 
-Take the symmetric power of order \(9\,280\,000\). Add \((38\,480\,111/1009)Q\) in units of \(V\) before inverting and centering. The prime argument at the end of [the symmetric proof](SYMMETRIC_POWER.md) applies to this denominator as well. The first row of [45](receipts/45_finite.json) gives
+Take the symmetric power of order \(9\,280\,000\). Add \((38\,480\,111/1009)Q\) in units of \(V\) before inverting and centering. The prime argument at the end of [the symmetric proof](SYMMETRIC_POWER.md) applies to this denominator as well. The first row of `45` gives
 \[
                    1.79847975425752<a<1.79848444662086.
 \]

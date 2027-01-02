@@ -1,6 +1,6 @@
 # Current checkpoint
 
-Updated 2027-01-02 08:57 UTC. [The report](REPORT.md) answers the trace-bound alternative. [The history](HISTORY.md) indexes the detailed proofs and controls through check 257.
+Updated 2027-01-02 09:20 UTC. [The report](REPORT.md) answers the trace-bound alternative. [The history](HISTORY.md) indexes the detailed proofs and controls through check 263.
 
 ## Objective and result
 
@@ -19,8 +19,9 @@ Reach \((2,-7,21,0)\) or prove the exact convex trace bound and test the two esc
 * [Rank two near one surface](RANK_TWO_TUBE.md) works at each joined order. [Moving points](RECTANGULAR.md) give one actual bundle at each normal thickness over the whole period ring with slope linear in thickness. This rate is [sharp for general auxiliary pairs](POINT_COST.md). [The square of the obstruction](SECTION_SQUARE.md) keeps the positive line in all actual deformations of those [general central bundles](GRID_SECTIONS.md).
 * [One equation](ONE_POLE.md) on a surface neighborhood of order \(3m+4\) now suffices in degree \(m\). It can come from [one determinant](FRAME_POLE.md) vanishing on the entire reduced surface. The [rational return](SUPPORTED_PERIODS.md) allows a singular divisor.
 * [The point cost](POINT_THRESHOLD.md) and [the normal section count](NORMAL_RANK.md) give [linear sufficient normal thickness](LINEAR_COST.md) at fixed rank. The same proof on an original joined jet suffices if \(\log h>C(1+M)^4\). This gives conditional divergence with a rate if there is no ordinary class.
-* [Five columns](CORANK_CURVE.md) of arbitrary signs give a slope bound depending only on determinant degree when the determinant has [isolated singularities or transverse cyclic quotient curves](TRANSVERSE_CURVE.md).
+* [Five columns](CORANK_CURVE.md) of arbitrary signs give a slope bound depending only on determinant degree for [any singular locus of dimension at most one](JACOBIAN_SURFACE.md).
+* [Rank two off a curve](OPEN_TWO.md) suffices with bounded maximal slope. [The positive row](OPEN_SQUARE.md) survives in the actual deformations of the constructed examples. [Flat extension after losing some orders](FINITE_IMAGE.md) gives [the same quantitative test](OPEN_RATE.md) for arbitrary bundles off arbitrary curves.
 
 ## Next question
 
-The known joined presentation has a large positive line. Test small central determinants with more general singularities and use the stronger agreement along the branches to look for a uniform representative. There is no proof of divergence for all joined rank-five lifts.
+The known joined presentation has a large positive line. Test whether nonreduced singular curves allow rank-two deformations that remove the large positive line. There is no proof of divergence for all joined rank-five lifts.

@@ -17,7 +17,7 @@ On the same choice of corner in all sixteen copies the sum is
 \[
               \sum_{a,b,v}(-1)^a gSg^t=2\operatorname{tr}(QS)\,Q .      \tag{1}
 \]
-This is the orthogonal projection onto \(Q\) multiplied by sixteen. [Verifier 38](verify_38_packets.py) checks (1) on a basis and computes the following examples in the regular system. The indices start at zero in [the embedded list](verify_34_rotation.py).
+This is the orthogonal projection onto \(Q\) multiplied by sixteen. `Verifier 38` checks (1) on a basis and computes the following examples in the regular system. The indices start at zero in `the embedded list`.
 
 | First and second inputs | Packet slope | Incident steps |
 |---|---:|---:|
@@ -44,7 +44,7 @@ Terms with just one high degree and some degree two are killed after color avera
 \]
 on \(Z',-h'^2/2,(Z')^2\). They are sixteen times the original three. For the quadratic term in \(Z'\) use additivity of that coefficient in the logarithm when all linear coefficients agree.
 
-The finite construction there applies with count step \(x=1/22\) and shift step \(y=12/5\). Indeed \(-2b_0/(W^2x^2)=73/36\) and \(D_0/y^2=175/87\), the same Gaussian variances as in [29](receipts/29_cubature.json). Recompute the finite coefficient sum \(L_0\) of that proof for these data, and take \(N\) a sufficiently large multiple of 330 satisfying its displayed bound. This yields strictly positive rational weights on
+The finite construction there applies with count step \(x=1/22\) and shift step \(y=12/5\). Indeed \(-2b_0/(W^2x^2)=73/36\) and \(D_0/y^2=175/87\), the same Gaussian variances as in `29`. Recompute the finite coefficient sum \(L_0\) of that proof for these data, and take \(N\) a sufficiently large multiple of 330 satisfying its displayed bound. This yields strictly positive rational weights on
 \[
               n=N^2+Nx i,\qquad k=Ny j,\qquad
               |i|\le5,\quad |j|\le8 .
@@ -57,7 +57,7 @@ Expand every product before taking the positive sums. There are \(3n\) packets i
 \[
          N^2+8Ny/9 < 3(N^2-5Nx) .
 \]
-This gives a tuple of slope \(9rQ\), with steps as above. [The receipt](receipts/38_packets.json) checks the weights, the common divisibilities and the capacity inequality at its first permitted multiple. The inequality is increasing after division by \(N\).
+This gives a tuple of slope \(9rQ\), with steps as above. `The receipt` checks the weights, the common divisibilities and the capacity inequality at its first permitted multiple. The inequality is increasing after division by \(N\).
 
 Before identifying vertices, use independent generic translations **within** each product. Different tuples that have equal slopes then differ in their flat parts, since at any changed site the translation acts by a nonzero slope difference. Distinct types allow the tensor proof of irreducibility of the curved arrows. Fix one value of \(r\), for instance zero. By one further common flat twist on each product we can identify its selected tuple line with the same line in every product. Such twists affect neither internal differences nor the curved equation. At the chosen slope the direct sum now shares a vertex and has the stated incident arrows. In particular there are paths between the constituents in the underlying directed graph. At the coefficient level the original summands are still invariant. A change of basis at that vertex alone keeps them invariant in the new basis.
 

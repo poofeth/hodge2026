@@ -61,7 +61,7 @@ At a facet where \(\theta(W)=0\), this form has zero trace, so vanishes. Thus \(
 \[
                             M_W=c\,i g(\nu)
 \]
-with \(c\ne0\) real. To see this, multiply by \(g(\nu)\) to get an operator commuting with those six generators. Their 64 spatial products form a basis of real eight by eight matrices, by the Clifford signs or the [integer check](verify_19_grading.py). Rotating the normal preserves the assertion. The quaternionic commutant is only the color quaternions. It commutes with \(g(\nu)\), and skew-Hermitian symmetry of \(S_W\) forces the color multiplier to be real. The nonzero weight functional excludes \(c=0\). Thus every facet requires a first-character sum of full complex rank 16 on an exact Clifford direction. In the symmetric chart with first characters \(H\otimes S_i\) the sum must be a multiple of \(H\otimes C(\nu)\) for an active normal. This is a restriction on actual invariant families of the one-sided system.
+with \(c\ne0\) real. To see this, multiply by \(g(\nu)\) to get an operator commuting with those six generators. Their 64 spatial products form a basis of real eight by eight matrices, by the Clifford signs or the `integer check`. Rotating the normal preserves the assertion. The quaternionic commutant is only the color quaternions. It commutes with \(g(\nu)\), and skew-Hermitian symmetry of \(S_W\) forces the color multiplier to be real. The nonzero weight functional excludes \(c=0\). Thus every facet requires a first-character sum of full complex rank 16 on an exact Clifford direction. In the symmetric chart with first characters \(H\otimes S_i\) the sum must be a multiple of \(H\otimes C(\nu)\) for an active normal. This is a restriction on actual invariant families of the one-sided system.
 
 ## A width bound independent of the loops
 
@@ -85,7 +85,7 @@ Thus the width is at least eight. At width eight every vertex is concentrated at
 
 ## A check on the four-dimensional example
 
-Replace the spatial dimension eight by four and take \(C=3XI+4ZI+5JJ\). In this instance the same index argument gives width at least four. [Verifier 16](verify_16_pair.py) regrades the rank-448 example by the signatures, taking just the raising entries of its 50 by 50 matrix. This has square zero since it is the grade-two part of a central square. The width is four. The [graded entry in the receipt](receipts/16_pair.json) also verifies weight stability by a positive flow.
+Replace the spatial dimension eight by four and take \(C=3XI+4ZI+5JJ\). In this instance the same index argument gives width at least four. `Verifier 16` regrades the rank-448 example by the signatures, taking just the raising entries of its 50 by 50 matrix. This has square zero since it is the grade-two part of a central square. The width is four. The `graded entry in the receipt` also verifies weight stability by a positive flow.
 
 For an inclusion \(i\subset j\) let \(R_j\) be the bundle rank per copy at \(j\), \(d_i,d_j\) the lattice Gram determinants, and \(B\) the coefficient matrix multiplied by 60. The signed weight from \(i\) to \(j\) is
 \[

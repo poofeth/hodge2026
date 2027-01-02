@@ -101,7 +101,7 @@
      "gaussian_heuristic_log10": 13.992,
      "pigeonhole_threshold_log10": 14.258,
      "lll_swaps": 308,
-     "seconds": 0.02
+     "seconds": 0.0
     },
     {
      "degree": 5,
@@ -141,7 +141,7 @@
      "gaussian_heuristic_log10": 9.991,
      "pigeonhole_threshold_log10": 10.185,
      "lll_swaps": 624,
-     "seconds": 0.1
+     "seconds": 0.0
     },
     {
      "degree": 7,
@@ -181,7 +181,7 @@
      "gaussian_heuristic_log10": 7.782,
      "pigeonhole_threshold_log10": 7.921,
      "lll_swaps": 1051,
-     "seconds": 0.07
+     "seconds": 0.01
     }
    ]
   },
@@ -234,7 +234,7 @@
      "gaussian_heuristic_log10": 23.386,
      "pigeonhole_threshold_log10": 23.764,
      "lll_swaps": 104,
-     "seconds": 0.01
+     "seconds": 0.0
     },
     {
      "degree": 3,
@@ -254,7 +254,7 @@
      "gaussian_heuristic_log10": 17.508,
      "pigeonhole_threshold_log10": 17.823,
      "lll_swaps": 202,
-     "seconds": 0.01
+     "seconds": 0.0
     },
     {
      "degree": 4,
@@ -274,7 +274,7 @@
      "gaussian_heuristic_log10": 13.992,
      "pigeonhole_threshold_log10": 14.258,
      "lll_swaps": 295,
-     "seconds": 0.01
+     "seconds": 0.0
     },
     {
      "degree": 5,
@@ -294,7 +294,7 @@
      "gaussian_heuristic_log10": 11.655,
      "pigeonhole_threshold_log10": 11.882,
      "lll_swaps": 443,
-     "seconds": 0.06
+     "seconds": 0.02
     },
     {
      "degree": 6,
@@ -334,7 +334,7 @@
      "gaussian_heuristic_log10": 8.747,
      "pigeonhole_threshold_log10": 8.912,
      "lll_swaps": 820,
-     "seconds": 0.02
+     "seconds": 0.03
     },
     {
      "degree": 8,
@@ -354,7 +354,7 @@
      "gaussian_heuristic_log10": 7.782,
      "pigeonhole_threshold_log10": 7.921,
      "lll_swaps": 973,
-     "seconds": 0.04
+     "seconds": 0.02
     }
    ]
   }
@@ -547,7 +547,7 @@
      "gaussian_heuristic_log10": 8.747,
      "pigeonhole_threshold_log10": 8.912,
      "lll_swaps": 819,
-     "seconds": 0.04
+     "seconds": 0.01
     }
    ],
    "recovered_exactly_at_its_degree": true,
@@ -597,6 +597,6 @@
    "7": 8.312,
    "8": 7.369
   },
-  "seconds": 0.4
+  "seconds": 0.1
  }
 }

@@ -67,7 +67,7 @@ In the first row the polynomial
           P(X)=\frac{(X-2)(X-4)^3(X-8)^2}{1548288}
                                                                           \tag{3}
 \]
-annihilates the relative pro-group, and \(P(16)=1\). Repetitions allow for nonsplit filtrations. In the second row the map to \(\mathbb H^4(J_n^b)\) is injective on weight four. Its kernel has only weights \(2,3,3,3\), since the base-differential contribution has weight three. These are different polynomial tests. [Check 101](receipts/101_descent.json) gives the degree conventions and checks the annihilator on triangular matrices including repeated roots.
+annihilates the relative pro-group, and \(P(16)=1\). Repetitions allow for nonsplit filtrations. In the second row the map to \(\mathbb H^4(J_n^b)\) is injective on weight four. Its kernel has only weights \(2,3,3,3\), since the base-differential contribution has weight three. These are different polynomial tests. `Check 101` gives the degree conventions and checks the annihilator on triangular matrices including repeated roots.
 
 ## Why the obstruction vanishes
 

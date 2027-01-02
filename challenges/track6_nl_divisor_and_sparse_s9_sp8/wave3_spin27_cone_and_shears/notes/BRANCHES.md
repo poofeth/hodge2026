@@ -9,7 +9,7 @@ Here is a closer coupling of the 21 columns. It has the exact same input charact
 
 All assertions about subobjects are about subspaces of the coefficient representation, with invariant subspace at each line type. In module terminology the socle and the head are simple. The unique subobject assertion does not say there is just one proper invariant family. The square-zero example has many such families. There is no irreducible square-zero conclusion.
 
-The construction before inversion uses split lines. It also gives the first three assertions after the common inverse and a splitting isogeny, with normalized output character a polynomial in \(Z\), positive second coefficient and \(\rho=0.7657493355916684\ldots\) by [the exact computation](receipts/85_grid.json).
+The construction before inversion uses split lines. It also gives the first three assertions after the common inverse and a splitting isogeny, with normalized output character a polynomial in \(Z\), positive second coefficient and \(\rho=0.7657493355916684\ldots\) by `the exact computation`.
 
 ## One family at every offset
 
@@ -40,7 +40,7 @@ Give every branch source offset \(A=2I\) and terminal offset \(B=I/2\). Choose a
 \[
                       2\ \longrightarrow\ s_i\ \longrightarrow\ 1/2
 \]
-with multiplicities \(1,m_i,1\) and both steps nonzero. They contribute their scalar times \(P_{u_i}\) to the offset. Take the product of all eight, with a distinct surface label at each entry of each coordinate map, held fixed on all spectators. Ratios use independent labels across branches and separately from the ones used in \(F\). Every branch has \(3^8-2=6559\) internal stage patterns before multiplicity. Its middle offset is \(D=\sum_i s_i P_{u_i}\). A step in a general frame changes many coordinates in the earlier lattice. For the rational reflection in [check 86](receipts/86_branches.json) it changes at least 33 of the 36 coordinates at once.
+with multiplicities \(1,m_i,1\) and both steps nonzero. They contribute their scalar times \(P_{u_i}\) to the offset. Take the product of all eight, with a distinct surface label at each entry of each coordinate map, held fixed on all spectators. Ratios use independent labels across branches and separately from the ones used in \(F\). Every branch has \(3^8-2=6559\) internal stage patterns before multiplicity. Its middle offset is \(D=\sum_i s_i P_{u_i}\). A step in a general frame changes many coordinates in the earlier lattice. For the rational reflection in `check 86` it changes at least 33 of the 36 coordinates at once.
 
 Use any number of branches, each tensored with \(F\) as in (1). **Identify the sources of all branches with one copy of \(F\) at \(A\). Identify their terminals with one copy of \(F\) at \(B\).** All internal spaces in different branches are separate summands, also when their lines agree. The only new steps go forward, with no branching steps into the source or out of the terminal.
 
@@ -67,7 +67,7 @@ Use all \(21\binom{52}{16}\) coordinates of the grouped degree-at-most-16 moment
 \]
 Multiply all \(n_{D,m}\) and \(N\) by one sufficiently large integer, and subtract the two signed combinations once. Every new coefficient is still a positive integer. Use that many branches and add just the two common ends. The resulting normalized vector is exactly \(Y\), including all rank fractions.
 
-This is an existence argument using finite data. We do not list the enormous set of branches. The [fraction and word check](verify_86_branches.py) tests all 6,559 internal patterns, the 256-term forward difference, the interpolation and the rank-two closing step. It also tests four small branches with repeated centers, different multiplicities and 61 coefficient indices. The same two path equations would fail if one route were deleted.
+This is an existence argument using finite data. We do not list the enormous set of branches. The `fraction and word check` tests all 6,559 internal patterns, the 256-term forward difference, the interpolation and the rank-two closing step. It also tests four small branches with repeated centers, different multiplicities and 61 coefficient indices. The same two path equations would fail if one route were deleted.
 
 ## Inversion and simple ends on the splitting cover
 
@@ -89,6 +89,6 @@ Every endomorphism on the cover splits into intertwiners downstairs against deck
 
 Work before inversion. On the terminal choose the singleton coordinates of \(F\) all equal to \(3p/2\) except for coordinate one, which is zero. On the source choose all eight zero. Keep other factors equal. Taking \(K\ge 3p/2\) allows these choices. The offset step from \(B\) to \(A\) has spatial rank eight. After changing those seven coordinates the **actual** step has difference \(3P_{e_1}/2\). Missing just one of those seven simultaneous changes would give complex rank four.
 
-Insert one rank-one coefficient from the chosen terminal index to the chosen source index with an independent nonzero surface label. Reserve the label at the same time as the others. All the old coefficients are still recovered, so a nonzero invariant family contains the terminal and now projects nontrivially to the source. Hence it is the full family. The [small word test](receipts/86_branches.json) recovers all 3,721 matrix units directly using the one closing coefficient in the offset model.
+Insert one rank-one coefficient from the chosen terminal index to the chosen source index with an independent nonzero surface label. Reserve the label at the same time as the others. All the old coefficients are still recovered, so a nonzero invariant family contains the terminal and now projects nontrivially to the source. Hence it is the full family. The `small word test` recovers all 3,721 matrix units directly using the one closing coefficient in the offset model.
 
 The new square has a nonzero entry. From that terminal index use the new step and then the first step in coordinate two of an identity-frame branch. The surface changes are independent, so their product injects by [the two-step product calculation](BRIDGE.md). Choose a particular target index of this second step. The reversed order with the new arrow last cannot land at that target, and the old square was zero. Thus this product is left uncanceled. This identifies the mixed term to repair. The two end signs alone would not certify stability of the intervening families.

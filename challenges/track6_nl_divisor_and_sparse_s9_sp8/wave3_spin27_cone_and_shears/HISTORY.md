@@ -276,3 +276,9 @@ On the flag side a jump by two dimensions is an Ext in degree two in the unshift
 * [Corank curves](CORANK_CURVE.md) contribute twice their Euler characteristic and a degree term. [Transverse cyclic quotients](TRANSVERSE_CURVE.md) give a bound in terms of determinant degree even with arbitrarily large column twists.
 * [The correspondence category](KIMURA.md) works over singular local bases. [The normalization](NORMALIZED.md) compares lifts on them by rigidity of the tensor generators.
 * [The full union](WHOLE_UNION.md) glues across every intersection order. [The integral tower](WHOLE_TOWER.md) fixes one positive integer and upgrades the return from point jets to all joined bases for that choice after one possible further multiplier.
+
+## Arbitrary singular curves and open rank two, checks 258 through 263
+
+* [The Jacobian surface](JACOBIAN_SURFACE.md) gives a linear degree bound even for determinants with arbitrary singular curves.
+* [The open return](OPEN_RETURN.md) allows arbitrary omitted sets of codimension three. [Rank two](OPEN_TWO.md) suffices and exists at every finite order. The constructed positive line [survives deformations on the open](OPEN_SQUARE.md) for the reduced three-entry chart.
+* [A finite extension interval](FINITE_IMAGE.md) loses a factor at most polynomial in maximal slope. [The resulting rate](OPEN_RATE.md) is the same as on the entire fourfold.

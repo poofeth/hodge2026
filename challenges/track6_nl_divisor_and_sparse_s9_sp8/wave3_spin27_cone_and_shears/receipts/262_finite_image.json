@@ -1,0 +1,12 @@
+{
+  "interval": {
+    "tests": 2047,
+    "sharp": 29,
+    "flat_faults": 2036,
+    "later_better": 1474
+  },
+  "dual": {
+    "tests": 255,
+    "sign_faults": 255
+  }
+}

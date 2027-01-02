@@ -72,7 +72,7 @@ It is Hamiltonian. Taking the symplectic adjoint gives five minus signs, and rev
 
 ## Coupled supports covered by this argument
 
-The [integer check](verify_72_volume.py) includes the five matrices, the adjoint sign for arbitrary Hamiltonian samples and two tests of the step hypothesis. For three untransformed four-coordinate sites take the rows \((I,0),(0,I),(I,I)\). Each pair projects isomorphically. A difference between outputs is
+The `integer check` includes the five matrices, the adjoint sign for arbitrary Hamiltonian samples and two tests of the step hypothesis. For three untransformed four-coordinate sites take the rows \((I,0),(0,I),(I,I)\). Each pair projects isomorphically. A difference between outputs is
 \[
          \begin{pmatrix} A+D&D\\ D&B+D\end{pmatrix}
 \]

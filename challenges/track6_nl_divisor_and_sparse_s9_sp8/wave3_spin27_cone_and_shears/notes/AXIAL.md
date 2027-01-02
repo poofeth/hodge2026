@@ -6,7 +6,7 @@ This result concerns a particular way of coupling many sites. It allows the whol
 
 ## Hypotheses and the two central classes
 
-Write \(S\) for a real symmetric eight by eight matrix in the rank law. Slopes have class \(h_S\) in [the symmetric chart](../../notes/SYMMETRIC.md). Put \(Q=C_5,\ h=h_Q\), and \(F(B)=q^t(J\otimes B)q/2\) for symmetric \(B\). The hypotheses at a centered node are
+Write \(S\) for a real symmetric eight by eight matrix in the rank law. Slopes have class \(h_S\) in `the symmetric chart`. Put \(Q=C_5,\ h=h_Q\), and \(F(B)=q^t(J\otimes B)q/2\) for symmetric \(B\). The hypotheses at a centered node are
 
 * \(E S=0\), and the normalized second character is \(w(Z+(a-3)h^2/2)\), \(w>0\).
 * The character comes from an irreducible square-zero system, or an irreducible curved system with central square of zero \(\mathcal Q\) as in [the norm proof](TRACE_BOUND.md). Equivalently for the tests here one may supply a stable hyperholomorphic bundle with this normalized character.
@@ -46,12 +46,12 @@ The entries have the bounds
 \[
        0\le D\le A=56\beta^2,\qquad L=224(3-a)w .
 \]
-For the upper bound subtract \(E((\operatorname{tr}S^2)^2-\operatorname{tr} S^4)\) from \(A\). The last expectation is nonnegative on each real slope. For \(L\) use the covariance above. This proves \(a\le3\), with equality impossible when \(G\) is positive definite. In [verifier 57](verify_57_pencil_norm.py) the regular integral pair gives
+For the upper bound subtract \(E((\operatorname{tr}S^2)^2-\operatorname{tr} S^4)\) from \(A\). The last expectation is nonnegative on each real slope. For \(L\) use the covariance above. This proves \(a\le3\), with equality impossible when \(G\) is positive definite. In `verifier 57` the regular integral pair gives
 \[
                   \beta=125/29,\qquad
              G=\begin{pmatrix}243264/841&0\\0&1568/29\end{pmatrix}.
 \]
-The [receipt](receipts/57_pencil_norm.json) also records the uncentered moment for \(D\). Dropping the scalar correction would give a negative diagonal.
+The `receipt` also records the uncentered moment for \(D\). Dropping the scalar correction would give a negative diagonal.
 
 ## Changes of graph coordinates
 
@@ -62,7 +62,7 @@ Equivalently, for \(X=S+tQ,\ V=X^{-1}-sQ\), the three output tests pulled back t
                 X^2,\qquad I-s\{Q,X\}+s^2 X^2,\qquad
                               \{Q,X\}-2sX^2 .
 \]
-Here curly brackets mean the anticommutator. These identities are also tested on actual corners in [57](receipts/57_pencil_norm.json). All these changes are invertible on the three coefficients. Hence a nontrivial relation cannot appear under them. This argument covers odd higher characters and arbitrary final means along \(Q\).
+Here curly brackets mean the anticommutator. These identities are also tested on actual corners in `57`. All these changes are invertible on the three coefficients. Hence a nontrivial relation cannot appear under them. This argument covers odd higher characters and arbitrary final means along \(Q\).
 
 ## Products
 
@@ -71,7 +71,7 @@ For two independent centered factors the linear terms in (1) add, and \(U\) also
         w_1w_2\big(21504-224(a_1-3)(a_2-3)\big)
                     \ \ge\ 19488 w_1w_2 .                          \tag{3}
 \]
-For a pair of words \(T,V\), \(\{T,V\}\) contributes zero if they anticommute, \(-224\) if equal, and \(32\) otherwise. Apply the two lists of variances. [Verifier 57](verify_57_pencil_norm.py) checks all these pairings. Thus the two Gram matrices add with a strictly positive extra term in the first diagonal. This proves preservation of positive definiteness. It also rules out a common inverse with nonzero final twist on **any** product of two such nonflat systems, even without positive definiteness of the separate Grams. The pullback of the last test would have nonzero quadratic coefficient \(-2s\).
+For a pair of words \(T,V\), \(\{T,V\}\) contributes zero if they anticommute, \(-224\) if equal, and \(32\) otherwise. Apply the two lists of variances. `Verifier 57` checks all these pairings. Thus the two Gram matrices add with a strictly positive extra term in the first diagonal. This proves preservation of positive definiteness. It also rules out a common inverse with nonzero final twist on **any** product of two such nonflat systems, even without positive definiteness of the separate Grams. The pullback of the last test would have nonzero quadratic coefficient \(-2s\).
 
 For a Gaussian of the same covariance, Wick pairing gives
 \[

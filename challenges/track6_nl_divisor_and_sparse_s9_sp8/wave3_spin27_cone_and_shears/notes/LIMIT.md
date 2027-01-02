@@ -80,7 +80,7 @@ This follows by multiplying \(S-sF+s^2G\) against the mass \(1+sl+s^2q\), then n
  d&=15/2-3z^2/4-29yz/4 .
  \end{aligned}
 \]
-The [integer and rational calculation](verify_09_limit.py) checks every entry. To evaluate a quartic use its values on each basis vector with weight three times the variance squared. For each pair of axes add its coefficient of bidegree \((2,2)\) times the two variances. That coefficient is the average on the sum and difference minus the two individual values. Six unisolvent pairs \((y,z)\) with nonnegative integer entries and \(y+z\le2\) prove the degree-two polynomial identity. Two further points give checks.
+The `integer and rational calculation` checks every entry. To evaluate a quartic use its values on each basis vector with weight three times the variance squared. For each pair of axes add its coefficient of bidegree \((2,2)\) times the two variances. That coefficient is the average on the sum and difference minus the two individual values. Six unisolvent pairs \((y,z)\) with nonnegative integer entries and \(y+z\le2\) prove the degree-two polynomial identity. Two further points give checks.
 
 Normalize the average variance on \(T\) back to one. Taking \(8s^2\) as the time step gives the differential equations
 \[
@@ -101,6 +101,6 @@ The four traces at \((3,y,z,1)\) are three times
 \[
        (12+y+z,\ z-12-15y,\ 84+27y+3z,\ 12-5y+3z).
 \]
-The [receipt](receipts/09_limit.json) checks the exterior operators in the second chart. At \(y=3,z=1\) the entire operator is \(T(Z)\), including its off-diagonal entries. Also, opposing first-block indices in a mixed second minor recover every entry of the spatial covariance. This verifies the full span requirement in [the Lagrangian test](LAGRANGIAN.md).
+The `receipt` checks the exterior operators in the second chart. At \(y=3,z=1\) the entire operator is \(T(Z)\), including its off-diagonal entries. Also, opposing first-block indices in a mixed second minor recover every entry of the spatial covariance. This verifies the full span requirement in [the Lagrangian test](LAGRANGIAN.md).
 
 The squared projection for \(z=1\) is \(4(3y+11)^2/[5(9y^2+42y+113)]\). Substitution of \(y_*\) gives the stated value. Every open interval around it contains values from finite systems by the realization lemma, the closed cone argument and continuity at this positive trace. This proves the strict finite lower bound. The limiting covariance has \(y_*<2\), so the target \(y=3\) remains outside this specific trajectory.

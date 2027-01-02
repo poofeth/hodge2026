@@ -17,7 +17,7 @@ The two spatial blocks at a vertex are disjoint. The return from below is suppor
 \]
 The same vector occurs at the two ends. These are linear requirements. For example one can project the field of the generic solution linearly onto the five coordinate coefficients by extending the independent parameters to a vector space basis. Equivalently each right side has to be in the column span of the same numerical matrix by independence. No assumption that the original arrows vary linearly is being made.
 
-For the primitive conormals before a common pullback, \(p_U=m_U d_U^2 h^{8-k}/d_{\rm full}\) in dimension \(k\), where \(m_U\) is the coefficient multiplicity and \(d_U\) the Gram determinant of the primitive lattice in \(U\). This follows from the two restricted polarization degrees, as in [Wave 2](../../notes/FIVEPLANE.md). Only ratios of these masses are used.
+For the primitive conormals before a common pullback, \(p_U=m_U d_U^2 h^{8-k}/d_{\rm full}\) in dimension \(k\), where \(m_U\) is the coefficient multiplicity and \(d_U\) the Gram determinant of the primitive lattice in \(U\). This follows from the two restricted polarization degrees, as in `Wave 2`. Only ratios of these masses are used.
 
 ## The nine masses
 
@@ -31,7 +31,7 @@ Write \(x_U=(\operatorname{tr}P_U C_j)_j\) and \(b_U=\sum_j\operatorname{tr}(P_U
 \]
 Indeed contracting each edge in (1) against the five \(C_j\) and summing from either end gives the first line. In the same contraction the edge contributes \(t_e\cdot(x_W-x_U)\). Taking the spatial trace of (1) gives the second line. For the third use \(\sum_j(v^t C_jv)^2=|v|^4\) and take the fourth moment of a standard Gaussian vector in \(U\).
 
-Since \(A_0=B_0=0\), nonzero masses require \(P_0>0\). Normalize \(P_0=1\). The [exact table](receipts/12_layers.json) is
+Since \(A_0=B_0=0\), nonzero masses require \(P_0>0\). Normalize \(P_0=1\). The `exact table` is
 
 | Dimension | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -68,7 +68,7 @@ The first identity uses \(A_2\). For the second, sum \(\lambda_W\, t_e\cdot x_v\
 
 A plane with positive mass must have at least two line neighbors, since evaluating the incoming equation on just one such line gives zero on the left and a nonzero vector on the right. With exactly two, evaluating the binary equations across the two directions makes \(v^t C_jw=0\) for all \(j\). This forces orthogonality and a common quaternionic line by the Clifford identities, hence \(\lambda_W=0\).
 
-In the standard even coordinate and half-coordinate \(E_8\) marking, two of the 120 shortest unoriented rays are orthogonal or have normalized inner product of absolute value \(1/2\). Orthogonal roots span a plane containing just two root rays. Three or more require an equilateral triangle. For such a pair the normalized \(x_v\cdot x_w\) is 0 or 1. The [finite check](verify_12_layers.py) enumerates all 7,140 pairs. For nonorthogonal unit vectors the plane parameter is
+In the standard even coordinate and half-coordinate \(E_8\) marking, two of the 120 shortest unoriented rays are orthogonal or have normalized inner product of absolute value \(1/2\). Orthogonal roots span a plane containing just two root rays. Three or more require an equilateral triangle. For such a pair the normalized \(x_v\cdot x_w\) is 0 or 1. The `finite check` enumerates all 7,140 pairs. For nonorthogonal unit vectors the plane parameter is
 \[
           \lambda_W=\frac{1-|P_{\mathbb H v}w|^2}{1-(v^t w)^2}.
 \]

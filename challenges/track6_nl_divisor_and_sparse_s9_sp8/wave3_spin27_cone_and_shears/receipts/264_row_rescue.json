@@ -1,0 +1,12 @@
+{
+  "gaps": {
+    "tests": 18018,
+    "integral": 476,
+    "one_gap_faults": 9
+  },
+  "square": {
+    "local_zero_squares": 34538,
+    "out_of_degree": 29938,
+    "permitted": 4600
+  }
+}

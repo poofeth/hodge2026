@@ -1,6 +1,6 @@
 # What the small eigenvalues measure
 
-The small eigenvalues in the three, four and five site searches of the [steering note](STEERING_DIRECTIVE.md) are reproducible. They approach a regular locus with positive weight. The two directions there have the largest defect in this normalization. They do not give propagation.
+The small eigenvalues in the three, four and five site searches of the `steering note` are reproducible. They approach a regular locus with positive weight. The two directions there have the largest defect in this normalization. They do not give propagation.
 
 ## Identify the matrix first
 
@@ -36,7 +36,7 @@ The right side vanishes on the leading polynomial. Therefore \(a\) is of fourth 
 
 ## Saved numerical cases
 
-[Verifier 52](verify_52_zeros.py) uses the printed rows to four decimal places as exact rationals. It checks the following bounds by signs of rational principal minors. The displayed numbers in [the receipt](receipts/52_zeros.json) are rounded after the checks.
+`Verifier 52` uses the printed rows to four decimal places as exact rationals. It checks the following bounds by signs of rational principal minors. The displayed numbers in `the receipt` are rounded after the checks.
 
 | Sites | Mass | Weight | Larger diagonal of \(a\) |
 | --- | ---: | ---: | ---: |

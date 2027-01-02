@@ -49,7 +49,7 @@ Suppose first \(d(A)=0\) for a nonempty group. The quotient within \(W_A\) by \(
 
 For \(d(A)=1\) the quotient within \(W_A\) has two real dimensions. Its outer square sum is a positive definite two by two matrix. To prove definiteness use the regular rotations just established, within that group. At a tuple of selected labels the graph in the quotient has dimension one. Some site therefore has \(k_i=1\). Every incident step at that site survives. By the symplectic difference formula (1) in [the reduction proof](REDUCTION.md), the output line changes along such an edge. For a rank-one difference the two pulled covectors are nonzero and proportional by the inverse rank-one update. The sum of outer squares thus contains two independent lines with positive weights.
 
-Up to a scalar, any such two by two matrix is the image of the sum for a binary site under a real determinant-one change of basis. Indeed that sum is a scalar matrix, and a positive definite matrix has a positive square root that can be normalized to determinant one. Absorb the change in the remaining real symplectic identification. This replaces the group by a single binary site. [Verifier 68](verify_68_compress.py) tests two coupled sites on a one-coordinate output. The three moments after a common division are \(116,116,14221\). Keeping only the 368 regular tuples drops \(14685/2\) from the last moment. The 826 nonzero wedges at infinity account for the difference.
+Up to a scalar, any such two by two matrix is the image of the sum for a binary site under a real determinant-one change of basis. Indeed that sum is a scalar matrix, and a positive definite matrix has a positive square root that can be normalized to determinant one. Absorb the change in the remaining real symplectic identification. This replaces the group by a single binary site. `Verifier 68` tests two coupled sites on a one-coordinate output. The three moments after a common division are \(116,116,14221\). Keeping only the 368 regular tuples drops \(14685/2\) from the last moment. The 826 nonzero wedges at infinity account for the difference.
 
 Continue whenever \(d(A)\le1\), except for a singleton binary site of dimension count one. Each operation strictly decreases the number of input coordinates. The remaining system satisfies
 \[
@@ -70,7 +70,7 @@ This proves more than connectivity for the original arrow matrices. On any whole
 
 ## A rank loss that actually occurs
 
-[Verifier 67](verify_67_gates.py) uses three four-coordinate sites. Within their sum write \(e_a,f_a\) for the horizontal and vertical basis, and \(u_a=e_a+f_a,\ v_a=-e_a+f_a\). Take \(K\) spanned by \(e_3,e_4\) on the central site, by \(u_3,u_4\) on each outer site, and by the four vectors
+`Verifier 67` uses three four-coordinate sites. Within their sum write \(e_a,f_a\) for the horizontal and vertical basis, and \(u_a=e_a+f_a,\ v_a=-e_a+f_a\). Take \(K\) spanned by \(e_3,e_4\) on the central site, by \(u_3,u_4\) on each outer site, and by the four vectors
 \[
            e_a^{\rm center}+u_1^{(a)},\qquad
           2 f_a^{\rm center}-v_1^{(a)}\qquad (a=1,2).

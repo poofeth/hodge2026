@@ -1,0 +1,136 @@
+{
+ "primes": [
+  65521,
+  65519,
+  65497
+ ],
+ "k": 2,
+ "gen_degree": 2,
+ "per_prime": {
+  "65521": {
+   "hessian_rank": 183,
+   "nprime_dim": 2,
+   "cond_rank": 1749,
+   "pencil_status": "ok",
+   "block_dims": [
+    91,
+    1,
+    91
+   ],
+   "pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "nets": 2
+  },
+  "65519": {
+   "hessian_rank": 183,
+   "nprime_dim": 2,
+   "cond_rank": 1749,
+   "pencil_status": "ok",
+   "block_dims": [
+    91,
+    91,
+    1
+   ],
+   "pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "nets": 2
+  },
+  "65497": {
+   "hessian_rank": 183,
+   "nprime_dim": 2,
+   "cond_rank": 1749,
+   "pencil_status": "ok",
+   "block_dims": [
+    91,
+    1,
+    91
+   ],
+   "pivots": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "nets": 2
+  }
+ },
+ "net1_lift": {
+  "pivots": [
+   0,
+   1,
+   2
+  ],
+  "shape": [
+   3,
+   21
+  ]
+ },
+ "net2_lift": {
+  "pivots": [
+   2,
+   3,
+   4
+  ],
+  "shape": [
+   3,
+   21
+  ]
+ },
+ "check_prime": 65479,
+ "check_prime_info": {
+  "pivots": [
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    2,
+    3,
+    4
+   ]
+  ],
+  "hessian_rank": 183,
+  "nprime_dim": 2,
+  "block_dims": [
+   91,
+   91,
+   1
+  ]
+ },
+ "check_prime_agrees": true,
+ "mf_identity_over_Q": true,
+ "weights_over_Q": [
+  "15552",
+  "62208"
+ ],
+ "class_identity_over_Q": true,
+ "status": "ok",
+ "seconds": 1862.8
+}

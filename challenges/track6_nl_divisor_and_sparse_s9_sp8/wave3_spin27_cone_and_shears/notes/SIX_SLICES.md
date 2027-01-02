@@ -8,7 +8,7 @@ In particular the image can include all seven coordinate hyperplanes simultaneou
 
 Begin with the split central sum of [the paired twist construction](PAIRED_TWISTS.md). Its entire character is invariant under the compact spin rotations, its first character is zero, and its second has strictly positive coefficient on \(P_0\) modulo \(\theta^2\). All central lines are symmetric squares in a common integral scale. It lifts over a germ mapping onto the six-plane.
 
-Use the chart matrix \(T\) of [check 03](receipts/03_orbit.json). It satisfies \(TT^\dagger=8I,\ T\epsilon'=\epsilon\bar T,\ g_j T=Tg'_j\), so
+Use the chart matrix \(T\) of `check 03`. It satisfies \(TT^\dagger=8I,\ T\epsilon'=\epsilon\bar T,\ g_j T=Tg'_j\), so
 \[
                      T g'_j\epsilon' T^t=8g_j\epsilon .
 \]
@@ -28,7 +28,7 @@ The normal in coordinates \(0,6\) is proportional to
 \[
                          (4k(k^2-1),\ k^4-6k^2+1).
 \]
-The angle is \(4\arctan(1/k)\), strictly decreasing in this range and between zero and \(\pi/2\). [Check 98](receipts/98_hyperplanes.json) uses the actual sixteen-dimensional matrices, tests the seven coordinate omissions and the first 32 members of this pencil, and checks the use of transpose in the chart transfer.
+The angle is \(4\arctan(1/k)\), strictly decreasing in this range and between zero and \(\pi/2\). `Check 98` uses the actual sixteen-dimensional matrices, tests the seven coordinate omissions and the first 32 members of this pencil, and checks the use of transpose in the chart transfer.
 
 ## A single central equation
 
@@ -39,7 +39,7 @@ Twist all lists by the same sufficiently negative power of the principal polariz
 \]
 The coefficient is the positive primitive term of (5) in PAIRED_TWISTS with the rank and scale factors of the original list. Only the polar term changes under the additions and twists. Equality holds as classes, including at the special Gaussian point.
 
-Use the determinant construction of [the coordinate calculation](COORDINATES.md). Choose twelve smooth general cuts of a sufficiently high multiple \(t\theta\) to define \(X\). For a common large integer \(n\) take a general square matrix of sections from a trivial rank \(R\) source to \(D_0(n\theta)|_X\), where \(R=\operatorname{rk}D_0\). The node count is positive by its leading coefficient in \(n\). The corank-two stratum is transverse, the corank-three stratum empty, and the kernel incidence is a smooth small resolution. Its hyperplane class \(H\) has degree one on every exceptional line. Lefschetz on the complete intersection gives defect one, as in [the determinant argument](../../notes/DETERMINANT.md). The first \(R-4\) columns are everywhere independent, so quotient by their image for a four by four presentation with the same tautological class.
+Use the determinant construction of [the coordinate calculation](COORDINATES.md). Choose twelve smooth general cuts of a sufficiently high multiple \(t\theta\) to define \(X\). For a common large integer \(n\) take a general square matrix of sections from a trivial rank \(R\) source to \(D_0(n\theta)|_X\), where \(R=\operatorname{rk}D_0\). The node count is positive by its leading coefficient in \(n\). The corank-two stratum is transverse, the corank-three stratum empty, and the kernel incidence is a smooth small resolution. Its hyperplane class \(H\) has degree one on every exceptional line. Lefschetz on the complete intersection gives defect one, as in `the determinant argument`. The first \(R-4\) columns are everywhere independent, so quotient by their image for a four by four presentation with the same tautological class.
 
 For the resolution map \(p\) to \(X\) the Gysin formulas are
 \[
