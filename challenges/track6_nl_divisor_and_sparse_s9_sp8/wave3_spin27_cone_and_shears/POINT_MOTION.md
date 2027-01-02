@@ -1,7 +1,7 @@
 # Moving a fixed finite set of points to correct all the period jets
 
 Here is an integral surface lemma. It applies to the nonreduced projective
-surfaces in `the construction with a fixed normal thickness`.
+surfaces in [the construction with a fixed normal thickness](RECTANGULAR.md).
 It does not require compatibility of any input bundles.
 
 Let \(k=\overline{\mathbb Q}\), \(A=k[[t_1,\ldots,t_g]]\), and let

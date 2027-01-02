@@ -17,7 +17,7 @@ The two spatial blocks at a vertex are disjoint. The return from below is suppor
 \]
 The same vector occurs at the two ends. These are linear requirements. For example one can project the field of the generic solution linearly onto the five coordinate coefficients by extending the independent parameters to a vector space basis. Equivalently each right side has to be in the column span of the same numerical matrix by independence. No assumption that the original arrows vary linearly is being made.
 
-For the primitive conormals before a common pullback, \(p_U=m_U d_U^2 h^{8-k}/d_{\rm full}\) in dimension \(k\), where \(m_U\) is the coefficient multiplicity and \(d_U\) the Gram determinant of the primitive lattice in \(U\). This follows from the two restricted polarization degrees, as in [Wave 2](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). Only ratios of these masses are used.
+For the primitive conormals before a common pullback, \(p_U=m_U d_U^2 h^{8-k}/d_{\rm full}\) in dimension \(k\), where \(m_U\) is the coefficient multiplicity and \(d_U\) the Gram determinant of the primitive lattice in \(U\). This follows from the two restricted polarization degrees, as in `Wave 2`. Only ratios of these masses are used.
 
 ## The nine masses
 

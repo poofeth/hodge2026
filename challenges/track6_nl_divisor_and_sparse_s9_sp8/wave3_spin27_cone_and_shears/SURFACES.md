@@ -20,7 +20,7 @@ Take the 496 vectors
 \]
 including all sixteen coordinate vectors. Their frame operator is \(61I\). Put two copies of each unordered wedge in the list, with its actual Gaussian norm factor when converting to primitive coordinates. This contributes \(2\cdot61^2I=7442I\).
 
-For the rest, use the 31 traceless Hermitian involutions \(M_\nu\) from [the preceding determinant calculation](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). These are the three color words, the seven Clifford generators and their 21 pair products, multiplied by \(i\) when skew. Their respective weights \(m_\nu\) are 2, 3 and 1. The sum of weights is 48 and \(T(Z)=-\sum m_\nu\Lambda^2 M_\nu\). Each involution has an orthonormal eigenbasis obtained by normalizing members of \(\mathcal L\). Give each wedge of two basis vectors of the same sign the weight \(10\cdot7442m_\nu\) before converting to primitive coordinates. This adds
+For the rest, use the 31 traceless Hermitian involutions \(M_\nu\) from `the preceding determinant calculation`. These are the three color words, the seven Clifford generators and their 21 pair products, multiplied by \(i\) when skew. Their respective weights \(m_\nu\) are 2, 3 and 1. The sum of weights is 48 and \(T(Z)=-\sum m_\nu\Lambda^2 M_\nu\). Each involution has an orthonormal eigenbasis obtained by normalizing members of \(\mathcal L\). Give each wedge of two basis vectors of the same sign the weight \(10\cdot7442m_\nu\) before converting to primitive coordinates. This adds
 \[
  5\cdot7442\sum_\nu m_\nu(I+\Lambda^2 M_\nu)
      =7442(224I-P).

@@ -29,7 +29,7 @@ Use additive flat coordinates \(t\in Q\) centered at \(\xi\). Over the completed
 \[
                             (M\otimes\mathbb C[[t]], e_t).             \tag{2}
 \]
-Here are details to ensure linearity to all orders. The family of flat lines has Dolbeault operator at the given line plus wedge by the constant representative of \(t\), by the exponential description of \(\operatorname{Pic}^0\). A line factor from the local base can be trivialized. On the forms with values in \(G\otimes P_\xi\) use \(D=\bar\partial\) and its quaternionic partner \(D'\) as in [Wave 2, Section 2 of the curved proof](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). The two Laplacians agree, their differentials anticommute and \(\{D^*,D'\}=0\). In particular
+Here are details to ensure linearity to all orders. The family of flat lines has Dolbeault operator at the given line plus wedge by the constant representative of \(t\), by the exponential description of \(\operatorname{Pic}^0\). A line factor from the local base can be trivialized. On the forms with values in \(G\otimes P_\xi\) use \(D=\bar\partial\) and its quaternionic partner \(D'\) as in `Wave 2, Section 2 of the curved proof`. The two Laplacians agree, their differentials anticommute and \(\{D^*,D'\}=0\). In particular
 \[
              \ker D'\ \longrightarrow\ \text{all forms},\qquad
              \ker D'\ \longrightarrow\ \ker D'/\operatorname{im}D'

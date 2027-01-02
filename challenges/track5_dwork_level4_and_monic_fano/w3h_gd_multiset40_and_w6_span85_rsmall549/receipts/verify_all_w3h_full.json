@@ -1,0 +1,97 @@
+{
+ "verifiers": {
+  "verify_w6_five_w3h.py": {
+   "reused_receipt": true,
+   "all_passed": true,
+   "n_checks": 7,
+   "mode": "full",
+   "elapsed_s": 338.6
+  },
+  "verify_w6_rsmall_w3h.py": {
+   "reused_receipt": true,
+   "all_passed": true,
+   "n_checks": 10,
+   "mode": "full",
+   "elapsed_s": 1005.9
+  },
+  "verify_gd_multiset_w3h.py": {
+   "exit_code": 0,
+   "all_passed": true,
+   "receipt_fresh": true,
+   "n_checks": 8,
+   "mode": "full",
+   "elapsed_s": 334.6
+  }
+ },
+ "hygiene": {
+  "H1_no_em_or_en_dashes": {
+   "passed": true,
+   "detail": {
+    "files_scanned": 326,
+    "files_with_dashes": []
+   }
+  },
+  "H2_no_addresses_or_host_names": {
+   "passed": true,
+   "detail": {
+    "address_like_strings": [],
+    "files_with_manifest_values": [],
+    "manifest_reachable": true
+   }
+  },
+  "H3_report_plain_prose_and_tags": {
+   "passed": true,
+   "detail": {
+    "report_present": true,
+    "promotional_words": [],
+    "tag_counts": {
+     "T1": 19,
+     "T2": 6,
+     "T3": 9,
+     "T4": 4
+    }
+   }
+  }
+ },
+ "checks": {
+  "verify_w6_five_w3h.py:V1_theorem37_nodes_exact": true,
+  "verify_w6_five_w3h.py:V2_construction_exact": true,
+  "verify_w6_five_w3h.py:V3_reductions_251_1009": true,
+  "verify_w6_five_w3h.py:V4_span_85_and_line_sums": true,
+  "verify_w6_five_w3h.py:V5_intersection_form_rank_85_and_pairing": true,
+  "verify_w6_five_w3h.py:V6_planted_faults_and_controls": true,
+  "verify_w6_five_w3h.py:V7_full_recomputation": true,
+  "verify_w6_rsmall_w3h.py:V1_obstruction_in_grid16r": true,
+  "verify_w6_rsmall_w3h.py:V5b_wave3g_reference_residual_scheme": true,
+  "verify_w6_rsmall_w3h.py:V2c_grid16r_small_range_member": true,
+  "verify_w6_rsmall_w3h.py:V2_small_member_exact": true,
+  "verify_w6_rsmall_w3h.py:V3_small_member_span_33_34": true,
+  "verify_w6_rsmall_w3h.py:V4_small_member_intersection_form": true,
+  "verify_w6_rsmall_w3h.py:V5_residual_components_and_intersection_dimensions": true,
+  "verify_w6_rsmall_w3h.py:V6_planted_faults": true,
+  "verify_w6_rsmall_w3h.py:V2b_further_small_member_1": true,
+  "verify_w6_rsmall_w3h.py:V7_full_recomputation": true,
+  "verify_gd_multiset_w3h.py:M1_set_mode_regression_and_floors": true,
+  "verify_gd_multiset_w3h.py:M2_small_symbol_sets_and_brute_force": true,
+  "verify_gd_multiset_w3h.py:M3_six_symbols_doubled_biplane_only": true,
+  "verify_gd_multiset_w3h.py:M4_planted_faults": true,
+  "verify_gd_multiset_w3h.py:M5_doubled_biplane_and_known_gates": true,
+  "verify_gd_multiset_w3h.py:M6_repeat_seeds_35_to_42": true,
+  "verify_gd_multiset_w3h.py:M7_inclass_root_seeds_and_supersets": true,
+  "verify_gd_multiset_w3h.py:M8_window_gates_and_homotopy": true,
+  "hygiene:H1_no_em_or_en_dashes": true,
+  "hygiene:H2_no_addresses_or_host_names": true,
+  "hygiene:H3_report_plain_prose_and_tags": true
+ },
+ "n_checks": 28,
+ "n_passed": 28,
+ "platform": "Darwin arm64, python 3.12.7",
+ "parallel": false,
+ "reused_receipts_of_this_mode": [
+  "verify_w6_five_w3h.py",
+  "verify_w6_rsmall_w3h.py"
+ ],
+ "all_passed": true,
+ "mode": "full",
+ "elapsed_s": 350.5
+}

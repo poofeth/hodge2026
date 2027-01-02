@@ -17,7 +17,7 @@ The constant term need not vanish. Then one can solve **exactly**
 \[
                           b^2=-o
 \]
-on the same multiplicity spaces. If one \(D_i\) present is nonflat, this gives a stable hyperholomorphic solution with nonzero second character on the full seven-direction ray. In particular it suffices to have one ordinary lift modulo \(t^h\) starting from **any filtered extension** of these bundles on the indicated graph. This last implication uses the [filtered calculation of Wave 2, Section 2](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). Its finite-order form is obtained by stopping the successive gauge changes at \(h-1\).
+on the same multiplicity spaces. If one \(D_i\) present is nonflat, this gives a stable hyperholomorphic solution with nonzero second character on the full seven-direction ray. In particular it suffices to have one ordinary lift modulo \(t^h\) starting from **any filtered extension** of these bundles on the indicated graph. This last implication uses the `filtered calculation of Wave 2, Section 2`. Its finite-order form is obtained by stopping the successive gauge changes at \(h-1\).
 
 Thus the precision sufficient for the test does not depend on the number of arrows, the sizes of their Ext spaces, or bounds on the entries. There is no hypothesis of a family in all seven directions, of a prescribed grading of the extension, or of an a priori weight inequality.
 

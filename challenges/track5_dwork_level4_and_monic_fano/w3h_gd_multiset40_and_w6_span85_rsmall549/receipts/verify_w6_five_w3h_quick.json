@@ -1,0 +1,404 @@
+{
+ "checks": {
+  "V1_theorem37_nodes_exact": {
+   "passed": true,
+   "detail": {
+    "dependent_pairings": {
+     "[(0, 1), (2, 5), (3, 4)]": 5,
+     "[(0, 3), (1, 2), (4, 5)]": 5,
+     "[(0, 5), (1, 4), (2, 3)]": 5
+    },
+    "exactly_the_three_class_pairings": true,
+    "relations_and_scalar_condition": true,
+    "parameters": {
+     "1/2": {
+      "kappa": [
+       4,
+       1,
+       -2
+      ],
+      "nu": {
+       "1": [
+        2,
+        -1,
+        -4
+       ],
+       "3": [
+        -4,
+        -1,
+        2
+       ]
+      },
+      "l": {
+       "1": [
+        2,
+        2,
+        1,
+        0
+       ],
+       "3": [
+        1,
+        -1,
+        3,
+        -2
+       ]
+      },
+      "Q_terms": {
+       "1": 10,
+       "3": 8
+      },
+      "s_total": {
+       "1": "4",
+       "3": "-24"
+      }
+     },
+     "3": {
+      "kappa": [
+       6,
+       -6,
+       2
+      ],
+      "nu": {
+       "1": [
+        3,
+        6,
+        4
+       ],
+       "3": [
+        -6,
+        6,
+        -2
+       ]
+      },
+      "l": {
+       "1": [
+        1,
+        1,
+        -2,
+        0
+       ],
+       "3": [
+        3,
+        2,
+        -1,
+        -1
+       ]
+      },
+      "Q_terms": {
+       "1": 10,
+       "3": 8
+      },
+      "s_total": {
+       "1": "-9",
+       "3": "-72"
+      }
+     },
+     "-2": {
+      "kappa": [
+       -4,
+       -6,
+       -3
+      ],
+      "nu": {
+       "1": [
+        -2,
+        6,
+        -6
+       ],
+       "3": [
+        4,
+        6,
+        3
+       ]
+      },
+      "l": {
+       "1": [
+        1,
+        1,
+        3,
+        0
+       ],
+       "3": [
+        9,
+        1,
+        7,
+        -8
+       ]
+      },
+      "Q_terms": {
+       "1": 10,
+       "3": 8
+      },
+      "s_total": {
+       "1": "4",
+       "3": "-8"
+      }
+     },
+     "-1/2": {
+      "kappa": [
+       -4,
+       -3,
+       -6
+      ],
+      "nu": {
+       "1": [
+        -2,
+        3,
+        -12
+       ],
+       "3": [
+        4,
+        3,
+        6
+       ]
+      },
+      "l": {
+       "1": [
+        2,
+        2,
+        3,
+        0
+       ],
+       "3": [
+        9,
+        -1,
+        11,
+        -10
+       ]
+      },
+      "Q_terms": {
+       "1": 10,
+       "3": 8
+      },
+      "s_total": {
+       "1": "4",
+       "3": "-8"
+      }
+     },
+     "5": {
+      "kappa": [
+       10,
+       -20,
+       4
+      ],
+      "nu": {
+       "1": [
+        5,
+        20,
+        8
+       ],
+       "3": [
+        -10,
+        20,
+        -4
+       ]
+      },
+      "l": {
+       "1": [
+        1,
+        1,
+        -4,
+        0
+       ],
+       "3": [
+        2,
+        1,
+        0,
+        -1
+       ]
+      },
+      "Q_terms": {
+       "1": 10,
+       "3": 8
+      },
+      "s_total": {
+       "1": "-25",
+       "3": "-600"
+      }
+     }
+    },
+    "kappa_at_c_minus_1": [
+     -1,
+     -1,
+     -1
+    ],
+    "coincidences_at_c_2": [
+     [
+      0,
+      2,
+      0,
+      3
+     ]
+    ],
+    "coincidences_at_c_half": [],
+    "wrong_pairing_rank": 6
+   }
+  },
+  "V2_construction_exact": {
+   "passed": true,
+   "detail": {
+    "F_equals_stored": true,
+    "parts_equal_stored": true,
+    "old_cofactor_identities": 144,
+    "new_cofactor_identities": 24,
+    "new_cofactors_equal_stored": true,
+    "kappa": [
+     4,
+     1,
+     -2
+    ],
+    "c": "1/2",
+    "content": 1,
+    "F_at_P5": 1,
+    "max_abs_coeff": 1650,
+    "monomials": 292,
+    "even_in_x5": true,
+    "general_position_failures": 0,
+    "special_points": 80,
+    "row_planes_avoid_all_special_points": true,
+    "x5sq_coefficients": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "n_surfaces": 168,
+    "names_equal_stored": true,
+    "seconds": 0.8
+   }
+  },
+  "V3_reductions_251_1009": {
+   "passed": true,
+   "detail": {
+    "251": {
+     "F_reduction_equals_stored": true,
+     "F_at_P5": 1,
+     "recorded_tower": {
+      "dim_R12": 1751,
+      "x5_odd": 730,
+      "smooth": true
+     }
+    },
+    "1009": {
+     "F_reduction_equals_stored": true,
+     "F_at_P5": 1,
+     "recorded_tower": {
+      "dim_R12": 1751,
+      "x5_odd": 730,
+      "smooth": true
+     }
+    }
+   }
+  },
+  "V4_span_85_and_line_sums": {
+   "passed": true,
+   "detail": {
+    "251": {
+     "rank_old_144": 75,
+     "rank_156": 85,
+     "rank_168": 85,
+     "rank_old_plus_N1": 80,
+     "rank_old_plus_N3": 80,
+     "rank_N1": 5,
+     "rank_N3": 5,
+     "dim_R12": 1751,
+     "dim_x5_odd": 730,
+     "x5_even_parts_zero": true,
+     "lines_summing_to_zero": "100/100",
+     "node_rows_zero": "12/12",
+     "rank_by_quadric": {
+      "E": 25,
+      "E1": 10,
+      "E3": 10,
+      "Q1": 25,
+      "Q2": 25,
+      "Q3": 25
+     }
+    },
+    "1009": {
+     "rank_old_144": 75,
+     "rank_156": 85,
+     "rank_168": 85,
+     "rank_old_plus_N1": 80,
+     "rank_old_plus_N3": 80,
+     "rank_N1": 5,
+     "rank_N3": 5,
+     "dim_R12": 1751,
+     "dim_x5_odd": 730,
+     "x5_even_parts_zero": true,
+     "lines_summing_to_zero": "100/100",
+     "node_rows_zero": "12/12",
+     "rank_by_quadric": {
+      "E": 25,
+      "E1": 10,
+      "E3": 10,
+      "Q1": 25,
+      "Q2": 25,
+      "Q3": 25
+     }
+    }
+   }
+  },
+  "V5_intersection_form_rank_85_and_pairing": {
+   "passed": true,
+   "detail": {
+    "predicted_rank": 85,
+    "independent_subset": 85,
+    "positive_definite_minor": true,
+    "determinant_of_the_85_minor": "61831503118849466182484391963375022046893528019486651082374094538330201176158104743803215552320575073411992678911231840228090461614956538185453142016",
+    "on_E1_or_E3_in_subset": 10,
+    "relation_rank": 71,
+    "n_relations_used": 86,
+    "pairing": {
+     "251": {
+      "scale_k": 120,
+      "mismatches": 0,
+      "symmetric": true,
+      "rank_gram_all_mod_p": 85,
+      "stored_match_flag": true
+     },
+     "1009": {
+      "scale_k": 823,
+      "mismatches": 0,
+      "symmetric": true,
+      "rank_gram_all_mod_p": 85,
+      "stored_match_flag": true
+     }
+    },
+    "seconds": 1.6
+   }
+  },
+  "V6_planted_faults_and_controls": {
+   "passed": true,
+   "detail": {
+    "corrupted_F_detected": true,
+    "wrong_quadric_detected": true,
+    "wrong_column_detected": true,
+    "node_relation_needs_M": true,
+    "node_relation_detail": {
+     "251": {
+      "with_M": true,
+      "without_M": false
+     },
+     "1009": {
+      "with_M": true,
+      "without_M": false
+     }
+    },
+    "swapped_node_quadrics_mismatches": 1296,
+    "rank_with_random_vector": 86,
+    "rank_with_dependent_vector": 85,
+    "g144_baseline_rank": 75
+   }
+  }
+ },
+ "n_checks": 6,
+ "n_passed": 6,
+ "all_passed": true,
+ "mode": "quick",
+ "platform": "Darwin arm64, python 3.12.7",
+ "elapsed_s": 3.4,
+ "partial": false
+}

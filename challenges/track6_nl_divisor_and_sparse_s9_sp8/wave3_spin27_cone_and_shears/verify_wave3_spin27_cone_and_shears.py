@@ -353,6 +353,12 @@ SUITES = [
     "verify_219_two_equations.py",
     "verify_220_point_cost.py",
     "verify_221_pencil_velocities.py",
+    "verify_222_minor_gram.py",
+    "verify_223_rank_five_test.py",
+    "verify_224_minors_reduction.py",
+    "verify_225_minor_ranks.py",
+    "verify_226_cone.py",
+    "verify_227_local_cone.py",
 ]
 
 

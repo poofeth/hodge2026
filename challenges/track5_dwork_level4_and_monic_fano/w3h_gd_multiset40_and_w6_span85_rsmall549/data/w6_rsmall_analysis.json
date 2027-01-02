@@ -1,0 +1,1104 @@
+{
+ "members": {
+  "w6_rsmall_n": {
+   "kind": "grid16e",
+   "max_abs_coeff": 549,
+   "monomials": 285,
+   "n_surfaces": 52,
+   "primes": {
+    "251": {
+     "rank_surfaces": 33,
+     "rank_all": 34,
+     "rank_R": 1,
+     "residual_components": [
+      "S_QD(a1,b1)",
+      "S_QD(a1,b2)",
+      "S_QD(a1,b3)",
+      "S_QD(a2,b1)",
+      "S_QD(a2,b2)",
+      "S_QD(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_QD(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       2,
+       3
+      ],
+      "S_QD(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b2)": [
+       3,
+       3,
+       3,
+       3,
+       2,
+       3
+      ],
+      "S_QD(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 33,
+      "rank_R": 1,
+      "rank_grid_plus_R": 34,
+      "intersection_single_R": 0,
+      "components": [
+       "S_QD(a1,b1)",
+       "S_QD(a1,b2)",
+       "S_QD(a1,b3)",
+       "S_QD(a2,b1)",
+       "S_QD(a2,b2)",
+       "S_QD(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 34,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 34,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 160,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 33,
+      "three_times_R_dot_R_over_k_mod_p": 145,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 40,
+      "rank_gram_all": 34
+     }
+    },
+    "1009": {
+     "rank_surfaces": 33,
+     "rank_all": 34,
+     "rank_R": 1,
+     "residual_components": [
+      "S_QD(a1,b1)",
+      "S_QD(a1,b2)",
+      "S_QD(a1,b3)",
+      "S_QD(a2,b1)",
+      "S_QD(a2,b2)",
+      "S_QD(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_QD(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 33,
+      "rank_R": 1,
+      "rank_grid_plus_R": 34,
+      "intersection_single_R": 0,
+      "components": [
+       "S_QD(a1,b1)",
+       "S_QD(a1,b2)",
+       "S_QD(a1,b3)",
+       "S_QD(a2,b1)",
+       "S_QD(a2,b2)",
+       "S_QD(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 34,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 34,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 107,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 33,
+      "three_times_R_dot_R_over_k_mod_p": 396,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 35,
+      "rank_gram_all": 34
+     }
+    }
+   }
+  },
+  "w6_rsmall_n_1": {
+   "kind": "grid16e",
+   "max_abs_coeff": 614,
+   "monomials": 293,
+   "n_surfaces": 52,
+   "primes": {
+    "251": {
+     "rank_surfaces": 33,
+     "rank_all": 34,
+     "rank_R": 1,
+     "residual_components": [
+      "S_QD(a1,b1)",
+      "S_QD(a1,b2)",
+      "S_QD(a1,b3)",
+      "S_QD(a2,b1)",
+      "S_QD(a2,b2)",
+      "S_QD(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_QD(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b2)": [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 33,
+      "rank_R": 1,
+      "rank_grid_plus_R": 34,
+      "intersection_single_R": 0,
+      "components": [
+       "S_QD(a1,b1)",
+       "S_QD(a1,b2)",
+       "S_QD(a1,b3)",
+       "S_QD(a2,b1)",
+       "S_QD(a2,b2)",
+       "S_QD(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 34,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 34,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 31,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 33,
+      "three_times_R_dot_R_over_k_mod_p": 145,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 40,
+      "rank_gram_all": 34
+     }
+    },
+    "1009": {
+     "rank_surfaces": 33,
+     "rank_all": 34,
+     "rank_R": 1,
+     "residual_components": [
+      "S_QD(a1,b1)",
+      "S_QD(a1,b2)",
+      "S_QD(a1,b3)",
+      "S_QD(a2,b1)",
+      "S_QD(a2,b2)",
+      "S_QD(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_QD(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_QD(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 33,
+      "rank_R": 1,
+      "rank_grid_plus_R": 34,
+      "intersection_single_R": 0,
+      "components": [
+       "S_QD(a1,b1)",
+       "S_QD(a1,b2)",
+       "S_QD(a1,b3)",
+       "S_QD(a2,b1)",
+       "S_QD(a2,b2)",
+       "S_QD(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 34,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 34,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 433,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 33,
+      "three_times_R_dot_R_over_k_mod_p": 396,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 35,
+      "rank_gram_all": 34
+     }
+    }
+   }
+  },
+  "w6_rsmall_r16": {
+   "kind": "grid16r",
+   "max_abs_coeff": 3716181,
+   "monomials": 293,
+   "n_surfaces": 60,
+   "primes": {
+    "251": {
+     "rank_surfaces": 36,
+     "rank_all": 37,
+     "rank_R": 1,
+     "residual_components": [
+      "S_Q2(a1,b1)",
+      "S_Q2(a1,b2)",
+      "S_Q2(a1,b3)",
+      "S_Q2(a2,b1)",
+      "S_Q2(a2,b2)",
+      "S_Q2(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_Q2(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 36,
+      "rank_R": 1,
+      "rank_grid_plus_R": 37,
+      "intersection_single_R": 0,
+      "components": [
+       "S_Q2(a1,b1)",
+       "S_Q2(a1,b2)",
+       "S_Q2(a1,b3)",
+       "S_Q2(a2,b1)",
+       "S_Q2(a2,b2)",
+       "S_Q2(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 37,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 37,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 13,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 36,
+      "three_times_R_dot_R_over_k_mod_p": 145,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 40,
+      "rank_gram_all": 37
+     }
+    },
+    "1009": {
+     "rank_surfaces": 36,
+     "rank_all": 37,
+     "rank_R": 1,
+     "residual_components": [
+      "S_Q2(a1,b1)",
+      "S_Q2(a1,b2)",
+      "S_Q2(a1,b3)",
+      "S_Q2(a2,b1)",
+      "S_Q2(a2,b2)",
+      "S_Q2(a2,b3)"
+     ],
+     "jacobian_ranks_on_components": {
+      "S_Q2(a1,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a1,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a1,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b1)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b2)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "S_Q2(a2,b3)": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     },
+     "span_analysis": {
+      "rank_grid": 36,
+      "rank_R": 1,
+      "rank_grid_plus_R": 37,
+      "intersection_single_R": 0,
+      "components": [
+       "S_Q2(a1,b1)",
+       "S_Q2(a1,b2)",
+       "S_Q2(a1,b3)",
+       "S_Q2(a2,b1)",
+       "S_Q2(a2,b2)",
+       "S_Q2(a2,b3)"
+      ],
+      "rank_components": 6,
+      "rank_residual_type_span": 7,
+      "rank_grid_plus_residual_type_span": 37,
+      "intersection_residual_type_span": 6,
+      "rank_grid_plus_Rnk": 37,
+      "Rnk_in_grid_span": false,
+      "Rnk_nonzero": true
+     },
+     "pairing": {
+      "scale_k": 634,
+      "surface_block_matches_prediction": true,
+      "rank_predicted_gram_over_Q": 36,
+      "three_times_R_dot_R_over_k_mod_p": 396,
+      "three_times_Rnk_dot_Rnk_over_k_mod_p": 35,
+      "rank_gram_all": 37
+     }
+    }
+   }
+  }
+ },
+ "reference_wave3g_grid16r": {
+  "251": {
+   "residual_components": [
+    "S_Q2(a1,b1)",
+    "S_Q2(a1,b2)",
+    "S_Q2(a1,b3)",
+    "S_Q2(a2,b1)",
+    "S_Q2(a2,b2)",
+    "S_Q2(a2,b3)"
+   ],
+   "span_analysis": {
+    "rank_grid": 36,
+    "rank_R": 1,
+    "rank_grid_plus_R": 37,
+    "intersection_single_R": 0,
+    "components": [
+     "S_Q2(a1,b1)",
+     "S_Q2(a1,b2)",
+     "S_Q2(a1,b3)",
+     "S_Q2(a2,b1)",
+     "S_Q2(a2,b2)",
+     "S_Q2(a2,b3)"
+    ],
+    "rank_components": 6,
+    "rank_residual_type_span": 7,
+    "rank_grid_plus_residual_type_span": 37,
+    "intersection_residual_type_span": 6,
+    "rank_grid_plus_Rnk": 37,
+    "Rnk_in_grid_span": false,
+    "Rnk_nonzero": true
+   },
+   "jacobian_ranks": {
+    "S_Q2(a1,b1)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a1,b2)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a1,b3)": [
+     {
+      "rank": 2,
+      "on_other_component": true,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b1)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b2)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b3)": [
+     {
+      "rank": 2,
+      "on_other_component": true,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ]
+   }
+  },
+  "1009": {
+   "residual_components": [
+    "S_Q2(a1,b1)",
+    "S_Q2(a1,b2)",
+    "S_Q2(a1,b3)",
+    "S_Q2(a2,b1)",
+    "S_Q2(a2,b2)",
+    "S_Q2(a2,b3)"
+   ],
+   "span_analysis": {
+    "rank_grid": 36,
+    "rank_R": 1,
+    "rank_grid_plus_R": 37,
+    "intersection_single_R": 0,
+    "components": [
+     "S_Q2(a1,b1)",
+     "S_Q2(a1,b2)",
+     "S_Q2(a1,b3)",
+     "S_Q2(a2,b1)",
+     "S_Q2(a2,b2)",
+     "S_Q2(a2,b3)"
+    ],
+    "rank_components": 6,
+    "rank_residual_type_span": 7,
+    "rank_grid_plus_residual_type_span": 37,
+    "intersection_residual_type_span": 6,
+    "rank_grid_plus_Rnk": 37,
+    "Rnk_in_grid_span": false,
+    "Rnk_nonzero": true
+   },
+   "jacobian_ranks": {
+    "S_Q2(a1,b1)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a1,b2)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a1,b3)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b1)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b2)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ],
+    "S_Q2(a2,b3)": [
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     },
+     {
+      "rank": 3,
+      "on_other_component": false,
+      "on_quartic_curve": false,
+      "Q_and_L1_zero": false
+     }
+    ]
+   }
+  }
+ }
+}

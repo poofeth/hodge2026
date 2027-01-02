@@ -44,8 +44,8 @@ Use [the classification of the deformations](SPLIT_SHEAF.md), with \(\mathcal L_
 where \(\mathcal D\) is the deformed divisor line of class \(qH\). In the first cases the last term is zero. In the split case \(\delta\) is the difference of the class of the polynomial family and the three indicated terms. This difference restricts to zero at \(T_0=0\), by the extension, and over \((A/I)[T_0]\), by the two-term presentation there.
 
 Write \(\mathcal D=H^q P_D\). The three ordinary terms in (4), after dualizing, twisting by \(H^{-r}\) and subtracting \(H^{-u}\), give
-\[
- H^{-r}`\mathcal L^{-1}`
+\`
+ H^{-r}[\mathcal L^{-1}`
        +H^{-u}([(\mathcal L R P_D)^{-1}]-1).
 \]
 All factors other than the two explicit polar powers are centrally flat. The [line correction](FLAT_CORRECTION.md) gives a bounded presentation of both differences. It remains to control \(H^{-r}\delta_\lambda^\vee\), which is invisible in the two restrictions of (4).

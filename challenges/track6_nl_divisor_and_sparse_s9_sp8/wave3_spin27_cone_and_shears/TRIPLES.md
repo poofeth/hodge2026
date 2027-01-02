@@ -15,7 +15,7 @@ In particular the rank must be at least **four**. Indeed at ranks two and three 
 
 ## Getting a primitive subspace in degree three
 
-By [the Wave 2 stability argument](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md) the square-zero hypotheses give a stable hyperholomorphic bundle of the same character. Work in its ordinary Ext algebra, using \(p,q,z,\sigma_m,\nu_m,\natural\) from [the trace proof](TRACE_BOUND.md). The obstructions \(o_{g_j}\) all vanish there by trace equality applied to the single stable bundle. Also \(o_I=0\). For every degree-one class \(u\), the trace identity consequently gives
+By `the Wave 2 stability argument` the square-zero hypotheses give a stable hyperholomorphic bundle of the same character. Work in its ordinary Ext algebra, using \(p,q,z,\sigma_m,\nu_m,\natural\) from [the trace proof](TRACE_BOUND.md). The obstructions \(o_{g_j}\) all vanish there by trace equality applied to the single stable bundle. Also \(o_I=0\). For every degree-one class \(u\), the trace identity consequently gives
 \[
                    N_A\sigma_m(u)=0,\qquad A=I,g_0,\ldots,g_6 .
                                                                          \tag{2}

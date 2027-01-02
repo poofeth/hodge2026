@@ -25,7 +25,7 @@ For two blocks of levels \(s>s'\), the curvature of the Hom bundle from the high
 \[
                  H^q(B,D_s^\vee\otimes D_{s'})=0\quad (q<8).         \tag{2}
 \]
-Here is the flat metric argument. For a bundle with normalized scalar part \(u\theta\) and other curvature quaternionically invariant take the two Dolbeault operators \(D,D'\) in [the Wave 2 calculation](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). The rough terms in their Laplacians differ by the trace of the curvature. The wedge and contraction terms agree for the hyperholomorphic part, and the scalar contributes a multiple of the degree operator. More explicitly choose the positive curvature convention \([\nabla_i,\nabla_{\bar j}]=c u\delta_{ij}\) for that part, \(c>0\). The rough difference for \(\Delta_D-\Delta_{D'}\) is \(-16cu\), and the wedge and contraction difference is \(2cu\sum e_i\iota_i\). Thus in degree \(q\)
+Here is the flat metric argument. For a bundle with normalized scalar part \(u\theta\) and other curvature quaternionically invariant take the two Dolbeault operators \(D,D'\) in `the Wave 2 calculation`. The rough terms in their Laplacians differ by the trace of the curvature. The wedge and contraction terms agree for the hyperholomorphic part, and the scalar contributes a multiple of the degree operator. More explicitly choose the positive curvature convention \([\nabla_i,\nabla_{\bar j}]=c u\delta_{ij}\) for that part, \(c>0\). The rough difference for \(\Delta_D-\Delta_{D'}\) is \(-16cu\), and the wedge and contraction difference is \(2cu\sum e_i\iota_i\). Thus in degree \(q\)
 \[
                   \Delta_D=\Delta_{D'}+2cu(q-8).
 \]
