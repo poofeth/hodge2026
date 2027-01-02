@@ -1,0 +1,40 @@
+{
+  "chart": [
+    {
+      "d": 4,
+      "A": [
+        10,
+        10,
+        5
+      ],
+      "B": [
+        10,
+        5
+      ],
+      "variables": 41,
+      "difference": 81
+    },
+    {
+      "d": 16,
+      "A": [
+        680,
+        136,
+        17
+      ],
+      "B": [
+        136,
+        17
+      ],
+      "variables": 987,
+      "difference": 43046721
+    }
+  ],
+  "differential": {
+    "tests": 7800,
+    "unchanged_cech_power_faults": 7800
+  },
+  "marked": {
+    "tests": 64,
+    "single_specialization_faults": 64
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "cech": {
+    "tests": 64,
+    "derivative_faults": 48,
+    "omitted_cubic_faults": 48
+  },
+  "numerator": {
+    "rank_one_tests": 75,
+    "changing_left_factor_faults": 74,
+    "double_pole": [
+      [
+        -4,
+        -4
+      ],
+      [
+        -3,
+        -3
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ]
+  },
+  "nilpotent": [
+    [
+      2,
+      10,
+      5
+    ],
+    [
+      5,
+      19,
+      4
+    ],
+    [
+      14,
+      46,
+      4
+    ],
+    [
+      32,
+      100,
+      4
+    ]
+  ]
+}

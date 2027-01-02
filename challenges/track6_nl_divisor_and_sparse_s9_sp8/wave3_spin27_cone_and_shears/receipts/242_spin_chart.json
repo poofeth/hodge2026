@@ -1,0 +1,18 @@
+{
+  "chart": {
+    "polar": 136,
+    "matrix_rank": 129,
+    "kernel": [
+      "JIII",
+      "XJII",
+      "XXJI",
+      "XZJI",
+      "ZIJI",
+      "ZJXI",
+      "ZJZI"
+    ],
+    "integer_norm": 7680,
+    "nonpolar": "IIII",
+    "wrong_sign_lost": 7
+  }
+}

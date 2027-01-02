@@ -1,0 +1,591 @@
+{
+ "terms_of_3125F": 69,
+ "all_weight_zero": true,
+ "three_space_restrictions": {
+  "1": {
+   "015": 6,
+   "060": 1,
+   "105": -10,
+   "150": -10,
+   "600": 3125
+  },
+  "2": {
+   "015": 6,
+   "060": 1,
+   "105": -10,
+   "150": -10,
+   "600": 3125
+  },
+  "3": {
+   "015": 6,
+   "060": 1,
+   "105": -10,
+   "150": -10,
+   "600": 3125
+  },
+  "4": {
+   "015": 6,
+   "060": 1,
+   "105": -10,
+   "150": -10,
+   "600": 3125
+  }
+ },
+ "three_space_matches_f0_plus_2l_u5": true,
+ "u5_coefficients": {
+  "x5_u_k^5": -10,
+  "u0_u_k^5": 6
+ },
+ "u5_part_nonzero_in_char_zero": true,
+ "coordinate_line_restrictions": {
+  "u1u2": {
+   "24": 15
+  },
+  "u1u3": {
+   "42": 15
+  },
+  "u1u4": {
+   "33": 20
+  },
+  "u2u3": {
+   "33": 20
+  },
+  "u2u4": {
+   "24": 15
+  },
+  "u3u4": {
+   "42": 15
+  }
+ },
+ "each_line_is_a_single_monomial": true,
+ "weight_zero_plane_nonzero": true,
+ "types_223_unordered": 75,
+ "223_survivors_plane_only": 35,
+ "223_survivors_line_only": 49,
+ "223_survivors_previous_wave": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   0,
+   1,
+   4
+  ],
+  [
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   2,
+   2
+  ],
+  [
+   0,
+   2,
+   3
+  ],
+  [
+   0,
+   3,
+   0
+  ],
+  [
+   0,
+   3,
+   2
+  ],
+  [
+   0,
+   3,
+   3
+  ],
+  [
+   0,
+   4,
+   0
+  ],
+  [
+   0,
+   4,
+   1
+  ],
+  [
+   0,
+   4,
+   4
+  ],
+  [
+   1,
+   2,
+   0
+  ],
+  [
+   1,
+   3,
+   0
+  ],
+  [
+   2,
+   4,
+   0
+  ],
+  [
+   3,
+   4,
+   0
+  ]
+ ],
+ "223_survivors_previous_wave_count": 17,
+ "223_survivors_three_space_only": [
+  [
+   1,
+   2,
+   2
+  ],
+  [
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   3,
+   1
+  ],
+  [
+   1,
+   3,
+   4
+  ],
+  [
+   1,
+   4,
+   0
+  ],
+  [
+   1,
+   4,
+   1
+  ],
+  [
+   1,
+   4,
+   2
+  ],
+  [
+   1,
+   4,
+   3
+  ],
+  [
+   1,
+   4,
+   4
+  ],
+  [
+   2,
+   3,
+   0
+  ],
+  [
+   2,
+   3,
+   1
+  ],
+  [
+   2,
+   3,
+   2
+  ],
+  [
+   2,
+   3,
+   3
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   4,
+   1
+  ],
+  [
+   2,
+   4,
+   4
+  ],
+  [
+   3,
+   4,
+   2
+  ],
+  [
+   3,
+   4,
+   3
+  ]
+ ],
+ "223_survivors_three_space_only_count": 18,
+ "223_survivors_all_three": [],
+ "223_closed": true,
+ "five_orbits": [
+  {
+   "representative": [
+    0,
+    0,
+    0
+   ],
+   "members": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "failing_k_per_member": {
+    "000": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "every_member_fails_some_k": true
+  },
+  {
+   "representative": [
+    0,
+    1,
+    0
+   ],
+   "members": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ],
+   "failing_k_per_member": {
+    "010": [
+     2,
+     4
+    ],
+    "020": [
+     3,
+     4
+    ],
+    "030": [
+     1,
+     2
+    ],
+    "040": [
+     1,
+     3
+    ]
+   },
+   "every_member_fails_some_k": true
+  },
+  {
+   "representative": [
+    0,
+    1,
+    1
+   ],
+   "members": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     4
+    ]
+   ],
+   "failing_k_per_member": {
+    "011": [
+     4
+    ],
+    "022": [
+     3
+    ],
+    "033": [
+     2
+    ],
+    "044": [
+     1
+    ]
+   },
+   "every_member_fails_some_k": true
+  },
+  {
+   "representative": [
+    0,
+    1,
+    4
+   ],
+   "members": [
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "failing_k_per_member": {
+    "014": [
+     4
+    ],
+    "023": [
+     3
+    ],
+    "032": [
+     2
+    ],
+    "041": [
+     1
+    ]
+   },
+   "every_member_fails_some_k": true
+  },
+  {
+   "representative": [
+    1,
+    2,
+    0
+   ],
+   "members": [
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     3,
+     0
+    ],
+    [
+     2,
+     4,
+     0
+    ],
+    [
+     3,
+     4,
+     0
+    ]
+   ],
+   "failing_k_per_member": {
+    "120": [
+     4
+    ],
+    "130": [
+     2
+    ],
+    "240": [
+     3
+    ],
+    "340": [
+     1
+    ]
+   },
+   "every_member_fails_some_k": true
+  }
+ ],
+ "all_five_orbits_closed": true,
+ "shape_table": [
+  {
+   "shape": [
+    1,
+    1,
+    2
+   ],
+   "types": 125,
+   "pass_N_k": 53,
+   "pass_all_three": 8,
+   "closed": false
+  },
+  {
+   "shape": [
+    1,
+    1,
+    3
+   ],
+   "types": 125,
+   "pass_N_k": 53,
+   "pass_all_three": 0,
+   "closed": true
+  },
+  {
+   "shape": [
+    1,
+    2,
+    2
+   ],
+   "types": 125,
+   "pass_N_k": 49,
+   "pass_all_three": 8,
+   "closed": false
+  },
+  {
+   "shape": [
+    1,
+    2,
+    3
+   ],
+   "types": 125,
+   "pass_N_k": 41,
+   "pass_all_three": 9,
+   "closed": false
+  },
+  {
+   "shape": [
+    2,
+    2,
+    2
+   ],
+   "types": 125,
+   "pass_N_k": 48,
+   "pass_all_three": 12,
+   "closed": false
+  },
+  {
+   "shape": [
+    2,
+    2,
+    3
+   ],
+   "types": 125,
+   "pass_N_k": 36,
+   "pass_all_three": 0,
+   "closed": true
+  },
+  {
+   "shape": [
+    2,
+    3,
+    3
+   ],
+   "types": 125,
+   "pass_N_k": 40,
+   "pass_all_three": 8,
+   "closed": false
+  },
+  {
+   "shape": [
+    3,
+    3,
+    3
+   ],
+   "types": 125,
+   "pass_N_k": 72,
+   "pass_all_three": 24,
+   "closed": false
+  }
+ ],
+ "shapes_closed_by_the_three_obstructions": [
+  [
+   1,
+   1,
+   3
+  ],
+  [
+   2,
+   2,
+   3
+  ]
+ ],
+ "control_123_type_000_passes_N_k": true,
+ "control_123_reachable_detail": {
+  "1": {
+   "exponent_pair": "c = 5 with the linear generator, c' = 0",
+   "reachable": true
+  },
+  "2": {
+   "exponent_pair": "c = 5 with the linear generator, c' = 0",
+   "reachable": true
+  },
+  "3": {
+   "exponent_pair": "c = 5 with the linear generator, c' = 0",
+   "reachable": true
+  },
+  "4": {
+   "exponent_pair": "c = 5 with the linear generator, c' = 0",
+   "reachable": true
+  }
+ },
+ "control_other_shapes": {
+  "(1,2,2) type (0,0,0)": true,
+  "(2,2,2) type (0,0,0)": false,
+  "(2,2,3) type (0,0,0)": false
+ },
+ "negative_control_without_u5_term": {
+  "note": "with the coefficients -10 and 6 both zero, which happens only in characteristic 2, the restricted target has no u_k^5 part and the condition N_k is vacuous",
+  "survivors": 17,
+  "equals_previous_wave_count": true
+ },
+ "negative_control_degree5_cofactor": {
+  "note": "treating every generator as if it had degree one, hence a degree five cofactor, makes the exponent pair (5, 0) available and the obstruction disappears",
+  "survivors_among_the_17": 17,
+  "all_17_survive": true
+ },
+ "all_checks_pass": true
+}

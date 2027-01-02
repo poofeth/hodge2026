@@ -1,0 +1,40 @@
+{
+  "local": {
+    "cases": 90,
+    "multiple": 87,
+    "wrong_sign_or_loss": 180,
+    "changing_weight": 90
+  },
+  "depth": {
+    "vanishing": 51072,
+    "lost_order": 798,
+    "minimum_at_pair_11": 7
+  },
+  "boxes": [
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      13,
+      12,
+      11
+    ],
+    [
+      23,
+      22,
+      21
+    ],
+    [
+      33,
+      32,
+      31
+    ],
+    [
+      43,
+      42,
+      41
+    ]
+  ]
+}

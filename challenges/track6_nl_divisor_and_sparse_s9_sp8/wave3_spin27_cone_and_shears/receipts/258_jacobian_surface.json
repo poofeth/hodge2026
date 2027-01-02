@@ -1,0 +1,18 @@
+{
+  "koszul": {
+    "tests": 480,
+    "wrong_dual": 480,
+    "lost_canonical": 480
+  },
+  "sections": {
+    "line_tests": 1083,
+    "small_shift": 181,
+    "orientations": 7678,
+    "missed_twist": 7678
+  },
+  "quartic": {
+    "cost": "755/2",
+    "at_ten": "866/3",
+    "fault_nine": "-3429/20"
+  }
+}

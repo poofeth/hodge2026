@@ -1,0 +1,28 @@
+{
+  "resolution": {
+    "signs": 30,
+    "faults": 90,
+    "term_counts": [
+      5,
+      10,
+      10,
+      5,
+      1
+    ]
+  },
+  "derivative": {
+    "frames": 48,
+    "wrong_denominator": 48
+  },
+  "size": {
+    "differences": [
+      40920,
+      25125,
+      10100,
+      2400,
+      256,
+      0
+    ],
+    "chart_sections": 47
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "integration": {
+    "tests": 1258,
+    "wrong_power": 949,
+    "missing_denominator": 697
+  },
+  "unsigned_faults": 165,
+  "hopf": {
+    "tests": 170,
+    "overdegree": 5,
+    "missing_factorial": 32,
+    "cancelled_pairs": 2956,
+    "fourth_dimension": 35960
+  }
+}

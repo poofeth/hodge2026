@@ -1,0 +1,60 @@
+{
+  "bounds": {
+    "endpoint_rows": [
+      [
+        2,
+        2,
+        2,
+        2,
+        "2",
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        1,
+        "3/2",
+        2
+      ],
+      [
+        4,
+        1,
+        2,
+        0,
+        "1/2",
+        1
+      ],
+      [
+        5,
+        0,
+        3,
+        1,
+        "1/2",
+        0
+      ]
+    ],
+    "previous_failure": [
+      "9/10",
+      0,
+      0
+    ],
+    "boundary": [
+      "1/10",
+      "9/10"
+    ]
+  },
+  "product": {
+    "size": 7,
+    "output_rank": 5,
+    "planted_cross_rank": 1,
+    "support_ranks": [
+      2,
+      4
+    ],
+    "projected_ranks": [
+      2,
+      2
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "vanishing": {
+    "cover": 21120,
+    "one_less": 48,
+    "thresholds": [
+      [
+        4,
+        2,
+        13
+      ],
+      [
+        4,
+        3,
+        17
+      ],
+      [
+        4,
+        4,
+        21
+      ],
+      [
+        4,
+        5,
+        25
+      ],
+      [
+        4,
+        8,
+        37
+      ],
+      [
+        4,
+        17,
+        73
+      ],
+      [
+        16,
+        2,
+        37
+      ],
+      [
+        16,
+        3,
+        41
+      ],
+      [
+        16,
+        4,
+        45
+      ],
+      [
+        16,
+        5,
+        49
+      ],
+      [
+        16,
+        8,
+        61
+      ],
+      [
+        16,
+        17,
+        97
+      ]
+    ]
+  },
+  "filtration": {
+    "tests": 11670,
+    "positive_kernel_losses": 2840,
+    "divisor_case": "DVR"
+  },
+  "separator": {
+    "tests": 80,
+    "at_threshold": 1
+  },
+  "pencil": {
+    "fiber_dimension": 3,
+    "number_sheets": 2,
+    "missing_degree": 3
+  }
+}

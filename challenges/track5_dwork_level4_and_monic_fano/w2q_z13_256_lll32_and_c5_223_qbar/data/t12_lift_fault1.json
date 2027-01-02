@@ -1,0 +1,28 @@
+{
+  "K": 32, "modulus": "13^32",
+  "planted_fault": "F[5] += 1 mod 13",
+  "witness_residual_nonzero_mod13": 686,
+  "witness_residual_nonzero_reduced": 589,
+  "jacobian": {"rows": 686, "cols": 797, "rank_mod13": 686, "kernel": 111, "expected_gauge": 133, "row_defect": 0},
+  "schedule": {"phaseA_one_digit_steps": 7, "phaseC_eight_digit_steps": 3, "log": ["phaseA_residual_nonzero_mod_13^8=686", "phaseB_differential_mod13_mismatches=0", "phaseB_inverse_identity_failures=0"]},
+  "lift": {"steps": 1, "final_nonzero_equations": 686, "ok": false},
+  "reduces_to_witness": false,
+  "presentations_ok": 14,
+  "shared_ruling_incidences": 44,
+  "intersection_point_incidences": 0,
+  "cross_ratios": [
+   {"surface": 0, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [671675632,75848291,610160729,288543960]},
+   {"surface": 0, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [619666415,404546177,754908255,66469664]},
+   {"surface": 0, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [305727633,268957029,365695986,324827215]},
+   {"surface": 1, "factor": 0, "marked": 4, "kinds": [0,0,0,0], "kappa": [372359721,742081187,377524625,810137561]},
+   {"surface": 2, "factor": 0, "marked": 4, "kinds": [0,0,0,0], "kappa": [483137293,202170881,65931416,745454785]},
+   {"surface": 3, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [353919419,449413168,122305802,514086702]},
+   {"surface": 3, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [227570114,490910340,235623202,485878462]},
+   {"surface": 3, "factor": 0, "marked": 6, "kinds": [0,0,0,0], "kappa": [360001514,218080906,610707762,659705351]},
+   {"surface": 4, "factor": 0, "marked": 4, "kinds": [0,0,0,0], "kappa": [423300148,431983870,773799652,604174803]},
+   {"surface": 5, "factor": 0, "marked": 4, "kinds": [0,0,0,0], "kappa": [501505865,81646244,250455646,110353322]}
+  ],
+  "cross_ratio_count": 10,
+  "seconds": 10.6618,
+  "all_checks_pass": false
+}

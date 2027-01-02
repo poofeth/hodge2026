@@ -1,0 +1,44 @@
+{
+  "local": {
+    "monomials": 43670,
+    "wrong_character_faults": 41540
+  },
+  "global_cases": {
+    "tests": 15390,
+    "reduced_faults": 13005,
+    "missing_twist": 15390,
+    "examples": [
+      [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        7,
+        3,
+        2,
+        4,
+        10,
+        3,
+        1920
+      ],
+      [
+        12,
+        5,
+        1,
+        7,
+        5,
+        5,
+        1225
+      ]
+    ]
+  },
+  "budget": {
+    "tests": 2304,
+    "missed_isolated": 2160
+  }
+}

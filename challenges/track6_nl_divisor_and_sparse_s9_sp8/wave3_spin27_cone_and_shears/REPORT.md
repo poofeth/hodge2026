@@ -14,6 +14,8 @@ There are three different measurements of progress.
 | How many spin-period directions lift simultaneously for the stable example before averaging? | **Six of seven**. The seventh fails already on the second character. | [Regular transform](ROTATION.md), [stable return](RETURN.md) |
 | Can one fixed nodal determinant on a fourfold have compatible first-order motions in all seven directions? | **Yes**. One choice agrees through degree thirteen on seven analytic hyperplane families. The original center is singular for a separate reason. A full seven-parameter family remains open. | [Normal sections](JETS.md), [compatible classes](TOWER.md) |
 
+For the [rank-five follow-up](STEERING_DIRECTIVE.md) Sections 16 and 17 give [a quantitative test](LINEAR_COST.md) and [a compatible integral tower](WHOLE_TOWER.md) on the entire intersections of the seven thickened branches. If the central maximal slope grows more slowly than the fourth root of \(\log h\) along a subsequence of the joined orders, the seven-variable ordinary class follows. For the new choice of tower this would recover the exact integral classes over every joined base after one fixed multiplier. Unconditional boundedness or divergence for all lifts remains open.
+
 The first number measures a squared angle between averaged characters. It counts neither lifted dimensions nor a fraction of an algebraic class.
 
 ## 1. Exact inequalities
@@ -116,7 +118,7 @@ Now work over \(k=\overline{\operatorname{Frac}(A/(t_i))}\) and put \(x=t_i\). A
 
 A [numerical one-variable test](NUMERICAL_ARC.md) also suffices. Use \(t_j=x^{j+1}\) for \(0\le j\le6\), or just \(t_j=2^{j/7}x\). On either fixed arc, bounded central maximal slope for rank-five bundles with one character \(5+dZ|_X,\ d>0\) at arbitrarily high orders suffices for an ordinary bundle on the complete seven-variable family, allowing a fixed multiplier. The polynomial arc kills \(t_1-t_0^2\). The proof uses hyperbolic Ax-Lindemann on the moduli of the abelian varieties to show that the generic point of the arc nevertheless detects the algebraic locus of the whole graph.
 
-After such a return [the Gaussian projector](GAUSSIAN_PROJECTOR.md) gives **exactly the prescribed integral classes at every full point jet** after one fixed multiplier. It uses the Fourier correction \(Z-144\theta^2\) after pushing from the fourfold, multiplication by \(2+i\) over a rotation of the base, and the weight comparison in the completed K-group. This does not identify the ordinary K-classes on the entire six-dimensional branches. [Checks 190](receipts/190_gaussian_projector.json) and [191](receipts/191_numerical_arc.json) cover all 14,400 basis elements, the phase, the tangent equations and the Clifford bracket.
+After such a return [the Gaussian projector](GAUSSIAN_PROJECTOR.md) gives **exactly the prescribed integral classes at every full point jet** after one fixed multiplier. It uses the Fourier correction \(Z-144\theta^2\) after pushing from the fourfold, multiplication by \(2+i\) over a rotation of the base, and the weight comparison in the completed K-group. That projector alone only controls point jets. Section 17 gives a choice that also controls the whole branches. [Checks 190](receipts/190_gaussian_projector.json) and [191](receipts/191_numerical_arc.json) cover all 14,400 basis elements, the phase, the tangent equations and the Clifford bracket.
 
 ### Smoothness at the chosen center
 
@@ -213,7 +215,7 @@ Write \(y_h=[D]-17\) by the rank-17 construction. The individual pushes, of rank
 
 Here is the more general obstruction. Let \(P=[A\to E\to C]\) be a complex on the sixteenfold whose restriction to the fourfold is a monad with cohomology of character \(5+bZ|_X,\ b>0\). Require the complex to deform on one six-dimensional branch. Alternatively it suffices that the fourfold bundle deforms there and that the restriction maps on the self-Ext groups of \(P\) are isomorphisms through degree one and injective in degree two. A sufficient condition using the width of the twists is in [the outside term calculation](END_TERMS.md).
 
-On a common multiplication cover measure exponents in coresolutions by polar lines in units of the pulled-back polarization. These are upper bounds for the initial sixteen terms, specified in the proof. For a shifted multiplication push the bound is the shift plus a constant divided by the square of the multiplier. Suppose \(A,C^\vee,E,E^\vee\) have upper bounds \(d\). Necessarily \(d\ge1/2\). If \(4d-2<t\) the output maximal slope is at least \(1/4\) in principal units, or \(1/3\) when \(d<1\). For balanced outer shifts at opposite powers of magnitude at least one and middle bounds \(d\) on \(E,E^\vee\), [the two elliptic directions](ELLIPTIC_PAIR.md) strengthen the necessary middle bound to **\(d\ge1\)**, with the stated margins for errors.
+On a common multiplication cover measure exponents in coresolutions by polar lines in units of the pulled-back polarization. These are upper bounds for the initial sixteen terms, specified in the proof. For a shifted multiplication push the bound is the shift plus a constant divided by the square of the multiplier. Suppose \(A,C^\vee,E,E^\vee\) have upper bounds \(d\). Necessarily \(d\ge1/2\). [Taking the first nonzero normal term](DETERMINANTS.md) gives output maximal slope at least \(1/4\) in principal units, or \(1/3\) when \(d<1\), with no further condition on \(t\). For balanced outer shifts at opposite powers of magnitude at least one and middle bounds \(d\) on \(E,E^\vee\), [the two elliptic directions](ELLIPTIC_PAIR.md) strengthen the necessary middle bound to **\(d\ge1\)**, with the stated margins for errors.
 
 The proof has three parts.
 
@@ -222,6 +224,14 @@ The proof has three parts.
 3. Below one full degree with balanced outer terms the section is a plane in the middle bundle. On two coordinate elliptic curves the plane gives a rank-two bundle with determinant of degrees \((1,1)\), stable in both directions and with second Chern number one. The first elliptic direction forces an elementary change on a single fiber, which splits the bundle in the second direction.
 
 [Checks 168](receipts/168_plane_energy.json), [169](receipts/169_sixth_degree.json), [170](receipts/170_halves.json), [171](receipts/171_small_push.json), [172](receipts/172_end_terms.json) and [173](receipts/173_elliptic_pair.json) give the numerical and exterior calculations. These are conditions on the terms and on certain ambient extensions. They do not force the output slope to grow with \(h\).
+
+[Tracking the image of the bivector](SUPPORT_PLANE.md) allows upper bounds \(a\) for \(A,C^\vee\) with \(a\le d,\ a+d<1\) when \(d<1\). The degree-zero part in \(A\otimes C\) must be nonzero for one orientation. If \(A^\vee,C\) have upper bounds \(c\) with \(a+c<1\), this is impossible.
+
+Even **without lifting any maps**, suppose just the middle term comes from the product with the two bounds \(d\le1\). If the outside characters are sums of integral polar exponentials of powers \(u\), counting multiplicities, the [four-moment inequality](TWIST_SIGNS.md) gives
+\[
+                     5+\sum_u(1-u^2)(1+13u^2)\ \ge\ 192b/5 .
+\]
+For positive integral \(b\) this forces at least 34 zero powers and at least 159 additional ones for each rank of absolute exponent two or more. It excludes every such presentation having only nonzero outer powers. [Checks 231](receipts/231_determinants.json), [232](receipts/232_support_plane.json) and [233](receipts/233_twist_signs.json) test the determinant, the cross component and the signed Euler polynomial.
 
 ### The Fourier test with arbitrarily many shifted pushes
 
@@ -255,6 +265,19 @@ At rank five [the fourth-degree bound](CENTRAL_ENERGY.md) already holds for a **
 \]
 [The primitive triple calculation](TRIPLES.md) gives \(h\ge4/7,\ k\ge5h^2/14\) and \(r\ge4\). It uses the whole seven-direction obstruction kernel. [The flat twist theorem](FLAT_LOCUS.md) also gives [a full minor condition](FULL_MINORS.md) on projectively flat presentations. After any rational hyperholomorphic shift and restriction to any rational quaternionic subspace, the maximum rank of the compressed slopes must equal the dimension of their joint image. At equality every vertex has a vertex at distance at least eight in a graph of complex rank-two steps.
 
+The stronger [matrix of minors](MINOR_GRAM.md) has 12,870 rows. For a polynomial character
+\[
+           \operatorname{ch}=r\sum_{j=0}^8 c_j(a/r)^j Z^j/j!,
+            \qquad c_0=c_1=1,\quad c_2=h ,
+\]
+[one even and one odd matrix](MINORS_REDUCTION.md) decide its positivity exactly. This form of the character is automatic at ranks through seven, and holds after continuous color averaging in all ranks. The principal test \(c_4\ge6h^2/31\) contradicts the upper bound \(6h^2/35\) from rank four. Thus **the total rank of any nonzero irreducible solution is at least five**. At rank five [the exact test](RANK_FIVE_TEST.md) leaves
+\[
+                   0.586945065817<h<0.731106764962 .
+\]
+The test thresholds are two irrational roots of the supplied determinant. Throughout the remaining interval the full matrix has rank 4,862. For any polynomial character that passes, its rank is at least 4,840. In the real symmetric chart a projectively flat list with such a polynomial character needs at least that many distinct spatial slopes. Averaging can raise rank, so the last count cannot be inferred for a general list by averaging alone.
+
+[Checks 222](receipts/222_minor_gram.json), [223](receipts/223_rank_five_test.json), [224](receipts/224_minors_reduction.json) and [225](receipts/225_minor_ranks.json) give the Gaussian pairings, Newton and Sturm calculations, the 128 integer matrix blocks and the rank count.
+
 There is a **finite-order criterion** on one real direction with rationally independent entries. For \(n\) stable factors counted with multiplicity it suffices to solve
 \[
                       x(t)^2=-t o_A \pmod {t^{\max(2,n)}}
@@ -282,7 +305,11 @@ In fact [a polar line of at least that degree](POLAR_LINE.md), up to flat twist,
 * No [semistable reflexive sheaf of rank at most three](LOW_RANK_HULLS.md) on the marked product has zero first class and second character \(bZ,\ b>0\). Higher characters are unrestricted. The proof uses normal translations on a smooth subtorus avoiding the singularities. For rank three, [the restricted obstruction kernel](MISSING_PAIR.md) still has 6,356 pivots. The surviving pairing has determinant \(-288b^2\).
 * The effective class \(m^2\theta^2-bZ\) requires \(m^2\ge4b\). The [endpoint](EFFECTIVE_ENDPOINT.md) is attained by three types of Gaussian subtori but is impossible on a simple period. All conormals at equality miss a common open set of covectors. That would give a nonzero invariant form vanishing on a curve generating the simple variety.
 
-[Checks 205](receipts/205_surface_tube.json), [206](receipts/206_rank_two_tube.json), [207](receipts/207_tube_divisor.json), [208](receipts/208_low_rank_hulls.json), [209](receipts/209_missing_pair.json), [210](receipts/210_effective_endpoint.json) and [211](receipts/211_polar_line.json) test these calculations. The uniform lower bound is finite. It does not imply divergence for all representatives, or transfer unchanged to rank five on the fourfold.
+[Checks 205](receipts/205_surface_tube.json), [206](receipts/206_rank_two_tube.json), [207](receipts/207_tube_divisor.json), [208](receipts/208_low_rank_hulls.json), [209](receipts/209_missing_pair.json), [210](receipts/210_effective_endpoint.json) and [211](receipts/211_polar_line.json) test these calculations. [Rank four is now excluded as well](FOUR_HULLS.md) on the product, with arbitrary higher characters. In the stable case the [tangent cone argument](CONE.md) actually removes all singularities through rank thirteen. It uses [Chen and Sun's identification](https://arxiv.org/pdf/1912.09561#page=4) of the limiting sheaf and cycle for different metrics on the same holomorphic stalk. The resulting projective bundle is invariant under spatial rotations. Its mixed Chern coefficient on a quadric times the color line rules out the last candidate for nonzero curvature in low rank. A [rank-fourteen symplectic quotient](LOCAL_CONE.md) attains this local cutoff. For strictly semistable rank four, [six metric directions](SIX_METRICS.md) and [a quadratic with one omitted variance](ONE_MISSING.md) handle two factors. The three-factor proof chooses two omitted axes with the same image of the test plane.
+
+[Checks 226](receipts/226_cone.json), [227](receipts/227_local_cone.json), [228](receipts/228_six_metrics.json), [229](receipts/229_one_missing.json) and [230](receipts/230_four_hulls.json) test the compact group representations, local projector, first-class spaces, all quadratic coefficients and the paired omissions.
+
+The uniform lower bound is finite. It does not imply divergence for all representatives, or transfer unchanged to rank five on the fourfold.
 
 ## 12. What must grow if support is fixed
 
@@ -322,7 +349,75 @@ These estimates do not prove divergence for arbitrary point schemes or for the g
 
 [Checks 212](receipts/212_algebraic_field.json), [213](receipts/213_point_motion.json), [214](receipts/214_rectangular.json), [215](receipts/215_point_traces.json) and [216](receipts/216_finite_points.json) test the field change, residue pairing, upper bound, polynomial cutoff and the last coefficient in the root test. [Checks 217](receipts/217_velocities.json), [218](receipts/218_transverse_pairs.json), [219](receipts/219_two_equations.json), [220](receipts/220_point_cost.json) and [221](receipts/221_pencil_velocities.json) test the velocities, degree bounds, square packings, pole removal and the rank loss at a nontransverse intersection.
 
-## 14. Reproduction and limits of the checks
+### Losing the positive line by deformation
+
+Suppose a rank-two bundle on the surface has a positive line with distinct simple zeros \(P\) and flat determinant. If the canonical system twisted by twice the line and the inverse determinant separates \(P\), [the square of the obstruction](SECTION_SQUARE.md) forces the line to survive to order \(\lceil h/2\rceil\) in any lift modulo the \(h\)-th ideal power, allowing its flat part to move. It survives to all orders in a formal lift. The [two grids with deleted cells](GRID_SECTIONS.md) prove this for the actual high-degree examples with 11 and 23 general auxiliary pairs. Deforming these central bundles therefore leaves their large maximal slope. [Checks 234](receipts/234_section_square.json) and [235](receipts/235_grid_sections.json) include nonreduced and incomplete evaluation controls.
+
+### Two equations or known central components
+
+Suppose two equations of degrees \(a,b\) in the chosen surface-cut units contain the moving finite schemes on the full normal box and meet the testing surface properly. With the ambient class condition at arbitrarily high period orders, [one box of thickness \(2(a+b)+3\)](CLOSED_RESIDUE.md) suffices for the ordinary class. There is no bound on the number of points. The proof extends a local fraction with the two denominators and tests its exterior derivative with the two squared denominators. Even if the intersection has multiple components, the closed fraction gives a class supported on their union in de Rham cohomology.
+
+If the central graphs on the entire box come from a fixed list of normal varieties meeting pairwise in codimension at least two on each, [the individual equations lift](LIFT_EQUATIONS.md) once the thickness meets the bound there. This recovers the embedded components to the given period order. Each step uses a trace on top forms and then the ordinary trace to restore the last normal coefficients. [Checks 236](receipts/236_closed_residue.json) and [237](receipts/237_lift_equations.json) cover the derivative, the two normal losses and the restored coefficient.
+
+## 14. A sufficient normal order from two frames
+
+There is now an explicit sufficient thickness for a surface neighborhood bundle **of any rank**, with no hypothesis on its presentation or zero schemes. The two orders must be distinguished. Fix the normal thickness \(n\) and allow arbitrarily high period jets, or work over the entire period ring. Impose trivial determinant and an ambient second character as in [the finite test](FINITE_TUBE.md). These conditions include the exact point-jet class.
+
+Let \(F\) be the central surface bundle of rank \(r\), use the sufficiently high cutting line \(L\) as the twist unit, and choose \(\rho\ge1\) such that \(F(\rho)\) is generated. Put \(C=\sum_{i\in\mathbb Z}h^1(S,F(i))\). For fixed bounds on \(\rho,C\), the ordinary class criterion follows if
+\[
+                        n\ \ge\ 4r(\rho+2\sqrt C)+2d-3 ,
+              \qquad d=4\ \text{or}\ 16 .
+\]
+By [the surface slope calculation](SLOPE_COST.md) a thickness of order \(O((1+M)^2)\) suffices for maximal slope at most \(M\). In particular **sub-square-root growth in the normal thickness would suffice** for bundles on the boxes over the full period ring. If the ordinary criterion fails, their maximal slopes grow at least as \(c_0\sqrt n-c_1\), with \(c_0>0\). The known construction costs linear growth. This alternative does not settle the maximal slope on the original joined bundles where only one period jet is supplied at each order.
+
+The argument uses [two frames](FRAME_RESIDUE.md) sharing \(r-1\) columns on the exceptional divisor of the blowup. A cubic trace cancels, giving a closed numerator after two normal orders are removed. On the threefold fibers of the blowup the negative twist vanishings suffice to extend it. [Summing the losses](TELESCOPE.md) along simultaneous twists and normal lengths replaces a linear cohomology cost by its square root. [Checks 238](receipts/238_frame_residue.json), [239](receipts/239_finite_tube.json), [240](receipts/240_telescope.json) and [241](receipts/241_slope_cost.json) give the frame, resolution, cohomology and slope calculations.
+
+## 15. A single jet using two frames
+
+For **any** rank-five representative on the original joined base, write \(M\) for its maximal slope on the central fourfold in the fixed ample units. There is a constant \(C>0\) independent of the order and representative such that
+\[
+                 \log h>C(1+M)^8
+                    \quad\Longrightarrow\quad
+           \text{the seven-variable ordinary class criterion}.
+\]
+Thus \(M=o((\log h)^{1/8})\) along one subsequence suffices. If that criterion fails, **every** representative has \(M\ge(\log h/C)^{1/8}-1\). This is a conditional lower bound. The actual side of this alternative is open. The ordinary class gives point-jet representatives after a possible fixed multiplier by [the Gaussian projector](GAUSSIAN_PROJECTOR.md). For the normalized choice in Section 17 there is now also a return on the full branches.
+
+The bound needs just the order \(h\) point jet, or even one generic line in [algebraic period coordinates](SPIN_CHART.md). On this line the [lifted frames](LIFTED_FRAMES.md) cost a twist of order \((1+M)^2\) independent of \(h\). This uses the Smith form of a single cohomology differential. With more parameters the same estimate can fail. Their [closed fraction equations](RESIDUE_CHART.md) have bounded degree in the scalar unknowns and at most a constant times \((1+M)^8\) equations and variables. For a presentation with \(N\) variables and degrees \(d_i\), the [order argument](ORDER_BOUND.md) uses \(h>N(\prod_i d_i)^2\). It finds a dominating component **through the specified center**, retaining the marking even when the fourfold cuts move. The constants depend on the fixed presentations. No optimality of the exponent is claimed.
+
+[Checks 242](receipts/242_spin_chart.json), [243](receipts/243_lifted_frames.json), [244](receipts/244_residue_chart.json) and [245](receipts/245_order_bound.json) give the seven-dimensional kernel, the restriction and lifting costs, the cocycle and derivative signs, and the order calculation with nilpotent and disjoint-component controls.
+
+## 16. One pole improves both order estimates
+
+The bounds in Sections 14 and 15 improve to **linear** growth in the surface slope and a **fourth power** in the original fourfold estimate. For any rank-five representative over the joined base of order \(h\), with central maximal slope \(M_X\) in fixed polar units, the new sufficient inequality is
+\[
+                         \log h>C(1+M_X)^4 .
+\]
+Thus a subsequence with \(M_X=o((\log h)^{1/4})\) suffices for the ordinary class criterion. If that criterion fails then **all** the representatives have \(M_X\ge(\log h/C)^{1/4}-1\). This is still a conditional alternative. The [full statement](LINEAR_COST.md) gives the dependence on the two orders separately for bundles confined to surface neighborhoods.
+
+The main change is that **one equation** of degree \(m\) on a neighborhood of order \(n\ge3m+4\) suffices. A determinant need only be a nonzero section on the central scheme. It may vanish everywhere on the reduced surface. The [pole argument](ONE_POLE.md) uses pole orders one, two and three for the two-, three- and four-forms. The [matrix identity](FRAME_POLE.md) clears these denominators before restriction to the nilpotents. It needs the cubic term in the change of frames. The resulting lift can be complex. To recover the prescribed rational Hodge class the [period argument](SUPPORTED_PERIODS.md) uses countability of rational subspaces in the marking and [Deligne's rational coniveau theorem](https://arxiv.org/pdf/2003.02199#page=4). No smoothness of the support divisor is assumed.
+
+There are two consequences on the normal neighborhoods over the whole period ring, with the ambient class condition.
+
+* For [points](POINT_THRESHOLD.md), if the ordinary criterion fails, the number of points counted by surface length is at least \(Hn^2/(d(d-1)3^d)+O(n)\), with \(H\) the surface degree. This includes signed lists and nonreduced finite complete intersections in arbitrary position. For a rank-two extension by a line this gives slope at least \(n/\sqrt{d(d-1)3^d}-O(1)\) in the chosen units.
+* For [any fixed rank](NORMAL_RANK.md), sublinear slope growth in \(n\) suffices for the ordinary class. The key estimate counts sections with prescribed leading normal order. At some order they have a nonzero determinant polynomial in the normal directions. This gives the [linear sufficient thickness](LINEAR_COST.md). Consequently under failure of the ordinary criterion the linear growth in [the known example](RECTANGULAR.md) is sharp in order.
+
+[Checks 246](receipts/246_one_pole.json), [247](receipts/247_frame_pole.json) and [248](receipts/248_supported_periods.json) cover the pole complex, the matrix identities and the finite equation counts. [Checks 249](receipts/249_point_threshold.json), [250](receipts/250_normal_rank.json) and [251](receipts/251_linear_cost.json) cover the two filtrations, rank losses, normal polynomials and the two independent growth variables.
+
+## 17. The whole union and the test on the central determinant
+
+Put \(P=t_0\cdots t_6\), \(R_h=A/(P^h)\). The [integral construction](WHOLE_TOWER.md) now works on these rings. For each pair of thickened branches it enforces equality on all of \(A/(t_i^h,t_j^h)\), including every order in the other five variables. It gives compatible classes \(\xi_h\) on the corresponding abelian schemes with trivial determinant and central character \(bZ\) for a single positive integer \(b\). They restrict to a choice in both previous towers. For each \(h\) there is an actual rank-five bundle on the fourfold of class \(5+\xi_h|_{\mathcal X}\). The bundles themselves may change with \(h\).
+
+For this choice, existence of the ordinary rational class is **equivalent** to the existence of a single bundle on \(\mathcal X_A\) with the exact integral classes \(5+m\xi_h|_{\mathcal X}\) at every order for some fixed \(m>0\). One simultaneously obtains the analogous rank-17 bundle on the abelian scheme. This gives the same equivalence for uniformly bounded maximal slope at arbitrarily high joined orders, allowing that fixed multiplier. It leaves open whether a bound holds. The positive result about classes does not decide it.
+
+The comparison first [constructs tensor correspondences](KIMURA.md) on the singular bases and [fixes rational lifts](NORMALIZED.md) by [the abstract section theorems in O'Sullivan](https://arxiv.org/pdf/0908.0626#page=44). The degree-one generators have no ambiguities because both axes detect the infinitesimal kernel on line bundles. This gives exact agreement in rational K-theory on every thickening required for [the gluing](WHOLE_UNION.md). The [integral proof](WHOLE_TOWER.md) includes the conormal terms at the singular base and the first derived limit. Applying \(\psi^2-2\) then makes the determinant trivial integrally. [Checks 254](receipts/254_kimura.json), [255](receipts/255_normalized.json), [256](receipts/256_whole_union.json) and [257](receipts/257_whole_tower.json) test the signs, tensor constants, intersection orders and annihilator.
+
+There is also a [central test](CORANK_CURVE.md) for a bounded sequence. Allow five generically independent maps \(H^{a_i}P_i\to V\) from polar powers with flat twists, of either sign. Write \(m=-\sum a_i\), \(K_X\equiv\kappa H\). When the determinant has arbitrary isolated singularities and at most disjoint smooth singular curves of constant transverse type \(xy=z^N\), [the bound](TRANSVERSE_CURVE.md) is
+\[
+                          \mu_{\max,H}(V)\le3(m+\kappa)
+\]
+in units of \(H\). The twists themselves need no advance bound. The proof keeps the Euler term of the scheme cut out by the four-row minors. Replacing that scheme by its reduction can change the answer. Conversely a bounded family has such frames with bounded determinant by taking general sections after one common twist. [Checks 252](receipts/252_corank_curve.json) and [253](receipts/253_transverse_curve.json) cover 625 curve examples and 15,390 weighted matrix presentations.
+
+## 18. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

@@ -1,0 +1,1295 @@
+{
+ "K": 256,
+ "modulus": "13^256",
+ "degrees": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "cases": [
+  {
+   "surface": 0,
+   "factor": 0,
+   "kinds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kappa_mod_13": 4,
+   "tests": [
+    {
+     "degree": 1,
+     "shortest_found": null,
+     "shortest_found_height": 27460072628114840724520318306253179557050775236414903727395049707676104007681251887327300015397203136315006509996060946195640119236674489654762,
+     "shortest_found_height_log10": 142.439,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 31479540155169511564655134968461094635555439980657399128395301026515537721408536476181403445612909742769667970052852569473966567186428158925863,
+     "certified_height_lower_bound": 22259396312354584117049410238197745901119958440563739624428506512765928138768411377913942944612961721591804527638541962032461942911353279496583,
+     "certified_height_lower_bound_log10": 142.348,
+     "gaussian_heuristic_log10": 142.119,
+     "pigeonhole_threshold_log10": 142.585,
+     "lll_swaps": 181,
+     "seconds": 0.0
+    },
+    {
+     "degree": 2,
+     "shortest_found": null,
+     "shortest_found_height": 75458201257208334873793904432162933432480431218048582776729278229717846209771487161042909984787,
+     "shortest_found_height_log10": 94.878,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 98940135707922699979891272799352313686007112339970912181406516966529330471428142995843614208624,
+     "certified_height_lower_bound": 57123113984627275138850293216475126384343162085699125012755655830904182488142365538012828779428,
+     "certified_height_lower_bound_log10": 94.757,
+     "gaussian_heuristic_log10": 94.679,
+     "pigeonhole_threshold_log10": 95.056,
+     "lll_swaps": 466,
+     "seconds": 0.04
+    },
+    {
+     "degree": 3,
+     "shortest_found": null,
+     "shortest_found_height": 109418982411156236699769302984300262254950002052674820197336754585393113,
+     "shortest_found_height_log10": 71.039,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 145664694270627158164519434742462628673438486800658789369032656859840808,
+     "certified_height_lower_bound": 72832347135313579082259717371231314336719243400329394684516328429920404,
+     "certified_height_lower_bound_log10": 70.862,
+     "gaussian_heuristic_log10": 70.977,
+     "pigeonhole_threshold_log10": 71.292,
+     "lll_swaps": 786,
+     "seconds": 0.07
+    },
+    {
+     "degree": 4,
+     "shortest_found": null,
+     "shortest_found_height": 492264247220773115518950977578799997921784114522388292601,
+     "shortest_found_height_log10": 56.692,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 713453128303008605482568160245006349106301045623688313012,
+     "certified_height_lower_bound": 319065938729081283574346639127745561975207457841718075412,
+     "certified_height_lower_bound_log10": 56.504,
+     "gaussian_heuristic_log10": 56.767,
+     "pigeonhole_threshold_log10": 57.034,
+     "lll_swaps": 1220,
+     "seconds": 0.03
+    },
+    {
+     "degree": 5,
+     "shortest_found": null,
+     "shortest_found_height": 247763540720224745244189477671953349006618664625,
+     "shortest_found_height_log10": 47.394,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 310587901540238249904882459249315529566511878323,
+     "certified_height_lower_bound": 126796979842560872571568528240749389760132790447,
+     "certified_height_lower_bound_log10": 47.103,
+     "gaussian_heuristic_log10": 47.301,
+     "pigeonhole_threshold_log10": 47.528,
+     "lll_swaps": 1667,
+     "seconds": 0.12
+    },
+    {
+     "degree": 6,
+     "shortest_found": null,
+     "shortest_found_height": 33043255876331293214949296289780273993220,
+     "shortest_found_height_log10": 40.519,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 47290251470645657016616668267704215866205,
+     "certified_height_lower_bound": 17874034975576418619375543521801357631875,
+     "certified_height_lower_bound_log10": 40.252,
+     "gaussian_heuristic_log10": 40.545,
+     "pigeonhole_threshold_log10": 40.738,
+     "lll_swaps": 2418,
+     "seconds": 0.04
+    },
+    {
+     "degree": 7,
+     "shortest_found": null,
+     "shortest_found_height": 224300605475221647646797923022544750,
+     "shortest_found_height_log10": 35.351,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 358380051180506913350632494324105748,
+     "certified_height_lower_bound": 126706482215859202394991566066257833,
+     "certified_height_lower_bound_log10": 35.103,
+     "gaussian_heuristic_log10": 35.481,
+     "pigeonhole_threshold_log10": 35.646,
+     "lll_swaps": 3283,
+     "seconds": 0.16
+    },
+    {
+     "degree": 8,
+     "shortest_found": null,
+     "shortest_found_height": 25552201798269731669708834625996,
+     "shortest_found_height_log10": 31.407,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 43779323469596262824528547224292,
+     "certified_height_lower_bound": 14593107823198754274842849074764,
+     "certified_height_lower_bound_log10": 31.164,
+     "gaussian_heuristic_log10": 31.546,
+     "pigeonhole_threshold_log10": 31.685,
+     "lll_swaps": 4143,
+     "seconds": 0.24
+    },
+    {
+     "degree": 9,
+     "shortest_found": null,
+     "shortest_found_height": 16529363515558292944226454595,
+     "shortest_found_height_log10": 28.218,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 29595473644705218703338928379,
+     "certified_height_lower_bound": 9358910514875335647346918460,
+     "certified_height_lower_bound_log10": 27.971,
+     "gaussian_heuristic_log10": 28.401,
+     "pigeonhole_threshold_log10": 28.517,
+     "lll_swaps": 5209,
+     "seconds": 0.32
+    },
+    {
+     "degree": 10,
+     "shortest_found": null,
+     "shortest_found_height": 39283793560665810719684132,
+     "shortest_found_height_log10": 25.594,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 77990952093526105001165941,
+     "certified_height_lower_bound": 23515156830619004633216278,
+     "certified_height_lower_bound_log10": 25.371,
+     "gaussian_heuristic_log10": 25.829,
+     "pigeonhole_threshold_log10": 25.924,
+     "lll_swaps": 6387,
+     "seconds": 0.29
+    },
+    {
+     "degree": 11,
+     "shortest_found": null,
+     "shortest_found_height": 377542765801484694411140,
+     "shortest_found_height_log10": 23.577,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 503524912853236573777330,
+     "certified_height_lower_bound": 145355121989749494970088,
+     "certified_height_lower_bound_log10": 23.162,
+     "gaussian_heuristic_log10": 23.687,
+     "pigeonhole_threshold_log10": 23.764,
+     "lll_swaps": 7542,
+     "seconds": 0.45
+    },
+    {
+     "degree": 12,
+     "shortest_found": null,
+     "shortest_found_height": 6121278893832922324809,
+     "shortest_found_height_log10": 21.787,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 7661188553876552192744,
+     "certified_height_lower_bound": 2124831397076901416363,
+     "certified_height_lower_bound_log10": 21.327,
+     "gaussian_heuristic_log10": 21.877,
+     "pigeonhole_threshold_log10": 21.936,
+     "lll_swaps": 8702,
+     "seconds": 0.49
+    },
+    {
+     "degree": 13,
+     "shortest_found": null,
+     "shortest_found_height": 134902156746432844791,
+     "shortest_found_height_log10": 20.13,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 207447506493169970693,
+     "certified_height_lower_bound": 55442678217000327857,
+     "certified_height_lower_bound_log10": 19.744,
+     "gaussian_heuristic_log10": 20.326,
+     "pigeonhole_threshold_log10": 20.369,
+     "lll_swaps": 10338,
+     "seconds": 0.64
+    },
+    {
+     "degree": 14,
+     "shortest_found": null,
+     "shortest_found_height": 6141812264312499684,
+     "shortest_found_height_log10": 18.788,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 8128038586634686690,
+     "certified_height_lower_bound": 2098650538891160812,
+     "certified_height_lower_bound_log10": 18.322,
+     "gaussian_heuristic_log10": 18.983,
+     "pigeonhole_threshold_log10": 19.011,
+     "lll_swaps": 11819,
+     "seconds": 0.73
+    },
+    {
+     "degree": 15,
+     "shortest_found": null,
+     "shortest_found_height": 334008892727818241,
+     "shortest_found_height_log10": 17.524,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 544977774769583929,
+     "certified_height_lower_bound": 136244443692395982,
+     "certified_height_lower_bound_log10": 17.134,
+     "gaussian_heuristic_log10": 17.809,
+     "pigeonhole_threshold_log10": 17.823,
+     "lll_swaps": 13818,
+     "seconds": 0.84
+    },
+    {
+     "degree": 16,
+     "shortest_found": null,
+     "shortest_found_height": 32570997616088676,
+     "shortest_found_height_log10": 16.513,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 49233669310249694,
+     "certified_height_lower_bound": 11940918758993534,
+     "certified_height_lower_bound_log10": 16.077,
+     "gaussian_heuristic_log10": 16.774,
+     "pigeonhole_threshold_log10": 16.775,
+     "lll_swaps": 15638,
+     "seconds": 1.33
+    }
+   ]
+  },
+  {
+   "surface": 0,
+   "factor": 0,
+   "kinds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kappa_mod_13": 4,
+   "tests": [
+    {
+     "degree": 1,
+     "shortest_found": null,
+     "shortest_found_height": 24283007939726708554885791539721342376077571299549889655606372532157373188287497142731314159187319027573230338053298826579238391608587086832364,
+     "shortest_found_height_log10": 142.385,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 32782099514971326301982513892262371650349935314503762307605811010792829478565868380748350473216131387209739493636780381037391329025729427237003,
+     "certified_height_lower_bound": 23180444868568455357875510937812703062698378319899617257671282968736244071085818072365495987869980521820250628105892931552450154362704260443098,
+     "certified_height_lower_bound_log10": 142.365,
+     "gaussian_heuristic_log10": 142.119,
+     "pigeonhole_threshold_log10": 142.585,
+     "lll_swaps": 182,
+     "seconds": 0.0
+    },
+    {
+     "degree": 2,
+     "shortest_found": null,
+     "shortest_found_height": 71695016840097291458658879016698875700258049047400751376493349937021675288149609526169230499696,
+     "shortest_found_height_log10": 94.855,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 83376278345640642551364102183430724567271499168697219746501437965645961486210890734032302145836,
+     "certified_height_lower_bound": 48137316746884790477582604068275239303673359041382001700375281354935431673151939253003491354770,
+     "certified_height_lower_bound_log10": 94.682,
+     "gaussian_heuristic_log10": 94.679,
+     "pigeonhole_threshold_log10": 95.056,
+     "lll_swaps": 424,
+     "seconds": 0.0
+    },
+    {
+     "degree": 3,
+     "shortest_found": null,
+     "shortest_found_height": 105953792594256835783549161173643685098466214881362201134116625532517016,
+     "shortest_found_height_log10": 71.025,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 131951291834167305410631436678993982768496697296434619042450485432587546,
+     "certified_height_lower_bound": 65975645917083652705315718339496991384248348648217309521225242716293773,
+     "certified_height_lower_bound_log10": 70.819,
+     "gaussian_heuristic_log10": 70.977,
+     "pigeonhole_threshold_log10": 71.292,
+     "lll_swaps": 806,
+     "seconds": 0.02
+    },
+    {
+     "degree": 4,
+     "shortest_found": null,
+     "shortest_found_height": 686438513734430429999915489561656218077884110464702414646,
+     "shortest_found_height_log10": 56.837,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 898515793856340967659596258055567595971812896097835317995,
+     "certified_height_lower_bound": 401828478783993262401424830614242515843784955337253444059,
+     "certified_height_lower_bound_log10": 56.604,
+     "gaussian_heuristic_log10": 56.767,
+     "pigeonhole_threshold_log10": 57.034,
+     "lll_swaps": 1196,
+     "seconds": 0.09
+    },
+    {
+     "degree": 5,
+     "shortest_found": null,
+     "shortest_found_height": 132066339069974024761605929901644444355475331099,
+     "shortest_found_height_log10": 47.121,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 221931687068286491741495860889746159274302284907,
+     "certified_height_lower_bound": 90603231845388975274302870872878998154786511957,
+     "certified_height_lower_bound_log10": 46.957,
+     "gaussian_heuristic_log10": 47.301,
+     "pigeonhole_threshold_log10": 47.528,
+     "lll_swaps": 1790,
+     "seconds": 0.05
+    },
+    {
+     "degree": 6,
+     "shortest_found": null,
+     "shortest_found_height": 38966689733768743295001504654150423186967,
+     "shortest_found_height_log10": 40.591,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 46316105211335436516647884828265740846138,
+     "certified_height_lower_bound": 17505842298042321115716219023356889665983,
+     "certified_height_lower_bound_log10": 40.243,
+     "gaussian_heuristic_log10": 40.545,
+     "pigeonhole_threshold_log10": 40.738,
+     "lll_swaps": 2602,
+     "seconds": 0.12
+    },
+    {
+     "degree": 7,
+     "shortest_found": null,
+     "shortest_found_height": 325240406311977501590657490301403063,
+     "shortest_found_height_log10": 35.512,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 376682925487513306717212001736790760,
+     "certified_height_lower_bound": 133177525484703828620618391555323822,
+     "certified_height_lower_bound_log10": 35.124,
+     "gaussian_heuristic_log10": 35.481,
+     "pigeonhole_threshold_log10": 35.646,
+     "lll_swaps": 3267,
+     "seconds": 0.13
+    },
+    {
+     "degree": 8,
+     "shortest_found": null,
+     "shortest_found_height": 26609177540479212094042764839307,
+     "shortest_found_height_log10": 31.425,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 43807687696751945296577717070535,
+     "certified_height_lower_bound": 14602562565583981765525905690178,
+     "certified_height_lower_bound_log10": 31.164,
+     "gaussian_heuristic_log10": 31.546,
+     "pigeonhole_threshold_log10": 31.685,
+     "lll_swaps": 4027,
+     "seconds": 0.18
+    },
+    {
+     "degree": 9,
+     "shortest_found": null,
+     "shortest_found_height": 16345331138752633936742056636,
+     "shortest_found_height_log10": 28.213,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 27697807045826872162882899696,
+     "certified_height_lower_bound": 8758815645667265231657105063,
+     "certified_height_lower_bound_log10": 27.942,
+     "gaussian_heuristic_log10": 28.401,
+     "pigeonhole_threshold_log10": 28.517,
+     "lll_swaps": 5189,
+     "seconds": 0.23
+    },
+    {
+     "degree": 10,
+     "shortest_found": null,
+     "shortest_found_height": 52172037939161300542491146,
+     "shortest_found_height_log10": 25.717,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 73127376423408594082258945,
+     "certified_height_lower_bound": 22048733590866176179937965,
+     "certified_height_lower_bound_log10": 25.343,
+     "gaussian_heuristic_log10": 25.829,
+     "pigeonhole_threshold_log10": 25.924,
+     "lll_swaps": 6317,
+     "seconds": 0.17
+    },
+    {
+     "degree": 11,
+     "shortest_found": null,
+     "shortest_found_height": 371925604770092297337444,
+     "shortest_found_height_log10": 23.57,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 513050175705777352806386,
+     "certified_height_lower_bound": 148104828525757675648318,
+     "certified_height_lower_bound_log10": 23.171,
+     "gaussian_heuristic_log10": 23.687,
+     "pigeonhole_threshold_log10": 23.764,
+     "lll_swaps": 7377,
+     "seconds": 0.56
+    },
+    {
+     "degree": 12,
+     "shortest_found": null,
+     "shortest_found_height": 5277331324460724204718,
+     "shortest_found_height_log10": 21.722,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 7718738447843546098058,
+     "certified_height_lower_bound": 2140792865815017740812,
+     "certified_height_lower_bound_log10": 21.331,
+     "gaussian_heuristic_log10": 21.877,
+     "pigeonhole_threshold_log10": 21.936,
+     "lll_swaps": 9010,
+     "seconds": 0.54
+    },
+    {
+     "degree": 13,
+     "shortest_found": null,
+     "shortest_found_height": 122313397364266614807,
+     "shortest_found_height_log10": 20.087,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 210205450485070103643,
+     "certified_height_lower_bound": 56179769753400466688,
+     "certified_height_lower_bound_log10": 19.75,
+     "gaussian_heuristic_log10": 20.326,
+     "pigeonhole_threshold_log10": 20.369,
+     "lll_swaps": 10302,
+     "seconds": 0.63
+    },
+    {
+     "degree": 14,
+     "shortest_found": null,
+     "shortest_found_height": 5895357957675819738,
+     "shortest_found_height_log10": 18.771,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 8497571471244294804,
+     "certified_height_lower_bound": 2194063519422427432,
+     "certified_height_lower_bound_log10": 18.341,
+     "gaussian_heuristic_log10": 18.983,
+     "pigeonhole_threshold_log10": 19.011,
+     "lll_swaps": 12122,
+     "seconds": 0.76
+    },
+    {
+     "degree": 15,
+     "shortest_found": null,
+     "shortest_found_height": 427198225490178704,
+     "shortest_found_height_log10": 17.631,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 597594660395726564,
+     "certified_height_lower_bound": 149398665098931641,
+     "certified_height_lower_bound_log10": 17.174,
+     "gaussian_heuristic_log10": 17.809,
+     "pigeonhole_threshold_log10": 17.823,
+     "lll_swaps": 14265,
+     "seconds": 0.92
+    },
+    {
+     "degree": 16,
+     "shortest_found": null,
+     "shortest_found_height": 40560450511617707,
+     "shortest_found_height_log10": 16.608,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 49890500812984758,
+     "certified_height_lower_bound": 12100223798052936,
+     "certified_height_lower_bound_log10": 16.083,
+     "gaussian_heuristic_log10": 16.774,
+     "pigeonhole_threshold_log10": 16.775,
+     "lll_swaps": 15784,
+     "seconds": 1.23
+    }
+   ]
+  },
+  {
+   "surface": 0,
+   "factor": 0,
+   "kinds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kappa_mod_13": 3,
+   "tests": [
+    {
+     "degree": 1,
+     "shortest_found": null,
+     "shortest_found_height": 8775405078810815361473133946497153037959858396385584290514312281171120959722982870079536503929456673584007110457456406034132758140522366822107,
+     "shortest_found_height_log10": 141.943,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 8954945186085789008214329840610498769642501100595301536832162943231642821620798106149909375040243059531802865086943991362663137667466904237033,
+     "certified_height_lower_bound": 6332102466235091111053179813535578524765319830225500792784074210195075113897346848440396479625071825121214095888205343139409331122571617109092,
+     "certified_height_lower_bound_log10": 141.802,
+     "gaussian_heuristic_log10": 142.119,
+     "pigeonhole_threshold_log10": 142.585,
+     "lll_swaps": 160,
+     "seconds": 0.0
+    },
+    {
+     "degree": 2,
+     "shortest_found": null,
+     "shortest_found_height": 22515049811621325531847335213388468951511993824884168887769558949366416138585409261994769869576,
+     "shortest_found_height_log10": 94.352,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 28763359433508386735965162614178866513789741749203004744981603988505094418833757726685818641088,
+     "certified_height_lower_bound": 16606533311734028718195983023850040977455662539878047972402022182532247687992719080517120082306,
+     "certified_height_lower_bound_log10": 94.22,
+     "gaussian_heuristic_log10": 94.679,
+     "pigeonhole_threshold_log10": 95.056,
+     "lll_swaps": 417,
+     "seconds": 0.02
+    },
+    {
+     "degree": 3,
+     "shortest_found": null,
+     "shortest_found_height": 73578845053825116939952273292883394213715269655288608309584866278511923,
+     "shortest_found_height_log10": 70.867,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 120597527549810163049364537366919137204544400700100815493017603970204870,
+     "certified_height_lower_bound": 60298763774905081524682268683459568602272200350050407746508801985102435,
+     "certified_height_lower_bound_log10": 70.78,
+     "gaussian_heuristic_log10": 70.977,
+     "pigeonhole_threshold_log10": 71.292,
+     "lll_swaps": 788,
+     "seconds": 0.02
+    },
+    {
+     "degree": 4,
+     "shortest_found": null,
+     "shortest_found_height": 928667282128442901452348267219514911663314060820560975050,
+     "shortest_found_height_log10": 56.968,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 995942362652405449086723281624502028160650943403258417770,
+     "certified_height_lower_bound": 445398964912505267558841337868015671720620803333821710807,
+     "certified_height_lower_bound_log10": 56.649,
+     "gaussian_heuristic_log10": 56.767,
+     "pigeonhole_threshold_log10": 57.034,
+     "lll_swaps": 1197,
+     "seconds": 0.08
+    },
+    {
+     "degree": 5,
+     "shortest_found": null,
+     "shortest_found_height": 215579712555970713602381137725118420011858014724,
+     "shortest_found_height_log10": 47.334,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 251565746552552732475019561130556072918124801712,
+     "certified_height_lower_bound": 102701285969345094178039817973240804822535417803,
+     "certified_height_lower_bound_log10": 47.012,
+     "gaussian_heuristic_log10": 47.301,
+     "pigeonhole_threshold_log10": 47.528,
+     "lll_swaps": 1711,
+     "seconds": 0.01
+    },
+    {
+     "degree": 6,
+     "shortest_found": null,
+     "shortest_found_height": 24402081421255678260463116376756486517632,
+     "shortest_found_height_log10": 40.387,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 43105460849163776615265229105556502910728,
+     "certified_height_lower_bound": 16292332793674063200520127155252940227872,
+     "certified_height_lower_bound_log10": 40.212,
+     "gaussian_heuristic_log10": 40.545,
+     "pigeonhole_threshold_log10": 40.738,
+     "lll_swaps": 2484,
+     "seconds": 0.19
+    },
+    {
+     "degree": 7,
+     "shortest_found": null,
+     "shortest_found_height": 297838810461742338438050421422645497,
+     "shortest_found_height_log10": 35.474,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 409957271894082007255413870897911083,
+     "certified_height_lower_bound": 144941783476521307641179598461223219,
+     "certified_height_lower_bound_log10": 35.161,
+     "gaussian_heuristic_log10": 35.481,
+     "pigeonhole_threshold_log10": 35.646,
+     "lll_swaps": 3033,
+     "seconds": 0.12
+    },
+    {
+     "degree": 8,
+     "shortest_found": null,
+     "shortest_found_height": 23538880010424236757643452722783,
+     "shortest_found_height_log10": 31.372,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 40786110905460313261888043022494,
+     "certified_height_lower_bound": 13595370301820104420629347674164,
+     "certified_height_lower_bound_log10": 31.133,
+     "gaussian_heuristic_log10": 31.546,
+     "pigeonhole_threshold_log10": 31.685,
+     "lll_swaps": 4078,
+     "seconds": 0.19
+    },
+    {
+     "degree": 9,
+     "shortest_found": null,
+     "shortest_found_height": 18278670987030958236842658745,
+     "shortest_found_height_log10": 28.262,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 31241205466866251249779840949,
+     "certified_height_lower_bound": 9879336612460138984247699146,
+     "certified_height_lower_bound_log10": 27.995,
+     "gaussian_heuristic_log10": 28.401,
+     "pigeonhole_threshold_log10": 28.517,
+     "lll_swaps": 5240,
+     "seconds": 0.24
+    },
+    {
+     "degree": 10,
+     "shortest_found": null,
+     "shortest_found_height": 33410503170085549649814022,
+     "shortest_found_height_log10": 25.524,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 62949634770935343399711093,
+     "certified_height_lower_bound": 18980029020463856555097748,
+     "certified_height_lower_bound_log10": 25.278,
+     "gaussian_heuristic_log10": 25.829,
+     "pigeonhole_threshold_log10": 25.924,
+     "lll_swaps": 6294,
+     "seconds": 0.3
+    },
+    {
+     "degree": 11,
+     "shortest_found": null,
+     "shortest_found_height": 397222732401961717299264,
+     "shortest_found_height_log10": 23.599,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 470051297376812003703692,
+     "certified_height_lower_bound": 135692121536717620662175,
+     "certified_height_lower_bound_log10": 23.133,
+     "gaussian_heuristic_log10": 23.687,
+     "pigeonhole_threshold_log10": 23.764,
+     "lll_swaps": 7679,
+     "seconds": 0.46
+    },
+    {
+     "degree": 12,
+     "shortest_found": null,
+     "shortest_found_height": 4565015743047983199833,
+     "shortest_found_height_log10": 21.659,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 7277555494140858723920,
+     "certified_height_lower_bound": 2018430730319964310076,
+     "certified_height_lower_bound_log10": 21.305,
+     "gaussian_heuristic_log10": 21.877,
+     "pigeonhole_threshold_log10": 21.936,
+     "lll_swaps": 8963,
+     "seconds": 0.5
+    },
+    {
+     "degree": 13,
+     "shortest_found": null,
+     "shortest_found_height": 154469470539851680682,
+     "shortest_found_height_log10": 20.189,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 201749060880225715529,
+     "certified_height_lower_bound": 53919704565514439826,
+     "certified_height_lower_bound_log10": 19.732,
+     "gaussian_heuristic_log10": 20.326,
+     "pigeonhole_threshold_log10": 20.369,
+     "lll_swaps": 10203,
+     "seconds": 0.68
+    },
+    {
+     "degree": 14,
+     "shortest_found": null,
+     "shortest_found_height": 5101845815740137567,
+     "shortest_found_height_log10": 18.708,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 9187241784439302596,
+     "certified_height_lower_bound": 2372135628580955331,
+     "certified_height_lower_bound_log10": 18.375,
+     "gaussian_heuristic_log10": 18.983,
+     "pigeonhole_threshold_log10": 19.011,
+     "lll_swaps": 11890,
+     "seconds": 0.56
+    },
+    {
+     "degree": 15,
+     "shortest_found": null,
+     "shortest_found_height": 356370798296517291,
+     "shortest_found_height_log10": 17.552,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 531190914243522586,
+     "certified_height_lower_bound": 132797728560880646,
+     "certified_height_lower_bound_log10": 17.123,
+     "gaussian_heuristic_log10": 17.809,
+     "pigeonhole_threshold_log10": 17.823,
+     "lll_swaps": 13897,
+     "seconds": 0.96
+    },
+    {
+     "degree": 16,
+     "shortest_found": null,
+     "shortest_found_height": 39233771434554932,
+     "shortest_found_height_log10": 16.594,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 48838813000582683,
+     "certified_height_lower_bound": 11845152037128905,
+     "certified_height_lower_bound_log10": 16.074,
+     "gaussian_heuristic_log10": 16.774,
+     "pigeonhole_threshold_log10": 16.775,
+     "lll_swaps": 15698,
+     "seconds": 1.48
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "kind": "root of an irreducible polynomial",
+   "polynomial_low_to_high": [
+    1,
+    1,
+    1
+   ],
+   "irreducible_mod": 2,
+   "root_mod_13": 3,
+   "degree": 2,
+   "tests": [
+    {
+     "degree": 2,
+     "shortest_found": [
+      1,
+      1,
+      1
+     ],
+     "shortest_found_height": 1,
+     "shortest_found_height_log10": 0.0,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 1,
+     "certified_height_lower_bound": 1,
+     "certified_height_lower_bound_log10": 0.0,
+     "gaussian_heuristic_log10": 94.679,
+     "pigeonhole_threshold_log10": 95.056,
+     "lll_swaps": 100,
+     "seconds": 0.0
+    },
+    {
+     "degree": 1,
+     "shortest_found": null,
+     "shortest_found_height": 29779295295286824327894671958036046908598090105220976132690105603141818105996863801190036755540172466904089874537680525833355207785495849940991,
+     "shortest_found_height_log10": 142.474,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 32742477776167678861584204082458246955071403086106616427934358841730048257910164476697049387125000497725540816572138335400172955662444243389917,
+     "certified_height_lower_bound": 23152428068377994087950295427569910937325748450046656982163795878109817554855820651051065410101669303947668745715217379891454407019922542545704,
+     "certified_height_lower_bound_log10": 142.365,
+     "gaussian_heuristic_log10": 142.119,
+     "pigeonhole_threshold_log10": 142.585,
+     "lll_swaps": 102,
+     "seconds": 0.0
+    }
+   ],
+   "recovered_exactly_at_its_degree": true,
+   "not_found_below_its_degree": true
+  },
+  {
+   "kind": "root of an irreducible polynomial",
+   "polynomial_low_to_high": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "irreducible_mod": 17,
+   "root_mod_13": 2,
+   "degree": 8,
+   "tests": [
+    {
+     "degree": 8,
+     "shortest_found": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "shortest_found_height": 2,
+     "shortest_found_height_log10": 0.301,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 2,
+     "certified_height_lower_bound": 0,
+     "certified_height_lower_bound_log10": null,
+     "gaussian_heuristic_log10": 31.546,
+     "pigeonhole_threshold_log10": 31.685,
+     "lll_swaps": 3429,
+     "seconds": 0.13
+    },
+    {
+     "degree": 7,
+     "shortest_found": null,
+     "shortest_found_height": 327484771786569982656299324177016843,
+     "shortest_found_height_log10": 35.515,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 396197712461841811985786930243576584,
+     "certified_height_lower_bound": 140077044586183125718755583910598219,
+     "certified_height_lower_bound_log10": 35.146,
+     "gaussian_heuristic_log10": 35.481,
+     "pigeonhole_threshold_log10": 35.646,
+     "lll_swaps": 3226,
+     "seconds": 0.16
+    }
+   ],
+   "recovered_exactly_at_its_degree": true,
+   "not_found_below_its_degree": true
+  },
+  {
+   "kind": "root of an irreducible polynomial",
+   "polynomial_low_to_high": [
+    -3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "irreducible_mod": 23,
+   "root_mod_13": 7,
+   "degree": 16,
+   "tests": [
+    {
+     "degree": 16,
+     "shortest_found": [
+      -3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "shortest_found_height": 3,
+     "shortest_found_height_log10": 0.477,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 3,
+     "certified_height_lower_bound": 0,
+     "certified_height_lower_bound_log10": null,
+     "gaussian_heuristic_log10": 16.774,
+     "pigeonhole_threshold_log10": 16.775,
+     "lll_swaps": 13716,
+     "seconds": 0.99
+    },
+    {
+     "degree": 15,
+     "shortest_found": null,
+     "shortest_found_height": 379634440988189613,
+     "shortest_found_height_log10": 17.579,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 542253345050007079,
+     "certified_height_lower_bound": 135563336262501769,
+     "certified_height_lower_bound_log10": 17.132,
+     "gaussian_heuristic_log10": 17.809,
+     "pigeonhole_threshold_log10": 17.823,
+     "lll_swaps": 13594,
+     "seconds": 1.1
+    }
+   ],
+   "recovered_exactly_at_its_degree": true,
+   "not_found_below_its_degree": true
+  },
+  {
+   "kind": "rational 7/11",
+   "degree": 1,
+   "tests": [
+    {
+     "degree": 1,
+     "shortest_found": [
+      -7,
+      11
+     ],
+     "shortest_found_height": 11,
+     "shortest_found_height_log10": 1.041,
+     "shortest_is_relation": true,
+     "certificate": {
+      "members_ok": true,
+      "index_is_N": true,
+      "size_reduced_exact": true,
+      "lovasz_exact": true
+     },
+     "certified_norm_lower_bound": 13,
+     "certified_height_lower_bound": 9,
+     "certified_height_lower_bound_log10": 0.954,
+     "gaussian_heuristic_log10": 142.119,
+     "pigeonhole_threshold_log10": 142.585,
+     "lll_swaps": 3,
+     "seconds": 0.0
+    }
+   ],
+   "recovered_exactly_at_its_degree": true
+  }
+ ],
+ "summary": {
+  "all_certificates_valid": true,
+  "controls_recovered": true,
+  "min_certified_height_bound_log10_by_degree": {
+   "1": 141.802,
+   "2": 94.22,
+   "3": 70.78,
+   "4": 56.504,
+   "5": 46.957,
+   "6": 40.212,
+   "7": 35.103,
+   "8": 31.133,
+   "9": 27.942,
+   "10": 25.278,
+   "11": 23.133,
+   "12": 21.305,
+   "13": 19.732,
+   "14": 18.322,
+   "15": 17.123,
+   "16": 16.074
+  },
+  "seconds": 19.7
+ }
+}

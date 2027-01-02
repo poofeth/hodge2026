@@ -1,0 +1,390 @@
+{
+ "thread": "w2q_t5q_opus56_q_planefree426_z13_256_and_c5_223_qbar_psi53",
+ "mode": "full",
+ "all_checks_pass": true,
+ "checks_total": 11,
+ "checks_failed": 0,
+ "seconds_total": 762.8,
+ "platform": {
+  "system": "Darwin",
+  "release": "25.6.0",
+  "machine": "arm64",
+  "python": "3.12.7",
+  "compiler": "/usr/bin/c++",
+  "loadavg": [
+   141.27197265625,
+   119.5771484375,
+   119.7666015625
+  ],
+  "cpu_count": 16
+ },
+ "checks": [
+  {
+   "check": "t1.2.lift.k64.compare_wave2p",
+   "pass": true,
+   "seconds": 14.796,
+   "detail": {
+    "rank": 664,
+    "kernel": 133,
+    "compare": {
+     "K": 64,
+     "shape_ok": true,
+     "F_mismatches": 0,
+     "V_mismatches": 0,
+     "agree": true
+    },
+    "schedule": 7,
+    "kappa": 40
+   }
+  },
+  {
+   "check": "t1.2.lift.k256",
+   "pass": true,
+   "seconds": 127.029,
+   "detail": {
+    "steps": 38,
+    "compare": {
+     "K": 64,
+     "shape_ok": true,
+     "F_mismatches": 0,
+     "V_mismatches": 0,
+     "agree": true
+    },
+    "nonzero": 0
+   }
+  },
+  {
+   "check": "t1.2.ctrl.planted_fault_refused",
+   "pass": true,
+   "seconds": 10.674,
+   "detail": {
+    "ok": false,
+    "nonzero": 686,
+    "kernel": 111
+   }
+  },
+  {
+   "check": "t1.2.lll_certificate",
+   "pass": true,
+   "seconds": 587.249,
+   "detail": {
+    "degrees": "1-32",
+    "cross_ratios": 5,
+    "min_bound_log10": {
+     "1": 141.802,
+     "2": 94.22,
+     "3": 70.726,
+     "4": 56.387,
+     "5": 46.957,
+     "6": 40.206,
+     "7": 35.077,
+     "8": 31.133,
+     "9": 27.942,
+     "10": 25.278,
+     "11": 23.133,
+     "12": 21.305,
+     "13": 19.719,
+     "14": 18.322,
+     "15": 17.123,
+     "16": 16.074,
+     "17": 15.102,
+     "18": 14.25,
+     "19": 13.462,
+     "20": 12.773,
+     "21": 12.107,
+     "22": 11.519,
+     "23": 11.001,
+     "24": 10.516,
+     "25": 10.049,
+     "26": 9.643,
+     "27": 9.253,
+     "28": 8.854,
+     "29": 8.537,
+     "30": 8.21,
+     "31": 7.915,
+     "32": 7.632
+    },
+    "controls": [
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 2,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 4,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 8,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 12,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 16,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 20,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 24,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 28,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "root of an irreducible polynomial",
+      "degree": 32,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "rational 7/11",
+      "degree": 1,
+      "recovered": true,
+      "nothing_found": null
+     },
+     {
+      "kind": "pseudo-random 13-adic number, seed 20270102",
+      "degree": null,
+      "recovered": null,
+      "nothing_found": true
+     }
+    ]
+   }
+  },
+  {
+   "check": "t1.1.design_catalogue",
+   "pass": true,
+   "seconds": 2.399,
+   "detail": {
+    "hilbert": [
+     1,
+     4,
+     10,
+     20,
+     35,
+     52,
+     68,
+     80,
+     85,
+     80,
+     68,
+     52,
+     35,
+     20,
+     10,
+     4,
+     1
+    ],
+    "surfaces": 34,
+    "rank": 252
+   }
+  },
+  {
+   "check": "t1.1.chain_rule_identity",
+   "pass": true,
+   "seconds": 0.144,
+   "detail": {
+    "D_terms": 5,
+    "pairings": 6,
+    "bound": 56
+   }
+  },
+  {
+   "check": "t1.1.rank426_at_p13_amnesia_matrix",
+   "pass": true,
+   "seconds": 6.227,
+   "detail": {
+    "rank": 426,
+    "catalogue": 792,
+    "two_splits": 63
+   }
+  },
+  {
+   "check": "t1.1.ceiling_over_Q_is_not_426",
+   "pass": true,
+   "seconds": 2.098,
+   "detail": {
+    "rank": 182,
+    "two_splits": 0,
+    "note": "over Q the rank two elements of the pairing spans do not factor"
+   }
+  },
+  {
+   "check": "t1.1.plane_freeness_partial",
+   "pass": true,
+   "seconds": 11.668,
+   "detail": {
+    "charts": [
+     {
+      "chart": [
+       0,
+       1
+      ],
+      "certified": true,
+      "degree": 7
+     },
+     {
+      "chart": [
+       0,
+       2
+      ],
+      "certified": false,
+      "degree": -1
+     },
+     {
+      "chart": [
+       0,
+       3
+      ],
+      "certified": false,
+      "degree": -1
+     },
+     {
+      "chart": [
+       1,
+       2
+      ],
+      "certified": true,
+      "degree": 7
+     },
+     {
+      "chart": [
+       1,
+       3
+      ],
+      "certified": true,
+      "degree": 7
+     },
+     {
+      "chart": [
+       2,
+       3
+      ],
+      "certified": false,
+      "degree": -1
+     }
+    ],
+    "all_certified": false,
+    "note": "three of six Schubert charts certified at degree 7; the statement is recorded as open, not as proved"
+   }
+  },
+  {
+   "check": "t2.1.c5_223_closed_over_Qbar",
+   "pass": true,
+   "seconds": 0.056,
+   "detail": {
+    "previous_survivors": 17,
+    "after_three_space": 18,
+    "after_all_three": 0,
+    "orbits": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "shapes_closed": [
+     [
+      1,
+      1,
+      3
+     ],
+     [
+      2,
+      2,
+      3
+     ]
+    ],
+    "controls": {
+     "123_passes": true,
+     "no_u5_term": 17,
+     "degree5_cofactor": 17
+    }
+   }
+  },
+  {
+   "check": "t2.2.stabiliser_parity",
+   "pass": true,
+   "seconds": 0.459,
+   "detail": {
+    "vandermonde_degree": 10,
+    "pair_parity_degree6": 138,
+    "shapes": [
+     "(1,2,3)",
+     "(1,2,2)",
+     "(2,2,2)",
+     "(2,2,3)",
+     "(1,1,3)"
+    ]
+   }
+  }
+ ],
+ "sha256": {
+  "src/zp.hpp": "4cab9e9ae6581f79a2f4012af6a3dab2dd54b7ef73481c366da7775dd4dc22d7",
+  "src/poly6.hpp": "e157c9c03320db64c43ca4b29b781d8bd4bcff7e1ce5f98825b326d0c39f8e35",
+  "src/surf.hpp": "4b6ac86d80e5ddcaa95f636e468af7f4ca7fed75f82bb513d9fa7cae820ee3fb",
+  "src/f13.hpp": "88ec6999c0e2aa695f9514af955ef0a138fff15e6b7a81f9aed801e619051128",
+  "src/jsonmin.hpp": "551d30381532a200ef58b7a766dc22021ea1e5fc6b1cc5faedf25fd82397be7e",
+  "src/lift256.cpp": "4c7cb2126068797835a621e90ee4fefddee917e99441c08ebba65b725ac794d9",
+  "src/q426.cpp": "ad67f772c8a3a8e26050c51ebb76bdb0c3475b47c68086b939fc238c6fd54f23",
+  "tools/lll_cert.py": "1a3a3be41403fea0b5b1ca139c561847cf2eb90453bca1394faa20c8f174cb6b",
+  "tools/q426_general.py": "58385a0961d1c22a8f7270b01effc8d2d286ed6d6cd2bc53e76199ab5e5d3622",
+  "tools/q426_design.py": "850800261c72ec2c03d7e8e3981e084c28beea17d6d8acc3cfe88ec4a33dbb87",
+  "tools/chain_rule_check.py": "28d9892872527878ec136f053f9e46f44989cef51bf9ded6f2916a93977a17da",
+  "tools/psi53_223_decide.py": "fb287d6fa1fe19a18a033d704964b132a28d4c29bfdc3cb1c9f8999ff3400c61",
+  "tools/psi53_parity.py": "b483d1774ef8540626fb17dab2e83a81916d405a178faf45f89f531b9e5cbfb6",
+  "tools/search_N.py": "5e6bfd4ce185d1e947fbadae83de715d1497f2fb3db71d89dc13f5482119f9c5",
+  "tools/search_over.py": "665a3efae2a3c7c1cdff55f280f15b0612da97528566110eedf15c88811e4371",
+  "verify_wave2q_t5q.py": "efba864ee9831c70d2bd269f500df4bc78baac08cff73cce2113201f40de255e"
+ },
+ "inputs_sha256": {
+  "data/seed/witness_rigid426_planefree_p13.json": "79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4",
+  "data/seed/w2p_joint_lift_k64.json": "e809e7d12ac1e124f2596e417f13c50c904bfbbc33c4d19461b265285d17a67d",
+  "data/seed/w2p_t1b_lift_k64.json": "0ad1d2611118e6092203781ddd55ba99e6edf9ec6b58ef1c4a1b9d2b7022ccc5",
+  "data/seed/lift_13adic_k16.json": "c41f7c20dcf7179aab19a9a59863ca7a42180e1cc79b09aef90c9f66a3979012",
+  "data/witness_q426_design.json": "77b587e764801e6a40f9141407bb456437d1526fee1c16e97b3721ac4f411813"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "design": "witness_q426_design.json",
+ "D_degree": 6,
+ "D_nonzero": true,
+ "D_terms": 5,
+ "chain_rule_checks": [
+  {
+   "pairing": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "identity_holds": true,
+   "left_terms": 56,
+   "detJu_degree": 6,
+   "class_degree": 12
+  },
+  {
+   "pairing": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "identity_holds": true,
+   "left_terms": 98,
+   "detJu_degree": 6,
+   "class_degree": 12
+  },
+  {
+   "pairing": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "identity_holds": true,
+   "left_terms": 98,
+   "detJu_degree": 6,
+   "class_degree": 12
+  }
+ ],
+ "chain_rule_holds_everywhere_checked": true,
+ "cubics_in_six_variables": 56,
+ "bound_on_unsplit_class_span": 56,
+ "dim_R12_of_a_smooth_sextic_fourfold": 1751
+}

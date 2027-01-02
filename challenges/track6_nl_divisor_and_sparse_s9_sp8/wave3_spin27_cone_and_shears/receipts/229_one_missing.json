@@ -1,0 +1,66 @@
+{
+  "axes": [
+    {
+      "missing": "XII",
+      "mean": -10,
+      "second": "575/3",
+      "limit": "12/23",
+      "determinants": [
+        "-325/9",
+        "-25/6",
+        "250/9"
+      ],
+      "tested_shifts": 5
+    },
+    {
+      "missing": "ZII",
+      "mean": -10,
+      "second": "575/3",
+      "limit": "12/23",
+      "determinants": [
+        "-325/9",
+        "-25/6",
+        "250/9"
+      ],
+      "tested_shifts": 5
+    },
+    {
+      "missing": "JJI",
+      "mean": -10,
+      "second": "575/3",
+      "limit": "12/23",
+      "determinants": [
+        "-325/9",
+        "-25/6",
+        "250/9"
+      ],
+      "tested_shifts": 5
+    },
+    {
+      "missing": "JXJ",
+      "mean": -10,
+      "second": "575/3",
+      "limit": "12/23",
+      "determinants": [
+        "-325/9",
+        "-25/6",
+        "250/9"
+      ],
+      "tested_shifts": 5
+    },
+    {
+      "missing": "JZJ",
+      "mean": -10,
+      "second": "575/3",
+      "limit": "12/23",
+      "determinants": [
+        "-325/9",
+        "-25/6",
+        "250/9"
+      ],
+      "tested_shifts": 5
+    }
+  ],
+  "variables": 36,
+  "polarizations": 666
+}

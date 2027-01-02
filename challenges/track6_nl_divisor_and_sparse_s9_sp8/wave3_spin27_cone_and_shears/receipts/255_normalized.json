@@ -1,0 +1,12 @@
+{
+  "supertrace": -10634,
+  "axes": {
+    "cases": 1280,
+    "single_axis_losses": 640
+  },
+  "fourth": {
+    "pairings": 3,
+    "product_sum": 863040,
+    "unsigned_losses": 35960
+  }
+}

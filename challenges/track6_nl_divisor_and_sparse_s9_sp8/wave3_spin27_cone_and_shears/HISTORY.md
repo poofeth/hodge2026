@@ -245,3 +245,34 @@ On the flag side a jump by two dimensions is an Ext in degree two in the unshift
 * [Descending the projected point classes](ALGEBRAIC_FIELD.md) permits [absolute differential corrections](POINT_MOTION.md) using finitely many moving points. [The explicit construction](RECTANGULAR.md) works on each fixed normal thickness over the whole period ring. Its slope grows linearly in that thickness.
 * [The residue test](POINT_TRACES.md) recovers every coefficient in a normal box. [The finite reconstruction](FINITE_POINTS.md) uses the derivative of a rational function to recover actual points and the primitive character.
 * [The absolute version](VELOCITIES.md) recovers motions of individual components. [The explicit twist](TRANSVERSE_PAIRS.md) gives the first effective exclusion. [A grid packing](TWO_EQUATIONS.md) improves this to [matching slope growth](POINT_COST.md) with arbitrarily many general auxiliary pairs. [The special pencil](PENCIL_VELOCITIES.md) needs a separate exterior calculation. See [the report](REPORT.md) for the controls and scope of the conclusions.
+
+## Equality and isolated singularities, checks 222 through 230
+
+* [One projected lowering](MINOR_GRAM.md) makes 12,870 words primitive simultaneously. [Newton identities](RANK_FIVE_TEST.md) exclude rank four. [The full matrix](MINORS_REDUCTION.md) reduces to sizes five and four for polynomial characters. The exact rank in the rank-five interval is 4,862. A smaller complex plane gave spurious stronger tests when tangent translations were substituted for the inputs of the projected lowering. Those tests are discarded.
+* [A common limiting sheaf](CONE.md) for all seven metric directions resolves the issue of isolated singularities up to rank thirteen. [The local symplectic quotient](LOCAL_CONE.md) is singular at rank fourteen. [Six active metrics](SIX_METRICS.md) give a second regularity argument for low ranks using a projective three-space. [The projected quadratic](ONE_MISSING.md) removes one unknown coefficient, including either sign. [The resulting rank-four theorem](FOUR_HULLS.md) uses both missing generator images together in its three-factor case.
+
+## Middle bundles, checks 231 through 233
+
+* [The first nonzero normal term](DETERMINANTS.md) gives the same positive determinant with a stronger twist if the section vanishes on the fourfold. A mixed coefficient alone can lose decomposability.
+* [The image of the lifted skew section](SUPPORT_PLANE.md) gives a sharper inequality and locates the possible cross term. [The sixteen Euler variables](TWIST_SIGNS.md) exclude all integral nonzero outside twists at middle bound one, even for maps confined to the fourfold.
+
+## A sufficient thickness from slopes, checks 234 through 241
+
+* [The square of a section obstruction](SECTION_SQUARE.md) prevents losing the positive line by deformation for the [actual general centers](GRID_SECTIONS.md). A first-order loss alone is insufficient.
+* [A closed local fraction](CLOSED_RESIDUE.md) recovers an ordinary class even for nonreduced intersections. [Separate equations](LIFT_EQUATIONS.md) recover entire embedded lifts from central normal varieties under the specified intersection condition.
+* [Two frames](FRAME_RESIDUE.md) give this closed fraction for any rank. [The blowup argument](FINITE_TUBE.md) needs one sufficiently thick surface neighborhood over all period orders. [Summing the losses](TELESCOPE.md) gives [a quadratic bound in the maximal slope](SLOPE_COST.md). It does not exchange the normal and period quantifiers.
+
+## One period jet, checks 242 through 245
+
+* [Seven algebraic coordinates](SPIN_CHART.md) and [two lifted frames](LIFTED_FRAMES.md) give [bounded degree equations](RESIDUE_CHART.md) in the coefficients of a closed fraction. [The order estimate](ORDER_BOUND.md) gives a conditional logarithmic lower bound on the original rank-five slopes if there is no ordinary class. It allows the cuts to move and retains the marked center.
+
+## One pole, checks 246 through 251
+
+* [One equation](ONE_POLE.md) works for [a single determinant](FRAME_POLE.md), including one vanishing everywhere on the reduced surface. [The rational return](SUPPORTED_PERIODS.md) uses a marked subspace and supports on singular divisors.
+* [The point threshold](POINT_THRESHOLD.md) has quadratic growth with no generality condition. [The section count](NORMAL_RANK.md) uses all normal directions and a single period line. [The resulting bound](LINEAR_COST.md) needs linear normal order for fixed rank, and improves the exponent on the original period jets from eight to four.
+
+## Full branch intersections and determinant degrees, checks 252 through 257
+
+* [Corank curves](CORANK_CURVE.md) contribute twice their Euler characteristic and a degree term. [Transverse cyclic quotients](TRANSVERSE_CURVE.md) give a bound in terms of determinant degree even with arbitrarily large column twists.
+* [The correspondence category](KIMURA.md) works over singular local bases. [The normalization](NORMALIZED.md) compares lifts on them by rigidity of the tensor generators.
+* [The full union](WHOLE_UNION.md) glues across every intersection order. [The integral tower](WHOLE_TOWER.md) fixes one positive integer and upgrades the return from point jets to all joined bases for that choice after one possible further multiplier.
