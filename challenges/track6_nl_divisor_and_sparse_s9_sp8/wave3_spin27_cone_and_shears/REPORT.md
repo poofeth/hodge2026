@@ -292,7 +292,37 @@ After one fixed multiplier the tower can be represented by [compatible supported
 
 [Checks 200](receipts/200_fixed_support.json), [201](receipts/201_surface_norms.json), [202](receipts/202_signed_surface.json), [203](receipts/203_quadratic_moments.json) and [204](receipts/204_support_growth.json) include the congruence and moment calculations, a false positive with linear tests alone, and all 66,049 ordered products in an explicit separating family.
 
-## 13. Reproduction and limits of the checks
+## 13. Matching slope growth with moving points
+
+There is an explicit bound **independent of the period order** if one fixes the normal thickness of the testing surface instead. Write \(\mathcal Z(n)\) for the relative scheme cut out by the \(n\)-th powers of the \(p=d-2\) sections of \(H^v\). Use the product or cuts over [the algebraic period chart](ALGEBRAIC_FIELD.md). For each \(n\ge2\) the [point construction](RECTANGULAR.md) gives a rank-two bundle of trivial determinant on \(\mathcal Z(n)\) over the **whole seven-variable ring**. Its integral K-class on every point jet is \(2+m y_h^0\) restricted there, with a single fixed multiplier. Its maximal slope on the central surface is
+\[
+           w=\left\lceil\sqrt{(d+7)R^2+C}\right\rceil,\qquad
+           R=\lfloor\kappa/e\rfloor+pnv+3 ,
+\]
+where \(H=e\theta\), \(K_Y=\kappa\theta\), and \(C\) is a fixed nonnegative cost for expressing the central character by pairs of divisors. Thus the bound is linear on the joint neighborhoods. The [integral point correction](POINT_MOTION.md) uses all seven parameter differentials in addition to the spatial ones. There is no asserted compatibility as \(n\) changes.
+
+For a different approach, let the point scheme on the thickening be \(D\) graphs, distinct on the central surface, projecting by the \(p\) normal coordinates \(x_i\). If their K-class comes from an ambient rank-zero class with trivial determinant, [the residue calculation](POINT_TRACES.md) forces
+\[
+                  \deg_x\sum_{r=1}^D f(z(P_r(x)))\le\deg f
+                                  \pmod{(x_i^n)}
+\]
+for all polynomials in the other affine coordinates \(z\). For fixed \(D\), even **one** normal thickness
+\[
+                          n>\max(2D,D-1+\delta)
+\]
+at arbitrarily high period orders suffices for the ordinary class criterion, assuming the ambient classes have central second character \(aZ+c\theta^2,\ a\ne0\). Here \(\delta\) bounds the degrees of the equations of the ambient variety. The [finite reconstruction](FINITE_POINTS.md) uses a second derivative of the polynomial of the projected points. The absence of a simple pole in a rational derivative forces every root to be linear in the projection variables.
+
+The unconditional point construction uses order \(n^2\) points on the reduced surface. This cost is sharp in order for the following inputs.
+
+* Require the point graphs on the **whole central thickness** to come from a fixed list of general nonpolar divisor pairs and arbitrary many general polar pairs of degrees \(a_i,a_i\). The periods can change every graph independently. For the indicated nonzero primitive coefficient and \(w^2=C+\sum_i a_i^2\), every such solution already has \(w\ge c_0 n-c_1\) at first order in the periods, with \(c_0>0\) independent of the auxiliary degrees. The [matching upper and lower bounds](POINT_COST.md) use the actual slope in the rank-two extension.
+* The proof recovers [separate velocities](VELOCITIES.md) from the period differential. For transverse pairs it forces \(n\le 31B+63\) on the fourfold and \(n\le151B+1383\) on the product, where \(B\) sums the individual generating degrees in [the exterior calculation](TRANSVERSE_PAIRS.md). A product of two ample classes horizontal in all seven directions is a polar square up to scale. At least one individual pair therefore cannot move.
+* [Two low-degree equations](TWO_EQUATIONS.md) improve the dependence on the auxiliary degrees to \(\sqrt{\sum_i a_i^2}\) for general pairs. The proof covers every sublist by specializing to a grid tiled by squares. A special transverse pencil defeats the two-equation estimate. Even so, [that fixed pencil](PENCIL_VELOCITIES.md) permits only bounded normal thickness, regardless of its number of fibers.
+
+These estimates do not prove divergence for arbitrary point schemes or for the global rank-five problem. In particular the data of a central finite set on the reduced surface alone do not impose the full central-thickening hypothesis.
+
+[Checks 212](receipts/212_algebraic_field.json), [213](receipts/213_point_motion.json), [214](receipts/214_rectangular.json), [215](receipts/215_point_traces.json) and [216](receipts/216_finite_points.json) test the field change, residue pairing, upper bound, polynomial cutoff and the last coefficient in the root test. [Checks 217](receipts/217_velocities.json), [218](receipts/218_transverse_pairs.json), [219](receipts/219_two_equations.json), [220](receipts/220_point_cost.json) and [221](receipts/221_pencil_velocities.json) test the velocities, degree bounds, square packings, pole removal and the rank loss at a nontransverse intersection.
+
+## 14. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

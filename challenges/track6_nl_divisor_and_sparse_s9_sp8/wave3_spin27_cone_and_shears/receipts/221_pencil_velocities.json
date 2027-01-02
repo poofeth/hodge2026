@@ -1,0 +1,36 @@
+{
+  "families": [
+    {
+      "p": 2,
+      "swept": 3,
+      "double_locus": 2,
+      "exception_bound": 0,
+      "vandermonde": 2
+    },
+    {
+      "p": 14,
+      "swept": 15,
+      "double_locus": 14,
+      "exception_bound": 0,
+      "vandermonde": 5056584744960000
+    }
+  ],
+  "quotients": [
+    {
+      "p": 2,
+      "dimensions": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "p": 14,
+      "dimensions": [
+        0,
+        2,
+        3
+      ]
+    }
+  ]
+}

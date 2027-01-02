@@ -1,0 +1,9 @@
+{
+  "phase": "scramble", "K": 8, "modulus": "13^8", "seed": 20270101, "fault": 2,
+  "input_lift_surfaces_on_X": 14,
+  "singular_g_rejected": true,
+  "scramble_refused": true, "failed_surface": 0, "pack_code": 1,
+  "note": "a non-unimodular scrambling matrix destroys the 3-plane presentation",
+  "seconds": 0.0451645,
+  "all_checks_pass": false
+}

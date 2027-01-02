@@ -1,0 +1,116 @@
+{
+ "Phi": 2200000,
+ "Phi_factorisation": "2^6 * 5^5 * 11",
+ "Phi_nonzero_in_char_zero": true,
+ "non_D5_types_closed_over_Qbar": true,
+ "branch_i_equals_one_over_g_eliminant": [
+  704,
+  -2112,
+  -960,
+  1840,
+  -240,
+  -132,
+  11
+ ],
+ "eliminant_s_power_stripped": 5,
+ "matches_published_quartic": false,
+ "published_quartic": [
+  176,
+  -352,
+  -636,
+  -88,
+  11
+ ],
+ "rational_roots_of_quartic": [],
+ "quartic_has_no_rational_root": true,
+ "eliminant_over_published_quartic": [
+  4,
+  -4,
+  1
+ ],
+ "eliminant_is_quartic_times_s_minus_2_squared": true,
+ "tower_dimension": 16,
+ "quartic_vanishes_in_R": true,
+ "g_relation_vanishes_in_R": true,
+ "h_relation_vanishes_in_R": true,
+ "condition_five_by_square_root_choice": [
+  {
+   "g": "g",
+   "h": "h",
+   "condition_five_vanishes": false
+  },
+  {
+   "g": "g",
+   "h": "1/h",
+   "condition_five_vanishes": false
+  },
+  {
+   "g": "1/g",
+   "h": "h",
+   "condition_five_vanishes": false
+  },
+  {
+   "g": "1/g",
+   "h": "1/h",
+   "condition_five_vanishes": false
+  }
+ ],
+ "condition_five_is_a_zero_divisor": true,
+ "branch_lift": [
+  {
+   "assignment": "XY",
+   "quotient_dimension": 8,
+   "quartic_vanishes_in_quotient": true,
+   "status": "unit_contra",
+   "level": 1,
+   "stages": [
+    {
+     "level": 0,
+     "unknowns": 11,
+     "equations": 16,
+     "status": "solved"
+    },
+    {
+     "level": 1,
+     "unknowns": 8,
+     "equations": 12,
+     "status": "unit_contra"
+    }
+   ]
+  },
+  {
+   "assignment": "YX",
+   "quotient_dimension": 8,
+   "quartic_vanishes_in_quotient": true,
+   "status": "unit_contra",
+   "level": 1,
+   "stages": [
+    {
+     "level": 0,
+     "unknowns": 11,
+     "equations": 16,
+     "status": "solved"
+    },
+    {
+     "level": 1,
+     "unknowns": 8,
+     "equations": 12,
+     "status": "unit_contra"
+    }
+   ]
+  }
+ ],
+ "positive_control_witness_membership": {
+  "unknowns": 21,
+  "equations": 42,
+  "error": null,
+  "status": "solved",
+  "cofactor_rank": 20
+ },
+ "positive_control_solves_all_levels": true,
+ "planted_wrong_lambda_control": {
+  "status": "unit_contra"
+ },
+ "planted_wrong_lambda_refused": true,
+ "branch_closed_over_Qbar": true
+}

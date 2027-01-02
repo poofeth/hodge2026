@@ -1,0 +1,445 @@
+{
+ "part_a_weight_types": {
+  "weight_zero_plane_restriction": {
+   "600000": 3125,
+   "150000": -10,
+   "060000": 1
+  },
+  "weight_zero_plane_nonzero": true,
+  "line_restrictions": {
+   "u1u2": {
+    "002400": 15
+   },
+   "u1u3": {
+    "004020": 15
+   },
+   "u1u4": {
+    "003003": 20
+   },
+   "u2u3": {
+    "000330": 20
+   },
+   "u2u4": {
+    "000204": 15
+   },
+   "u3u4": {
+    "000042": 15
+   }
+  },
+  "types_total_unordered": 75,
+  "survivors": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    4
+   ],
+   [
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    3,
+    2
+   ],
+   [
+    0,
+    3,
+    3
+   ],
+   [
+    0,
+    4,
+    0
+   ],
+   [
+    0,
+    4,
+    1
+   ],
+   [
+    0,
+    4,
+    4
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    3,
+    0
+   ],
+   [
+    2,
+    4,
+    0
+   ],
+   [
+    3,
+    4,
+    0
+   ]
+  ],
+  "survivor_count": 17,
+  "multiplier_orbits": {
+   "(0, 0, 0)": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "(0, 1, 0)": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     4,
+     0
+    ]
+   ],
+   "(0, 1, 1)": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     3,
+     3
+    ],
+    [
+     0,
+     4,
+     4
+    ]
+   ],
+   "(0, 1, 4)": [
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1
+    ]
+   ],
+   "(1, 2, 0)": [
+    [
+     1,
+     2,
+     0
+    ],
+    [
+     1,
+     3,
+     0
+    ],
+    [
+     2,
+     4,
+     0
+    ],
+    [
+     3,
+     4,
+     0
+    ]
+   ]
+  },
+  "orbit_count": 5,
+  "all_survivors_have_a_zero_weight": true,
+  "survivors_with_S5_symmetric_shape": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "orbit_representatives": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    4
+   ],
+   [
+    1,
+    2,
+    0
+   ]
+  ],
+  "parameter_balance": [
+   {
+    "type": [
+     0,
+     0,
+     0
+    ],
+    "free_parameters": 15,
+    "generic_ideal_rank_in_degree6_weight0": 55,
+    "degree6_weight0_dimension": 94,
+    "conditions": 39,
+    "expected_dimension": -24
+   },
+   {
+    "type": [
+     0,
+     1,
+     0
+    ],
+    "free_parameters": 15,
+    "generic_ideal_rank_in_degree6_weight0": 56,
+    "degree6_weight0_dimension": 94,
+    "conditions": 38,
+    "expected_dimension": -23
+   },
+   {
+    "type": [
+     0,
+     1,
+     1
+    ],
+    "free_parameters": 14,
+    "generic_ideal_rank_in_degree6_weight0": 56,
+    "degree6_weight0_dimension": 94,
+    "conditions": 38,
+    "expected_dimension": -24
+   },
+   {
+    "type": [
+     0,
+     1,
+     4
+    ],
+    "free_parameters": 14,
+    "generic_ideal_rank_in_degree6_weight0": 55,
+    "degree6_weight0_dimension": 94,
+    "conditions": 39,
+    "expected_dimension": -25
+   },
+   {
+    "type": [
+     1,
+     2,
+     0
+    ],
+    "free_parameters": 15,
+    "generic_ideal_rank_in_degree6_weight0": 56,
+    "degree6_weight0_dimension": 94,
+    "conditions": 38,
+    "expected_dimension": -23
+   }
+  ],
+  "calibration_on_123": [
+   {
+    "type": [
+     0,
+     0,
+     0
+    ],
+    "free_parameters": 7,
+    "conditions": 23,
+    "expected_dimension": -16
+   },
+   {
+    "type": [
+     0,
+     1,
+     1
+    ],
+    "free_parameters": 7,
+    "conditions": 22,
+    "expected_dimension": -15
+   },
+   {
+    "type": [
+     0,
+     1,
+     4
+    ],
+    "free_parameters": 8,
+    "conditions": 23,
+    "expected_dimension": -15
+   }
+  ],
+  "calibration_note": "shape (1,2,3) type (0,0,0) carries the two known surfaces and still scores a negative expected dimension, so the count does not obstruct",
+  "count_is_predictive": false,
+  "graded_dimensions": {
+   "deg1": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "deg2": [
+    5,
+    4,
+    4,
+    4,
+    4
+   ],
+   "deg3": [
+    12,
+    11,
+    11,
+    11,
+    11
+   ],
+   "deg4": [
+    26,
+    25,
+    25,
+    25,
+    25
+   ],
+   "deg6": [
+    94,
+    92,
+    92,
+    92,
+    92
+   ]
+  }
+ },
+ "part_b_liaison": {
+  "statement": "every (2,2,3) complete intersection containing a (1,2,3) one links it to a (1,2,3)",
+  "identity_checks": [
+   {
+    "alpha": 5,
+    "beta": 4,
+    "m_coefficients": [
+     -23,
+     -40,
+     -22,
+     -11,
+     20,
+     25
+    ],
+    "identity_holds": true
+   },
+   {
+    "alpha": 4,
+    "beta": 4,
+    "m_coefficients": [
+     20,
+     4,
+     20,
+     -4,
+     0,
+     8
+    ],
+    "identity_holds": true
+   },
+   {
+    "alpha": 4,
+    "beta": 5,
+    "m_coefficients": [
+     -9,
+     4,
+     16,
+     -2,
+     37,
+     4
+    ],
+    "identity_holds": true
+   },
+   {
+    "alpha": 3,
+    "beta": 3,
+    "m_coefficients": [
+     15,
+     3,
+     -18,
+     -24,
+     12,
+     -21
+    ],
+    "identity_holds": true
+   }
+  ],
+  "residual_type": "(1,2,3)",
+  "residual_is_koszul": true,
+  "consequence": "the residual class is the Koszul class again, so lambda_{5/3} vanishes on it"
+ }
+}

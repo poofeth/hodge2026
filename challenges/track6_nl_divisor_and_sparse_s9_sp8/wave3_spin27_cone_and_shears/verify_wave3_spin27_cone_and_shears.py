@@ -345,6 +345,14 @@ SUITES = [
     "verify_211_polar_line.py",
     "verify_212_algebraic_field.py",
     "verify_213_point_motion.py",
+    "verify_214_rectangular.py",
+    "verify_215_point_traces.py",
+    "verify_216_finite_points.py",
+    "verify_217_velocities.py",
+    "verify_218_transverse_pairs.py",
+    "verify_219_two_equations.py",
+    "verify_220_point_cost.py",
+    "verify_221_pencil_velocities.py",
 ]
 
 
@@ -870,7 +878,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_212_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_{len(SUITES)}_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

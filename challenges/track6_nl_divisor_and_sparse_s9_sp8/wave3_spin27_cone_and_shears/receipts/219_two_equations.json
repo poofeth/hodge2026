@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "tests": 5004,
+    "tightening_failures": 2167
+  },
+  "section_tests": 300,
+  "special": [
+    {
+      "d": 4,
+      "m": 2,
+      "N": 289,
+      "forced_through": 72
+    },
+    {
+      "d": 16,
+      "m": 8,
+      "N": 4225,
+      "forced_through": 264
+    }
+  ]
+}

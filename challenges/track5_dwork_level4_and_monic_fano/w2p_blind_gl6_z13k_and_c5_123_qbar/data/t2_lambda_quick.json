@@ -1,0 +1,321 @@
+{
+ "target": "F_{5/3} = sum x_j^6 - 10 x_0 x_1 x_2 x_3 x_4 x_5",
+ "field": "Q(sqrt 57)",
+ "lambda_satisfies_quadratic": true,
+ "R1_free_of_x5": true,
+ "symmetric_remainder_is_zero": true,
+ "remainder_terms": 0,
+ "koszul_identity_exact": true,
+ "cofactor_terms": {
+  "g1": 252,
+  "g2": 70,
+  "g3": 35
+ },
+ "transposition_invariance_of_forms": {
+  "f1": true,
+  "f2": true,
+  "f3": true,
+  "g1": true,
+  "g2": true,
+  "g3": true
+ },
+ "all_six_forms_S5_invariant": true,
+ "v0_monomial_count": 28,
+ "every_v0_monomial_fixed_by_a_transposition": true,
+ "v0_fixing_transpositions": {
+  "1200000": [
+   1,
+   2
+  ],
+  "711111": [
+   1,
+   2
+  ],
+  "660000": [
+   0,
+   1
+  ],
+  "606000": [
+   0,
+   2
+  ],
+  "600600": [
+   0,
+   3
+  ],
+  "600060": [
+   0,
+   4
+  ],
+  "600006": [
+   1,
+   2
+  ],
+  "222222": [
+   0,
+   1
+  ],
+  "171111": [
+   0,
+   2
+  ],
+  "117111": [
+   0,
+   1
+  ],
+  "111711": [
+   0,
+   1
+  ],
+  "111171": [
+   0,
+   1
+  ],
+  "111117": [
+   0,
+   1
+  ],
+  "0120000": [
+   0,
+   2
+  ],
+  "066000": [
+   0,
+   3
+  ],
+  "060600": [
+   0,
+   2
+  ],
+  "060060": [
+   0,
+   2
+  ],
+  "060006": [
+   0,
+   2
+  ],
+  "0012000": [
+   0,
+   1
+  ],
+  "006600": [
+   0,
+   1
+  ],
+  "006060": [
+   0,
+   1
+  ],
+  "006006": [
+   0,
+   1
+  ],
+  "0001200": [
+   0,
+   1
+  ],
+  "000660": [
+   0,
+   1
+  ],
+  "000606": [
+   0,
+   1
+  ],
+  "0000120": [
+   0,
+   1
+  ],
+  "000066": [
+   0,
+   1
+  ],
+  "0000012": [
+   0,
+   1
+  ]
+ },
+ "row_scalings": [
+  1,
+  1,
+  125,
+  3125,
+  1,
+  125
+ ],
+ "v0_coordinates": {
+  "1200000": [
+   0,
+   0
+  ],
+  "711111": [
+   0,
+   0
+  ],
+  "660000": [
+   0,
+   0
+  ],
+  "606000": [
+   0,
+   0
+  ],
+  "600600": [
+   0,
+   0
+  ],
+  "600060": [
+   0,
+   0
+  ],
+  "600006": [
+   0,
+   0
+  ],
+  "222222": [
+   0,
+   0
+  ],
+  "171111": [
+   0,
+   0
+  ],
+  "117111": [
+   0,
+   0
+  ],
+  "111711": [
+   0,
+   0
+  ],
+  "111171": [
+   0,
+   0
+  ],
+  "111117": [
+   0,
+   0
+  ],
+  "0120000": [
+   0,
+   0
+  ],
+  "066000": [
+   0,
+   0
+  ],
+  "060600": [
+   0,
+   0
+  ],
+  "060060": [
+   0,
+   0
+  ],
+  "060006": [
+   0,
+   0
+  ],
+  "0012000": [
+   0,
+   0
+  ],
+  "006600": [
+   0,
+   0
+  ],
+  "006060": [
+   0,
+   0
+  ],
+  "006006": [
+   0,
+   0
+  ],
+  "0001200": [
+   0,
+   0
+  ],
+  "000660": [
+   0,
+   0
+  ],
+  "000606": [
+   0,
+   0
+  ],
+  "0000120": [
+   0,
+   0
+  ],
+  "000066": [
+   0,
+   0
+  ],
+  "0000012": [
+   0,
+   0
+  ]
+ },
+ "all_v0_coordinates_vanish": true,
+ "lambda_5_3_detjac_norm_A": [
+  "0",
+  "0"
+ ],
+ "lambda_5_3_detjac_norm_B": [
+  "0",
+  "0"
+ ],
+ "extraction_selfcheck": {
+  "agree_on_all_28": true,
+  "nonzero_v0_coordinates_in_control": 0,
+  "total_terms_of_full_determinant": 237
+ },
+ "designed_v0_positive_control": {
+  "agree_with_full_determinant": true,
+  "nonzero_v0_coordinates": {
+   "222222": [
+    3,
+    0
+   ]
+  },
+  "lambda_norm_B": [
+   "27/25",
+   "0"
+  ],
+  "lambda_is_nonzero": true
+ },
+ "extraction_selfcheck_extra_3": {
+  "agree_on_all_28": true,
+  "nonzero_v0_coordinates_in_control": 0,
+  "total_terms_of_full_determinant": 127
+ },
+ "lambda_annihilates_jacobian": {
+  "generators": 4752,
+  "failures": 0
+ },
+ "planted_wrong_psi_control": {
+  "psi": "8/3",
+  "generators": 4752,
+  "failures": 42
+ },
+ "lambda_on_m_squared_norm_A": [
+  "1",
+  "0"
+ ],
+ "lambda_on_x0_12_norm_B": [
+  "1",
+  "0"
+ ],
+ "linked_residual": {
+  "type": "(5,2,3)",
+  "degree": 30,
+  "contained_in_X": true,
+  "all_v0_coordinates_vanish": true,
+  "lambda_norm_B": [
+   "0",
+   "0"
+  ]
+ }
+}

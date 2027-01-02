@@ -1,0 +1,34 @@
+{
+  "cost": {
+    "tests": 256,
+    "examples": [
+      {
+        "d": 4,
+        "theta_power": 3,
+        "v": 2,
+        "t": 6,
+        "normal": 8,
+        "initial_cost": 0,
+        "R": 59,
+        "w": 196,
+        "unused": 125,
+        "first": -3,
+        "second": 180
+      },
+      {
+        "d": 16,
+        "theta_power": 3,
+        "v": 2,
+        "t": 6,
+        "normal": 8,
+        "initial_cost": 0,
+        "R": 227,
+        "w": 1089,
+        "unused": 754,
+        "first": -3,
+        "second": 684
+      }
+    ]
+  },
+  "cofinal": 198
+}

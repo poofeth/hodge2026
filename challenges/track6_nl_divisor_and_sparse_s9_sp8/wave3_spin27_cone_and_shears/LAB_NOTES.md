@@ -1,6 +1,6 @@
 # Current checkpoint
 
-Updated 2027-01-02 05:53 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
+Updated 2027-01-02 06:30 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
 
 ## Current question
 
@@ -35,6 +35,8 @@ Updated 2027-01-02 05:53 UTC. The objective is to reach \((2,-7,21,0)\) on the m
 * A [single surface](SURFACE_TUBE.md) now suffices, keeping its infinitesimal neighborhoods. [Rank two](RANK_TWO_TUBE.md) with the exact class works at each joined order near the surface. [A polar divisor change](TUBE_DIVISOR.md) cannot repair this choice at the separated scales.
 * On the Gaussian product [semistable reflexive ranks two and three](LOW_RANK_HULLS.md) are excluded with arbitrary higher characters. [The effective endpoint](EFFECTIVE_ENDPOINT.md) is sharp on the center and strict on simple periods. [The resulting lower bound](POLAR_LINE.md) forces a positive polar line of degree strictly above twice the square root of the coefficient in any bounded rank-two sequence on the product neighborhoods.
 
+* [Moving points](RECTANGULAR.md) give one actual bundle at each normal thickness over the whole period ring with slope linear in thickness. [One normal box](FINITE_POINTS.md) large enough compared to the number of graphs suffices for the ordinary criterion. [The matching lower bound](POINT_COST.md) applies for general central intersections on the full thickness. [A special pencil](PENCIL_VELOCITIES.md) cannot correct the nonpolar components even with arbitrarily many fibers.
+
 ## Next questions
 
-A bounded construction for nonzero primitive coefficient or a proof of divergence for all rank-five lifts is still missing. Test the rank-two surface condition with more general divisor lines and point schemes, keeping the first normal character. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 211.
+A bounded construction for nonzero primitive coefficient or a proof of divergence for all rank-five lifts is still missing. Test whether the first normal character forces a lower bound for arbitrary central point schemes, or whether the fixed-order construction can be improved by changing their higher normal data. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 221.

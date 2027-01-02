@@ -1,0 +1,174 @@
+{
+ "K": 64,
+ "modulus": "13^64",
+ "dmax": 4,
+ "cases": [
+  {
+   "surface": 0,
+   "factor": 0,
+   "kinds": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kappa_mod_13": 4,
+   "tests": [
+    {
+     "degree": 1,
+     "relation": [
+      -57135725892343252730006394269590000,
+      313757546684520608443342790691614073
+     ],
+     "height": 313757546684520608443342790691614073,
+     "threshold": 442779263776840675937871409870536704,
+     "exact": true,
+     "height_over_threshold": 0.7086
+    },
+    {
+     "degree": 2,
+     "relation": [
+      -103521406172137940165729,
+      94300453946750894198596,
+      -26012153244474968987518
+     ],
+     "height": 103521406172137940165729,
+     "threshold": 580931397315795741573120,
+     "exact": true,
+     "height_over_threshold": 0.1782
+    },
+    {
+     "degree": 3,
+     "relation": [
+      -277361745187360,
+      -96550075334062950,
+      -404231228708489531,
+      324025602483369406
+     ],
+     "height": 404231228708489531,
+     "threshold": 665416609183179776,
+     "exact": true,
+     "height_over_threshold": 0.6075
+    },
+    {
+     "degree": 4,
+     "relation": [
+      -5315177827825,
+      127377752917677,
+      53470226321393,
+      -74731707284985,
+      -114112285067000
+     ],
+     "height": 127377752917677,
+     "threshold": 181332191189218,
+     "exact": true,
+     "height_over_threshold": 0.7025
+    }
+   ]
+  }
+ ],
+ "control_rational_7_over_11": [
+  {
+   "degree": 1,
+   "relation": [
+    7,
+    -11
+   ],
+   "height": 11,
+   "threshold": 442779263776840675937871409870536704,
+   "exact": true,
+   "height_over_threshold": 0.0
+  },
+  {
+   "degree": 2,
+   "relation": [
+    0,
+    7,
+    -11
+   ],
+   "height": 11,
+   "threshold": 580931397315795741573120,
+   "exact": true,
+   "height_over_threshold": 0.0
+  },
+  {
+   "degree": 3,
+   "relation": [
+    0,
+    7,
+    -11,
+    0
+   ],
+   "height": 11,
+   "threshold": 665416609183179776,
+   "exact": true,
+   "height_over_threshold": 0.0
+  },
+  {
+   "degree": 4,
+   "relation": [
+    0,
+    7,
+    -11,
+    0,
+    0
+   ],
+   "height": 11,
+   "threshold": 181332191189218,
+   "exact": true,
+   "height_over_threshold": 0.0
+  }
+ ],
+ "control_sqrt3": [
+  {
+   "degree": 1,
+   "relation": [
+    24279369019653791403781176783726389,
+    -361799410641455979587690747150949491
+   ],
+   "height": 361799410641455979587690747150949491,
+   "threshold": 442779263776840675937871409870536704,
+   "exact": true,
+   "height_over_threshold": 0.8171
+  },
+  {
+   "degree": 2,
+   "relation": [
+    -3,
+    0,
+    1
+   ],
+   "height": 3,
+   "threshold": 580931397315795741573120,
+   "exact": true,
+   "height_over_threshold": 0.0
+  },
+  {
+   "degree": 3,
+   "relation": [
+    -3,
+    0,
+    1,
+    0
+   ],
+   "height": 3,
+   "threshold": 665416609183179776,
+   "exact": true,
+   "height_over_threshold": 0.0
+  },
+  {
+   "degree": 4,
+   "relation": [
+    -3,
+    0,
+    1,
+    0,
+    0
+   ],
+   "height": 3,
+   "threshold": 181332191189218,
+   "exact": true,
+   "height_over_threshold": 0.0
+  }
+ ]
+}

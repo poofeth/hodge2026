@@ -1,0 +1,9 @@
+{
+  "phase": "scramble", "K": 8, "modulus": "13^8", "seed": 20270101, "fault": 1,
+  "input_lift_surfaces_on_X": 14,
+  "scrambled_surfaces_on_Xp": 14,
+  "weight_attempt": 13, "weight_hankel_rank_mod13": 426,
+  "wrote_blind_input": "data/blind_input_f1.json", "wrote_truth": "data/hidden_truth_f1.json",
+  "seconds": 5.7703,
+  "all_checks_pass": true
+}

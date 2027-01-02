@@ -1,0 +1,33 @@
+{
+  "contraction": {
+    "nonzero": 240,
+    "simple_rank": 16,
+    "diagonal_rank": 2
+  },
+  "separation": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      14,
+      1,
+      0
+    ]
+  ],
+  "bounds": [
+    {
+      "p": 2,
+      "linear": 31,
+      "constant": 63,
+      "incidences": 192
+    },
+    {
+      "p": 14,
+      "linear": 151,
+      "constant": 1383,
+      "incidences": 4675
+    }
+  ]
+}
