@@ -1,5 +1,5 @@
 {
-  "script_count": 142,
+  "script_count": 160,
   "checks": [
     "01_trace",
     "02_cube",
@@ -142,7 +142,25 @@
     "140_resolution",
     "141_quartic",
     "142_flat",
-    "143_rank_four"
+    "143_rank_four",
+    "144_growth",
+    "145_slicing",
+    "146_five_sections",
+    "147_divisor_gap",
+    "148_crossing",
+    "149_split",
+    "150_divisor_lift",
+    "151_escape",
+    "152_line_cases",
+    "153_two_blocks",
+    "154_length",
+    "155_filtration",
+    "156_transform_twists",
+    "157_multiple",
+    "158_incidence_surface",
+    "159_residual",
+    "160_mixed_slopes",
+    "161_curve_escape"
   ],
   "anchors": {
     "score_lower_1e14": 99897973399852,
@@ -193,6 +211,24 @@
     140,
     141,
     142,
-    143
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
   ]
 }

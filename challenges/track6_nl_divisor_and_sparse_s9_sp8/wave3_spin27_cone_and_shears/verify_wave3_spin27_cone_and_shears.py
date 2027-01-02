@@ -298,6 +298,8 @@ SUITES = [
     "verify_164_inside.py",
     "verify_165_window.py",
     "verify_166_scales.py",
+    "verify_167_scale_bound.py",
+    "verify_168_plane_energy.py",
 ]
 
 
@@ -656,6 +658,12 @@ def verify_receipt_invariants() -> None:
     r166 = load_json("166_scales.json")
     assert r166["residues"]["pairs"] == 384 and r166["bounds"]["norm_tests"] == 342
 
+    r167 = load_json("167_scale_bound.json")
+    assert len(r167) >= 1
+
+    r168 = load_json("168_plane_energy.json")
+    assert r168["witness"]["plane_minimum"] == 36 and r168["average"]["universal_bound"] == "9/455"
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -682,7 +690,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_165_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_167_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

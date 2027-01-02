@@ -1,6 +1,6 @@
 # Current checkpoint
 
-Updated 2027-01-02 00:28 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
+Updated 2027-01-02 01:11 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
 
 ## Current question
 
@@ -10,6 +10,7 @@ Updated 2027-01-02 00:28 UTC. The objective is to reach \((2,-7,21,0)\) on the m
 
 * Keep the number of branches fixed. [The glued determinant](JETS.md) can already have [the full jet through degree thirteen](TOWER.md). Growing ranks with more planes do not settle the required uniform bound.
 * [The explicit monad](EULER.md) has nonzero positive columns and exact product over the joined base. It retains the positive line. [The extension inequalities](CUT_LEVELS.md) remove entire high levels, including consecutive powers, with bounds depending on each nonpolar block separately.
+* [The cohomology bound](COHOMOLOGY_WINDOW.md) excludes a shared twist polynomial of growing width at arbitrary input ranks. For [separate Koszul scales](TWO_SCALES.md), any bounded output forces the scales onto finitely many affine lines. At ranks through 17 with centered inputs and nonnegative minimum slopes after the first twists, [the exact slope bound](SCALE_BOUND.md) excludes every unequal ratio at large scales.
 * [One divisor change](DIVISOR_TEST.md) cannot bound the interleaved examples at sufficiently large twists. [The Pfaffian method](PFAFFIAN.md) does recover a given bounded bundle from other unbounded examples. The unconditional examples have zero primitive coefficient.
 * For very general cuts of degree at least six, [the surface bound](MOVING_CUTS.md) and [the conormal proof](RESOLVED_SURFACES.md) exclude a normal local complete intersection pure zero surface in the lifted Pfaffian equations. [The fourth Chern test](QUARTIC.md) excludes an everywhere rank-two plane which lifts in all seven variables.
 * [Five sections](FIVE_SECTIONS.md) of a fixed twist of a rank-four quotient suffice, even if generation fails on a surface. Its ideal gives a divisor of bounded degree by [the Hilbert function estimate](SLICE_LENGTH.md) and [the incidence count](SLICE_LIFT.md). A bounded rank-five bundle then lifts, with [an integral correction](FLAT_CORRECTION.md).
@@ -20,4 +21,4 @@ Updated 2027-01-02 00:28 UTC. The objective is to reach \((2,-7,21,0)\) on the m
 
 ## Next questions
 
-Nonzero primitive coefficient still needs a uniformly bounded construction or an obstruction independent of the presentation. Look for presentations in which both the high powers and their generated quotients can be controlled before the divisor tests. The normalized rank-one argument alone requires bounded surface degree. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 164.
+Nonzero primitive coefficient still needs a uniformly bounded construction or an obstruction independent of the presentation. Look for presentations in which both the high powers and their generated quotients can be controlled before the divisor tests. The normalized rank-one argument alone requires bounded surface degree. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 167.

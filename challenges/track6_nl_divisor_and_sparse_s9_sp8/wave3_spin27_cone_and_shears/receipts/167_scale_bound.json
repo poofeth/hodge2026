@@ -1,0 +1,272 @@
+{
+  "peak": {
+    "rank_limit": 17,
+    "unit_knots": [
+      0,
+      1,
+      -3,
+      3,
+      -1,
+      0
+    ],
+    "increment_tests": 372
+  },
+  "larger_input": {
+    "rank": 1608,
+    "x": {
+      "0": 944,
+      "1": 92,
+      "2": 448,
+      "5": 124
+    },
+    "y": {
+      "0": 945,
+      "2": 448,
+      "3": 140,
+      "22": 20,
+      "24": 20,
+      "26": 15,
+      "28": 10,
+      "30": 6,
+      "32": 3,
+      "34": 1
+    },
+    "knots_from_minus_one": [
+      0,
+      0,
+      5,
+      8990,
+      5,
+      0,
+      1,
+      130,
+      806,
+      1642,
+      1803,
+      1140,
+      925,
+      850,
+      775,
+      700,
+      625,
+      550,
+      475,
+      400,
+      325,
+      250,
+      175,
+      100,
+      125,
+      150,
+      75,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  "missing_cases_rejected": 13,
+  "faulty_weights_rejected": 13,
+  "certificates": [
+    {
+      "rectangle": [
+        "1",
+        "7/6",
+        "0",
+        "7"
+      ],
+      "nonzero": 19,
+      "scaled_margins": [
+        0,
+        1699830
+      ],
+      "no_crossing": [
+        33,
+        53
+      ],
+      "slope": 22400
+    },
+    {
+      "rectangle": [
+        "7/8",
+        "1",
+        "0",
+        "5"
+      ],
+      "nonzero": 26,
+      "scaled_margins": [
+        0,
+        1658027
+      ],
+      "no_crossing": [
+        47,
+        59
+      ],
+      "slope": -2128
+    },
+    {
+      "rectangle": [
+        "7/8",
+        "1",
+        "5",
+        "6"
+      ],
+      "nonzero": 26,
+      "scaled_margins": [
+        0,
+        1683989
+      ],
+      "no_crossing": [
+        46,
+        56
+      ],
+      "slope": 14863
+    },
+    {
+      "rectangle": [
+        "9/10",
+        "1",
+        "6",
+        "7"
+      ],
+      "nonzero": 45,
+      "scaled_margins": [
+        0,
+        1640864
+      ],
+      "no_crossing": [
+        75,
+        91
+      ],
+      "slope": -1352
+    },
+    {
+      "rectangle": [
+        "9/10",
+        "1",
+        "7",
+        "8"
+      ],
+      "nonzero": 48,
+      "scaled_margins": [
+        0,
+        1686046
+      ],
+      "no_crossing": [
+        79,
+        93
+      ],
+      "slope": 16314
+    },
+    {
+      "rectangle": [
+        "19/20",
+        "1",
+        "8",
+        "19/2"
+      ],
+      "nonzero": 50,
+      "scaled_margins": [
+        0,
+        1674364
+      ],
+      "no_crossing": [
+        87,
+        100
+      ],
+      "slope": 49730
+    },
+    {
+      "rectangle": [
+        "7/6",
+        "11/5",
+        "0",
+        "7"
+      ],
+      "nonzero": 19,
+      "scaled_margin": 203972460,
+      "vertices": 201
+    },
+    {
+      "rectangle": [
+        "0",
+        "7/8",
+        "0",
+        "5"
+      ],
+      "nonzero": 29,
+      "scaled_margin": 40790259,
+      "vertices": 1084
+    },
+    {
+      "rectangle": [
+        "0",
+        "7/8",
+        "5",
+        "6"
+      ],
+      "nonzero": 34,
+      "scaled_margin": 40785384,
+      "vertices": 1243
+    },
+    {
+      "rectangle": [
+        "0",
+        "9/10",
+        "6",
+        "7"
+      ],
+      "nonzero": 32,
+      "scaled_margin": 203960460,
+      "vertices": 1032
+    },
+    {
+      "rectangle": [
+        "0",
+        "9/10",
+        "7",
+        "8"
+      ],
+      "nonzero": 27,
+      "scaled_margin": 203975340,
+      "vertices": 736
+    },
+    {
+      "rectangle": [
+        "0",
+        "9/10",
+        "8",
+        "19/2"
+      ],
+      "nonzero": 27,
+      "scaled_margin": 203960760,
+      "vertices": 695
+    },
+    {
+      "rectangle": [
+        "9/10",
+        "19/20",
+        "8",
+        "19/2"
+      ],
+      "nonzero": 40,
+      "scaled_margin": 203924856,
+      "vertices": 421
+    }
+  ],
+  "checked_vertices": 5412
+}

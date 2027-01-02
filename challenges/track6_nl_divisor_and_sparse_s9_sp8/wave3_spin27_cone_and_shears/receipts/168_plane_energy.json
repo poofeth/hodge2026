@@ -1,0 +1,78 @@
+{
+  "lines": {
+    "basis": 10,
+    "quadratic_checks": 55,
+    "sign_faults": 40,
+    "signature": [
+      1,
+      5
+    ],
+    "rank_one": 4
+  },
+  "witness": {
+    "matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        12
+      ]
+    ],
+    "spectrum": [
+      18,
+      6,
+      6,
+      6,
+      6,
+      -6
+    ],
+    "plane_minimum": 36
+  },
+  "average": {
+    "angular_degree": 476,
+    "singlets": 866320,
+    "universal_bound": "9/455"
+  }
+}
