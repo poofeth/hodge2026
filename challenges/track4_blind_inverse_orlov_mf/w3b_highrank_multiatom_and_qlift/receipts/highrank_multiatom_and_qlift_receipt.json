@@ -1,0 +1,2231 @@
+{
+ "thread": "w3b_t3_opus56_highrank_multiatom_and_qlift",
+ "partial_run": false,
+ "sections_run": "all",
+ "campaign": "poofeth/hodge2026",
+ "date": "2027-01-01",
+ "p_main": 251,
+ "evaluation_primes": [
+  251,
+  1009
+ ],
+ "lift_primes": [
+  65521,
+  65519,
+  65497,
+  65479
+ ],
+ "checks_total": 79,
+ "checks_passed": 79,
+ "exit_code": 0,
+ "wall_seconds": 3384.9,
+ "checks": [
+  {
+   "id": "T0_binaries",
+   "pass": true,
+   "detail": {
+    "hlab": "hlab",
+    "kernel": "blind_mf_eval_kernel"
+   },
+   "t": 0.0
+  },
+  {
+   "id": "L1_tri3a_222x3_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "hessian_rank": 273,
+    "expected_rank": 273,
+    "462_minus_dim_a6": 273
+   },
+   "t": 1.4
+  },
+  {
+   "id": "L1_tri3b_222x3_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "hessian_rank": 273,
+    "expected_rank": 273,
+    "462_minus_dim_a6": 273
+   },
+   "t": 2.8
+  },
+  {
+   "id": "L1_tri3c_222x3_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     9,
+     54,
+     189
+    ],
+    "hessian_rank": 273,
+    "expected_rank": 273,
+    "462_minus_dim_a6": 273
+   },
+   "t": 4.0
+  },
+  {
+   "id": "L1_k122_k3_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     1,
+     12,
+     102,
+     300
+    ],
+    "expected": [
+     0,
+     0,
+     1,
+     12,
+     102,
+     300
+    ],
+    "hessian_rank": 162,
+    "expected_rank": 162,
+    "462_minus_dim_a6": 162
+   },
+   "t": 4.8
+  },
+  {
+   "id": "L1_k122_k4_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     1,
+     52,
+     246
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     1,
+     52,
+     246
+    ],
+    "hessian_rank": 216,
+    "expected_rank": 216,
+    "462_minus_dim_a6": 216
+   },
+   "t": 5.8
+  },
+  {
+   "id": "L1_k122_k5_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     192
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     192
+    ],
+    "hessian_rank": 270,
+    "expected_rank": 270,
+    "462_minus_dim_a6": 270
+   },
+   "t": 7.0
+  },
+  {
+   "id": "L1_k122_k5b_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     192
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     0,
+     7,
+     192
+    ],
+    "hessian_rank": 270,
+    "expected_rank": 270,
+    "462_minus_dim_a6": 270
+   },
+   "t": 8.2
+  },
+  {
+   "id": "L1_mix3_222_122_122_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     3,
+     70,
+     262
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     3,
+     70,
+     262
+    ],
+    "hessian_rank": 200,
+    "expected_rank": 200,
+    "462_minus_dim_a6": 200
+   },
+   "t": 9.0
+  },
+  {
+   "id": "L1_mix3_222_222_122_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     0,
+     43,
+     225
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     0,
+     43,
+     225
+    ],
+    "hessian_rank": 237,
+    "expected_rank": 237,
+    "462_minus_dim_a6": 237
+   },
+   "t": 10.0
+  },
+  {
+   "id": "L1_mix4_222_122x3_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     0,
+     21,
+     208
+    ],
+    "expected": [
+     0,
+     0,
+     0,
+     0,
+     21,
+     208
+    ],
+    "hessian_rank": 254,
+    "expected_rank": 254,
+    "462_minus_dim_a6": 254
+   },
+   "t": 11.1
+  },
+  {
+   "id": "L1_mix3_223_222_122_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     1,
+     13,
+     66,
+     217
+    ],
+    "expected": [
+     0,
+     0,
+     1,
+     13,
+     66,
+     217
+    ],
+    "hessian_rank": 245,
+    "expected_rank": 245,
+    "462_minus_dim_a6": 245
+   },
+   "t": 12.0
+  },
+  {
+   "id": "L1_mix2_333_222_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     3,
+     21,
+     90,
+     264
+    ],
+    "expected": [
+     0,
+     0,
+     3,
+     21,
+     90,
+     264
+    ],
+    "hessian_rank": 198,
+    "expected_rank": 198,
+    "462_minus_dim_a6": 198
+   },
+   "t": 12.9
+  },
+  {
+   "id": "L1_mix2_333_122_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     3,
+     23,
+     98,
+     280
+    ],
+    "expected": [
+     0,
+     0,
+     3,
+     23,
+     98,
+     280
+    ],
+    "hessian_rank": 182,
+    "expected_rank": 182,
+    "462_minus_dim_a6": 182
+   },
+   "t": 13.8
+  },
+  {
+   "id": "L1_mix2_223_223_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     2,
+     20,
+     90,
+     267
+    ],
+    "expected": [
+     0,
+     0,
+     2,
+     20,
+     90,
+     267
+    ],
+    "hessian_rank": 195,
+    "expected_rank": 195,
+    "462_minus_dim_a6": 195
+   },
+   "t": 14.8
+  },
+  {
+   "id": "L2_rank_above_260",
+   "pass": true,
+   "detail": {
+    "configurations_above_260": {
+     "tri3a_222x3": 273,
+     "tri3b_222x3": 273,
+     "tri3c_222x3": 273,
+     "k122_k5": 270,
+     "k122_k5b": 270
+    },
+    "maximum": 273
+   },
+   "t": 14.8
+  },
+  {
+   "id": "L3_two_atom_ceiling",
+   "pass": true,
+   "detail": {
+    "best_two_atom": 198,
+    "wave3_two_atom_ceiling": 198
+   },
+   "t": 14.8
+  },
+  {
+   "id": "L_measured_table",
+   "pass": true,
+   "detail": {
+    "tri3a_222x3": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      9,
+      54,
+      189
+     ],
+     "hessian_rank": 273,
+     "atoms": 3,
+     "profiles": "3 x (2,2,2)",
+     "common_degree6_dim": 27
+    },
+    "tri3b_222x3": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      9,
+      54,
+      189
+     ],
+     "hessian_rank": 273,
+     "atoms": 3,
+     "profiles": "3 x (2,2,2)",
+     "common_degree6_dim": 27
+    },
+    "tri3c_222x3": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      9,
+      54,
+      189
+     ],
+     "hessian_rank": 273,
+     "atoms": 3,
+     "profiles": "3 x (2,2,2)",
+     "common_degree6_dim": 27
+    },
+    "k122_k3": {
+     "annihilator_dims": [
+      0,
+      0,
+      1,
+      12,
+      102,
+      300
+     ],
+     "hessian_rank": 162,
+     "atoms": 3,
+     "profiles": "3 x (1,2,2)",
+     "common_degree6_dim": 207
+    },
+    "k122_k4": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      1,
+      52,
+      246
+     ],
+     "hessian_rank": 216,
+     "atoms": 4,
+     "profiles": "4 x (1,2,2)",
+     "common_degree6_dim": 122
+    },
+    "k122_k5": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      192
+     ],
+     "hessian_rank": 270,
+     "atoms": 5,
+     "profiles": "5 x (1,2,2)",
+     "common_degree6_dim": 37
+    },
+    "k122_k5b": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      192
+     ],
+     "hessian_rank": 270,
+     "atoms": 5,
+     "profiles": "5 x (1,2,2)",
+     "common_degree6_dim": 37
+    },
+    "mix3_222_122_122": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      3,
+      70,
+      262
+     ],
+     "hessian_rank": 200,
+     "atoms": 3,
+     "profiles": "(2,2,2) + 2 x (1,2,2)",
+     "common_degree6_dim": 146
+    },
+    "mix3_222_222_122": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      0,
+      43,
+      225
+     ],
+     "hessian_rank": 237,
+     "atoms": 3,
+     "profiles": "2 x (2,2,2) + (1,2,2)",
+     "common_degree6_dim": 86
+    },
+    "mix4_222_122x3": {
+     "annihilator_dims": [
+      0,
+      0,
+      0,
+      0,
+      21,
+      208
+     ],
+     "hessian_rank": 254,
+     "atoms": 4,
+     "profiles": "(2,2,2) + 3 x (1,2,2)",
+     "common_degree6_dim": 61
+    },
+    "mix3_223_222_122": {
+     "annihilator_dims": [
+      0,
+      0,
+      1,
+      13,
+      66,
+      217
+     ],
+     "hessian_rank": 245,
+     "atoms": 3,
+     "profiles": "(2,2,3) + (2,2,2) + (1,2,2)",
+     "common_degree6_dim": 51
+    },
+    "mix2_333_222": {
+     "annihilator_dims": [
+      0,
+      0,
+      3,
+      21,
+      90,
+      264
+     ],
+     "hessian_rank": 198,
+     "atoms": 2,
+     "profiles": "(3,3,3) + (2,2,2)",
+     "common_degree6_dim": 54
+    },
+    "mix2_333_122": {
+     "annihilator_dims": [
+      0,
+      0,
+      3,
+      23,
+      98,
+      280
+     ],
+     "hessian_rank": 182,
+     "atoms": 2,
+     "profiles": "(3,3,3) + (1,2,2)",
+     "common_degree6_dim": 93
+    },
+    "mix2_223_223": {
+     "annihilator_dims": [
+      0,
+      0,
+      2,
+      20,
+      90,
+      267
+     ],
+     "hessian_rank": 195,
+     "atoms": 2,
+     "profiles": "2 x (2,2,3)",
+     "common_degree6_dim": 105
+    }
+   },
+   "t": 14.8
+  },
+  {
+   "id": "B1_tri3a_222x3_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 3,
+    "generator_degrees": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 9,
+     "5": 54,
+     "6": 189
+    },
+    "hessian_rank": 273,
+    "mechanism": {
+     "partner_pencil": {
+      "syzygy_dim": 2,
+      "basis_ranks": [
+       9,
+       9
+      ],
+      "pencil_attempt": 0,
+      "pencil_roots": {
+       "120": 3,
+       "136": 3,
+       "142": 3
+      },
+      "pencil_cofactor_degree": 0,
+      "left_kernel_dims": [
+       3,
+       3,
+       3
+      ],
+      "rank_at_roots": [
+       6,
+       6,
+       6
+      ]
+     }
+    },
+    "seconds": 3.2
+   },
+   "t": 18.0
+  },
+  {
+   "id": "B2_tri3a_222x3_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     227,
+     81,
+     41
+    ],
+    "atom_class_rank": 3,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 12,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 87.9
+  },
+  {
+   "id": "B3_tri3a_222x3_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     2,
+     0,
+     1
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       36,
+       18
+      ],
+      "equals_planted": 2
+     },
+     {
+      "recovered": 1,
+      "dim": 18,
+      "joint_with_planted": [
+       18,
+       36,
+       36
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 2,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       18,
+       36
+      ],
+      "equals_planted": 1
+     }
+    ]
+   },
+   "t": 87.9
+  },
+  {
+   "id": "B1_tri3b_222x3_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 3,
+    "generator_degrees": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 9,
+     "5": 54,
+     "6": 189
+    },
+    "hessian_rank": 273,
+    "mechanism": {
+     "partner_pencil": {
+      "syzygy_dim": 2,
+      "basis_ranks": [
+       9,
+       9
+      ],
+      "pencil_attempt": 0,
+      "pencil_roots": {
+       "33": 3,
+       "75": 3,
+       "131": 3
+      },
+      "pencil_cofactor_degree": 0,
+      "left_kernel_dims": [
+       3,
+       3,
+       3
+      ],
+      "rank_at_roots": [
+       6,
+       6,
+       6
+      ]
+     }
+    },
+    "seconds": 2.4
+   },
+   "t": 90.3
+  },
+  {
+   "id": "B2_tri3b_222x3_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     39,
+     11,
+     215
+    ],
+    "atom_class_rank": 3,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 12,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 149.1
+  },
+  {
+   "id": "B3_tri3b_222x3_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     1,
+     2
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 18,
+      "joint_with_planted": [
+       18,
+       36,
+       36
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 1,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       18,
+       36
+      ],
+      "equals_planted": 1
+     },
+     {
+      "recovered": 2,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       36,
+       18
+      ],
+      "equals_planted": 2
+     }
+    ]
+   },
+   "t": 149.2
+  },
+  {
+   "id": "B1_tri3c_222x3_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 3,
+    "generator_degrees": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 9,
+     "5": 54,
+     "6": 189
+    },
+    "hessian_rank": 273,
+    "mechanism": {
+     "partner_pencil": {
+      "syzygy_dim": 2,
+      "basis_ranks": [
+       9,
+       9
+      ],
+      "pencil_attempt": 0,
+      "pencil_roots": {
+       "196": 3,
+       "207": 3,
+       "234": 3
+      },
+      "pencil_cofactor_degree": 0,
+      "left_kernel_dims": [
+       3,
+       3,
+       3
+      ],
+      "rank_at_roots": [
+       6,
+       6,
+       6
+      ]
+     }
+    },
+    "seconds": 2.4
+   },
+   "t": 151.5
+  },
+  {
+   "id": "B2_tri3c_222x3_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     115,
+     22,
+     86
+    ],
+    "atom_class_rank": 3,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 12,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 211.4
+  },
+  {
+   "id": "B3_tri3c_222x3_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     1,
+     2,
+     0
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       18,
+       36
+      ],
+      "equals_planted": 1
+     },
+     {
+      "recovered": 1,
+      "dim": 18,
+      "joint_with_planted": [
+       36,
+       36,
+       18
+      ],
+      "equals_planted": 2
+     },
+     {
+      "recovered": 2,
+      "dim": 18,
+      "joint_with_planted": [
+       18,
+       36,
+       36
+      ],
+      "equals_planted": 0
+     }
+    ]
+   },
+   "t": 211.4
+  },
+  {
+   "id": "B1_k122_k3_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 3,
+    "generator_degrees": [
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 1,
+     "4": 12,
+     "5": 102,
+     "6": 300
+    },
+    "hessian_rank": 162,
+    "mechanism": {
+     "colon_dims": [
+      8,
+      8,
+      8
+     ]
+    },
+    "seconds": 2.2
+   },
+   "t": 213.6
+  },
+  {
+   "id": "B2_k122_k3_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     225,
+     63,
+     235
+    ],
+    "atom_class_rank": 3,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 12,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 279.1
+  },
+  {
+   "id": "B3_k122_k3_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     2,
+     1
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 31,
+      "joint_with_planted": [
+       31,
+       52,
+       52
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 1,
+      "dim": 31,
+      "joint_with_planted": [
+       52,
+       52,
+       31
+      ],
+      "equals_planted": 2
+     },
+     {
+      "recovered": 2,
+      "dim": 31,
+      "joint_with_planted": [
+       52,
+       31,
+       52
+      ],
+      "equals_planted": 1
+     }
+    ]
+   },
+   "t": 279.1
+  },
+  {
+   "id": "B1_k122_k4_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 4,
+    "generator_degrees": [
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 1,
+     "5": 52,
+     "6": 246
+    },
+    "hessian_rank": 216,
+    "mechanism": {
+     "colon_dims": [
+      8,
+      8,
+      8,
+      8
+     ]
+    },
+    "seconds": 3.8
+   },
+   "t": 282.9
+  },
+  {
+   "id": "B2_k122_k4_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     187,
+     106,
+     170,
+     97
+    ],
+    "atom_class_rank": 4,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 16,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 405.4
+  },
+  {
+   "id": "B3_k122_k4_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 31,
+      "joint_with_planted": [
+       52,
+       31,
+       52,
+       52
+      ],
+      "equals_planted": 1
+     },
+     {
+      "recovered": 1,
+      "dim": 31,
+      "joint_with_planted": [
+       31,
+       52,
+       52,
+       52
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 2,
+      "dim": 31,
+      "joint_with_planted": [
+       52,
+       52,
+       52,
+       31
+      ],
+      "equals_planted": 3
+     },
+     {
+      "recovered": 3,
+      "dim": 31,
+      "joint_with_planted": [
+       52,
+       52,
+       31,
+       52
+      ],
+      "equals_planted": 2
+     }
+    ]
+   },
+   "t": 405.4
+  },
+  {
+   "id": "B1_mix3_222_122_122_cascade",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "atoms": 3,
+    "generator_degrees": [
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      1,
+      2,
+      2
+     ]
+    ],
+    "annihilator_dims": {
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 3,
+     "5": 70,
+     "6": 262
+    },
+    "hessian_rank": 200,
+    "mechanism": {
+     "colon_dims": [
+      8,
+      8
+     ],
+     "syzygies": {
+      "syzygy_dim": 3,
+      "coefficient_span_dim": 3,
+      "rank_profile": {
+       "2": 3
+      }
+     },
+     "cofactor_space_dim": 1
+    },
+    "seconds": 3.9
+   },
+   "t": 409.4
+  },
+  {
+   "id": "B2_mix3_222_122_122_kernel",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     11,
+     43,
+     128
+    ],
+    "atom_class_rank": 3,
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 12,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 518.9
+  },
+  {
+   "id": "B3_mix3_222_122_122_ideals",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     2,
+     1
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 18,
+      "joint_with_planted": [
+       18,
+       46,
+       46
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 1,
+      "dim": 31,
+      "joint_with_planted": [
+       46,
+       52,
+       31
+      ],
+      "equals_planted": 2
+     },
+     {
+      "recovered": 2,
+      "dim": 31,
+      "joint_with_planted": [
+       46,
+       31,
+       52
+      ],
+      "equals_planted": 1
+     }
+    ]
+   },
+   "t": 518.9
+  },
+  {
+   "id": "M1_anchor_is_three_partner_blocks",
+   "pass": true,
+   "detail": {
+    "degree4_anchor_dim": 9,
+    "atoms": 3
+   },
+   "t": 520.7
+  },
+  {
+   "id": "M2_syzygy_module_is_k_minus_one",
+   "pass": true,
+   "detail": {
+    "syzygy_module_dim": 2,
+    "k_minus_1": 2,
+    "basis_ranks": [
+     9,
+     9
+    ]
+   },
+   "t": 520.7
+  },
+  {
+   "id": "M3_three_rank_six_points",
+   "pass": true,
+   "detail": {
+    "rank_distribution_over_P1": {
+     "9": 249,
+     "6": 3
+    }
+   },
+   "t": 520.8
+  },
+  {
+   "id": "M4_generalized_eigenvalues",
+   "pass": true,
+   "detail": {
+    "pencil_roots": {
+     "120": 3,
+     "136": 3,
+     "142": 3
+    },
+    "left_kernel_dims": [
+     3,
+     3,
+     3
+    ],
+    "rank_at_roots": [
+     6,
+     6,
+     6
+    ],
+    "pencil_cofactor_degree": 0
+   },
+   "t": 520.8
+  },
+  {
+   "id": "M5_three_independent_nets",
+   "pass": true,
+   "detail": {
+    "nets": 3,
+    "joint_rank": 9
+   },
+   "t": 520.8
+  },
+  {
+   "id": "M6_trilinear_system",
+   "pass": true,
+   "detail": {
+    "common_degree6_dim": 27,
+    "27_products": true
+   },
+   "t": 520.8
+  },
+  {
+   "id": "N1_corrupted_entry",
+   "pass": true,
+   "detail": {
+    "A_B_equals_F_I_after_corruption": false
+   },
+   "t": 525.1
+  },
+  {
+   "id": "N1b_kernel_rejects",
+   "pass": true,
+   "detail": {
+    "status": "block 0 fails A B = B A = F I"
+   },
+   "t": 525.3
+  },
+  {
+   "id": "N2_monomial_target",
+   "pass": true,
+   "detail": {
+    "status": "no weight vector reproduces the target class"
+   },
+   "t": 610.3
+  },
+  {
+   "id": "N3_random_class",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     0,
+     6,
+     36
+    ],
+    "jacobian_degree5_dim": 6,
+    "jacobian_degree6_dim": 36,
+    "hessian_rank": 426,
+    "annihilator_is_exactly_the_jacobian_ideal": true
+   },
+   "t": 612.6
+  },
+  {
+   "id": "N4_single_atom",
+   "pass": true,
+   "detail": {
+    "status": "no weight vector reproduces the target class"
+   },
+   "t": 640.3
+  },
+  {
+   "id": "N5_rotated_weights",
+   "pass": true,
+   "detail": {
+    "weights": [
+     227,
+     81,
+     41
+    ],
+    "rotated": [
+     41,
+     227,
+     81
+    ],
+    "status": "FAIL",
+    "r12_mismatches": 1744
+   },
+   "t": 830.6
+  },
+  {
+   "id": "N6_degenerate_net",
+   "pass": true,
+   "detail": {
+    "is_regular_sequence": false
+   },
+   "t": 830.6
+  },
+  {
+   "id": "C1_ciplusres_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     1,
+     17,
+     88,
+     270
+    ],
+    "hessian_rank": 192
+   },
+   "t": 832.8
+  },
+  {
+   "id": "C2_anchor_decomposition",
+   "pass": true,
+   "detail": {
+    "stale": 6,
+    "segre": 6,
+    "w_quartics": 2,
+    "v_quartics": 3,
+    "joint": 17,
+    "anchor": 17,
+    "all_inside_anchor": true
+   },
+   "t": 832.8
+  },
+  {
+   "id": "C3_commutant_from_net_space",
+   "pass": true,
+   "detail": {
+    "net_space_dim": 5,
+    "self_adjoint_dim": 2,
+    "recovers_span_u": true,
+    "recovers_quadrics_of_up": true
+   },
+   "t": 833.1
+  },
+  {
+   "id": "C4_generator_completion",
+   "pass": true,
+   "detail": {
+    "info": {
+     "generator_space_dim": 14,
+     "degree": 3,
+     "spanned_by_short_net": 12,
+     "new_generators": 2,
+     "projective_points": 252,
+     "classes_tried": 47
+    },
+    "degrees": [
+     2,
+     2,
+     3
+    ]
+   },
+   "t": 844.6
+  },
+  {
+   "id": "C5_chain_closes_from_net_space",
+   "pass": true,
+   "detail": {
+    "status": "PASS",
+    "weights": [
+     205,
+     80
+    ],
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 8,
+     "c_scale": 1,
+     "r12_mismatches": 0,
+     "blocks_verified": null
+    }
+   },
+   "t": 1002.9
+  },
+  {
+   "id": "C6_ideals_match",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     1
+    ]
+   },
+   "t": 1003.0
+  },
+  {
+   "id": "C7_projected_module",
+   "pass": true,
+   "detail": {
+    "syzygy_dim": 96,
+    "stale_dim": 6,
+    "fresh_dim": 11,
+    "projected_dim": 26
+   },
+   "t": 1003.5
+  },
+  {
+   "id": "C8_surfacing_is_the_open_step",
+   "pass": true,
+   "detail": {
+    "bases": 25,
+    "rank_profile": {
+     "5": 1,
+     "8": 3,
+     "10": 153,
+     "11": 493
+    },
+    "candidates": 1,
+    "none_equals_the_planted_net_space": true
+   },
+   "t": 1016.6
+  },
+  {
+   "id": "S1_rank6a_ladder",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     4,
+     29,
+     112,
+     304
+    ],
+    "hessian_rank": 158
+   },
+   "t": 1018.4
+  },
+  {
+   "id": "S2_both_planted_cubics_in_anchor",
+   "pass": true,
+   "detail": {
+    "planted_cubic_span": 2,
+    "cubic_anchor_dim": 4
+   },
+   "t": 1018.4
+  },
+  {
+   "id": "S3_cubic_test_constant_on_the_anchor",
+   "pass": true,
+   "detail": {
+    "theta_on_planted_cubics": [
+     56,
+     56
+    ],
+    "theta_on_random_anchor_members": [
+     56,
+     56,
+     56,
+     56,
+     56,
+     56,
+     56,
+     56
+    ],
+    "theta_on_cubics_outside_the_anchor": [
+     4,
+     4,
+     4,
+     4
+    ],
+    "dim_a4_S2": 296,
+    "dim_a6": 304
+   },
+   "t": 1019.2
+  },
+  {
+   "id": "S4_ideal_structure_makes_it_vacuous",
+   "pass": true,
+   "detail": {
+    "c_S3_inside_a4_S2": true
+   },
+   "t": 1019.2
+  },
+  {
+   "id": "Q0_qtwoatom_222_222_stored_blocks_round_trip",
+   "pass": true,
+   "detail": {
+    "A B = B A = F I_4 for both stored hidden blocks over Q": true
+   },
+   "t": 1020.9
+  },
+  {
+   "id": "Q1_qtwoatom_222_222_jacobian_class_identity",
+   "pass": true,
+   "detail": {
+    "identity": "P_KL(Koszul block) = - det d(u, g)/dx in R(F)_12",
+    "verdicts": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 4,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 4,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    }
+   },
+   "t": 1082.5
+  },
+  {
+   "id": "Q2_qtwoatom_222_222_smooth_at_two_primes",
+   "pass": true,
+   "detail": {
+    "smooth": {
+     "251": true,
+     "1009": true
+    },
+    "max_abs_coefficient": {
+     "F": 70,
+     "P_target": 417597529219421,
+     "u": 10,
+     "up": 6
+    }
+   },
+   "t": 1194.9
+  },
+  {
+   "id": "Q3_qtwoatom_222_222_blind_lift",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "primes": [
+     65521,
+     65519,
+     65497
+    ],
+    "check_prime": 65479,
+    "check_prime_agrees": true,
+    "net_pivots": {
+     "65521": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ],
+     "65519": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ],
+     "65497": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       3,
+       4
+      ]
+     ]
+    },
+    "net1_lift": {
+     "pivots": [
+      0,
+      1,
+      2
+     ],
+     "shape": [
+      3,
+      21
+     ]
+    },
+    "net2_lift": {
+     "pivots": [
+      2,
+      3,
+      4
+     ],
+     "shape": [
+      3,
+      21
+     ]
+    },
+    "mf_identity_over_Q": true,
+    "weights_over_Q": [
+     "15552",
+     "62208"
+    ],
+    "class_identity_over_Q": true,
+    "seconds": 1003.1
+   },
+   "t": 2197.9
+  },
+  {
+   "id": "Q4_qtwoatom_222_222_ideals_match",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     1
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 3,
+      "joint_with_planted": [
+       3,
+       6
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 1,
+      "dim": 3,
+      "joint_with_planted": [
+       6,
+       3
+      ],
+      "equals_planted": 1
+     }
+    ]
+   },
+   "t": 2197.9
+  },
+  {
+   "id": "Q5_qtwoatom_222_222_kernel_two_primes",
+   "pass": true,
+   "detail": {
+    "verdicts": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 8,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 8,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    },
+    "weights_over_Q": [
+     "15552",
+     "62208"
+    ],
+    "planted_weights": [
+     15552,
+     62208
+    ]
+   },
+   "t": 2260.2
+  },
+  {
+   "id": "Q6_qtwoatom_222_222_corrupted_rational_block",
+   "pass": true,
+   "detail": {
+    "A_B_equals_F_I_after_corruption": false
+   },
+   "t": 2263.1
+  },
+  {
+   "id": "Q0_qtwoatom2_222_222_stored_blocks_round_trip",
+   "pass": true,
+   "detail": {
+    "A B = B A = F I_4 for both stored hidden blocks over Q": true
+   },
+   "t": 2264.6
+  },
+  {
+   "id": "Q1_qtwoatom2_222_222_jacobian_class_identity",
+   "pass": true,
+   "detail": {
+    "identity": "P_KL(Koszul block) = - det d(u, g)/dx in R(F)_12",
+    "verdicts": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 4,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 4,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    }
+   },
+   "t": 2326.1
+  },
+  {
+   "id": "Q2_qtwoatom2_222_222_smooth_at_two_primes",
+   "pass": true,
+   "detail": {
+    "smooth": {
+     "251": true,
+     "1009": true
+    },
+    "max_abs_coefficient": {
+     "F": 62,
+     "P_target": 4683658242160,
+     "u": 2,
+     "up": 6
+    }
+   },
+   "t": 2410.6
+  },
+  {
+   "id": "Q3_qtwoatom2_222_222_blind_lift",
+   "pass": true,
+   "detail": {
+    "status": "ok",
+    "primes": [
+     65521,
+     65519,
+     65497
+    ],
+    "check_prime": 65479,
+    "check_prime_agrees": true,
+    "net_pivots": {
+     "65521": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       4
+      ]
+     ],
+     "65519": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       4
+      ]
+     ],
+     "65497": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       4
+      ]
+     ]
+    },
+    "net1_lift": {
+     "pivots": [
+      0,
+      1,
+      2
+     ],
+     "shape": [
+      3,
+      21
+     ]
+    },
+    "net2_lift": {
+     "pivots": [
+      0,
+      1,
+      4
+     ],
+     "shape": [
+      3,
+      21
+     ]
+    },
+    "mf_identity_over_Q": true,
+    "weights_over_Q": [
+     "62208",
+     "82944"
+    ],
+    "class_identity_over_Q": true,
+    "seconds": 179.1
+   },
+   "t": 2589.6
+  },
+  {
+   "id": "Q4_qtwoatom2_222_222_ideals_match",
+   "pass": true,
+   "detail": {
+    "permutation": [
+     0,
+     1
+    ],
+    "detail": [
+     {
+      "recovered": 0,
+      "dim": 3,
+      "joint_with_planted": [
+       3,
+       6
+      ],
+      "equals_planted": 0
+     },
+     {
+      "recovered": 1,
+      "dim": 3,
+      "joint_with_planted": [
+       6,
+       3
+      ],
+      "equals_planted": 1
+     }
+    ]
+   },
+   "t": 2589.6
+  },
+  {
+   "id": "Q5_qtwoatom2_222_222_kernel_two_primes",
+   "pass": true,
+   "detail": {
+    "verdicts": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 8,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 8,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    },
+    "weights_over_Q": [
+     "62208",
+     "82944"
+    ],
+    "planted_weights": [
+     62208,
+     82944
+    ]
+   },
+   "t": 2680.4
+  },
+  {
+   "id": "Q6_qtwoatom2_222_222_corrupted_rational_block",
+   "pass": true,
+   "detail": {
+    "A_B_equals_F_I_after_corruption": false
+   },
+   "t": 2681.6
+  },
+  {
+   "id": "Q7_qquartic_mf_over_Q",
+   "pass": true,
+   "detail": {
+    "rank": 6,
+    "identity": "A B = B A = F_1 I over Q",
+    "relift_reproduces_the_stored_block": true,
+    "relift_info": {
+     "raw_rank": 7,
+     "reduced_rank": 6,
+     "cancelled_units": 1,
+     "entry_degrees": [
+      2,
+      4
+     ],
+     "betti": [
+      1,
+      4,
+      6,
+      3
+     ],
+     "E_degrees": {
+      "E1": [
+       4,
+       4,
+       4,
+       6
+      ],
+      "E2": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "E3": [
+       10,
+       10,
+       10
+      ]
+     },
+     "primes_used": 6,
+     "primes_skipped": 0
+    },
+    "eisenbud": {
+     "raw_rank": 7,
+     "reduced_rank": 6,
+     "cancelled_units": 1,
+     "entry_degrees": [
+      2,
+      4
+     ],
+     "betti": [
+      1,
+      4,
+      6,
+      3
+     ],
+     "E_degrees": {
+      "E1": [
+       4,
+       4,
+       4,
+       6
+      ],
+      "E2": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "E3": [
+       10,
+       10,
+       10
+      ]
+     },
+     "primes_used": 6,
+     "primes_skipped": 0
+    },
+    "residual_generator_degrees": [
+     4,
+     4,
+     4,
+     6
+    ]
+   },
+   "t": 3045.4
+  },
+  {
+   "id": "Q8_qquartic_smooth",
+   "pass": true,
+   "detail": {
+    "smooth": {
+     "251": true,
+     "1009": true
+    },
+    "lambda": -1,
+    "max_abs_coefficient": {
+     "F1": 66,
+     "P_target": 26144965
+    }
+   },
+   "t": 3299.9
+  },
+  {
+   "id": "Q9_qquartic_kernel_two_primes",
+   "pass": true,
+   "detail": {
+    "verdicts": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 6,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 6,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    },
+    "target_is_integral_over_Z": true,
+    "rational_block_height_bits": 8
+   },
+   "t": 3383.2
+  },
+  {
+   "id": "Q10_qquartic_cubic_anchor_free",
+   "pass": true,
+   "detail": {
+    "annihilator_dims": [
+     0,
+     0,
+     0,
+     15,
+     90,
+     280
+    ],
+    "hessian_rank": 182
+   },
+   "t": 3384.9
+  }
+ ]
+}

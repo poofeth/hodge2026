@@ -1,0 +1,16 @@
+{
+  "reduction": {
+    "tests": 1215,
+    "nonflat_faults": 1094,
+    "max_length": 10
+  },
+  "top": {
+    "tests": 243,
+    "lower_power_faults": 81,
+    "source_nonzero": 130
+  },
+  "lifting": {
+    "tests": 98,
+    "missing_action_faults": 14
+  }
+}

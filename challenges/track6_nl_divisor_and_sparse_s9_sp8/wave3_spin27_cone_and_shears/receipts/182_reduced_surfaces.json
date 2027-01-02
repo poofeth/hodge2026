@@ -1,0 +1,22 @@
+{
+  "determinant": {
+    "examples": 174284,
+    "boundary_cohomology": [
+      1,
+      2,
+      1
+    ]
+  },
+  "curves": {
+    "tests": 216,
+    "wrong_rr_sign": 216
+  },
+  "normal": {
+    "tests": 1904,
+    "wrong_twist": 460,
+    "normal_ranks": [
+      14,
+      2
+    ]
+  }
+}

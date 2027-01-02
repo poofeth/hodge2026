@@ -1,0 +1,23 @@
+{
+  "contractions": {
+    "axes": 10,
+    "polarizations": 55,
+    "wrong_sign": 55
+  },
+  "planes": {
+    "tests": 64,
+    "smallest": "6",
+    "largest": "19958/1849"
+  },
+  "reflection": {
+    "dimension": 4,
+    "tests": 256,
+    "full": 36
+  },
+  "gap": {
+    "star_maximum": 2,
+    "star_joint_image": 8,
+    "shifted_cubes": 256,
+    "minimum_distance": 8
+  }
+}

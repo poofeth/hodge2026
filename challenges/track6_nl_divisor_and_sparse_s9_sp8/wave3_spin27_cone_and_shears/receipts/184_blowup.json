@@ -1,0 +1,21 @@
+{
+  "points": {
+    "examples": 4420,
+    "sharp": 60,
+    "missing_point": 1617,
+    "opposite_sign": 3600
+  },
+  "curves": {
+    "examples": 580,
+    "reversed_cube_faults": 580
+  },
+  "projection": {
+    "examples": 1000,
+    "det": 25,
+    "omitted_direction": 982
+  },
+  "application": {
+    "examples": 1452,
+    "weak_bound_faults": 49
+  }
+}

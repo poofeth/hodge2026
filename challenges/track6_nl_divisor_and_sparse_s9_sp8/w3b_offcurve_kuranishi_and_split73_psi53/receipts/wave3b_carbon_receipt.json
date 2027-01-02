@@ -1,0 +1,237 @@
+{
+  "thread": "w3b_t6_carbon_offcurve_kuranishi_and_split73_crosspair_psi53",
+  "status": "ALL_CHECKS_PASSED",
+  "runtime_seconds": 17.695,
+  "runtime_budget_seconds": 30.0,
+  "section_timings_seconds": {
+    "target_a1_a2_unified_cpp_kuranishi_and_order8_arcs": 9.586,
+    "target_a3_nonjoin_mf_realization": 6.621,
+    "target_b_split73_229_ranks4678_and_obstruction": 1.453
+  },
+  "target_a": {
+    "kuranishi_order6_sweep": {
+      "397": {
+        "rank_H0": 415,
+        "dim_K": 11,
+        "kernel_supports": [
+          1,
+          3,
+          18,
+          18,
+          43,
+          1,
+          4,
+          25,
+          4,
+          4,
+          289
+        ],
+        "c10_eq_0_queries_tested": 66,
+        "c10_eq_0_phi2_through_phi6_zero": 66,
+        "planted_fault_K10_phi4": [
+          0,
+          0,
+          0,
+          65,
+          0,
+          0,
+          0,
+          172,
+          0,
+          0,
+          387
+        ]
+      },
+      "433": {
+        "rank_H0": 415,
+        "dim_K": 11,
+        "kernel_supports": [
+          1,
+          3,
+          18,
+          18,
+          43,
+          1,
+          4,
+          25,
+          4,
+          4,
+          289
+        ],
+        "c10_eq_0_queries_tested": 66,
+        "c10_eq_0_phi2_through_phi6_zero": 66,
+        "planted_fault_K10_phi4": [
+          0,
+          0,
+          0,
+          293,
+          0,
+          0,
+          0,
+          82,
+          0,
+          0,
+          193
+        ]
+      }
+    },
+    "closed_form_subvarieties": {
+      "397": {
+        "max_order_verified": 8,
+        "4d_cross_triple_cubequad_violations": 0,
+        "3d_smooth_join_dickson_long_violations": 0,
+        "planted_fault_A1_drop_4t8t9_ord2_violations": 48,
+        "planted_fault_A2_drop_dickson_long_ord2_violations": 40
+      },
+      "433": {
+        "max_order_verified": 8,
+        "4d_cross_triple_cubequad_violations": 0,
+        "3d_smooth_join_dickson_long_violations": 0,
+        "planted_fault_A1_drop_4t8t9_ord2_violations": 48,
+        "planted_fault_A2_drop_dickson_long_ord2_violations": 40
+      }
+    },
+    "nonjoin_mf_realization": {
+      "397": {
+        "series_order_N_verified": 4,
+        "active_character_blocks": 75,
+        "gm_ivhs_violations": 0,
+        "planted_fault_A3_bad_pencil_ivhs_violations": 58,
+        "total_nonjoin_mf_blocks": 504,
+        "linear_system_equations": 3095,
+        "constant_weight_span_rank": 313,
+        "active_nonjoin_blocks_realizing_Gb": 207,
+        "active_breakdown_by_family": {
+          "NJ_P05_24": 58,
+          "NJ_P05_34": 52,
+          "NJ_P01_24": 29,
+          "NJ_P01_34": 20,
+          "NJ_P51_24": 24,
+          "NJ_P51_34": 12,
+          "NJ_CII05_24": 6,
+          "NJ_CII05_34": 6
+        },
+        "planted_fault_A4_weight_perturbation_mismatches": 596,
+        "finite_offcurve_split_fiber_t0_verified": 6
+      },
+      "433": {
+        "series_order_N_verified": 2,
+        "active_character_blocks": 75,
+        "gm_ivhs_violations": 0,
+        "planted_fault_A3_bad_pencil_ivhs_violations": 48,
+        "total_nonjoin_mf_blocks": 504,
+        "linear_system_equations": 1857,
+        "constant_weight_span_rank": 313,
+        "active_nonjoin_blocks_realizing_Gb": 207,
+        "active_breakdown_by_family": {
+          "NJ_P05_24": 58,
+          "NJ_P05_34": 52,
+          "NJ_P01_24": 29,
+          "NJ_P01_34": 20,
+          "NJ_P51_24": 24,
+          "NJ_P51_34": 12,
+          "NJ_CII05_24": 6,
+          "NJ_CII05_34": 6
+        },
+        "planted_fault_A4_weight_perturbation_mismatches": 372,
+        "finite_offcurve_split_fiber_t0_verified": 20
+      }
+    }
+  },
+  "target_b": {
+    "73": {
+      "psi": 26,
+      "zeta_12": 3,
+      "sqrt_19": 26,
+      "alpha_unit": 37,
+      "alpha_inv": 2,
+      "jacobian_generators_tested": 4752,
+      "jacobian_invariance_errors": 0,
+      "positive_calibration_lam_m2": 1,
+      "planted_fault_B1_corrupt_psi_jac_errors": 42,
+      "z19_quadric_f2_hessian_rank": 6,
+      "z19_homotopy_ideal_K6_dim": 340,
+      "gorenstein_annihilator_m_in_K6": true,
+      "x02_x12_x22_in_K6": false,
+      "planted_fault_B3_m2_dual_pairing": 1,
+      "ranks_verified": {
+        "rank_4_koszul_Z19": {
+          "factorization_ok": true,
+          "reduced_zero_const": true,
+          "nf_terms_mod_jac": 8,
+          "odd_orbit_012234_sum": 51,
+          "lam_53": 0
+        },
+        "rank_6_single_linkage_Z30": {
+          "factorization_ok": true,
+          "planted_fault_B2_caught": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        },
+        "rank_7_peskine_szpiro_linkage_Z78": {
+          "factorization_ok": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        },
+        "rank_8_reduced_coupled_extension": {
+          "factorization_ok": true,
+          "reduced_zero_const": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        }
+      },
+      "multipair_pullback_ambient_obstruction": {
+        "Pi_2_even_cubic4fold_56_forms_nz": 0,
+        "Pi_222_three_pairs_3_forms_nz": 0,
+        "Pi_pair_7alg_two_pairs_11_forms_nz": 0
+      }
+    },
+    "229": {
+      "psi": 78,
+      "zeta_12": 18,
+      "sqrt_19": 83,
+      "alpha_unit": 184,
+      "alpha_inv": 173,
+      "jacobian_generators_tested": 4752,
+      "jacobian_invariance_errors": 0,
+      "positive_calibration_lam_m2": 1,
+      "planted_fault_B1_corrupt_psi_jac_errors": 42,
+      "z19_quadric_f2_hessian_rank": 6,
+      "z19_homotopy_ideal_K6_dim": 340,
+      "gorenstein_annihilator_m_in_K6": true,
+      "x02_x12_x22_in_K6": false,
+      "planted_fault_B3_m2_dual_pairing": 1,
+      "ranks_verified": {
+        "rank_4_koszul_Z19": {
+          "factorization_ok": true,
+          "reduced_zero_const": true,
+          "nf_terms_mod_jac": 8,
+          "odd_orbit_012234_sum": 12,
+          "lam_53": 0
+        },
+        "rank_6_single_linkage_Z30": {
+          "factorization_ok": true,
+          "planted_fault_B2_caught": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        },
+        "rank_7_peskine_szpiro_linkage_Z78": {
+          "factorization_ok": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        },
+        "rank_8_reduced_coupled_extension": {
+          "factorization_ok": true,
+          "reduced_zero_const": true,
+          "nf_terms_mod_jac": 8,
+          "lam_53": 0
+        }
+      },
+      "multipair_pullback_ambient_obstruction": {
+        "Pi_2_even_cubic4fold_56_forms_nz": 0,
+        "Pi_222_three_pairs_3_forms_nz": 0,
+        "Pi_pair_7alg_two_pairs_11_forms_nz": 0
+      }
+    }
+  }
+}

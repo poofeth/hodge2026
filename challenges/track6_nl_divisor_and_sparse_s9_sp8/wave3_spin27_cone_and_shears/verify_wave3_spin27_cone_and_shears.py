@@ -307,6 +307,15 @@ SUITES = [
     "verify_173_elliptic_pair.py",
     "verify_174_central_energy.py",
     "verify_175_triples.py",
+    "verify_176_flat_locus.py",
+    "verify_177_full_minors.py",
+    "verify_178_polar_levels.py",
+    "verify_179_finite_ray.py",
+    "verify_180_jordan_layers.py",
+    "verify_181_levels.py",
+    "verify_182_reduced_surfaces.py",
+    "verify_183_punctured.py",
+    "verify_184_blowup.py",
 ]
 
 
@@ -692,6 +701,33 @@ def verify_receipt_invariants() -> None:
     r175 = load_json("175_triples.json")
     assert len(r175) >= 1
 
+    r176 = load_json("176_flat_locus.json")
+    assert len(r176) >= 1
+
+    r177 = load_json("177_full_minors.json")
+    assert len(r177) >= 1
+
+    r178 = load_json("178_polar_levels.json")
+    assert len(r178) >= 1
+
+    r179 = load_json("179_finite_ray.json")
+    assert len(r179) >= 1
+
+    r180 = load_json("180_jordan_layers.json")
+    assert len(r180) >= 1
+
+    r181 = load_json("181_levels.json")
+    assert len(r181) >= 1
+
+    r182 = load_json("182_reduced_surfaces.json")
+    assert len(r182) >= 1
+
+    r183 = load_json("183_punctured.json")
+    assert len(r183) >= 1
+
+    r184 = load_json("184_blowup.json")
+    assert len(r184) >= 1
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -718,7 +754,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_174_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_183_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0
