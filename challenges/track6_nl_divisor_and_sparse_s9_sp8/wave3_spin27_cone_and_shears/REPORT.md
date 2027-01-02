@@ -16,6 +16,10 @@ There are three different measurements of progress.
 
 For the [rank-five follow-up](STEERING_DIRECTIVE.md) Sections 16 through 18 give [a quantitative test](LINEAR_COST.md) and [a compatible integral tower](WHOLE_TOWER.md) on the entire intersections of the seven thickened branches. If the central maximal slope grows more slowly than the fourth root of \(\log h\) along a subsequence of the joined orders, the seven-variable ordinary class follows. For the new choice of tower this would recover the exact integral classes over every joined base after one fixed multiplier. It now suffices to use [rank two off any curve](OPEN_RATE.md). Unconditional boundedness or divergence for all lifts remains open.
 
+For a three-term monad with both outer lines nonsplit at opposite twists \(-p,p\), the square-root lower bound for the maximal slope is [sharp even on the whole fourfold](FIVE_SHARP.md) with the exact integral rank-five class. The monad product vanishes on the full joined base. The [regularity bound](QUADRATIC_REGULARITY.md) for all such representatives is quadratic in the maximal slope, also with sharp exponent.
+
+A broader test uses [the second-character defect](DEFECT_RETURN.md) of the middle term. It allows arbitrarily large individual slopes and an unbounded polar coefficient. On the fourfold, defect growing more slowly than \(\sqrt{\log h}\) at fixed rank would suffice. I have not obtained such a sequence.
+
 The first number measures a squared angle between averaged characters. It counts neither lifted dimensions nor a fraction of an algebraic class.
 
 ## 1. Exact inequalities
@@ -144,7 +148,7 @@ A [revised presentation](ONE_BUNDLE.md) starts directly with four distinct flat 
 \]
 [The extension argument](DEFECT.md) and [the arbitrary rank version](CUT_LEVELS.md) give an explicit bound beyond which all polar levels are individually exact and removable. This works for consecutive exponents, arbitrary flat twists, and even when the filtration is given only on the central fiber. The reduced monad has the same bundle on the entire joined scheme. The bound depends on the individual nonpolar blocks. A signed difference does not control those terms.
 
-For a pair of unknown input bundles the [cohomology argument](COHOMOLOGY_WINDOW.md) gives a bound that is independent of their ranks and slopes. In a monad with opposite copies of the same twist polynomial in the middle and last terms, the width is \(O((1+\mu_{\max}(V))^5)\). With separate positive Koszul scales \(a,c\) in \(1-(1-T^a)^5\) and \(1-(1-T^c)^5\), [the integral equations](TWO_SCALES.md) confine bounded outputs to finitely many affine lines of scales.
+For a pair of unknown input bundles the [cohomology argument](COHOMOLOGY_WINDOW.md) gives a bound that is independent of their ranks and slopes. In a monad with opposite copies of the same twist polynomial in the middle and last terms, the original fifth-power bound on the width improves to \(O((1+\mu_{\max}(V))^2)\) in Section 22. With separate positive Koszul scales \(a,c\) in \(1-(1-T^a)^5\) and \(1-(1-T^c)^5\), [the integral equations](TWO_SCALES.md) confine bounded outputs to finitely many affine lines of scales.
 
 For **unequal scales**, degree-zero inputs of equal rank up to 17, and nonnegative minimum slopes after the first twists, [the continuous slope bound](SCALE_BOUND.md) gives \(\mu_{\max}(V)>\max(a,c)\). This excludes every exceptional ratio under these hypotheses. [Checks 165](receipts/165_window.json), [166](receipts/166_scales.json) and [167](receipts/167_scale_bound.json) test the index, integral calculations and 13 exact certificates. Rank is relevant to the last proof. Lists of rank 1,608 at ratio \(1/2\) satisfy all its slope inequalities. No maps realizing these lists are claimed.
 
@@ -436,7 +440,79 @@ For a positive result it suffices to find **any** rank-two bundles off curves at
 
 There is a [finite version](FINITE_IMAGE.md). From one length \(h\) bundle off a curve, one recovers a flat perfect extension off finitely many points at length at least \(\lceil h/(L+1)\rceil\), with \(L=O((1+M)^4)\) in the maximal slope \(M\). The extra codimension restores the ambient two-form class and gives [the same fourth-power test](OPEN_RATE.md) as in Section 16. [Checks 259](receipts/259_open_return.json), [260](receipts/260_open_two.json), [261](receipts/261_open_square.json), [262](receipts/262_finite_image.json) and [263](receipts/263_open_rate.json) cover the images, Chern classes, local square, interval length and order estimate.
 
-## 19. Reproduction and limits of the checks
+## 19. When the large twist can disappear
+
+The nonreduced curve question has two different answers. In the rank-two construction of Section 18 [the line persists for every Cartier divisor on the same smooth surface](ROW_RESCUE.md), including nonreduced ones. For [arbitrary strictly increasing two-term presentations](TWO_GAPS.md) with the stated centered blocks the second character forces a unique positive top line. In contrast, [a three-term monad with product zero on the whole base](DOUBLE_CURVE.md) removes a positive line of arbitrary degree \(p\) via an actual deformation off a curve. Its central singular scheme on a new surface is \(C_0+2T\). Away from the special parameter the slope returns to \(4a\), which still depends on the period order. [Checks 264](receipts/264_row_rescue.json), [265](receipts/265_two_gaps.json) and [266](receipts/266_double_curve.json) cover both answers.
+
+With nonsplit outer lines at opposite levels \(-p,p\), [a simultaneous estimate](OPPOSITE.md) over a six-dimensional branch gives
+\[
+ \liminf_{p\to\infty}\frac{\mu_{\max,\theta}}{\sqrt p}
+             \ge \sqrt{2}\ \text{in rank two},\qquad
+             \ge 1/\sqrt{5}\ \text{in rank five}.
+\]
+[Examples with the primitive class](SHARP_OPPOSITE.md) attain the rank-two constant and the finite inequality with the middle slope defect included. They are bundles off a relative curve. [Checks 267](receipts/267_opposite.json) and [268](receipts/268_sharp_opposite.json) verify the two losses, the alternating product and the sharp slopes.
+
+For the full rank-five character there is [a linear bound](OUTSIDE_GAP.md) when both outer terms are polar sums and the middle has descending blocks with characters \((r_i+b_iZ)e^{u_i\theta}\) and \(\sum b_i u_i^2\ge0\). If \(P\) is the least nonzero absolute outer twist, a maximal slope below \(P/4\) forces exactness at **every** nonzero level on the center. The proof uses the convex function \((t^4-P^2t^2)_+\). Even with many small twists [one nonsplit high inclusion](OUTSIDE_COST.md) costs order \(p^3\) in the fourth moment and hence at least order \(p^{3/4}\) in maximal slope under the same sign. [Checks 269](receipts/269_outside_gap.json) and [270](receipts/270_outside_cost.json) include signed and split controls. No unconditional conclusion about all rank-five representatives follows from these block conditions.
+
+## 20. Signed support and one equation
+
+The [fixed surfaces](FIXED_SUPPORT.md) give compatible supported classes. There is a quantitative sufficient test on a single generic period line, even when the ranks and number of terms in their representatives vary. For any perfect complex supported in codimension at least two with central second character \(\alpha Z+\beta\theta^2,\ \alpha\ne0\), let \(D\) be the sum of the lengths of the **derived central** cohomology modules at the generic surface points multiplied by the degrees of the surfaces. Count both parities positively. On the fourfold,
+\[
+         \boxed{\qquad\log h>C(1+D)^2
+                          \quad\Longrightarrow\quad
+                         \text{the ordinary class criterion}.\qquad}
+\]
+Thus if no ordinary class exists, even on the fixed set of surfaces with prescribed signed multiplicities the total lengths must grow at least as \(\sqrt{\log h/C}-1\). The argument uses a [shorter interval of the period jet](SHORT_TRACE.md) to represent signed multiplication traces by two commuting actions. It then [varies the projection](SIGNED_COST.md) through degree two to recover all components of the two-form near a smooth test surface.
+
+There is a stronger condition with **no length bound**. On the generic surface of a generic linear projection to a plane, let \(s\) be the signed trace of multiplication for the restricted complex. If some section \(r\) of degree \(b\) on this surface is nonzero centrally and \(s(rg)=0\) for every affine polynomial \(g\) in a frame, then [the same conclusion](FIBER_RELATION.md) holds for \(\log h>C(1+b)^4\). This uses the full order. The coefficients of \(r\) may be rational functions of arbitrary degree in the plane point and projection parameters. Equality of ordinary K-classes on the generic surface alone does not identify the traces.
+
+For a **global** section there are three useful tests.
+
+* [Local homotopies](CARTIER_COST.md) suffice with no rank factor. [Annihilation of cohomology](HALF_JET.md) on the derived restriction to half length suffices on surface supports. [The last layer](LAST_LAYER.md) shows why the same deduction at full length would fail.
+* [Six projections](LOCAL_RESIDUE.md) detect all two-form coefficients at the generic surface points. [Three suffice](FEWER_PLANES.md) for a generically smooth equation with the stated independence along its normal.
+* [A single fixed projection](VERTICAL_POLE.md) suffices when the equation is a smooth fiber parameter along the support apart from finitely many points. [Weighted singularities](WEIGHTED_POLE.md) are also allowed with the stated conditions on the whole jet. These results use closedness and a one-form correction. An arbitrary omitted curve can obstruct the extension of that correction.
+
+[Checks 271](receipts/271_cartier_cost.json), [272](receipts/272_half_jet.json), [273](receipts/273_last_layer.json) and [274](receipts/274_local_residue.json) test the local calculation. [Checks 275](receipts/275_short_trace.json), [276](receipts/276_signed_cost.json) and [277](receipts/277_fiber_relation.json) test the two quantitative bounds. [Checks 278](receipts/278_vertical_pole.json), [279](receipts/279_fewer_planes.json) and [280](receipts/280_weighted_pole.json) cover the fixed projections. No bounded relation is known here for the compatible tower.
+
+## 21. Sharp growth with both ends nonsplit
+
+For every joined order \(h\) there are three-term monads on the **whole fourfold** representing the exact integral class \(5+y_h|_X\), and likewise on the thicker union for the chosen \(\xi_h\). In units of one fixed very ample line \(L=\Theta^e\), for all sufficiently large \(p\) divisible by 16 at this order, the outer lines are \(L^{-p},L^p\), both ends are nonsplit, and
+\[
+                       c\sqrt p\le M\le C\sqrt p .
+\]
+Here \(M\) is the central maximal slope and the constants are independent of \(h,p\). This establishes sharpness of the exponent in Section 19. Section 23 increases the lower constant in rank five, leaving the optimum open. It also shows the importance of the sign condition for the stronger fourth-moment estimate there.
+
+[The four-moment argument](MOMENT_COST.md) realizes an arbitrary rank-zero polar correction at rank five. The generating twist needed depends on the first four signed moments and the input bundle. Large individual twists can cancel. In [the new monad](FIVE_SHARP.md) a null correlation bundle on a divisor of degree 2048 cancels a cubic term in the fourth moment. A matrix with four rows and five signed cofactors then gives the product zero identically over the full base. The cohomology \(W\) lies between \(U(-1)\) and \(U(1)\) for a modified rank-five bundle \(U\) with all slopes \(O(\sqrt p)\). The construction starts from a representative at order \(h\), which affects the threshold on \(p\).
+
+For fixed input and growing \(p\) one has [an explicit cohomology profile](FIVE_PROFILE.md). In particular \(h^2(W)\sim L^4 p^3/3\), and \(H^2(W(-p/16))\ne0\). The sixth power of the maximal slope in [the general dimension bound](SIXTH_COST.md) is therefore sharp. [Checks 281](receipts/281_moment_cost.json), [282](receipts/282_five_sharp.json), [283](receipts/283_cofactor_monad.json), [284](receipts/284_five_profile.json) and [285](receipts/285_sixth_cost.json) test the correction, divisor, monad, profile and bound.
+
+## 22. A sharp quadratic bound on generation and cohomology
+
+At fixed rank and first two Chern classes on a fixed smooth polarized complex projective variety, [regularity is at most \(C(1+M)^2\)](QUADRATIC_REGULARITY.md). Here \(M\) bounds the maximal slope from above, \(M\ge0\). This gives generation on any full local base where the bundle is already given. It works in dimensions four and sixteen. The preceding monads show that the exponent for regularity is sharp on the fourfold. They can be made from an input of maximal slope \(M_h\) for every multiple of 16 above \(C'(1+M_h)^4\).
+
+In a finite projection to projective space the key point is to [bound splitting on a conic through any prescribed point](CONIC_SLOPE.md). A [ruled surface swept out by conics](CONIC_NEF.md) then bounds quotient degrees on **all** curves. It uses the smooth case of [an elementary modification](FRACTIONAL_CURVE.md). An earlier [three-dimensional estimate](THREE_SPACE_NEF.md) using [point multiplicities](PLANE_POINTS.md) already gives the [sharp quadratic cutoff for middle cohomology](QUADRATIC_WINDOW.md). In particular the width of a shared twist polynomial in Section 6 is at most \(O((1+M)^2)\). [Checks 286](receipts/286_fractional_curve.json), [287](receipts/287_plane_points.json), [288](receipts/288_three_space_nef.json), [289](receipts/289_quadratic_window.json), [290](receipts/290_conic_slope.json), [291](receipts/291_conic_nef.json) and [292](receipts/292_quadratic_regularity.json) cover the estimates and the projection degrees.
+
+## 23. What the second-character defect measures
+
+For a central bundle \(E\) of fixed rank in polar units \(H\), write \(\lambda_i\) for its slopes with rank multiplicities and
+\[
+              D(E)=\frac12\sum\lambda_i^2-
+                      \frac{\operatorname{ch}_2(E) H^{d-2}}{H^d}.
+\]
+Two consequences follow from [a plane cohomology estimate](PLANE_DEFECT.md).
+
+* In the opposite-end monad of Section 19 on the **whole** fourfold, the earlier limiting lower bound \(M^2/p\ge1/5\) in principal units is [strictly improvable](STRICT_FIVE.md). Near that value, Riemann-Roch requires order \(p^3\) in second cohomology of the middle term, while the plane estimate would allow only \(o(p^3)\). The explicit numerical increment is very small. This step uses the full character.
+* For a fixed-rank bundle \(G\) on a fourfold period jet with central fiber \(E\), suppose \(2\operatorname{rk}(E)\operatorname{ch}_2(E)-c_1(E)^2=\alpha Z+\beta\theta^2\) with \(\alpha\ne0\). Neither coefficient needs a bound. Even allowing arbitrarily large individual slopes, [the ordinary class criterion follows](DEFECT_RETURN.md) if
+\[
+                              \log h>C(1+D(E))^2 .
+\]
+This applies to the middle of any fixed-rank monad with polar outer lines and the prescribed output. The [column count](ORDERED_COLUMNS.md) takes different twists at the different slope levels. Their **signed sum** controls [the pole degree](MIXED_FRAME.md). This avoids a bound on the largest absolute twist.
+
+The defect can be measured up to constants by first cohomology on a general surface at [at most one twist per group of nearby slopes](FEW_TWISTS.md). For the prescribed rank-five output a bound at just [two fixed consecutive twists](TWO_TWISTS.md) suffices. A single twist can miss growing slopes on the surface alone. The latter examples are not known to come from fourfold lifts.
+
+[Checks 293](receipts/293_plane_defect.json), [294](receipts/294_strict_five.json), [295](receipts/295_mixed_frame.json), [296](receipts/296_ordered_columns.json), [297](receipts/297_defect_return.json), [298](receipts/298_few_twists.json) and [299](receipts/299_two_twists.json) cover these calculations.
+
+## 24. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

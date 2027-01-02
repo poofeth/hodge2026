@@ -1,0 +1,20 @@
+{
+  "planes": [
+    {
+      "d": 4,
+      "pencil": 102,
+      "unknown_missed": 1,
+      "one_dropped": 306
+    },
+    {
+      "d": 16,
+      "pencil": 102,
+      "unknown_missed": 1,
+      "one_dropped": 1530
+    }
+  ],
+  "orders": {
+    "trials": 465,
+    "late_step_zero": 465
+  }
+}

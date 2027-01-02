@@ -1,0 +1,10 @@
+{
+  "twists": {
+    "tests": 64,
+    "wrong_dual": 64
+  },
+  "deletion": {
+    "trials": 23,
+    "one_more_condition": 23
+  }
+}

@@ -282,3 +282,24 @@ On the flag side a jump by two dimensions is an Ext in degree two in the unshift
 * [The Jacobian surface](JACOBIAN_SURFACE.md) gives a linear degree bound even for determinants with arbitrary singular curves.
 * [The open return](OPEN_RETURN.md) allows arbitrary omitted sets of codimension three. [Rank two](OPEN_TWO.md) suffices and exists at every finite order. The constructed positive line [survives deformations on the open](OPEN_SQUARE.md) for the reduced three-entry chart.
 * [A finite extension interval](FINITE_IMAGE.md) loses a factor at most polynomial in maximal slope. [The resulting rate](OPEN_RATE.md) is the same as on the entire fourfold.
+
+## Opposite twists, checks 264 through 270
+
+* [A reduced surface](ROW_RESCUE.md) handles the arbitrary singular curve in the original row construction. [Two gaps](TWO_GAPS.md) force a positive row numerically. [Doubling a new curve](DOUBLE_CURVE.md) gives actual loss of a positive row in another presentation.
+* [Two nonsplit ends](OPPOSITE.md) give a square-root bound with [sharp rank-two examples](SHARP_OPPOSITE.md). [The fourth moment](OUTSIDE_GAP.md) gives a linear rank-five bound for the stated blocks. [A single high extension](OUTSIDE_COST.md) still has cubic cost in the fourth moment with arbitrary other outer twists.
+
+## Signed supports and projections, checks 271 through 280
+
+* [A local contraction](CARTIER_COST.md) and [cohomology after restriction](HALF_JET.md) give sufficient pole bounds independent of amplitude. [The long complex](LAST_LAYER.md) distinguishes the cohomology of the actual order from that of a shorter derived restriction.
+* [Signed residues](LOCAL_RESIDUE.md), [shorter traces](SHORT_TRACE.md) and [projection variations](SIGNED_COST.md) give a square-root logarithmic test on the fourfold. [One relation](FIBER_RELATION.md) over the rational function field suffices at the full order.
+* [One fixed projection](VERTICAL_POLE.md) allows an isolated bad locus. [Three projections](FEWER_PLANES.md) allow arbitrary bad curves with a generic independence condition. [The weighted test](WEIGHTED_POLE.md) allows one projection across some singular curves.
+
+## Sharp exponents in rank five, checks 281 through 292
+
+* [Four signed moments](MOMENT_COST.md) and a [divisor and cofactor monad](FIVE_SHARP.md) attain the square-root exponent on the whole fourfold. The [cohomology profile](FIVE_PROFILE.md) attains the [sixth-power dimension bound](SIXTH_COST.md).
+* [Fractional modifications](FRACTIONAL_CURVE.md) and [point bounds](PLANE_POINTS.md) imply [quadratic nef twists on three-space](THREE_SPACE_NEF.md). These give [a sharp middle cutoff](QUADRATIC_WINDOW.md). [Conics through a point](CONIC_SLOPE.md) and [a ruled surface](CONIC_NEF.md) give [quadratic regularity in all dimensions](QUADRATIC_REGULARITY.md).
+
+## Allowing large slope gaps, checks 293 through 299
+
+* [The plane index](PLANE_DEFECT.md) gives [strictness of the second-character constant](STRICT_FIVE.md).
+* [The signed pole](MIXED_FRAME.md) and [ordered sections](ORDERED_COLUMNS.md) give [a sufficient test on the defect alone](DEFECT_RETURN.md). [A few moving twists](FEW_TWISTS.md) measure the defect. [Two fixed twists](TWO_TWISTS.md) suffice for prescribed rank five.

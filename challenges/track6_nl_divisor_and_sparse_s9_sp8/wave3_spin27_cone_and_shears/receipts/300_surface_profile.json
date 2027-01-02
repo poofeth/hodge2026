@@ -1,0 +1,10 @@
+{
+  "shift": {
+    "tests": 22825,
+    "nonzero_mean": 5754
+  },
+  "constants": {
+    "tests": 144,
+    "premature_cutoff": 144
+  }
+}

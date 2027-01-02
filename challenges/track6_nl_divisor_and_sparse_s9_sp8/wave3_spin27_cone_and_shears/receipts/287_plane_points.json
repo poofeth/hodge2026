@@ -1,0 +1,11 @@
+{
+  "minors": {
+    "tests": 791,
+    "no_power_faults": 784
+  },
+  "slopes": {
+    "tests": 1440,
+    "negative": 720,
+    "ignored_degree": 308
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "length": {
+    "product_tests": 67524,
+    "oversteps": 71
+  },
+  "matrix": {
+    "tests": 1220,
+    "wrong_basis": 1216
+  },
+  "diagonal": {
+    "ranks": [
+      1,
+      2,
+      1
+    ],
+    "annihilator": [
+      2,
+      4,
+      6
+    ]
+  }
+}

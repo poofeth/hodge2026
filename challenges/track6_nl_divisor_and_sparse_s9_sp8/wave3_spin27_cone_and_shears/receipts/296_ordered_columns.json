@@ -1,0 +1,11 @@
+{
+  "widths": {
+    "cases": 128,
+    "unsigned": 128,
+    "coarse_bound_fails": 704
+  },
+  "greedy": {
+    "trials": 400,
+    "arbitrary_first_fails": 318
+  }
+}

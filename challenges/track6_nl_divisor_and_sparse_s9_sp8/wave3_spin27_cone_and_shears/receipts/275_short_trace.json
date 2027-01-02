@@ -1,0 +1,18 @@
+{
+  "gap": {
+    "trials": 70777,
+    "one_fewer_interval": 30
+  },
+  "paths": {
+    "paths": 37323,
+    "unconstrained_faults": 12870
+  },
+  "smith": {
+    "tests": 196729,
+    "last_length_faults": 121575
+  },
+  "slots": {
+    "tests": 20,
+    "wrong_moment": 20
+  }
+}

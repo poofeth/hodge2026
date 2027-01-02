@@ -1,0 +1,15 @@
+{
+  "cover": {
+    "crossings": 1026,
+    "wrong_self_intersection": 972
+  },
+  "curve": {
+    "tests": 3003,
+    "node_equality": 7,
+    "missing_two": 3002
+  },
+  "plane": {
+    "tests": 3430,
+    "unscaled_faults": 1697
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "connection": {
+    "trials": 117,
+    "nonsquare_zero": 8,
+    "ordinary_trace_faults": 343,
+    "order_faults": 468
+  },
+  "pole": {
+    "tests": 5,
+    "rows": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        3,
+        3
+      ]
+    ],
+    "unproved_smaller_bound": 3
+  }
+}

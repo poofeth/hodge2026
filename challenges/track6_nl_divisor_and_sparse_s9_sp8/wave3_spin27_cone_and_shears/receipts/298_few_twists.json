@@ -1,0 +1,14 @@
+{
+  "groups": {
+    "groups": 4875,
+    "one_group_fails": 1152
+  },
+  "index": {
+    "cases": 72,
+    "dropped_linear": 54
+  },
+  "exact": {
+    "positive": 36,
+    "uncut": 756
+  }
+}

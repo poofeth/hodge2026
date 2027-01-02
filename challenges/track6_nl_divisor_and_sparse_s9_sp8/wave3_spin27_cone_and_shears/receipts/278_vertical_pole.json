@@ -1,0 +1,42 @@
+{
+  "regular": {
+    "tests": 288,
+    "shortened_poles": 2014,
+    "omitted_correction": 210
+  },
+  "monic": {
+    "pivots": 6156,
+    "allow_polynomial_fault": 144
+  },
+  "curves": [
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      4,
+      3,
+      2
+    ],
+    [
+      11,
+      10,
+      2
+    ],
+    [
+      26,
+      25,
+      2
+    ],
+    [
+      83,
+      82,
+      2
+    ]
+  ],
+  "scales": {
+    "cases": 14,
+    "unbounded_degree": 12
+  }
+}

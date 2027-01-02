@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "tests": 2281,
+    "equalities": 180,
+    "short_levels": 2079,
+    "fourth_omission": 23
+  },
+  "faults": {
+    "signed_weight": -3750,
+    "deficit": 72000,
+    "positive_loss": 20,
+    "endpoint": 13,
+    "nonexact_top_rank": 1
+  }
+}

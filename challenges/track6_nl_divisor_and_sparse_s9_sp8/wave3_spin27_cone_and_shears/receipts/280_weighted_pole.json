@@ -1,0 +1,14 @@
+{
+  "cartan": {
+    "one_forms": 6050,
+    "drop_d": 6050
+  },
+  "extension": {
+    "tests": 31944,
+    "smoothing_defects": 31944
+  },
+  "powers": {
+    "tests": 499,
+    "unprotected_derivatives": 39
+  }
+}

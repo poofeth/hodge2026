@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "small": 75,
+    "large": 400,
+    "unscaled_large": 158
+  },
+  "exceptional": {
+    "tested": 710,
+    "sign_reversal": 704
+  },
+  "shifts": [
+    2040,
+    2040
+  ]
+}

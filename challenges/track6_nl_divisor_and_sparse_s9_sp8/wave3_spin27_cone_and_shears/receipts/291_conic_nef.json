@@ -1,0 +1,15 @@
+{
+  "geometry": {
+    "tests": 1620,
+    "missing_square": 108
+  },
+  "scales": {
+    "tests": 80632,
+    "excluded": 5096,
+    "omitted_s": 8768
+  },
+  "bound": {
+    "tests": 280,
+    "missing_half": 24
+  }
+}

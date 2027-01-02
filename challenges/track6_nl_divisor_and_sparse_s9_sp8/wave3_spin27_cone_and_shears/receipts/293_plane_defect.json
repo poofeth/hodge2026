@@ -1,0 +1,14 @@
+{
+  "flag": {
+    "cases": 303,
+    "shifted_top": 144
+  },
+  "polynomial": {
+    "cases": 90,
+    "missed_canonical": 60
+  },
+  "gaps": {
+    "cases": 3905,
+    "ignoring_gap": 1874
+  }
+}

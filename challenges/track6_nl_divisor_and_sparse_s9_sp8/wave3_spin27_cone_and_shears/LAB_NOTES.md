@@ -1,6 +1,6 @@
 # Current checkpoint
 
-Updated 2027-01-02 09:20 UTC. [The report](REPORT.md) answers the trace-bound alternative. [The history](HISTORY.md) indexes the detailed proofs and controls through check 263.
+Updated 2027-01-02 11:17 UTC. [The report](REPORT.md) answers the trace-bound alternative. [The history](HISTORY.md) indexes the detailed proofs and controls through check 299.
 
 ## Objective and result
 
@@ -21,7 +21,11 @@ Reach \((2,-7,21,0)\) or prove the exact convex trace bound and test the two esc
 * [The point cost](POINT_THRESHOLD.md) and [the normal section count](NORMAL_RANK.md) give [linear sufficient normal thickness](LINEAR_COST.md) at fixed rank. The same proof on an original joined jet suffices if \(\log h>C(1+M)^4\). This gives conditional divergence with a rate if there is no ordinary class.
 * [Five columns](CORANK_CURVE.md) of arbitrary signs give a slope bound depending only on determinant degree for [any singular locus of dimension at most one](JACOBIAN_SURFACE.md).
 * [Rank two off a curve](OPEN_TWO.md) suffices with bounded maximal slope. [The positive row](OPEN_SQUARE.md) survives in the actual deformations of the constructed examples. [Flat extension after losing some orders](FINITE_IMAGE.md) gives [the same quantitative test](OPEN_RATE.md) for arbitrary bundles off arbitrary curves.
+* [Arbitrary singular curves](ROW_RESCUE.md) preserve the original positive row. [A different double curve](DOUBLE_CURVE.md) allows it to disappear, returning to the old slope. [The square-root bound](OPPOSITE.md) is [sharp in rank two](SHARP_OPPOSITE.md). [The fourth moment](OUTSIDE_GAP.md) forces linear growth in the least outside degree for the stated rank-five monads unless all high levels cancel.
+* [Signed generic lengths](SIGNED_COST.md) growing more slowly than \(\sqrt{\log h}\) on the fourfold suffice. [One trace relation](FIBER_RELATION.md) on a generic surface can have unbounded coefficient denominators. [One fixed projection](WEIGHTED_POLE.md) works for global equations with the stated singularities.
+* [The opposite-end exponent is sharp](FIVE_SHARP.md) on the whole fourfold for the prescribed classes. The [cohomology profile](FIVE_PROFILE.md) attains the sixth power in maximal slope. [Quadratic regularity](QUADRATIC_REGULARITY.md) extends the sharp middle cutoff to all positive cohomology.
+* [The earlier constant is unattainable](STRICT_FIVE.md) on complete fourfolds in rank five. [Ordered sections](ORDERED_COLUMNS.md) give the [defect criterion](DEFECT_RETURN.md) at fixed rank without any bound on individual slopes. [Two fixed twists](TWO_TWISTS.md) suffice for the prescribed output.
 
 ## Next question
 
-The known joined presentation has a large positive line. Test whether nonreduced singular curves allow rank-two deformations that remove the large positive line. There is no proof of divergence for all joined rank-five lifts.
+Can the total defect be reduced by changing the polar part or canceling the unbounded surface cohomology in a three-term monad? The known constructions still depend on the starting slope. There is no proof of boundedness or divergence for all joined rank-five lifts.

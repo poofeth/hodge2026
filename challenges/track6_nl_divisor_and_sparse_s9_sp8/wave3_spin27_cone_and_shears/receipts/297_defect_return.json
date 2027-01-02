@@ -1,0 +1,14 @@
+{
+  "gap": {
+    "tests": 36,
+    "reversed_refinement": 36
+  },
+  "tensor": {
+    "tests": 432,
+    "missed_square": 393
+  },
+  "rate": {
+    "tests": 10,
+    "lower_power": 10
+  }
+}
