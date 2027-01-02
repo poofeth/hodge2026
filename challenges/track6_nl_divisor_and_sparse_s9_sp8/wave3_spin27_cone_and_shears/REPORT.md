@@ -75,7 +75,7 @@ There is a separate [six-dimensional family with the exact target](SIX.md). It u
 
 The [positive flag law](FLAGS.md) solves every traced return at all nine levels. The [matrix construction](ARROWS.md) also meets the diagonal equations and has irreducible coefficients. Mixed products are a separate condition. The obstruction below uses them and is specific to the indicated graph.
 
-For the 86 orbits of [Wave 2r](../../../docs/WAVE2R_K24_86ORBIT_WITNESS_BRANCHES_BOUNDARY_AND_MUKAI_L4_CLOSURE.md), merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
+For the 86 orbits of `Wave 2r`, merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
 
 The [exact graph check](receipts/103_turns.json) finds 321,025 such classes in 962,304 edges on 668,036 vertices. Only one touches more than eight vertices. It has 6,020 vertices and 23,808 edges. See the [matrix proof](TURNS.md).
 
@@ -163,6 +163,28 @@ There is a further sufficient condition which permits a divisor of **arbitrarily
 * If five sections of a fixed twist of \(G\) span off codimension at least two, it suffices for the quotient to be a flat twist of \(H^{q-u}|_Y\), with \(u-q\to\infty\). [The modification proof](SMALL_DIVISOR.md) recovers a bounded rank-five bundle from a map even if the divisor quotient fails to lift separately. [Check 150](receipts/150_divisor_lift.json) includes the dual signs. The exact integral correction uses [the equations for the split sheaf](SPLIT_SHEAF.md) and [the scaling identity in dimension three](CROSSING.md). [Check 149](receipts/149_split.json) tests the 136 mixed quadratic equations, and [check 148](receipts/148_crossing.json) tests the degree limit on the scaling identity.
 
 In these two criteria take the very ample unit \(H\) sufficiently high as specified in the proofs. The conditions concern the central bundle and require neither the chosen sections nor the modification to be supplied on the joined scheme. The resulting bounded representative is on that whole scheme. The converse constructions use a given bounded bundle. They have not provided the required representatives at nonzero primitive coefficient.
+
+### Rank loss on curves and several changes
+
+[The fourth moment](TWO_BLOCKS.md) forces at least two separated square blocks in the stated two-term presentations. For the interleaved examples the sections lose **at least two ranks along a curve**. This rules out a single line quotient with kernel generated off a finite set. If a proposed square map instead has finite corank-two scheme, [the length test](LENGTH.md) forces a line quotient below length \(2q+2\), or below \((q+1)(q+2)\) with only isolated singularities of its determinant. [Check 153](receipts/153_two_blocks.json) tests the square blocks and [check 154](receipts/154_length.json) tests the length calculation.
+
+The first extension of the arbitrary line criterion uses three sections. The fixed twist of the kernel can lose rank on a curve if its evaluation has rank at least three except at finitely many points and at least one everywhere. The [incidence of relations among three sections](INCIDENCE_SURFACE.md) gives a surface. Its intersection with a rank-one Hermitian projector excludes the negative fourth coefficient without needing fourth Chern effectivity. Common zeros have a separate multiplicity test. [Check 158](receipts/158_incidence_surface.json) includes examples where the index inequality using the polarization alone misses the obstruction.
+
+The [strongest version](CURVE_ESCAPE.md) permits **arbitrary rank loss along an arbitrary curve**, including common zeros of all sections there. Two third Chern inequalities survive. Testing them against sixteen projectors leaves only a possible large negative eigenvalue. [Changing the polarization](MIXED_SLOPES.md) then forces a quotient whose Euler characteristic grows faster than [the residual surface bound](RESIDUAL.md). Thus the arbitrary quotient line criterion still recovers the exact integral class. [Checks 159](receipts/159_residual.json), [160](receipts/160_mixed_slopes.json) and [161](receipts/161_curve_escape.json) test the estimates and the directional equations. For surfaces one needs some further information.
+
+### When generation also fails on a surface
+
+Suppose the evaluation minors have no common divisor and cut out a generically reduced surface \(S\) of bounded degree. Behavior in codimension three and four is unrestricted. Use \(H=e\theta,\ e>12t\). [The correction from the surface ideal](SURFACE_DEFECT.md) gives exact recovery in each of the following cases.
+
+* The quotient line is polar up to a flat twist, with no prescribed exponent.
+* The line is arbitrary and \(104\deg_H S < q(q-12t/e)\int_X H^4\). In particular any bounded degree works for \(q\to\infty\).
+* The line is arbitrary, the divisor is smooth, every union of components of \(S\) is Cohen-Macaulay, and the fourfold comes from very general cuts with \(t\ge4\). There is no numerical threshold on the bounded degree in this case.
+
+The proof uses [a linear Euler bound](GENERATED_EULER.md) without assumptions on the singularities of a generated quotient. In the last case [lifting the normalized rank-one sheaf](INSIDE_DIVISOR.md) separates a moving surface from components inside the divisor. Their combined third character has opposite bounds. [Checks 162](receipts/162_generated.json), [163](receipts/163_defect.json) and [164](receipts/164_inside.json) test the estimates and both torsion cases. A surface of unbounded degree remains outside this argument.
+
+### Several changes
+
+For the specified negative lines one can use [a whole chain of changes](MULTIPLE.md) at increasing exponents. A fixed twist must span off codimension two before the chain begins. A bounded rank-five bundle with the required central character then lifts with the final rank-four bundle. For boundedly many changes the **exact integral class** is recovered as well. [The comparison of complexes](FILTRATION.md) identifies the surviving terms of a separated monad in this case. A pair at the same twist can have zero signed rank and a nonzero extension class. [The transform argument](TRANSFORM_TWISTS.md) corrects the whole pair even when its two cohomology lines do not lift separately. [Checks 155](receipts/155_filtration.json), [156](receipts/156_transform_twists.json) and [157](receipts/157_multiple.json) cover the alternating ranks, integral polynomial identities and class signs.
 
 ## 9. Reproduction and limits of the checks
 

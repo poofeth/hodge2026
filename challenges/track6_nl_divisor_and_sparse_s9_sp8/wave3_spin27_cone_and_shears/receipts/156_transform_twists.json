@@ -1,0 +1,317 @@
+{
+  "interpolation": [
+    {
+      "u": "-17",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 5,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-16",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-15",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-14",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-13",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-12",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-11",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-10",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-9",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-8",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-7",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-6",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-5",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-4",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 2,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-3",
+      "pairs": 35,
+      "collected": 22,
+      "exponent_digits": 2,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-2",
+      "pairs": 35,
+      "collected": 18,
+      "exponent_digits": 1,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-1",
+      "pairs": 19,
+      "collected": 10,
+      "exponent_digits": 1,
+      "dimension_five_error": true
+    },
+    {
+      "u": "0",
+      "pairs": 1,
+      "collected": 1,
+      "exponent_digits": 1,
+      "dimension_five_error": false
+    },
+    {
+      "u": "1",
+      "pairs": 3,
+      "collected": 1,
+      "exponent_digits": 1,
+      "dimension_five_error": false
+    },
+    {
+      "u": "2",
+      "pairs": 19,
+      "collected": 1,
+      "exponent_digits": 1,
+      "dimension_five_error": false
+    },
+    {
+      "u": "3",
+      "pairs": 35,
+      "collected": 19,
+      "exponent_digits": 1,
+      "dimension_five_error": true
+    },
+    {
+      "u": "4",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 2,
+      "dimension_five_error": true
+    },
+    {
+      "u": "5",
+      "pairs": 35,
+      "collected": 21,
+      "exponent_digits": 2,
+      "dimension_five_error": true
+    },
+    {
+      "u": "6",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "7",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "8",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "9",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 3,
+      "dimension_five_error": true
+    },
+    {
+      "u": "10",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "11",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "12",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "13",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "14",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "15",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "16",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "17",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 4,
+      "dimension_five_error": true
+    },
+    {
+      "u": "18",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 5,
+      "dimension_five_error": true
+    },
+    {
+      "u": "10000",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 16,
+      "dimension_five_error": true
+    },
+    {
+      "u": "-10000000",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 28,
+      "dimension_five_error": true
+    },
+    {
+      "u": "1000000000000000000000000",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 96,
+      "dimension_five_error": true
+    },
+    {
+      "u": "10000000000000000000000000000000000000003",
+      "pairs": 35,
+      "collected": 25,
+      "exponent_digits": 160,
+      "dimension_five_error": true
+    }
+  ],
+  "restriction": [
+    {
+      "span": 0,
+      "cone": 4,
+      "isomorphism_through": 3,
+      "first_injection": 4
+    },
+    {
+      "span": 1,
+      "cone": 3,
+      "isomorphism_through": 2,
+      "first_injection": 3
+    },
+    {
+      "span": 2,
+      "cone": 2,
+      "isomorphism_through": 1,
+      "first_injection": 2
+    },
+    {
+      "span": 3,
+      "cone": 1,
+      "isomorphism_through": 0,
+      "first_injection": 1
+    },
+    {
+      "span": 4,
+      "cone": 0,
+      "isomorphism_through": -1,
+      "first_injection": 0
+    }
+  ],
+  "support": 1071
+}

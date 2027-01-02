@@ -1,0 +1,452 @@
+{
+  "wave": "wave2y_t4y",
+  "title": "Active-Offset s_Phi = +1 sameA Holomorphic Chain Map on S_6^{+-}, Two-Cohomology-Degree Escape & O(t)->O(t^2) Maurer-Cartan Solve on H4.2, and Exhaustive Height-2 Tarski Closure Audit & Non-Triangular Escape from TWO_BLOCKS / LENGTH / Geometric (D_+, D_-) Pairs on H1",
+  "all_checks_passed": true,
+  "total_runtime_sec": 201.28,
+  "frontier_1_h42_sameA_sat6_and_mc_solve": {
+    "passed": true,
+    "runtime_sec": 121.59,
+    "section_1A_active_sameA_sat6_and_iso32": {
+      "exact_ch_S6cone_plus": {
+        "A^1B^1": "4",
+        "A^1B^3": "2/3"
+      },
+      "exact_ch_S6cone_minus": {
+        "A^1B^1": "-4",
+        "A^1B^3": "-2/3"
+      },
+      "exact_ch_Hsat6_plus": {
+        "A^1B^1": "24"
+      },
+      "exact_ch_Hsat6_minus": {
+        "A^1B^1": "-24"
+      },
+      "psi_int_sym2_arrows": 21,
+      "psi_cross_bilinear_arrows": 36,
+      "quiver_dim_End_audit": {
+        "1x1_coupled": {
+          "verts": 20,
+          "rk": 228,
+          "dim_End": 1
+        },
+        "1x1_uncoupled_fault": {
+          "verts": 20,
+          "rk": 228,
+          "dim_End": 4
+        },
+        "1x2_sameA_coupled": {
+          "verts": 40,
+          "rk": 456,
+          "dim_End": 1
+        },
+        "1x2_sameA_uncoupled_fault": {
+          "verts": 40,
+          "rk": 456,
+          "dim_End": 2
+        },
+        "2x2_sameA_sameB_coupled": {
+          "verts": 80,
+          "rk": 912,
+          "dim_End": 1
+        },
+        "2x2_sameB_only_fault": {
+          "verts": 80,
+          "rk": 912,
+          "dim_End": 2
+        },
+        "2x2_sameA_only_fault": {
+          "verts": 80,
+          "rk": 912,
+          "dim_End": 2
+        },
+        "2x2_uncoupled_fault": {
+          "verts": 80,
+          "rk": 912,
+          "dim_End": 4
+        }
+      },
+      "live_theta_SL4Z_distinct_BP_BQ": {
+        "pointwise_rank_Phi_sameA": 5,
+        "min_section_mag": 0.12569,
+        "max_D_tot_sq_err": 1.7763568394002505e-14,
+        "planted_sign_flip_fault": 21.9781
+      },
+      "iso32_B_pair_signature_and_chi": {
+        "(-1, -1, 1)_vs_(-1, 1, -1)": {
+          "chi_sum": 1183744,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, -1, 1)_vs_(-1, 1, 1)": {
+          "chi_sum": 1081600,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, -1, 1)_vs_(1, -1, 1)": {
+          "chi_sum": 1024,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, -1, 1)_vs_(1, 1, -1)": {
+          "chi_sum": 1218816,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, -1, 1)_vs_(1, 1, 1)": {
+          "chi_sum": 1115136,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, 1, -1)_vs_(1, 1, 1)": {
+          "chi_sum": 6400,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(-1, 1, 1)_vs_(1, 1, 1)": {
+          "chi_sum": 1024,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(1, -1, 1)_vs_(1, 1, 1)": {
+          "chi_sum": 1081600,
+          "sig_diff": [
+            2,
+            2
+          ]
+        },
+        "(1, 1, -1)_vs_(1, 1, 1)": {
+          "chi_sum": 4096,
+          "sig_diff": [
+            2,
+            2
+          ]
+        }
+      },
+      "iso32_global_connectivity": {
+        "m_B_levels": 3,
+        "active_sPhi1_sameA_edges": 24,
+        "sameB_edges": 80,
+        "comps_sameA_plus_sameB": [
+          32
+        ],
+        "comps_sameB_only": [
+          4,
+          4,
+          4,
+          4,
+          8,
+          8
+        ],
+        "comps_sameA_only": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "iso32_O1_H13_and_O2_H04_weil_audit": {
+        "t_0": {
+          "max_single_H13": 67.6046,
+          "iso32_H13_err": 0.0,
+          "max_single_H04": 23.1416,
+          "iso32_H04_err": 0.0
+        },
+        "t_1": {
+          "max_single_H13": 67.6046,
+          "iso32_H13_err": 0.0,
+          "max_single_H04": 23.1416,
+          "iso32_H04_err": 0.0
+        },
+        "t_2": {
+          "max_single_H13": 67.6046,
+          "iso32_H13_err": 0.0,
+          "max_single_H04": 23.1416,
+          "iso32_H04_err": 0.0
+        },
+        "t_3": {
+          "max_single_H13": 67.6046,
+          "iso32_H13_err": 0.0,
+          "max_single_H04": 23.1416,
+          "iso32_H04_err": 0.0
+        },
+        "gen_t": {
+          "max_single_H13": 114.9845,
+          "iso32_H13_err": 0.0,
+          "max_single_H04": 69.6475,
+          "iso32_H04_err": 0.0
+        }
+      },
+      "active_bottleneck_tr0_to_tr4": {
+        "t_0": {
+          "span_rk": 19,
+          "rows": 390,
+          "tot_res": 3.4209880803177495e-13
+        },
+        "t_1": {
+          "span_rk": 19,
+          "rows": 390,
+          "tot_res": 3.6633121666273913e-13
+        },
+        "t_2": {
+          "span_rk": 19,
+          "rows": 398,
+          "tot_res": 1.0107922810162145e-12
+        },
+        "t_3": {
+          "span_rk": 19,
+          "rows": 398,
+          "tot_res": 1.1348052607226209e-12
+        },
+        "gen_t": {
+          "span_rk": 19,
+          "rows": 928,
+          "tot_res": 1.5444086031747336e-12
+        }
+      }
+    },
+    "section_1B_two_cohom_escape_and_O1_O2_MC_solve": {
+      "sheaf_support_obstruction": "S_{6,cone}^+ ~= O_{D_{2A}}(A) (x) Q_J[-6]; D_{2B_P} != D_{2B_Q} => Hom(Q_{J_Q}, Q_{J_P}) = 0",
+      "widehat_S6_ext2_dim_lower_bound": 172,
+      "widehat_S6_reverse_Ext1_dim_lower_bound": 144,
+      "grid_2x2_D16_sq_err": 0.0,
+      "grid_2x2_factorized_reverse_O1_O2": {
+        "bianchi_err": 0.0,
+        "O2_mc_bracket_err": 0.0,
+        "planted_sign_flip_fault": 1.1962
+      },
+      "grid_2x2_diag_plus_rev_jacobi": {
+        "O2_mc_bracket_max": 1.0479,
+        "graded_jacobi_err": 0.0
+      },
+      "sameA_4summand_exact_O2_MC_coboundary_solve": {
+        "dim_C1": 184,
+        "dim_C2": 208,
+        "rk_im_D4": 80,
+        "solvable_cocycle_eta1_sq_max": 1.5872,
+        "solvable_cocycle_O2_LS_res": 5.539317373191991e-32,
+        "nonabelian_fault_eta1_sq_max": 1.444,
+        "nonabelian_fault_O2_LS_res": 3.2577
+      }
+    }
+  },
+  "frontier_2_h1_height2_tarski_and_nontriangular_monad": {
+    "passed": true,
+    "runtime_sec": 79.56,
+    "section_2A_height2_tarski_closure_audit": {
+      "DG_d4_0123_height2_hyperplanes": 40,
+      "new_G_orth_pole_orbits_beyond_pole3": 14,
+      "of_which_in_L192": 4,
+      "of_which_genuine_height2": 10,
+      "minimal_single_h2_repair_DG": {
+        "orbit": "DG_h2_(1, -1, 1, 0)",
+        "proj_rk": "7/10",
+        "TC_res": 3.864347203124032e-16
+      },
+      "minimal_pair_h2_repair_DG": {
+        "orbits": [
+          "DG_h2_(1, -1, 0, -1)",
+          "DG_h2_(1, -1, 1, -1)"
+        ],
+        "proj_rk": "10/10",
+        "TC_res": 3.721220578860801e-16
+      },
+      "minimal_h2_poles_CLUSTERS_on_37core": {
+        "DG_h2_(1, -1, 1, 0)": {
+          "orb_sz": 4608,
+          "cl_n": 1,
+          "cl_min_rk": 3,
+          "core_deg": 3,
+          "tot_proj_rk": 3
+        },
+        "DG_h2_(1, -1, 0, -1)": {
+          "orb_sz": 9216,
+          "cl_n": 1,
+          "cl_min_rk": 1,
+          "core_deg": 1,
+          "tot_proj_rk": 1
+        },
+        "DG_h2_(1, -1, 1, -1)": {
+          "orb_sz": 9216,
+          "cl_n": 1,
+          "cl_min_rk": 1,
+          "core_deg": 1,
+          "tot_proj_rk": 1
+        }
+      },
+      "exhaustive_tarski_L192": {
+        "nP_all": 154,
+        "nR_local": 9201,
+        "nR_TC_pass": 49,
+        "trajectory_P_R": [
+          [
+            38,
+            18
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "fixed_point": [
+          0,
+          0
+        ]
+      },
+      "exhaustive_tarski_L192_plus_DG_h2": {
+        "nP_all": 164,
+        "h2_dim3_verts": 34560,
+        "nR_local": 10143,
+        "nR_TC_pass": 53,
+        "expanded_reg_verts": 219744,
+        "trajectory_P_R": [
+          [
+            40,
+            18
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "fixed_point": [
+          0,
+          0
+        ]
+      },
+      "planted_relaxation_control_rk_ge_2": {
+        "trajectory_P_R": [
+          [
+            119,
+            53
+          ]
+        ],
+        "fixed_point": [
+          119,
+          53
+        ]
+      }
+    },
+    "section_2B_nontriangular_two_blocks_length_and_geometric_pairs": {
+      "two_blocks_u32_4th_moment_witness": {
+        "u": 32,
+        "p": 1,
+        "w_positive_intervals": 9,
+        "first_gap_g": 1,
+        "lower_square_q": 30,
+        "M2": -1024,
+        "M3": 32766,
+        "LENGTH_formula_l_H4_1": 1984,
+        "bound_2q_plus_2": 62,
+        "bound_q1_q2": 992,
+        "l_ge_q1_q2": true
+      },
+      "nontriangular_4x4_tangent_collapse": {
+        "upper_tri_lam0_J_rk": 3,
+        "upper_tri_dim_T0": 1,
+        "non_tri_lam1_J_rk": 4,
+        "non_tri_dim_T0": 0
+      },
+      "P4_Fp_rk_le_2_point_counts": {
+        "p=7": {
+          "upper_tri_lam0_pts": 14,
+          "non_tri_lam1_pts": 2,
+          "thom_porteous_l": 20
+        },
+        "p=11": {
+          "upper_tri_lam0_pts": 15,
+          "non_tri_lam1_pts": 2,
+          "thom_porteous_l": 20
+        },
+        "p=13": {
+          "upper_tri_lam0_pts": 24,
+          "non_tri_lam1_pts": 0,
+          "thom_porteous_l": 20
+        }
+      },
+      "gulliksen_negard_5term_ranks": {
+        "rk4_smooth": [
+          1,
+          15,
+          15,
+          1
+        ],
+        "rk3_Y_minus_Sigma": [
+          1,
+          15,
+          15,
+          1
+        ],
+        "rk2_at_Sigma": [
+          0,
+          12,
+          12,
+          0
+        ]
+      },
+      "split_diagonal_associativity_obstruction": {
+        "diff_sq_e0123_coeffs": [
+          4.0,
+          4.0
+        ],
+        "wedge_map_ranks_C4": [
+          4,
+          4
+        ],
+        "consequence": "tr_1 = tr_2 = 0 diagonal split pair still forces eta_{+-} = 0 in direct m_2"
+      },
+      "escape_A_nonabelian_geometric_pairs_m2": {
+        "rk2_Oplus_scalar_Ominus_nonabelian_err": 0.0,
+        "rk2_tr_Oplus_sq": 4.0,
+        "rk5_coupled_H1_Ei16_err": 0.0,
+        "rk5_tr_Oplus_sq_terms": 9,
+        "rk5_tr2_sum_err": 0.0,
+        "rk5_planted_dual_Dminus_eq_Dplus_dual_fault": 8.0
+      },
+      "escape_B_rank_expanded_auxiliary_monad": {
+        "O_V_exact_split_diagonal_err": 0.0,
+        "aux_rank": 6,
+        "aux_offdiag_nonzero_blocks": 6,
+        "tr1_V_plus_A_err": 0.0,
+        "tr2_V_plus_A_err": 0.0
+      }
+    }
+  }
+}

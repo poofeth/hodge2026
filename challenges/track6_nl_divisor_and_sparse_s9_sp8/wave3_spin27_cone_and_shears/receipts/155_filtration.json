@@ -1,0 +1,247 @@
+{
+  "degrees": [
+    {
+      "span": 0,
+      "comparison": [
+        0
+      ],
+      "deformation": [
+        0,
+        1
+      ]
+    },
+    {
+      "span": 1,
+      "comparison": [
+        0,
+        1
+      ],
+      "deformation": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "span": 2,
+      "comparison": [
+        0,
+        1,
+        2
+      ],
+      "deformation": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "span": 3,
+      "comparison": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "deformation": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "span": 4,
+      "comparison": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "deformation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "span": 5,
+      "comparison": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "deformation": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "ranks": [
+    {
+      "image": 0,
+      "alternating": 0,
+      "minimum_total_terms": 2
+    },
+    {
+      "image": 1,
+      "alternating": 2,
+      "minimum_total_terms": 4
+    },
+    {
+      "image": 2,
+      "alternating": 4,
+      "minimum_total_terms": 6
+    },
+    {
+      "image": 3,
+      "alternating": 6,
+      "minimum_total_terms": 8
+    },
+    {
+      "image": 4,
+      "alternating": 8,
+      "minimum_total_terms": 10
+    },
+    {
+      "image": 5,
+      "alternating": 10,
+      "minimum_total_terms": 12
+    },
+    {
+      "image": 6,
+      "alternating": 12,
+      "minimum_total_terms": 14
+    },
+    {
+      "image": 7,
+      "alternating": 14,
+      "minimum_total_terms": 16
+    },
+    {
+      "image": 8,
+      "alternating": 16,
+      "minimum_total_terms": 18
+    }
+  ],
+  "chains": [
+    {
+      "base": 1,
+      "gaps": 0,
+      "end": 1
+    },
+    {
+      "base": 1,
+      "gaps": 1,
+      "end": 2
+    },
+    {
+      "base": 1,
+      "gaps": 3,
+      "end": 9
+    },
+    {
+      "base": 1,
+      "gaps": 6,
+      "end": 10245
+    },
+    {
+      "base": 1,
+      "gaps": 70,
+      "end": 281
+    },
+    {
+      "base": 9,
+      "gaps": 0,
+      "end": 9
+    },
+    {
+      "base": 9,
+      "gaps": 1,
+      "end": 10
+    },
+    {
+      "base": 9,
+      "gaps": 3,
+      "end": 17
+    },
+    {
+      "base": 9,
+      "gaps": 6,
+      "end": 10253
+    },
+    {
+      "base": 9,
+      "gaps": 70,
+      "end": 289
+    },
+    {
+      "base": 31,
+      "gaps": 0,
+      "end": 31
+    },
+    {
+      "base": 31,
+      "gaps": 1,
+      "end": 32
+    },
+    {
+      "base": 31,
+      "gaps": 3,
+      "end": 39
+    },
+    {
+      "base": 31,
+      "gaps": 6,
+      "end": 10275
+    },
+    {
+      "base": 31,
+      "gaps": 70,
+      "end": 311
+    },
+    {
+      "base": 100000,
+      "gaps": 0,
+      "end": 100000
+    },
+    {
+      "base": 100000,
+      "gaps": 1,
+      "end": 100001
+    },
+    {
+      "base": 100000,
+      "gaps": 3,
+      "end": 100008
+    },
+    {
+      "base": 100000,
+      "gaps": 6,
+      "end": 110244
+    },
+    {
+      "base": 100000,
+      "gaps": 70,
+      "end": 100280
+    }
+  ],
+  "monads": {
+    "valid": 1232,
+    "zero_signed_nonexact": 105
+  }
+}

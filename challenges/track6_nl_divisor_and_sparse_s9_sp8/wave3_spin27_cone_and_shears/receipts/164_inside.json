@@ -1,0 +1,32 @@
+{
+  "modules": {
+    "degrees": 24,
+    "vertical_length": 1,
+    "arc_nilpotence": 2
+  },
+  "normal": {
+    "strata": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "koszul": 84,
+    "failed_at_three": true
+  },
+  "gaps": {
+    "tests": 4320,
+    "all_inside": 600,
+    "all_moving": 120,
+    "wrong_sign_hits": 600,
+    "min_gap": "618/15325"
+  }
+}

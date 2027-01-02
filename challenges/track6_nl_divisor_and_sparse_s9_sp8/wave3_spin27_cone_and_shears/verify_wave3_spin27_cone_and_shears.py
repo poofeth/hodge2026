@@ -286,6 +286,16 @@ SUITES = [
     "verify_152_line_cases.py",
     "verify_153_two_blocks.py",
     "verify_154_length.py",
+    "verify_155_filtration.py",
+    "verify_156_transform_twists.py",
+    "verify_157_multiple.py",
+    "verify_158_incidence_surface.py",
+    "verify_159_residual.py",
+    "verify_160_mixed_slopes.py",
+    "verify_161_curve_escape.py",
+    "verify_162_generated.py",
+    "verify_163_defect.py",
+    "verify_164_inside.py",
 ]
 
 
@@ -608,6 +618,36 @@ def verify_receipt_invariants() -> None:
     r154 = load_json("154_length.json")
     assert len(r154) >= 1
 
+    r155 = load_json("155_filtration.json")
+    assert len(r155) >= 1
+
+    r156 = load_json("156_transform_twists.json")
+    assert len(r156) >= 1
+
+    r157 = load_json("157_multiple.json")
+    assert len(r157) >= 1
+
+    r158 = load_json("158_incidence_surface.json")
+    assert len(r158) >= 1
+
+    r159 = load_json("159_residual.json")
+    assert len(r159) >= 1
+
+    r160 = load_json("160_mixed_slopes.json")
+    assert len(r160) >= 1
+
+    r161 = load_json("161_curve_escape.json")
+    assert r161["omitted"]["tests"] == 1600 and r161["omitted"]["sign_faults"] == 1588
+
+    r162 = load_json("162_generated.json")
+    assert len(r162) >= 1
+
+    r163 = load_json("163_defect.json")
+    assert r163["directions"]["minimum"] == -104 and r163["chern"]["samples"] == 2160
+
+    r164 = load_json("164_inside.json")
+    assert r164["gaps"]["tests"] == 4320 and r164["normal"]["failed_at_three"] is True
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -634,7 +674,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_153_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_163_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

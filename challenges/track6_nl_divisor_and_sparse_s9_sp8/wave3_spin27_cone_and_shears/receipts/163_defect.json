@@ -1,0 +1,23 @@
+{
+  "chern": {
+    "samples": 2160,
+    "wrong_sign": 2160
+  },
+  "surfaces": {
+    "samples": 375,
+    "wrong_sign": 375
+  },
+  "local": {
+    "degrees": 100,
+    "lengths": [
+      1,
+      2,
+      6
+    ]
+  },
+  "directions": {
+    "samples": 302,
+    "minimum": -104,
+    "dropped_cap_faults": 1
+  }
+}
