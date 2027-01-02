@@ -1,0 +1,35 @@
+{
+  "terms": {
+    "valid": 4356,
+    "square_faults": 576,
+    "support_comparison_through": 3
+  },
+  "numbers": {
+    "checked": 6480,
+    "empty": 761,
+    "forced_one": 535,
+    "boundary": [
+      0,
+      1,
+      2
+    ]
+  },
+  "lattices": {
+    "pole_orders": 16,
+    "missed_rank_two": 136,
+    "degree_zero": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "lines": [
+      3,
+      4,
+      8,
+      18,
+      32
+    ]
+  }
+}

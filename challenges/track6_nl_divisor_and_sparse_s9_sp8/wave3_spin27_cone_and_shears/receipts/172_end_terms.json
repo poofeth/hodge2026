@@ -1,0 +1,139 @@
+{
+  "complexes": [
+    {
+      "ranks": [
+        1,
+        7,
+        1
+      ],
+      "dimensions": [
+        1,
+        7,
+        22,
+        7,
+        1
+      ],
+      "injective": 1,
+      "broken_product_detected": 9
+    },
+    {
+      "ranks": [
+        3,
+        13,
+        5
+      ],
+      "dimensions": [
+        6,
+        39,
+        93,
+        65,
+        15
+      ],
+      "injective": 15,
+      "broken_product_detected": 21
+    },
+    {
+      "ranks": [
+        5,
+        13,
+        3
+      ],
+      "dimensions": [
+        15,
+        65,
+        93,
+        39,
+        6
+      ],
+      "injective": 15,
+      "broken_product_detected": 21
+    },
+    {
+      "ranks": [
+        13,
+        30,
+        12
+      ],
+      "dimensions": [
+        91,
+        390,
+        591,
+        360,
+        78
+      ],
+      "injective": 156,
+      "broken_product_detected": 55
+    }
+  ],
+  "bounds": {
+    "strict_cases": 600,
+    "invalid_equality": 8,
+    "negative_other_half": 784,
+    "examples": [
+      [
+        "5/12",
+        1,
+        0
+      ],
+      [
+        "5/12",
+        2,
+        0
+      ],
+      [
+        "1/2",
+        1,
+        0
+      ],
+      [
+        "1/2",
+        2,
+        1
+      ],
+      [
+        "11/12",
+        1,
+        0
+      ],
+      [
+        "11/12",
+        2,
+        1
+      ],
+      [
+        "1",
+        1,
+        1
+      ],
+      [
+        "1",
+        2,
+        4
+      ],
+      [
+        "3/2",
+        1,
+        1
+      ],
+      [
+        "3/2",
+        2,
+        9
+      ],
+      [
+        "2",
+        1,
+        4
+      ],
+      [
+        "2",
+        2,
+        16
+      ]
+    ],
+    "slope_bounds": [
+      "1/4",
+      "1/3"
+    ]
+  }
+}

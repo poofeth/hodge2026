@@ -1,0 +1,70 @@
+{
+  "divisors": {
+    "slices": [
+      [
+        5,
+        6,
+        21
+      ],
+      [
+        6,
+        2,
+        7
+      ],
+      [
+        7,
+        1,
+        1
+      ]
+    ],
+    "anticommuting_pairs": 210,
+    "omitting_last": [
+      "IIII",
+      "ZJZI"
+    ],
+    "four_cut_fault": [
+      "IIJX",
+      "IJXZ"
+    ],
+    "smaller_dimension": 4,
+    "positive_dimension": 8
+  },
+  "rational": {
+    "cayley_parameters": 152,
+    "independent_tangents": [
+      10,
+      12,
+      14
+    ]
+  },
+  "index": {
+    "tests": 1000,
+    "lower": [
+      {
+        "t": 1,
+        "b": 1,
+        "rank": 5,
+        "required_divided_by_12_factorial": "9/2275"
+      },
+      {
+        "t": 3,
+        "b": 17,
+        "rank": 5,
+        "required_divided_by_12_factorial": "1382278041/2275"
+      },
+      {
+        "t": 4,
+        "b": 9,
+        "rank": 17,
+        "required_divided_by_12_factorial": "12230590464/7735"
+      },
+      {
+        "t": 5,
+        "b": 11811160064,
+        "rank": 8,
+        "required_divided_by_12_factorial": "7663156240947609600000000000/91"
+      }
+    ],
+    "minimum_codimension": 5
+  }
+}

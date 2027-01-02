@@ -1,0 +1,75 @@
+{
+  "binaries": {
+    "t2_c5_122_222": {
+      "src": "src/t2_c5_122_222.cpp",
+      "incdirs": [
+        "src"
+      ]
+    }
+  },
+  "checks": {
+    "quick": [
+      {
+        "name": "task2.c5_122_222.quick",
+        "cmd": [
+          "{cache}/t2_c5_122_222",
+          "--quick",
+          "--threads",
+          "{threads}",
+          "--out",
+          "data/t2_quick.json"
+        ],
+        "json": "data/t2_quick.json"
+      }
+    ],
+    "default": [
+      {
+        "name": "task2.c5_122_222.default",
+        "cmd": [
+          "{cache}/t2_c5_122_222",
+          "--threads",
+          "{threads}",
+          "--out",
+          "data/t2_default.json"
+        ],
+        "json": "data/t2_default.json"
+      },
+      {
+        "name": "task2.exact_char0",
+        "cmd": [
+          "python3",
+          "tools/t2_exact.py",
+          "--out",
+          "data/t2_exact.json"
+        ],
+        "json": "data/t2_exact.json",
+        "needs_sympy": true
+      }
+    ],
+    "full": [
+      {
+        "name": "task2.c5_122_222.full",
+        "cmd": [
+          "{cache}/t2_c5_122_222",
+          "--full",
+          "--threads",
+          "{threads}",
+          "--out",
+          "data/t2_full.json"
+        ],
+        "json": "data/t2_full.json"
+      },
+      {
+        "name": "task2.exact_char0",
+        "cmd": [
+          "python3",
+          "tools/t2_exact.py",
+          "--out",
+          "data/t2_exact.json"
+        ],
+        "json": "data/t2_exact.json",
+        "needs_sympy": true
+      }
+    ]
+  }
+}

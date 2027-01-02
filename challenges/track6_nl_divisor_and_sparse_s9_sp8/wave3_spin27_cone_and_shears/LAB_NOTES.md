@@ -1,6 +1,6 @@
 # Current checkpoint
 
-Updated 2027-01-02 01:11 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
+Updated 2027-01-02 01:59 UTC. The objective is to reach \((2,-7,21,0)\) on the marked Gaussian sixteenfold or prove the exact convex bound and test the two escapes. [The report](REPORT.md) gives the second result. [The trace equality](TRACE_BOUND.md) forces the unaveraged character onto the target. [The ray](DIRECTIONS.md) and [Lagrangian](LAGRANGIAN.md) proofs explain what the two tests exclude. The strongest finite stable example has six simultaneous directions and an averaged squared projection above 99.897973399 percent. See [the integral example](INTEGRAL.md) and [the interval](receipts/45_finite.json). A seventh direction remains open.
 
 ## Current question
 
@@ -19,6 +19,9 @@ Updated 2027-01-02 01:11 UTC. The objective is to reach \((2,-7,21,0)\) on the m
 
 * [Bounded reduced surfaces](SURFACE_DEFECT.md) are allowed for polar quotient lines of any exponent, and for arbitrary lines under a degree inequality. [The period arc](INSIDE_DIVISOR.md) removes that inequality on very general cuts for a smooth modification divisor and Cohen-Macaulay unions of surface components. The proof uses [a linear Euler estimate](GENERATED_EULER.md) for generated torsion-free quotients.
 
+* [One quaternionic plane](PLANE_ENERGY.md) gives a positive fourth-degree bound on [even one six-dimensional branch](SIXTH_DEGREE.md) under semistability. [The two halves](HALVES.md) turn this into a necessary determinant section at the center of a fourfold monad.
+* [Isogeny interpolation](SMALL_PUSH.md) preserves the signed class exactly with arbitrarily small normalized exponents. [The outer terms](END_TERMS.md) alone cannot supply the required section. [Two elliptic directions](ELLIPTIC_PAIR.md) force at least one full degree in the middle for balanced outer powers.
+
 ## Next questions
 
-Nonzero primitive coefficient still needs a uniformly bounded construction or an obstruction independent of the presentation. Look for presentations in which both the high powers and their generated quotients can be controlled before the divisor tests. The normalized rank-one argument alone requires bounded surface degree. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 167.
+Nonzero primitive coefficient still needs a uniformly bounded construction or an obstruction independent of the presentation. Look for presentations in which both the high powers and their generated quotients can be controlled before the divisor tests. The normalized rank-one argument alone requires bounded surface degree. [The detailed history](HISTORY.md) indexes the earlier experiments, proofs, controls and corrections through check 173.

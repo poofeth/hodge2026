@@ -1,0 +1,126 @@
+{
+  "geometry": {
+    "metric_checks": 32,
+    "active_dimensions": [
+      16,
+      6,
+      2,
+      1,
+      0
+    ],
+    "four_directions": [
+      "ZIIX",
+      "ZIIJ",
+      "ZIIZ",
+      "ZIJI",
+      "ZJXI",
+      "ZJZI"
+    ]
+  },
+  "matrix": {
+    "partial_transpose_rank": 16,
+    "ordinary_rank": 48,
+    "multiplicities": [
+      48,
+      12,
+      4
+    ],
+    "spectrum": [
+      0,
+      8,
+      24
+    ],
+    "nondegenerate_rows": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "wedge_ranks": [
+      8,
+      28
+    ]
+  },
+  "cases": [
+    [
+      4,
+      4,
+      4,
+      "lines"
+    ],
+    [
+      5,
+      4,
+      4,
+      "rank two"
+    ],
+    [
+      5,
+      5,
+      3,
+      "lines"
+    ],
+    [
+      5,
+      5,
+      4,
+      "lines"
+    ]
+  ]
+}

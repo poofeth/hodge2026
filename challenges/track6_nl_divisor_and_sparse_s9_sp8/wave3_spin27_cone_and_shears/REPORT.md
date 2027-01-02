@@ -75,7 +75,7 @@ There is a separate [six-dimensional family with the exact target](SIX.md). It u
 
 The [positive flag law](FLAGS.md) solves every traced return at all nine levels. The [matrix construction](ARROWS.md) also meets the diagonal equations and has irreducible coefficients. Mixed products are a separate condition. The obstruction below uses them and is specific to the indicated graph.
 
-For the 86 orbits of `Wave 2r`, merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
+For the 86 orbits of [Wave 2r](../../../docs/WAVE2R_K24_86ORBIT_WITNESS_BRANCHES_BOUNDARY_AND_MUKAI_L4_CLOSURE.md), merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
 
 The [exact graph check](receipts/103_turns.json) finds 321,025 such classes in 962,304 edges on 668,036 vertices. Only one touches more than eight vertices. It has 6,020 vertices and 23,808 edges. See the [matrix proof](TURNS.md).
 
@@ -190,7 +190,27 @@ The proof uses [a linear Euler bound](GENERATED_EULER.md) without assumptions on
 
 For the specified negative lines one can use [a whole chain of changes](MULTIPLE.md) at increasing exponents. A fixed twist must span off codimension two before the chain begins. A bounded rank-five bundle with the required central character then lifts with the final rank-four bundle. For boundedly many changes the **exact integral class** is recovered as well. [The comparison of complexes](FILTRATION.md) identifies the surviving terms of a separated monad in this case. A pair at the same twist can have zero signed rank and a nonzero extension class. [The transform argument](TRANSFORM_TWISTS.md) corrects the whole pair even when its two cohomology lines do not lift separately. [Checks 155](receipts/155_filtration.json), [156](receipts/156_transform_twists.json) and [157](receipts/157_multiple.json) cover the alternating ranks, integral polynomial identities and class signs.
 
-## 9. Reproduction and limits of the checks
+## 9. The middle of a three-term monad
+
+The opposite approach to growing twists is to divide slopes by large isogenies. It preserves the exact signed class. On the joined abelian scheme for any positive \(N\),
+\[
+        y_h=\sum_{j=1}^{33}(-1)^{j+1}\binom{33}{j}[1+jN]_*y_h .
+\]
+Write \(y_h=[D]-17\) by the rank-17 construction. The individual pushes, of ranks growing with \(N\), have arbitrarily small central slope bounds on every curve in units of the polar degree. The identity holds over the nilpotents and with integral coefficients by [the transform calculation](SMALL_PUSH.md). Those inputs alone **cannot** give a three-term monad at sufficiently large \(N\). This exclusion does not depend on a rank bound.
+
+Here is the more general obstruction. Let \(P=[A\to E\to C]\) be a complex on the sixteenfold whose restriction to the fourfold is a monad with cohomology of character \(5+bZ|_X,\ b>0\). Require the complex to deform on one six-dimensional branch. Alternatively it suffices that the fourfold bundle deforms there and that the restriction maps on the self-Ext groups of \(P\) are isomorphisms through degree one and injective in degree two. A sufficient condition using the width of the twists is in [the outside term calculation](END_TERMS.md).
+
+On a common multiplication cover measure exponents in coresolutions by polar lines in units of the pulled-back polarization. These are upper bounds for the initial sixteen terms, specified in the proof. For a shifted multiplication push the bound is the shift plus a constant divided by the square of the multiplier. Suppose \(A,C^\vee,E,E^\vee\) have upper bounds \(d\). Necessarily \(d\ge1/2\). If \(4d-2<t\) the output maximal slope is at least \(1/4\) in principal units, or \(1/3\) when \(d<1\). For balanced outer shifts at opposite powers of magnitude at least one and middle bounds \(d\) on \(E,E^\vee\), [the two elliptic directions](ELLIPTIC_PAIR.md) strengthen the necessary middle bound to **\(d\ge1\)**, with the stated margins for errors.
+
+The proof has three parts.
+
+1. A [quaternionic plane test](PLANE_ENERGY.md) forces fourth degree at least \(9b^2/(455r)\) for a hyperholomorphic bundle of rank \(r\) and second character \(bZ\) on the sixteenfold, using divided polar powers. The negative eigenvalue on the plane is \(-6b\). [On a six-dimensional branch](SIXTH_DEGREE.md) the bound also applies if the reflexive extensions of the bundle loci are semistable on a set of positive measure. Here the fourth degree is zero by restriction to the fourfold.
+2. A positive determinant on the unstable fibers therefore forces an exterior section at the center in degree one or two, possibly for the dual. On [one of two eight-dimensional halves](HALVES.md) the line of that section has at least one polar degree. The monad equation forces an ordinary contribution in the middle when the outer terms have the stated bounds.
+3. Below one full degree with balanced outer terms the section is a plane in the middle bundle. On two coordinate elliptic curves the plane gives a rank-two bundle with determinant of degrees \((1,1)\), stable in both directions and with second Chern number one. The first elliptic direction forces an elementary change on a single fiber, which splits the bundle in the second direction.
+
+[Checks 168](receipts/168_plane_energy.json), [169](receipts/169_sixth_degree.json), [170](receipts/170_halves.json), [171](receipts/171_small_push.json), [172](receipts/172_end_terms.json) and [173](receipts/173_elliptic_pair.json) give the numerical and exterior calculations. These are conditions on the terms and on certain ambient extensions. They do not force the output slope to grow with \(h\).
+
+## 10. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

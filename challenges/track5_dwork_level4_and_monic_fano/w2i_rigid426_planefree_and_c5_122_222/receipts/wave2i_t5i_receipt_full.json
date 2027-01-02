@@ -1,0 +1,263 @@
+{
+  "receipt": "wave2i_t5i",
+  "generated_by": "verify_wave2i_t5i.py",
+  "mode": "full",
+  "only": null,
+  "all_pass": true,
+  "skipped_checks": [],
+  "seconds": 984.9,
+  "platform": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "python": "3.14.7",
+    "cxx": [
+      "Apple clang version 21.0.0 (clang-2100.0.123.102)"
+    ],
+    "threads": 8
+  },
+  "compile": {
+    "quick426": {
+      "cached": true
+    },
+    "explore_early": {
+      "cached": true
+    },
+    "build426r": {
+      "cached": true
+    },
+    "verify426": {
+      "cached": true
+    },
+    "fano2_f4": {
+      "cached": true
+    },
+    "blind426": {
+      "cached": true
+    }
+  },
+  "checks": [
+    {
+      "check": "task1.witness_sha256",
+      "pass": true,
+      "summary": "79c2315a7dbc3857"
+    },
+    {
+      "check": "task1.quick_certificate",
+      "pass": true,
+      "seconds": 0.6,
+      "summary": "h_Z=461 nb=426 e_proj=0 rank(H_P)=426/426",
+      "details": {
+        "h_Z": 461,
+        "nb_rk": 426,
+        "e_proj": 0,
+        "surface_hankel_ranks": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "residue_hankel_rank_S6": 426,
+        "rank_H_P_residue_class": 426
+      }
+    },
+    {
+      "check": "task1.early_phase_bookkeeping",
+      "pass": true,
+      "summary": "F,F:ok F,F,B12:ok F,F,L1:ok F,L1,B12:ok F,L1,B12,B12:ok F,L1,O12,C123:ok F,L1,B12,P23:1,P14:2:ok"
+    },
+    {
+      "check": "task1.witness_verification",
+      "pass": true,
+      "seconds": 35.6,
+      "summary": "h_Z=461 nb_rk=426 e_proj=0 rank_H_P=426/426 (hankel 426) R25=0:True cat=[6, 21, 56] lie=0",
+      "details": {
+        "h_Z": 461,
+        "dim_I_Z_6": 1,
+        "nb_rk": 426,
+        "e_proj": 0,
+        "smooth_R25_zero": true,
+        "R_dims": [
+          1,
+          6,
+          21,
+          56,
+          126,
+          246,
+          426,
+          666,
+          951,
+          1246,
+          1506,
+          1686,
+          1751,
+          1686,
+          1506,
+          1246,
+          951,
+          666,
+          426,
+          246,
+          126,
+          56,
+          21,
+          6,
+          1,
+          0
+        ],
+        "catalecticant_ranks": [
+          6,
+          21,
+          56
+        ],
+        "lie_aut_dim": 0,
+        "P_target_mult_ranks_d0_to_d6": [
+          1,
+          6,
+          21,
+          56,
+          126,
+          246,
+          426
+        ],
+        "rank_H_P": 426,
+        "rank_H_P_via_hankel": 426,
+        "orbit_class_rank_in_R12": 14,
+        "supertrace_ratio": [
+          8,
+          0,
+          0
+        ],
+        "weights": [
+          4,
+          11,
+          7,
+          5,
+          11,
+          2,
+          9,
+          1,
+          8,
+          5,
+          9,
+          4,
+          5,
+          4
+        ],
+        "scramble_det_g": 10
+      }
+    },
+    {
+      "check": "task1.plane_free_closure_section_h202",
+      "pass": true,
+      "seconds": 79.2,
+      "summary": "cells with 1 in ideal: 10/10"
+    },
+    {
+      "check": "task1.plane_free_closure_section_h303",
+      "pass": true,
+      "seconds": 89.6,
+      "summary": "cells with 1 in ideal: 10/10"
+    },
+    {
+      "check": "task1.control_plane13_not_certified",
+      "pass": true,
+      "seconds": 133.5,
+      "summary": "cells with 1 in ideal: 9/10 (planted F_13-plane in the Schubert cell with pivots (1,2,3))"
+    },
+    {
+      "check": "task1.control_plane3_not_certified",
+      "pass": true,
+      "seconds": 191.0,
+      "summary": "cells with 1 in ideal: 8/10 (planted Galois orbit of three F_{13^3}-planes in the cell with pivots (1,2,3))"
+    },
+    {
+      "check": "task1.blind_plain",
+      "pass": true,
+      "seconds": 65.2,
+      "summary": "orbits=14 (F13 14, F13^3 0) residual=0 exact=True keys_and_weights_match=None"
+    },
+    {
+      "check": "task1.blind_scrambled",
+      "pass": true,
+      "seconds": 73.3,
+      "summary": "orbits=14 (F13 14, F13^3 0) residual=0 exact=True keys_and_weights_match=True"
+    },
+    {
+      "check": "task1.blind_scrambled_zero_weights",
+      "pass": true,
+      "seconds": 85.9,
+      "summary": "orbits=14 (F13 14, F13^3 0) residual=0 exact=True keys_and_weights_match=True"
+    },
+    {
+      "check": "task1.blind_scrambled_fault",
+      "pass": true,
+      "seconds": 94.5,
+      "summary": "orbits=14 (F13 14, F13^3 0) residual=1600 exact=False keys_and_weights_match=True"
+    },
+    {
+      "check": "task1.builder_resume_rebuild",
+      "pass": true,
+      "seconds": 103.2,
+      "summary": "resume from checkpoints/ckpt_seed3_n13.txt reproduces data/alt_witnesses/witness_seed41_main.json: True"
+    },
+    {
+      "check": "task2.c5_122_222.full",
+      "pass": true,
+      "seconds": 27.2,
+      "summary": "{\"p\": 311, \"f_quadratic_factors\": 7, \"F_terms\": 69, \"fourier_cross_check\": true, \"restriction_forms\": true, \"s222_nodes\": 2784786, \"s222_full_tests\": 0, \"s222_solutions\": 0, \"s222_dead_at\": [\"(0,0,0,0,3):L0\", \"(0,0,0,1,2):L0\", \"(0,0,0,2,1):L0\", \"(0,0,0,3,0):L0\", \"(0,0,1,0,2):L0\", \"(0,0,1,1,1):L0\", \""
+    },
+    {
+      "check": "task2.exact_char0",
+      "pass": true,
+      "seconds": 3.7,
+      "summary": "onal_quadratic_factors\": 15,\n    \"Fp_rational_b_with_E3_zero\": [\n      {\n        \"b\": \"X^2 + 3132206 X + 8052184\",\n        \"b_at_l_point\": 2494006,\n        \"cubic_roots_in_Fp\": [\n          3213098\n        ],\n        \"beta1_in_Fp\": [\n          \n\nwrote data/t2_exact.json  (3.1 s)  all_checks_pass=True"
+    }
+  ],
+  "sha256": {
+    "data/alt_witnesses/witness_seed41_alt1.json": "ed52fdb94bbe713fcfa25219bb8c62bfe7f184fcf4569d84e759a992e6e1ff45",
+    "data/alt_witnesses/witness_seed41_alt2.json": "4d05944c262243fa5237d0ba7c6b83f7f52c079d99ea51517b71ca86fdab8afd",
+    "data/alt_witnesses/witness_seed41_alt3.json": "4123ccf170ab69f718f56ccff691652d1f898eb3e145b120923d65a083020563",
+    "data/alt_witnesses/witness_seed41_main.json": "44bebc0c880879d539523b183d324234bf85eb8812dfe373f577f26d2cc6b7d7",
+    "data/checkpoints/ckpt_seed3_n10.txt": "53b4148a0eb89afc977af71e03b0a6205529d05b23f455eea099296fe279a892",
+    "data/checkpoints/ckpt_seed3_n11.txt": "6384a8c460a80489b7d3d27ea3a34914681686f44299837f98567213ca8b0e97",
+    "data/checkpoints/ckpt_seed3_n12.txt": "ff9ab38f9f6613cb41c3da00618067621b084ae04e2bc5e164cc21ea934174bd",
+    "data/checkpoints/ckpt_seed3_n13.txt": "d92f833769a844620b44024dff254347b7358a15ea0f2de8771152834abe753b",
+    "data/checkpoints/ckpt_seed3_n6.txt": "76486c3f4ce76fccafed747650b11f16098c6e4abb05ff01af8899253418c633",
+    "data/checkpoints/ckpt_seed3_n7.txt": "cccf00e936d085b65a4a110d956d4066615aa9ad9418593bcbdc51e1ec804db9",
+    "data/checkpoints/ckpt_seed3_n8.txt": "b90c43d31db2dfc557095545efb611f79909d5d7bd68deb796e17bee838fbe84",
+    "data/checkpoints/ckpt_seed3_n9.txt": "1985450bd518b24c891eb5f5d5302e05221d27e271abde651fea7c78da78170f",
+    "data/witness_rigid426_meta.json": "fe92720b168fa507daa8fd4d66eec766d345681499225c07641b290282b5ce8f",
+    "data/witness_rigid426_planefree_p13.json": "79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4",
+    "src/blind426.cpp": "de94aa3662a54b9a89b52dd4c34fe22cd5dd15686dbcac0482b9589b1658fff8",
+    "src/blindline.hpp": "88f151adbb39050e9af541754806b56b54e712feb44497d87fc4221eca0c99be",
+    "src/build426r.cpp": "9ecd698498e9c70b9c865e3aa1741554cdf74385703b33218786ac97b5d5c4d1",
+    "src/cfg426.hpp": "4264dcdb69315103fecef386998dfbacc35ccedd7d17a9ed57c6a906494d8052",
+    "src/explore_early.cpp": "93b9f86f4ce8f0544357136d5e343074d8671eae5ab320c5769d129d247a5ffe",
+    "src/fano2_f4.cpp": "95d33750ffa176474e0ea4ef0c8f1cb0c3e73582cd9087aedd85ded25a267ef0",
+    "src/ff13.hpp": "807937022824f32afa854c95edea8e8edbbe54cf9027da829680eb1c0a156dce",
+    "src/jacring.hpp": "ce633a091ce9a9aadd1becdecc3c88414e6fd6e1e032a656f6055fcc2243e90a",
+    "src/kl426.hpp": "13a96ed8598aa8fda80d8f5a4b8089c38869c165aef9f88940160af1e046fe87",
+    "src/quadsurf.hpp": "0733a88da40e225bcdf184494feb36516939ee0b2bab9fe72ab81983ba537d76",
+    "src/quick426.cpp": "133692c312378920390e2027a0deb8c539d20cf1237aba929c01af1138e7c757",
+    "src/recover426.hpp": "852022bda63e176a5179b3b1313f24ba86f00ea68304e851ef49e84238f42915",
+    "src/verify426.cpp": "cf7b94a124b99c83507dabd46af9ddbed758da8a338df809269947c68f48f164",
+    "task2/src/t2_c5_122_222.cpp": "5575976b6d3fdad229db3c7ae2eb1e8e75f769a701c3fc99cd1bb19c514edfad",
+    "task2/src/t2_core.hpp": "774fc76e1860b1572fe4057666aad959ea3994e096e0b65e438329eec15f26c6",
+    "task2/src/t2_core_impl.inc": "9fae3799432d031d77dba44630acc666785e9d10a134fde6ca614e7e0110036f",
+    "task2/src/t2_filters.hpp": "d1e21df041e9d810c4307ac6fd75e908773c11df678bea9e8ae70d9070f79f3a",
+    "task2/src/t2_filters_impl.inc": "72858f698853b620790909ab3960486b590e4b6bbeb4c62276393c9b73e712f2",
+    "task2/task2_entry.json": "2b41bd6e7ea38bd3678da1217b8cc5f17edbc8d48e2eb794ea36db81dbb12193",
+    "task2/tools/t2_exact.py": "1935cf89b1e361a52b497d8b0fc77f145f43aba05ed70c2c586c53162e677fc8",
+    "verify_wave2i_t5i.py": "b83cb09155e8933f1a770105958cdf8f872796ffbe77b6f4f73db848257f8411"
+  }
+}

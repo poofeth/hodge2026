@@ -10,7 +10,7 @@ Write \(\theta\) for the principal polarization on the Gaussian sixteenfold. A h
 \]
 This also holds for the character of a finite irreducible hyperholomorphic arrow system with \(b_{\rm arrow}^2=0\). There is no assumption on separate summands or on the direction of the fourth character. The constant is a lower bound. When the stronger hypotheses of [the fourth-character ratio](FOURTH.md) apply, use that sharper result.
 
-The proof permits rational transport of the Gaussian quaternionic structure, and singular reflexive factors as in [the six-direction application](SIX.md). In that application the fourth character is known only **after integration** on the cut fourfold. One cannot use its coefficient on a particular plane as if it were known to vanish.
+The proof permits rational transport of the Gaussian quaternionic structure, and singular reflexive factors as in [the six-direction application](SIXTH_DEGREE.md). In that application the fourth character is known only **after integration** on the cut fourfold. One cannot use its coefficient on a particular plane as if it were known to vanish.
 
 ## A matrix inequality in complex dimension four
 

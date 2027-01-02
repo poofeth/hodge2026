@@ -1,0 +1,321 @@
+{
+ "tool": "t2_exact",
+ "checks": [
+  {
+   "name": "3125*F|_{P(W_0)} = 3125 x5^6 - 10 x5 u0^5 + u0^6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "substitution r = 5 x5/u0 gives g(r) = r^6 - 10 r + 5",
+   "pass": true,
+   "detail": "r**6 - 10*r + 5"
+  },
+  {
+   "name": "g is irreducible over Q (Eisenstein at 5)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "g is separable, disc = 2979200000 = {2: 10, 5: 5, 7: 2, 19: 1}",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3125*F|_{P(W_0+W_k)} = 3125 f + 2 l u_k^5 with l = 3u_0 - 5x_5, for all k",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3125*F|_{P(<u_k,u_l>)} is a single monomial with coefficient 15 or 20",
+   "pass": true,
+   "detail": "{'12': '15*u1**2*u2**4', '13': '15*u1**4*u2**2', '14': '20*u1**3*u2**3', '23': '20*u1**3*u2**3', '24': '15*u1**2*u2**4', '34': '15*u1**4*u2**2'}"
+  },
+  {
+   "name": "3125*F|_{P(W_0+W_k+W_l)} closed form for {k,l} = {1,4} and {2,3}",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3125*F|_{P(W_0+W_1+W_3)} and 3125*F|_{P(W_0+W_2+W_4)} closed forms",
+   "pass": true,
+   "detail": "{'13': 'u0**6 - 10*u0**5*x5 + u1**5*(6*u0 - 10*x5) + 15*u1**4*u4**2 + u1**2*(60*u0**3*u4 - 50*u0**2*u4*x5) + u1*(60*u0**2*u4**3 + 50*u0*u4**3*x5) + u4**5*(6*u0 - 10*x5) + 3125*x5**6', '24': 'u0**6 - 10*u0**5*x5 + u1**5*(6*u0 - 10*x5) + u1**3*(60*u0**2*u4 + 50*u0*u4*x5) + 15*u1**2*u4**4 + u1*(60*u0**3*u4**2 - 50*u0**2*u4**2*x5) + u4**5*(6*u0 - 10*x5) + 3125*x5**6'}"
+  },
+  {
+   "name": "Phi = 3125 f(b,-a) = 3125 b^6 + a^6 + 10 a^5 b",
+   "pass": true,
+   "detail": "a**6 + 10*a**5*b + 3125*b**6"
+  },
+  {
+   "name": "Psi = -2(3a + 5b)",
+   "pass": true,
+   "detail": "-6*a - 10*b"
+  },
+  {
+   "name": "Psi = 0 iff [a:b] = [5:-3], i.e. L = 5x_5 - 3u_0 = -l",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "at L = l the value Phi = 2200000 is nonzero, factors {2: 6, 5: 5, 11: 1}",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Branch I (L = l): every pencil type dies on a line P(<u_k,u_l>) with F| a nonzero multiple of 15",
+   "pass": true,
+   "detail": "{'V_0 only (2-dim)': 'P(<u_1,u_2>)', 'V_0 + V_1': 'P(<u_1,u_2>)', 'V_0 + V_2': 'P(<u_2,u_3>)', 'V_0 + V_3': 'P(<u_1,u_3>)', 'V_0 + V_4': 'P(<u_1,u_4>)'}"
+  },
+  {
+   "name": "Branch II: 3125*F|_{P(<v,u_k,u_l>)} contains exactly 20 u_k^3 u_l^3 with no factor of v, which is not in (v u_k, v u_l)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "generic L of weight 0: no 2-dimensional weight type satisfies d_0 >= 1 and (d_k or d_{2k} >= 1 for all k)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "L = u_m: no 2-dimensional weight type satisfies d_0 >= 1 together with (d_k or d_{2k} >= 1) for the three k != m",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "name": "only (1,1,0,0,1) and (1,0,1,1,0) satisfy d_0 >= 1 and (d_k or d_{2k} >= 1 for all k)",
+   "pass": true,
+   "detail": "[(1, 0, 1, 1, 0), (1, 1, 0, 0, 1)]"
+  },
+  {
+   "name": "the multiplier m = 2 maps (1,1,0,0,1) to (1,0,1,1,0)",
+   "pass": true,
+   "detail": "[1, 0, 1, 1, 0]"
+  },
+  {
+   "name": "Groebner basis of the Pi' system over Q is {1}: no C_5-stable (2,2,2) ideal contains F in characteristic 0",
+   "pass": true,
+   "detail": "[1]"
+  },
+  {
+   "name": "Groebner basis of (b|f, Phi(S,P)) over Q is also {1}",
+   "pass": true,
+   "detail": "[1]"
+  },
+  {
+   "name": "E3 is nonzero at all 15 points of V(b | f), min |E3| = 9020.34",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "prod over the 15 pairs of Phi(r_i,r_j) = 1980318148954606039040000 != 0",
+   "pass": true,
+   "detail": "{2: 15, 5: 4, 7: 5, 11: 1, 19: 1, 3109: 1, 8854169: 1}"
+  },
+  {
+   "name": "the only characteristics the (2,2,2) argument does not cover are [2, 5, 7, 11, 19, 3109, 8854169]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "3125 F|_{Pi, l=0} = (704/5) n^6 + 60 n^4 t + 60 n^2 t^2 + 20 t^3",
+   "pass": true,
+   "detail": "704*nn**6/5 + 60*nn**4*tt + 60*nn**2*tt**2 + 20*tt**3"
+  },
+  {
+   "name": "substituting t = -c n^2 gives 25(c-1)^3 = 151, i.e. 25c^3-75c^2+75c-176 = 0",
+   "pass": true,
+   "detail": "25*c**3 - 75*c**2 + 75*c - 176"
+  },
+  {
+   "name": "25(c-1)^3 - 151 is irreducible over Q (151 is prime, 151/25 is not a cube)",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "results": {
+  "f_binary": "u0**6 - 10*u0**5*x5 + 3125*x5**6",
+  "disc_g": {
+   "value": 2979200000,
+   "factors": {
+    "2": 10,
+    "5": 5,
+    "7": 2,
+    "19": 1
+   }
+  },
+  "u_line_restrictions": {
+   "12": "15*u1**2*u2**4",
+   "13": "15*u1**4*u2**2",
+   "14": "20*u1**3*u2**3",
+   "23": "20*u1**3*u2**3",
+   "24": "15*u1**2*u2**4",
+   "34": "15*u1**4*u2**2"
+  },
+  "mixed_3space_restrictions": {
+   "13": "u0**6 - 10*u0**5*x5 + u1**5*(6*u0 - 10*x5) + 15*u1**4*u4**2 + u1**2*(60*u0**3*u4 - 50*u0**2*u4*x5) + u1*(60*u0**2*u4**3 + 50*u0*u4**3*x5) + u4**5*(6*u0 - 10*x5) + 3125*x5**6",
+   "24": "u0**6 - 10*u0**5*x5 + u1**5*(6*u0 - 10*x5) + u1**3*(60*u0**2*u4 + 50*u0*u4*x5) + 15*u1**2*u4**4 + u1*(60*u0**3*u4**2 - 50*u0**2*u4**2*x5) + u4**5*(6*u0 - 10*x5) + 3125*x5**6"
+  },
+  "Phi_at_L_equals_l": {
+   "value": 2200000,
+   "factors": {
+    "2": 6,
+    "5": 5,
+    "11": 1
+   }
+  },
+  "branch_I_kill": {
+   "V_0 only (2-dim)": "P(<u_1,u_2>)",
+   "V_0 + V_1": "P(<u_1,u_2>)",
+   "V_0 + V_2": "P(<u_2,u_3>)",
+   "V_0 + V_3": "P(<u_1,u_3>)",
+   "V_0 + V_4": "P(<u_1,u_4>)"
+  },
+  "surviving_222_types": [
+   [
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0,
+    1
+   ]
+  ],
+  "Pi_prime_system": {
+   "E1": "-3125*B1**5 + 12500*B1**3*B2 - 9375*B1*B2**2 - 10",
+   "E2": "-3125*B1**4*B2 + 9375*B1**2*B2**2 - 3125*B2**3 + 1",
+   "E3": "156250*B1**4 + 375000*B1**3 - 937500*B1**2*B2 - 562500*B1*B2 + 468750*B2**2"
+  },
+  "pair_product": {
+   "value": "1980318148954606039040000",
+   "factors": {
+    "2": 15,
+    "5": 4,
+    "7": 5,
+    "11": 1,
+    "19": 1,
+    "3109": 1,
+    "8854169": 1
+   }
+  },
+  "excluded_characteristics_222": [
+   2,
+   5,
+   7,
+   11,
+   19,
+   3109,
+   8854169
+  ],
+  "Pi_cubic": "25*c**3 - 75*c**2 + 75*c - 176",
+  "exceptional_characteristics": {
+   "2": "outside the smooth range of the pencil",
+   "5": "outside the smooth range of the pencil",
+   "7": {
+    "groebner_mod_p": [
+     "B1 - B2**2 - 3*B2 + 2",
+     "B2**3 + B2**2 + 3*B2 + 2"
+    ],
+    "unit_ideal": false,
+    "n_Fp_rational_quadratic_factors": 1,
+    "Fp_rational_b_with_E3_zero": [
+     {
+      "b": "X^2 + 2 X + 1",
+      "b_at_l_point": 2,
+      "cubic_roots_in_Fp": [
+       2,
+       3,
+       5
+      ],
+      "beta1_in_Fp": [
+       1,
+       3,
+       6
+      ],
+      "Fp_rational_solution_possible": true
+     }
+    ]
+   },
+   "11": {
+    "groebner_mod_p": [
+     "B1 - 2",
+     "B2 + 5"
+    ],
+    "unit_ideal": false,
+    "n_Fp_rational_quadratic_factors": 1,
+    "Fp_rational_b_with_E3_zero": [
+     {
+      "b": "X^2 + 2 X + 6",
+      "b_at_l_point": 8,
+      "cubic_roots_in_Fp": [
+       0
+      ],
+      "beta1_in_Fp": [],
+      "Fp_rational_solution_possible": false
+     }
+    ]
+   },
+   "19": {
+    "groebner_mod_p": [
+     "1"
+    ],
+    "unit_ideal": true,
+    "n_Fp_rational_quadratic_factors": 7,
+    "Fp_rational_b_with_E3_zero": []
+   },
+   "3109": {
+    "groebner_mod_p": [
+     "B1 - 1173",
+     "B2 + 995"
+    ],
+    "unit_ideal": false,
+    "n_Fp_rational_quadratic_factors": 7,
+    "Fp_rational_b_with_E3_zero": [
+     {
+      "b": "X^2 + 1173 X + 2114",
+      "b_at_l_point": 2072,
+      "cubic_roots_in_Fp": [
+       1233,
+       2028,
+       2960
+      ],
+      "beta1_in_Fp": [
+       1623,
+       2877,
+       2177
+      ],
+      "Fp_rational_solution_possible": true
+     }
+    ]
+   },
+   "8854169": {
+    "groebner_mod_p": [
+     "B1 - 3132206",
+     "B2 + 801985"
+    ],
+    "unit_ideal": false,
+    "n_Fp_rational_quadratic_factors": 15,
+    "Fp_rational_b_with_E3_zero": [
+     {
+      "b": "X^2 + 3132206 X + 8052184",
+      "b_at_l_point": 2494006,
+      "cubic_roots_in_Fp": [
+       3213098
+      ],
+      "beta1_in_Fp": [
+       2808398
+      ],
+      "Fp_rational_solution_possible": true
+     }
+    ]
+   }
+  }
+ },
+ "wall_seconds": 3.08,
+ "all_checks_pass": true
+}

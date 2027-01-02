@@ -1,0 +1,65 @@
+{
+  "halves": {
+    "halves": 14,
+    "rank": 8,
+    "divisor_checks": 70
+  },
+  "restriction": {
+    "tests": 108,
+    "hom_cone_min": 4,
+    "end_cone_min": 2,
+    "support_min": 3,
+    "curve_or_slice_max": 4
+  },
+  "determinants": {
+    "rank_wedge_dual": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        1,
+        1
+      ]
+    ],
+    "pair_counts": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        35,
+        1225
+      ]
+    ],
+    "wrong_half_missed": 2256
+  }
+}
