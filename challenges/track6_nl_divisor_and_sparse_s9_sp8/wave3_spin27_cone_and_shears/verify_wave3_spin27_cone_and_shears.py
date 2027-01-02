@@ -296,6 +296,8 @@ SUITES = [
     "verify_162_generated.py",
     "verify_163_defect.py",
     "verify_164_inside.py",
+    "verify_165_window.py",
+    "verify_166_scales.py",
 ]
 
 
@@ -648,6 +650,12 @@ def verify_receipt_invariants() -> None:
     r164 = load_json("164_inside.json")
     assert r164["gaps"]["tests"] == 4320 and r164["normal"]["failed_at_three"] is True
 
+    r165 = load_json("165_window.json")
+    assert r165["index_tests"] == 480 and r165["recurrences"]["middle_faults"] == 526
+
+    r166 = load_json("166_scales.json")
+    assert r166["residues"]["pairs"] == 384 and r166["bounds"]["norm_tests"] == 342
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -674,7 +682,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_163_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_165_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0
