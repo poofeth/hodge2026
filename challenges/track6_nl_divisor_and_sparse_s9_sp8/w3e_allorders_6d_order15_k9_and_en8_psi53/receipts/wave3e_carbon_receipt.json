@@ -1,0 +1,423 @@
+{
+  "runtime_cap_seconds": 600.0,
+  "status": "ALL_CHECKS_PASSED",
+  "symbolic_char0": {
+    "dickson_schur_6d_identities_verified_over_Q": true,
+    "jacobian_coupled_m_coeff": "-74480/2187",
+    "kappa_s_sigma": "(1 - sig**3/s**2)/(1 + sig**3)",
+    "universal_8x8_4comp_3coupled_chain_MF_and_homotopies_over_Z": true,
+    "universal_8x8_eagon_northcott_MF_and_const_homotopies_over_Z": true
+  },
+  "target_a_hypothesis_h3": {
+    "all_orders_6d_dickson_schur_resummation": {
+      "397": {
+        "6D_AllOrders_Full_Join_Cube": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PlantedFault_A2_OldOrd8Trunc": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          54
+        ],
+        "PlantedFault_A3_OmitMuTau": [
+          0,
+          0,
+          0,
+          0,
+          46,
+          90
+        ]
+      },
+      "433": {
+        "6D_AllOrders_Full_Join_Cube": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "PlantedFault_A2_OldOrd8Trunc": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          54
+        ],
+        "PlantedFault_A3_OmitMuTau": [
+          0,
+          0,
+          0,
+          0,
+          46,
+          90
+        ]
+      }
+    },
+    "k7_and_k9_surface_cone_mcm_realization": {
+      "397": {
+        "K2_K3_K7_comb_surface_cone_MCMs": {
+          "count": 709,
+          "global_75_of_75_match": true,
+          "rank": 338
+        },
+        "K2_and_K7_tilde_linear_hyperplane_factorizations_verified": true,
+        "K7_raw_surface_cone_MCMs": {
+          "count": 1487,
+          "global_75_of_75_match": true,
+          "rank": 517
+        },
+        "K7_tilde_surface_cone_MCMs": {
+          "count": 2587,
+          "global_75_of_75_match": true,
+          "rank": 667
+        },
+        "K9_generic_9D_surface_cone_MCMs": {
+          "count": 303,
+          "global_75_of_75_match": true,
+          "rank": 127
+        },
+        "PlantedFault_A4_linear_cones_only_K7_fails": true,
+        "PlantedFault_A4_linear_cones_only_K9_fails": true,
+        "PlantedFault_A5_dense_K10_collapses": {
+          "count": 5,
+          "fails": true,
+          "rank": 3
+        }
+      },
+      "433": {
+        "K2_K3_K7_comb_surface_cone_MCMs": {
+          "count": 709,
+          "global_75_of_75_match": true,
+          "rank": 338
+        },
+        "K2_and_K7_tilde_linear_hyperplane_factorizations_verified": true,
+        "K7_raw_surface_cone_MCMs": {
+          "count": 1487,
+          "global_75_of_75_match": true,
+          "rank": 517
+        },
+        "K7_tilde_surface_cone_MCMs": {
+          "count": 2587,
+          "global_75_of_75_match": true,
+          "rank": 667
+        },
+        "K9_generic_9D_surface_cone_MCMs": {
+          "count": 303,
+          "global_75_of_75_match": true,
+          "rank": 127
+        },
+        "PlantedFault_A4_linear_cones_only_K7_fails": true,
+        "PlantedFault_A4_linear_cones_only_K9_fails": true,
+        "PlantedFault_A5_dense_K10_collapses": {
+          "count": 5,
+          "fails": true,
+          "rank": 3
+        }
+      }
+    },
+    "orbifold_grading_order15_and_c10_order13_breakdown": {
+      "Gamma27_active_PGb_blocks": 15,
+      "gamma05_B6_dims": {
+        "0": 162,
+        "1": 132,
+        "2": 132
+      },
+      "gamma05_PGb_dims": {
+        "0": 109,
+        "1": 129,
+        "2": 129
+      },
+      "gamma05_hodge_numbers": {
+        "h04": {
+          "0": 1,
+          "1": 0,
+          "2": 0
+        },
+        "h13": {
+          "0": 162,
+          "1": 132,
+          "2": 132
+        },
+        "h22_prim": {
+          "0": 611,
+          "1": 570,
+          "2": 570
+        },
+        "h31": {
+          "0": 162,
+          "1": 132,
+          "2": 132
+        },
+        "h40": {
+          "0": 1,
+          "1": 0,
+          "2": 0
+        }
+      },
+      "primes_397_433": {
+        "397": {
+          "Gamma27_7D_Phi2_to_Phi15_all_zero": true,
+          "Gamma27_7D_max_y_support": 45,
+          "H0_05_block_ranks": [
+            [
+              147,
+              132,
+              132
+            ],
+            [
+              132,
+              127,
+              129
+            ],
+            [
+              132,
+              129,
+              127
+            ]
+          ],
+          "K9_orbifold_Phi2_to_Phi15_all_zero": true,
+          "K9_orbifold_max_y_support": 153,
+          "PlantedFault_A1_Rand_B6_05_fails_at_s2": true,
+          "c10_eq_0_Pair_K4_K7_Phi10_to_12_comp10": [
+            362,
+            372,
+            262
+          ],
+          "c10_eq_0_Pair_K4_K7_order13_breakdown_vec": [
+            0,
+            0,
+            0,
+            266,
+            380,
+            0,
+            0,
+            376,
+            184,
+            0,
+            190
+          ],
+          "c10_eq_0_Pair_K4_K7_order14_all_11_nonzero": true,
+          "rank_H0_on_B6_05": 153,
+          "rank_H0_on_B6_Gamma27": 45
+        },
+        "433": {
+          "Gamma27_7D_Phi2_to_Phi15_all_zero": true,
+          "Gamma27_7D_max_y_support": 45,
+          "H0_05_block_ranks": [
+            [
+              147,
+              132,
+              132
+            ],
+            [
+              132,
+              127,
+              129
+            ],
+            [
+              132,
+              129,
+              127
+            ]
+          ],
+          "K9_orbifold_Phi2_to_Phi15_all_zero": true,
+          "K9_orbifold_max_y_support": 153,
+          "PlantedFault_A1_Rand_B6_05_fails_at_s2": true,
+          "c10_eq_0_Pair_K4_K7_Phi10_to_12_comp10": [
+            7,
+            340,
+            289
+          ],
+          "c10_eq_0_Pair_K4_K7_order13_breakdown_vec": [
+            0,
+            0,
+            0,
+            406,
+            47,
+            0,
+            0,
+            274,
+            364,
+            0,
+            417
+          ],
+          "c10_eq_0_Pair_K4_K7_order14_all_11_nonzero": true,
+          "rank_H0_on_B6_05": 153,
+          "rank_H0_on_B6_Gamma27": 45
+        }
+      }
+    }
+  },
+  "target_b_hypothesis_h2": {
+    "nontensor_codim3_surfaces_primes_73_229": {
+      "73": {
+        "D8_ChainLinkage_4comp_3coupled_Zflex_cross": {
+          "ch_R12_nonzero_terms": 6,
+          "dim_K_univ_6": 188,
+          "lam53_ch": 0,
+          "m_in_K_D_6_with_Jac_8x8_homotopy_verified": true,
+          "m_in_K_univ_6_without_Jac": false,
+          "m_times_ch_R18_nonzero_terms": 0,
+          "pruned_rank": 8,
+          "two_element_factor_ideals_containing_m": "0/28"
+        },
+        "D8_EagonNorthcott_2x4_Zflex_cross": {
+          "ch_R12_nonzero_terms": 12,
+          "dim_K_univ_6": 265,
+          "lam53_ch": 0,
+          "m_in_K_D_6_with_Jac_8x8_homotopy_verified": true,
+          "m_in_K_univ_6_without_Jac": false,
+          "m_times_ch_R18_nonzero_terms": 0,
+          "pruned_rank": 8,
+          "two_element_factor_ideals_containing_m": "0/36"
+        },
+        "PlantedFault_B1_corrupt_psi_errors": 7,
+        "PlantedFault_B2_unannihilated_m3_R18_terms": 1,
+        "PlantedFault_B3_corrupt_EN8x8_caught": true,
+        "PosCtrl_B1_lam53_m2": 1,
+        "hasse_witt_40_unit": 19,
+        "psi_mod_p": 26
+      },
+      "229": {
+        "D8_ChainLinkage_4comp_3coupled_Zflex_cross": {
+          "ch_R12_nonzero_terms": 6,
+          "dim_K_univ_6": 188,
+          "lam53_ch": 0,
+          "m_in_K_D_6_with_Jac_8x8_homotopy_verified": true,
+          "m_in_K_univ_6_without_Jac": false,
+          "m_times_ch_R18_nonzero_terms": 0,
+          "pruned_rank": 8,
+          "two_element_factor_ideals_containing_m": "0/28"
+        },
+        "D8_EagonNorthcott_2x4_Zflex_cross": {
+          "ch_R12_nonzero_terms": 12,
+          "dim_K_univ_6": 265,
+          "lam53_ch": 0,
+          "m_in_K_D_6_with_Jac_8x8_homotopy_verified": true,
+          "m_in_K_univ_6_without_Jac": false,
+          "m_times_ch_R18_nonzero_terms": 0,
+          "pruned_rank": 8,
+          "two_element_factor_ideals_containing_m": "0/36"
+        },
+        "PlantedFault_B1_corrupt_psi_errors": 7,
+        "PlantedFault_B2_unannihilated_m3_R18_terms": 1,
+        "PlantedFault_B3_corrupt_EN8x8_caught": true,
+        "PosCtrl_B1_lam53_m2": 1,
+        "hasse_witt_40_unit": 150,
+        "psi_mod_p": 78
+      }
+    },
+    "pfaffian_22222_fixed_psi53_groebner": {
+      "E8_rtimes_C3_6param_2plane_obstruction_verified": true,
+      "E8_rtimes_S3_subspaces": {
+        "E8_rtimes_S3_minus": {
+          "cokernel_syzygy_count": 3,
+          "generic_dim_P6_and_Ph6": [
+            356,
+            436
+          ],
+          "lead_factored_cokernel": "-24*c0**13*(u0 - v0)**9*(u0 + v0)**12",
+          "saturated_groebner_GF73": [
+            "1"
+          ],
+          "saturated_groebner_QQ": [
+            "1"
+          ]
+        },
+        "E8_rtimes_S3_plus": {
+          "cokernel_syzygy_count": 3,
+          "generic_dim_P6_and_Ph6": [
+            356,
+            436
+          ],
+          "lead_factored_cokernel": "24*c0**13*(u0 - v0)**12*(u0 + v0)**9",
+          "saturated_groebner_GF73": [
+            "1"
+          ],
+          "saturated_groebner_QQ": [
+            "1"
+          ]
+        }
+      },
+      "F20_pI_Horrocks_Mumford": {
+        "PosCtrl_B2_planted_recovery": {
+          "dim_Ph6": 435,
+          "m_in_Ph6": false,
+          "planted_point": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "schur_slice_groebner_GF73": [
+            "b1 + 3*b2 - 7",
+            "b2**2 - b2 - 2",
+            "b4 - 3",
+            "b5 - 5"
+          ]
+        },
+        "base_locus_saturated_groebner_QI_and_GF73": [
+          "1"
+        ],
+        "generic_dim_P6_and_Ph6": [
+          356,
+          436
+        ],
+        "groebner_GF73": [
+          "b1**2 - 17*b1*b4 - 19*b4**2",
+          "b1*b2 - 13*b1*b4 + 28*b2*b4 + b4**2",
+          "b1*b5 + 28*b4*b5",
+          "b2**2 - 26*b2*b4 + 23*b4**2",
+          "b2*b5 - 13*b4*b5",
+          "b5**2"
+        ],
+        "groebner_QI": [
+          "b1**2 + b1*b4*(2 + 2*I) + 2*I*b4**2",
+          "b1*b2 + b1*b4*(1/2 - I/2) + b2*b4*(1 + I) + b4**2",
+          "b1*b5 + b4*b5*(1 + I)",
+          "b2**2 + b2*b4*(1 - I) - I*b4**2/2",
+          "b2*b5 + b4*b5*(1/2 - I/2)",
+          "b5**2"
+        ],
+        "pfaffians_vanish_at_primary_point_p0": true,
+        "primary_decomposition_QI": "(b1 + (1+I)*b4, b2 + (1-I)/2*b4, b5)^2"
+      }
+    }
+  },
+  "total_wall_seconds": 137.433,
+  "wave": "w3e_t6_carbon_k9_allorders_and_en2x4_pfaff22222_psi53"
+}
