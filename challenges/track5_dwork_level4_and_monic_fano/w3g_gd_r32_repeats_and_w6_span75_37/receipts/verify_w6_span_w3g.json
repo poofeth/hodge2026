@@ -1,0 +1,526 @@
+{
+ "checks": {
+  "S1_theorem34_twelve_plane_identity": {
+   "passed": true,
+   "detail": {
+    "identity_prod_b_minus_prod_c_equals_beta1_beta2_beta3": true,
+    "terms": [
+     49,
+     18,
+     60
+    ],
+    "max_coefficients": [
+     64,
+     81,
+     75
+    ],
+    "identity_with_random_y_forms": true,
+    "elliptic_origin": {
+     "order_12": true,
+     "points_on_both_quadrics": true,
+     "secant_classes": {
+      "-10": [
+       1,
+       11
+      ],
+      "8": [
+       3,
+       9
+      ],
+      "80": [
+       5,
+       7
+      ]
+     },
+     "three_classes": true,
+     "frame_coordinates_match": true,
+     "pencil_members_smooth": true,
+     "adjugates_proportional_to_beta": true,
+     "ok": true
+    },
+    "tangency": {
+     "lines_on_quadrics": 36,
+     "lines_off_with_two_points": 72,
+     "partner_factorisations": 36,
+     "bb_cc_lines_ok": 30,
+     "collinear_triples": 0,
+     "ok": true,
+     "dependent_quadruples_of_columns": 42
+    },
+    "lines_per_quadric": [
+     12,
+     12,
+     12
+    ],
+    "each_plane_has_two_partners_per_quadric": true
+   }
+  },
+  "S2_g144_exact": {
+   "passed": true,
+   "detail": {
+    "F_equals_stored": true,
+    "parts_equal_stored": true,
+    "cofactor_identities": 144,
+    "kappa": [
+     1,
+     1,
+     -1
+    ],
+    "content": 1,
+    "F_at_P5": 1,
+    "max_abs_coeff": 2692,
+    "monomials": 286,
+    "even_in_x5": true,
+    "general_position_failures": 0,
+    "special_points": 69,
+    "special_points_by_kind": {
+     "bb+bc+cc_sigma2": 36,
+     "bb": 27,
+     "cc_sigma2": 6
+    },
+    "row_planes_avoid_all_special_points": true,
+    "x5sq_coefficients": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "seconds": 0.6
+   }
+  },
+  "S3_g144_reductions": {
+   "passed": true,
+   "detail": {
+    "251": {
+     "F_reduction_equals_stored": true,
+     "F_at_P5": 1,
+     "recorded_tower": {
+      "dim_R12": 1751,
+      "x5_odd": 730,
+      "smooth": true
+     }
+    },
+    "1009": {
+     "F_reduction_equals_stored": true,
+     "F_at_P5": 1,
+     "recorded_tower": {
+      "dim_R12": 1751,
+      "x5_odd": 730,
+      "smooth": true
+     }
+    }
+   }
+  },
+  "S4_g144_span_75": {
+   "passed": true,
+   "detail": {
+    "251": {
+     "dim_R12": 1751,
+     "dim_x5_odd": 730,
+     "rank_surfaces": 75,
+     "rank_all": 75,
+     "x5_even_parts_zero": true,
+     "lines_summing_to_zero": "84/84",
+     "rank_by_quadric": {
+      "E": 25,
+      "Q1": 25,
+      "Q2": 25,
+      "Q3": 25
+     },
+     "rank_by_pair_of_quadrics": {
+      "E+Q1": 50,
+      "E+Q2": 50,
+      "E+Q3": 50,
+      "Q1+Q2": 50,
+      "Q1+Q3": 50,
+      "Q2+Q3": 50
+     }
+    },
+    "1009": {
+     "dim_R12": 1751,
+     "dim_x5_odd": 730,
+     "rank_surfaces": 75,
+     "rank_all": 75,
+     "x5_even_parts_zero": true,
+     "lines_summing_to_zero": "84/84",
+     "rank_by_quadric": {
+      "E": 25,
+      "Q1": 25,
+      "Q2": 25,
+      "Q3": 25
+     },
+     "rank_by_pair_of_quadrics": {
+      "E+Q1": 50,
+      "E+Q2": 50,
+      "E+Q3": 50,
+      "Q1+Q2": 50,
+      "Q1+Q3": 50,
+      "Q2+Q3": 50
+     }
+    }
+   }
+  },
+  "S5_g144_intersection_form": {
+   "passed": true,
+   "detail": {
+    "251": {
+     "scale_k": 132,
+     "entries_different_from_k_times_prediction": 0,
+     "symmetric": true,
+     "rank_odd_pairing": 730
+    },
+    "1009": {
+     "scale_k": 799,
+     "entries_different_from_k_times_prediction": 0,
+     "symmetric": true,
+     "rank_odd_pairing": 730
+    },
+    "exact_rank_of_the_predicted_144x144_matrix": 75,
+    "independent_subset": {
+     "size": 75,
+     "on_E": 25,
+     "positive_definite": true,
+     "gram_determinant": "13375565248934352031245861515653274879560267436972842215671280963977858996049651078858079966593024"
+    },
+    "line_relations": {
+     "number": 84,
+     "rank": 69
+    },
+    "relations_in_the_kernel_of_the_predicted_matrix": true,
+    "rank_of_the_108_triple_grid_block": 50,
+    "rank_of_the_36_block_on_E": 25
+   }
+  },
+  "S6_second_member_g144b": {
+   "passed": true,
+   "detail": {
+    "exact": {
+     "F_equals_stored": true,
+     "cofactor_identities": 144,
+     "kappa": [
+      -1,
+      1,
+      1
+     ],
+     "F_at_P5": 1,
+     "max_abs_coeff": 3140,
+     "monomials": 274,
+     "general_position_failures": 0
+    },
+    "reductions_ok": true,
+    "span": {
+     "251": {
+      "rank_surfaces": 75,
+      "lines_summing_to_zero": "84/84"
+     },
+     "1009": {
+      "rank_surfaces": 75,
+      "lines_summing_to_zero": "84/84"
+     }
+    },
+    "pairing": {
+     "251": {
+      "scale_k": 143,
+      "entries_different_from_k_times_prediction": 0,
+      "symmetric": true,
+      "rank_odd_pairing": 730
+     },
+     "1009": {
+      "scale_k": 953,
+      "entries_different_from_k_times_prediction": 0,
+      "symmetric": true,
+      "rank_odd_pairing": 730
+     }
+    }
+   }
+  },
+  "S7_scalings_111_forced_singular_points": {
+   "passed": true,
+   "detail": {
+    "kappa=[1, 1, 1] p=23": {
+     "singular_points_on_the_15_spaces": 46,
+     "without_vanishing_column": 12,
+     "spaces_with_a_singular_point": 15
+    },
+    "kappa=[1, 1, -1] p=23": {
+     "singular_points_on_the_15_spaces": 35,
+     "without_vanishing_column": 0,
+     "spaces_with_a_singular_point": 14
+    },
+    "statement": "with the rows, y-forms and E of the stored member: for kappa = (1, 1, 1) every one of the fifteen spaces V(a_i, a_i') contains a singular point of X modulo p, in general without any vanishing column form (a forced singular point, T2); for the stored scalings the singular points modulo these small primes lie over special points (accidental coincidences modulo p; the member is smooth modulo 251 and 1009)"
+   }
+  },
+  "S8_planted_faults": {
+   "passed": true,
+   "detail": {
+    "corrupted_coefficient_detected": true,
+    "wrong_quadric_surfaces_on_X": [
+     false,
+     false
+    ],
+    "control_T(a1,c1)_on_X": true,
+    "wrong_pairing_of_classes_mismatches": 5184,
+    "wrong_entry_mismatches": 2,
+    "rank_with_a_random_odd_vector": 76,
+    "rank_with_a_dependent_vector": 75,
+    "design_through_a_special_point": {
+     "special_point": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "failures_of_the_exact_test": 38,
+     "first": [
+      "two Q vanish together",
+      "a1,a2,b1,b4",
+      "0",
+      "2"
+     ]
+    }
+   }
+  },
+  "S9_grid16r_coupling": {
+   "passed": true,
+   "detail": {
+    "coupling_data": {
+     "L1": [
+      29,
+      12,
+      18,
+      -6
+     ],
+     "l3": [
+      26,
+      12,
+      16,
+      1
+     ],
+     "ell": [
+      -1,
+      0,
+      0,
+      -14
+     ],
+     "tau": [
+      -1,
+      -1,
+      -1
+     ],
+     "eps3": -1,
+     "kappa_eff": [
+      -1,
+      1,
+      -1
+     ]
+    },
+    "member": {
+     "surfaces": 60,
+     "new_surfaces_on_E": 12,
+     "F_at_P5": -1,
+     "monomials": 294,
+     "max_abs_coeff": 11759916,
+     "mu1": -1
+    },
+    "predicted_rank_of_the_60_surfaces": 36,
+    "predicted_rank_of_the_48_old_surfaces": 26,
+    "mu1_zero_member_singular_over_the_vertex": true,
+    "mu1_nonzero_member_singular_over_the_vertex": false,
+    "stored_member": {
+     "F_equals_stored": true,
+     "cofactor_identities": "60/60",
+     "F_equals_w_dot_g_plus_D_h": true,
+     "content": 1,
+     "F_at_P5": -1,
+     "max_abs_coeff": 29465855,
+     "monomials": 293,
+     "mu1": -1,
+     "seconds": 0.1,
+     "reductions": {
+      "251": {
+       "F_reduction_equals_stored": true,
+       "F_at_P5": 250,
+       "recorded_tower": {
+        "dim_R12": 1751,
+        "x5_odd": 730,
+        "smooth": true
+       }
+      },
+      "1009": {
+       "F_reduction_equals_stored": true,
+       "F_at_P5": 1008,
+       "recorded_tower": {
+        "dim_R12": 1751,
+        "x5_odd": 730,
+        "smooth": true
+       }
+      }
+     },
+     "non_koszul_p251": {
+      "F_in_u": false,
+      "F_in_w": false,
+      "F_in_v": false,
+      "Dh_in_w": false,
+      "h_nonzero": true,
+      "surfaces_on_X": 60
+     },
+     "non_koszul_p1009": {
+      "F_in_u": false,
+      "F_in_w": false,
+      "F_in_v": false,
+      "Dh_in_w": false,
+      "h_nonzero": true,
+      "surfaces_on_X": 60
+     },
+     "span": {
+      "251": {
+       "dim_R12": 1751,
+       "dim_x5_odd": 730,
+       "rank_surfaces": 36,
+       "rank_all": 37,
+       "x5_even_parts_zero": true,
+       "lines_summing_to_zero": "27/27",
+       "rank_by_quadric": {
+        "E": 10,
+        "Q": 13,
+        "Q2": 13,
+        "Q3": 13
+       },
+       "rank_by_pair_of_quadrics": {
+        "E+Q": 23,
+        "E+Q2": 23,
+        "E+Q3": 23,
+        "Q+Q2": 26,
+        "Q+Q3": 26,
+        "Q2+Q3": 26
+       }
+      },
+      "1009": {
+       "dim_R12": 1751,
+       "dim_x5_odd": 730,
+       "rank_surfaces": 36,
+       "rank_all": 37,
+       "x5_even_parts_zero": true,
+       "lines_summing_to_zero": "27/27",
+       "rank_by_quadric": {
+        "E": 10,
+        "Q": 13,
+        "Q2": 13,
+        "Q3": 13
+       },
+       "rank_by_pair_of_quadrics": {
+        "E+Q": 23,
+        "E+Q2": 23,
+        "E+Q3": 23,
+        "Q+Q2": 26,
+        "Q+Q3": 26,
+        "Q2+Q3": 26
+       }
+      }
+     },
+     "predicted_rank": 36,
+     "pairing_p251": {
+      "scale_k": 3,
+      "entries_different_from_k_times_prediction": 0,
+      "symmetric": true,
+      "kernel_eval_R": {
+       "status": "PASS",
+       "total_rank": 6,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "num_blocks": 1
+      },
+      "R_reduced_rank": 6
+     },
+     "pairing_p1009": {
+      "scale_k": 382,
+      "entries_different_from_k_times_prediction": 0,
+      "symmetric": true,
+      "kernel_eval_R": {
+       "status": "PASS",
+       "total_rank": 6,
+       "c_scale": 1,
+       "r12_mismatches": 0,
+       "num_blocks": 1
+      },
+      "R_reduced_rank": 6
+     },
+     "gram_with_R": {
+      "R_pairings_equal_at_both_primes": true,
+      "three_R_dot_R": 396,
+      "R_squared_if_R_dot_h2_is_30": "282",
+      "size": 37,
+      "positive_definite": true,
+      "determinant": "691644745530846399450727064889659656391727513600000",
+      "three_R_dot_surfaces": {
+       "S_Q(a1,b1)": 24,
+       "S_Q(a1,b2)": 24,
+       "S_Q(a1,b3)": 24,
+       "S_Q(a1,b4)": -24,
+       "S_Q(a1,b5)": -24,
+       "S_Q(a1,b6)": -24,
+       "S_Q(a2,b1)": 24,
+       "S_Q(a2,b2)": 24,
+       "S_Q(a2,b3)": 24,
+       "S_Q(a2,b4)": -24,
+       "S_Q(a2,b5)": -24,
+       "S_Q(a2,b6)": -24,
+       "S_Q2(a1,b1)": -30,
+       "S_Q2(a1,b2)": -30,
+       "S_Q2(a1,b3)": -30,
+       "S_Q2(a1,b4)": 30,
+       "S_Q2(a1,b5)": 30,
+       "S_Q2(a1,b6)": 30,
+       "S_Q2(a2,b1)": -30,
+       "S_Q2(a2,b2)": -30,
+       "S_Q2(a2,b3)": -30,
+       "S_Q2(a2,b4)": 30,
+       "S_Q2(a2,b5)": 30,
+       "S_Q2(a2,b6)": 30,
+       "S_Q3(a1,b1)": 6,
+       "S_Q3(a1,b2)": 6,
+       "S_Q3(a1,b3)": 6,
+       "S_Q3(a1,b4)": -6,
+       "S_Q3(a1,b5)": -6,
+       "S_Q3(a1,b6)": -6,
+       "S_Q3(a2,b1)": 6,
+       "S_Q3(a2,b2)": 6,
+       "S_Q3(a2,b3)": 6,
+       "S_Q3(a2,b4)": -6,
+       "S_Q3(a2,b5)": -6,
+       "S_Q3(a2,b6)": -6,
+       "S_Q(a3,b1)": 24,
+       "S_Q(a4,b1)": -24,
+       "S_Q(a5,b1)": -24,
+       "S_Q(a6,b1)": -24,
+       "S_Q2(a3,b1)": 6,
+       "S_Q2(a4,b1)": 18,
+       "S_Q2(a5,b1)": 18,
+       "S_Q2(a6,b1)": 18,
+       "S_Q3(a3,b1)": -30,
+       "S_Q3(a4,b1)": 6,
+       "S_Q3(a5,b1)": 6,
+       "S_Q3(a6,b1)": 6,
+       "T(a1,c1)": 0,
+       "T(a1,c2)": -18,
+       "T(a1,c3)": -18,
+       "T(a1,c4)": 0,
+       "T(a1,c5)": 18,
+       "T(a1,c6)": 18,
+       "T(a2,c1)": 0,
+       "T(a2,c2)": -18,
+       "T(a2,c3)": -18,
+       "T(a2,c4)": 0,
+       "T(a2,c5)": 18,
+       "T(a2,c6)": 18
+      }
+     },
+     "rank_surfaces_plus_R": 37
+    }
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "quick",
+ "elapsed_s": 9.3
+}

@@ -1,0 +1,867 @@
+{
+ "generated_at": "2027-01-01 13:17:18",
+ "sections": {
+  "nsym": {
+   "statement": "complete repeat-free configurations in n symbols: r = 1 + n (n - 1) / 2 + D + s_0 (slot count in the n-symbol sublattice of Gamma)",
+   "n": {
+    "2": {
+     "rmax": 3,
+     "base_rank": 2,
+     "summary": {
+      "mode": "msets",
+      "rules": "full",
+      "rmax": 3,
+      "nsym": 2,
+      "maxnodes": 0,
+      "capped_cases": 0,
+      "fault": 0,
+      "ss": 1,
+      "branch": 2,
+      "orbits": 1,
+      "dlo": 0,
+      "dhi": 15,
+      "mmin": 0,
+      "mmax": 1,
+      "cases": 30,
+      "seeds": 30,
+      "nodes": 460,
+      "wcases": 30,
+      "wseeds": 30,
+      "found_raw": 145,
+      "unique_raw": 145,
+      "threads": 16,
+      "wall_s": 0.03
+     },
+     "raw_configurations": 145,
+     "classes": 53,
+     "classes_up_to_duality": 28,
+     "by_rank_and_kind": {
+      "rank2_koszul": 9,
+      "rank3_cycle3_tensor_koszul": 44
+     },
+     "koszul_classes_expected": 9,
+     "cycle3_tensor_classes_expected": 44,
+     "cycle3_tensor_classes_missing": 0,
+     "other": 0,
+     "complete": true
+    },
+    "3": {
+     "rmax": 6,
+     "base_rank": 4,
+     "summary": {
+      "mode": "msets",
+      "rules": "full",
+      "rmax": 6,
+      "nsym": 3,
+      "maxnodes": 0,
+      "capped_cases": 0,
+      "fault": 0,
+      "ss": 1,
+      "branch": 2,
+      "orbits": 1,
+      "dlo": 0,
+      "dhi": 35,
+      "mmin": 0,
+      "mmax": 2,
+      "cases": 185,
+      "seeds": 185,
+      "nodes": 13970,
+      "wcases": 245,
+      "wseeds": 245,
+      "found_raw": 685,
+      "unique_raw": 685,
+      "threads": 16,
+      "wall_s": 0.05
+     },
+     "raw_configurations": 685,
+     "classes": 124,
+     "classes_up_to_duality": 76,
+     "by_rank_and_kind": {
+      "rank4_koszul": 14,
+      "rank6_cycle3_tensor_koszul": 110
+     },
+     "koszul_classes_expected": 14,
+     "cycle3_tensor_classes_expected": 110,
+     "cycle3_tensor_classes_missing": 0,
+     "other": 0,
+     "complete": true
+    },
+    "4": {
+     "rmax": 12,
+     "base_rank": 7,
+     "summary": {
+      "mode": "msets",
+      "rules": "full",
+      "rmax": 12,
+      "nsym": 4,
+      "maxnodes": 0,
+      "capped_cases": 0,
+      "fault": 0,
+      "ss": 1,
+      "branch": 2,
+      "orbits": 1,
+      "dlo": 0,
+      "dhi": 70,
+      "mmin": 0,
+      "mmax": 5,
+      "cases": 2185,
+      "seeds": 2185,
+      "nodes": 4519462,
+      "wcases": 4410,
+      "wseeds": 4410,
+      "found_raw": 2020,
+      "unique_raw": 2020,
+      "threads": 16,
+      "wall_s": 1.78
+     },
+     "raw_configurations": 2020,
+     "classes": 218,
+     "classes_up_to_duality": 147,
+     "by_rank_and_kind": {
+      "rank12_cycle3_tensor_koszul": 198,
+      "rank8_koszul": 20
+     },
+     "koszul_classes_expected": 20,
+     "cycle3_tensor_classes_expected": 198,
+     "cycle3_tensor_classes_missing": 0,
+     "other": 0,
+     "complete": true
+    },
+    "5": {
+     "base_rank": 11,
+     "runs": {
+      "17": {
+       "log": "n5_msets_r17_branch2.log",
+       "log_sha256": "ffab09f072dde89e6e89e33684a132841117e2a7928a493f5d386aa7856968f5",
+       "summary": {
+        "mode": "msets",
+        "rules": "full",
+        "rmax": 17,
+        "nsym": 5,
+        "maxnodes": 0,
+        "capped_cases": 0,
+        "fault": 0,
+        "ss": 1,
+        "branch": 2,
+        "orbits": 1,
+        "dlo": 0,
+        "dhi": 126,
+        "mmin": 0,
+        "mmax": 6,
+        "cases": 28228,
+        "seeds": 28228,
+        "nodes": 19255149,
+        "wcases": 106848,
+        "wseeds": 106848,
+        "found_raw": 126,
+        "unique_raw": 126,
+        "threads": 16,
+        "wall_s": 20.84
+       },
+       "configurations_by_rank": {
+        "16": 126
+       },
+       "all_koszul": true,
+       "complete": true,
+       "wcases_closed_form": true
+      },
+      "18": {
+       "log": "n5_msets_r18_branch2.log",
+       "log_sha256": "aa211e5176ccf9f6d48b7ccb092390fe5a8df03be0050b0f2aa36eafccfab295",
+       "summary": {
+        "mode": "msets",
+        "rules": "full",
+        "rmax": 18,
+        "nsym": 5,
+        "maxnodes": 0,
+        "capped_cases": 0,
+        "fault": 0,
+        "ss": 1,
+        "branch": 2,
+        "orbits": 1,
+        "dlo": 0,
+        "dhi": 126,
+        "mmin": 0,
+        "mmax": 7,
+        "cases": 32378,
+        "seeds": 32378,
+        "nodes": 146872614,
+        "wcases": 121968,
+        "wseeds": 121968,
+        "found_raw": 126,
+        "unique_raw": 126,
+        "threads": 16,
+        "wall_s": 134.31
+       },
+       "configurations_by_rank": {
+        "16": 126
+       },
+       "all_koszul": true,
+       "complete": true,
+       "wcases_closed_form": true
+      },
+      "19": {
+       "log": "n5_msets_r19_branch2.log",
+       "log_sha256": "0026c5932576681fb9d92820a64a8fb465d5a583f44e109a46b5e5ab2bcc6d89",
+       "summary": {
+        "mode": "msets",
+        "rules": "full",
+        "rmax": 19,
+        "nsym": 5,
+        "maxnodes": 0,
+        "capped_cases": 0,
+        "fault": 0,
+        "ss": 1,
+        "branch": 2,
+        "orbits": 1,
+        "dlo": 0,
+        "dhi": 126,
+        "mmin": 0,
+        "mmax": 8,
+        "cases": 34103,
+        "seeds": 34103,
+        "nodes": 794656533,
+        "wcases": 127638,
+        "wseeds": 127638,
+        "found_raw": 126,
+        "unique_raw": 126,
+        "threads": 16,
+        "wall_s": 951.21
+       },
+       "configurations_by_rank": {
+        "16": 126
+       },
+       "all_koszul": true,
+       "complete": true,
+       "wcases_closed_form": true
+      },
+      "20": {
+       "log": "n5_msets_r20_branch2.log",
+       "log_sha256": "082bf5d47ac90251af3d127b8d44dfd95f0891b960a83e01e94348e38df45d49",
+       "summary": {
+        "mode": "msets",
+        "rules": "full",
+        "rmax": 20,
+        "nsym": 5,
+        "maxnodes": 0,
+        "capped_cases": 0,
+        "fault": 0,
+        "ss": 1,
+        "branch": 2,
+        "orbits": 1,
+        "dlo": 0,
+        "dhi": 126,
+        "mmin": 0,
+        "mmax": 9,
+        "cases": 34628,
+        "seeds": 34628,
+        "nodes": 5119569618,
+        "wcases": 128898,
+        "wseeds": 128898,
+        "found_raw": 126,
+        "unique_raw": 126,
+        "threads": 16,
+        "wall_s": 4430.78
+       },
+       "configurations_by_rank": {
+        "16": 126
+       },
+       "all_koszul": true,
+       "complete": true,
+       "wcases_closed_form": true
+      }
+     },
+     "koszul_classes_expected": 126
+    }
+   },
+   "file": "gd_w3e_nsym.json",
+   "sha256": "6743bdc9a2bf884df559ec23bcf8aea1e9d67eac85d96c39785186a8b38153f6"
+  },
+  "f1": {
+   "family": "F1",
+   "description": "C_3(dx; fy) in (x_0, x_1), degree sums 6, tensor K_4(d) in (x_2..x_5); rank 48",
+   "n_configurations": 2380,
+   "n_classes": 440,
+   "classes_consistent": true,
+   "inconsistent_classes": [],
+   "n_in_class": 2091,
+   "n_fail_full_gate": 614,
+   "n_fail_full_gate_in_class": 510,
+   "exact_confirmation": {
+    "n_representatives": 104,
+    "all_NOT_GRADABLE": true
+   },
+   "torsion_certificates": {
+    "F1_c123_222_k1233": {
+     "order_multiple": 6,
+     "n_rows": 78,
+     "verified": true
+    },
+    "F1_c132_222_k1233": {
+     "order_multiple": 6,
+     "n_rows": 63,
+     "verified": true
+    },
+    "F1_c114_213_k2233": {
+     "order_multiple": 6,
+     "n_rows": 56,
+     "verified": true
+    }
+   },
+   "verdicts_configurations": {
+    "in_class:gradable": 1422,
+    "in_class:gradable_after_slice": 510,
+    "in_class:no_P_term": 159,
+    "outside_class:gradable": 60,
+    "outside_class:gradable_after_slice": 104,
+    "outside_class:no_P_term": 125
+   },
+   "verdicts_classes": {
+    "in_class:gradable": 243,
+    "in_class:gradable_after_slice": 84,
+    "in_class:no_P_term": 34,
+    "outside_class:gradable": 22,
+    "outside_class:gradable_after_slice": 20,
+    "outside_class:no_P_term": 37
+   },
+   "slice_certificates_stored": 84,
+   "all_slice_certificates_valid": true,
+   "gate_certificate_sample": {
+    "F1_c222_222_k1233": {
+     "python_violations": 0
+    },
+    "F1_c222_222_k1333": {
+     "python_violations": 0
+    },
+    "F1_c222_222_k1334": {
+     "python_violations": 0
+    },
+    "F1_c114_132_k1245": {
+     "python_violations": 0
+    },
+    "F1_c114_132_k1445": {
+     "python_violations": 0
+    },
+    "F1_c114_411_k1155": {
+     "python_violations": 0
+    },
+    "F1_c114_411_k1555": {
+     "python_violations": 0
+    },
+    "F1_c114_411_k5555": {
+     "python_violations": 0
+    }
+   },
+   "file": "gd_w3e_f1.json",
+   "sha256": "9ff9a3795aeb9707d4aefc12e7427bf3eb1253e42bdeae3dd77ee981e1ad4853"
+  },
+  "f3": {
+   "family": "F3",
+   "description": "unions of translates of complete configurations containing the Kummer biplane, no cross power cell, every generator with a Jacobian or prodx cell",
+   "a_two_biplanes": {
+    "n_shifts": 800,
+    "n_shifts_modulo_stabiliser": 50,
+    "translation_classes_of_wave3c_extensions": 41,
+    "classes_reached": 35,
+    "shifts_not_a_wave3c_extension": 0,
+    "reached_by_min_size_of_U": {
+     "2": 15,
+     "3": 20
+    },
+    "expected": "the 15 + 20 translation classes of the extensions with |U| in {2, 4} and |U| = 3 (the extensions with |U| in {1, 5} have repeats)"
+   },
+   "c_biplane_plus_koszul": {
+    "n_koszul_repeat_free": 205,
+    "degree_vectors_with_unions": {
+     "122333": 6,
+     "123333": 32,
+     "123334": 6,
+     "133334": 32,
+     "133344": 6,
+     "223333": 6,
+     "223335": 6,
+     "233334": 6,
+     "233335": 32,
+     "233345": 6,
+     "333344": 6,
+     "333345": 32,
+     "333445": 6
+    },
+    "n_configurations": 182,
+    "n_invariant_classes": 3,
+    "verdicts": {
+     "gradable": 182
+    }
+   },
+   "b_three_biplanes": {
+    "n_configurations": 3295,
+    "n_invariant_classes": 4,
+    "verdicts": {
+     "gradable": 3295
+    }
+   },
+   "file": "gd_w3e_f3.json",
+   "sha256": "cb24753f3d7084fd881fb5d9906a10bf6ae065a9b88d292b34afc92732af603e"
+  },
+  "f4": {
+   "family": "F4",
+   "description": "state-mode searches of src/gd_enum_w3e.cpp (six symbols, most-candidates branching); a capped search is not exhaustive",
+   "maxnodes": 2000000,
+   "searches": [
+    {
+     "name": "recover_F1_c114_411_k2222_minus6",
+     "kind": "positive_control",
+     "rmax": 48,
+     "seed_rows": 45,
+     "seed_cols": 45,
+     "maxnodes": 2000000,
+     "nodes": 7,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": "90b6a42643466b33",
+     "found": [
+      {
+       "rank": 48,
+       "is_koszul": false,
+       "n_jacobian": 64,
+       "n_prodx": 32,
+       "P_cell_everywhere": true,
+       "invariant_sha": "90b6a42643466b33"
+      }
+     ]
+    },
+    {
+     "name": "recover_F1_c123_123_k1234_minus6",
+     "kind": "positive_control",
+     "rmax": 48,
+     "seed_rows": 45,
+     "seed_cols": 45,
+     "maxnodes": 2000000,
+     "nodes": 7,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": "b8ce4b180518786d",
+     "found": [
+      {
+       "rank": 48,
+       "is_koszul": false,
+       "n_jacobian": 80,
+       "n_prodx": 0,
+       "P_cell_everywhere": true,
+       "invariant_sha": "b8ce4b180518786d"
+      }
+     ]
+    },
+    {
+     "name": "recover_F1_c222_222_k1122_minus10",
+     "kind": "positive_control",
+     "rmax": 48,
+     "seed_rows": 43,
+     "seed_cols": 43,
+     "maxnodes": 2000000,
+     "nodes": 31,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": "375adbba9d92d80a",
+     "found": [
+      {
+       "rank": 48,
+       "is_koszul": false,
+       "n_jacobian": 96,
+       "n_prodx": 0,
+       "P_cell_everywhere": true,
+       "invariant_sha": "375adbba9d92d80a"
+      }
+     ]
+    },
+    {
+     "name": "recover_F1_c114_213_k1244_minus16",
+     "kind": "positive_control",
+     "rmax": 48,
+     "seed_rows": 40,
+     "seed_cols": 40,
+     "maxnodes": 2000000,
+     "nodes": 49,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": "e2f514f530fb3c83",
+     "found": [
+      {
+       "rank": 48,
+       "is_koszul": false,
+       "n_jacobian": 96,
+       "n_prodx": 16,
+       "P_cell_everywhere": true,
+       "invariant_sha": "e2f514f530fb3c83"
+      }
+     ]
+    },
+    {
+     "name": "hexagon_c114_411_rmax32",
+     "kind": "hexagon_seed",
+     "rmax": 32,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c114_411_rmax40",
+     "kind": "hexagon_seed",
+     "rmax": 40,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c114_411_rmax48",
+     "kind": "hexagon_seed",
+     "rmax": 48,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c123_123_rmax32",
+     "kind": "hexagon_seed",
+     "rmax": 32,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c123_123_rmax40",
+     "kind": "hexagon_seed",
+     "rmax": 40,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c123_123_rmax48",
+     "kind": "hexagon_seed",
+     "rmax": 48,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c114_213_rmax32",
+     "kind": "hexagon_seed",
+     "rmax": 32,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c114_213_rmax40",
+     "kind": "hexagon_seed",
+     "rmax": 40,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "hexagon_c114_213_rmax48",
+     "kind": "hexagon_seed",
+     "rmax": 48,
+     "seed_rows": 3,
+     "seed_cols": 3,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d112345_01f2_rmax32",
+     "kind": "single_sharer_seed",
+     "rmax": 32,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d112345_01f2_rmax36",
+     "kind": "single_sharer_seed",
+     "rmax": 36,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d123345_02f1_rmax32",
+     "kind": "single_sharer_seed",
+     "rmax": 32,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d123345_02f1_rmax36",
+     "kind": "single_sharer_seed",
+     "rmax": 36,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d152244_01f3_rmax32",
+     "kind": "single_sharer_seed",
+     "rmax": 32,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "single_sharer_d152244_01f3_rmax36",
+     "kind": "single_sharer_seed",
+     "rmax": 36,
+     "seed_rows": 2,
+     "seed_cols": 6,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T01_rmax32",
+     "kind": "biplane_seed",
+     "rmax": 32,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 20000000,
+     "nodes": 20000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T01_rmax34",
+     "kind": "biplane_seed",
+     "rmax": 34,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 20000000,
+     "nodes": 20000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T01_rmax36",
+     "kind": "biplane_seed",
+     "rmax": 36,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T01_rmax40",
+     "kind": "biplane_seed",
+     "rmax": 40,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T012_rmax32",
+     "kind": "biplane_seed",
+     "rmax": 32,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 20000000,
+     "nodes": 176404,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": null,
+     "found": [
+      {
+       "rank": 32,
+       "is_koszul": false,
+       "n_jacobian": 0,
+       "n_prodx": 32,
+       "P_cell_everywhere": true,
+       "invariant_sha": "bf1df9672922cb85"
+      }
+     ]
+    },
+    {
+     "name": "biplane_plus_partner_T012_rmax34",
+     "kind": "biplane_seed",
+     "rmax": 34,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 20000000,
+     "nodes": 503738,
+     "capped": false,
+     "valid_seed": true,
+     "n_found": 1,
+     "expect": null,
+     "found": [
+      {
+       "rank": 32,
+       "is_koszul": false,
+       "n_jacobian": 0,
+       "n_prodx": 32,
+       "P_cell_everywhere": true,
+       "invariant_sha": "bf1df9672922cb85"
+      }
+     ]
+    },
+    {
+     "name": "biplane_plus_partner_T012_rmax36",
+     "kind": "biplane_seed",
+     "rmax": 36,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    },
+    {
+     "name": "biplane_plus_partner_T012_rmax40",
+     "kind": "biplane_seed",
+     "rmax": 40,
+     "seed_rows": 16,
+     "seed_cols": 17,
+     "maxnodes": 2000000,
+     "nodes": 2000000,
+     "capped": true,
+     "valid_seed": true,
+     "n_found": 0,
+     "expect": null,
+     "found": []
+    }
+   ],
+   "non_koszul_found": {
+    "n_configurations": 5,
+    "n_invariant_classes": 5,
+    "verdicts": {
+     "gradable_after_slice": 4,
+     "gradable": 1
+    }
+   },
+   "file": "gd_w3e_f4.json",
+   "sha256": "d420ccffab4a6d55d77e62bcb0e2a45eb6aa509581cee11e52e7e76b99fc2c00"
+  },
+  "controls": {
+   "psi": "5/3",
+   "primes": [
+    61,
+    73
+   ],
+   "all_blind": true,
+   "n_objects": 15,
+   "file": "gd_w3e_controls.json",
+   "sha256": "594dc08d20bb600d07a0fb4ea7d1fdef1a4b5ec3c67dddd0265598ecec77431f"
+  }
+ }
+}

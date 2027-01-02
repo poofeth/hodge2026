@@ -1,0 +1,20 @@
+{
+ "a": "gd_lv_classes_n4_from3.json",
+ "b": "gd_lv_classes_n4_r14.json",
+ "nsym": 4,
+ "ranks": {
+  "12": {
+   "classes_a": 198,
+   "classes_b": 198,
+   "common": 198,
+   "identical": true
+  },
+  "14": {
+   "classes_a": 1100,
+   "classes_b": 1100,
+   "common": 1100,
+   "identical": true
+  }
+ },
+ "all_identical": true
+}

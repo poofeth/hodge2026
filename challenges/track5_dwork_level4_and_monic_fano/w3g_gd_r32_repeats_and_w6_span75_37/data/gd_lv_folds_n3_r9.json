@@ -1,0 +1,13 @@
+{
+ "mode": "classes",
+ "arg": "data/gd_lv_classes_n3_r9.json",
+ "n_candidates": 9580,
+ "n_folds": 0,
+ "n_classes": 0,
+ "ranks": [],
+ "verdicts": {},
+ "slice_verdicts": {},
+ "slice_replays_valid": 0,
+ "items": [],
+ "elapsed_s": 2.7
+}

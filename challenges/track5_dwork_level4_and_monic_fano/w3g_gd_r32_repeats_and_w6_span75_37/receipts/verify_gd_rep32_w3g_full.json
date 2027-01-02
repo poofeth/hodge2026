@@ -1,0 +1,670 @@
+{
+ "checks": {
+  "R1_axis_condition_known_configurations": {
+   "passed": true,
+   "detail": {
+    "K(d)_scanned_for_repeats": 210,
+    "K(d)_tested_for_N1": 210,
+    "all_tested_satisfy_N1": true,
+    "K(d)_with_repeat_or_double_type": [
+     [
+      "133333",
+      "repeat"
+     ],
+     [
+      "233333",
+      "repeat"
+     ],
+     [
+      "333333",
+      "double types"
+     ],
+     [
+      "333334",
+      "repeat"
+     ],
+     [
+      "333335",
+      "repeat"
+     ]
+    ],
+    "stored_in_class_configurations_checked": 5,
+    "moved_generator_detected": true
+   }
+  },
+  "R2_theorem28_levels_for_repeat_allowing_configurations": {
+   "passed": true,
+   "detail": {
+    "S_4": [
+     8,
+     12,
+     14,
+     15,
+     16,
+     17
+    ],
+    "S_5": [
+     16,
+     24,
+     28,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "profiles_of_rank_32": [
+     [
+      8,
+      8,
+      8,
+      8
+     ],
+     [
+      8,
+      8,
+      16
+     ],
+     [
+      8,
+      12,
+      12
+     ],
+     [
+      16,
+      16
+     ]
+    ],
+    "six_symbol_configurations_checked": 44,
+    "profiles_on_K(x,3^5)": [
+     [
+      [
+       8,
+       8,
+       8,
+       8
+      ],
+      20
+     ],
+     [
+      [
+       16,
+       16
+      ],
+      40
+     ]
+    ],
+    "three_symbol_repeat_configurations_checked": 300,
+    "moved_generator_detected": true
+   }
+  },
+  "R3_theorem29_ingredients_exhaustive": {
+   "passed": true,
+   "detail": {
+    "six_symbols": {
+     "slot_lemma": {
+      "server_pairs": 543750,
+      "coincidences": 750,
+      "expected_coincidences": 750,
+      "violations": 0
+     },
+     "companion_serves_a_slot": 0,
+     "server_sets_meet": 0,
+     "server_cases": 24000,
+     "negative_control_coincidences": 3000
+    },
+    "three_symbols": {
+     "slot_lemma": {
+      "server_pairs": 21000,
+      "coincidences": 150,
+      "expected_coincidences": 150,
+      "violations": 0
+     },
+     "companion_serves_a_slot": 0,
+     "server_sets_meet": 0,
+     "server_cases": 1200,
+     "negative_control_coincidences": 600
+    }
+   }
+  },
+  "R4_structured_search_six_symbols": {
+   "passed": true,
+   "detail": {
+    "stored": {
+     "cases": 60,
+     "nodes": 80,
+     "tried": 42508,
+     "found": 4,
+     "classes": 2,
+     "fibre_types": {
+      "E": 20
+     }
+    },
+    "variants_stored": [
+     {
+      "options": {
+       "levels": true,
+       "dead": true,
+       "fault": 0,
+       "nsym": 6,
+       "all_s": true
+      },
+      "found": 4,
+      "same": true
+     },
+     {
+      "options": {
+       "levels": false,
+       "dead": true,
+       "fault": 0,
+       "nsym": 6,
+       "all_s": false
+      },
+      "found": 4,
+      "same": true
+     }
+    ],
+    "live_cases": 60,
+    "live_equal_to_stored": true,
+    "fault_profile_missing_found": 0,
+    "fault_future_rows_ignored_found": 0,
+    "live_without_level_rule_same": true,
+    "live_every_shift_cases": 80,
+    "live_every_shift_same": true
+   }
+  },
+  "R5_three_symbol_control_structured_equals_generic": {
+   "passed": true,
+   "detail": {
+    "stored": {
+     "structured_raw": 25700,
+     "structured_classes": 14063,
+     "generic_classes": 14063,
+     "hash_equal": true,
+     "fibre_types": {
+      "E": 9800,
+      "D1": 20800,
+      "D2": 20800
+     },
+     "generic_nodes": 2440165
+    },
+    "live": {
+     "structured_classes": 14063,
+     "generic_classes": 14063,
+     "equal": true,
+     "generic_nodes": 2440165,
+     "hash_equal_to_stored": true
+    }
+   }
+  },
+  "R6_generic_enumerator_against_known_classifications": {
+   "passed": true,
+   "detail": {
+    "n2_rmax3": {
+     "nodes": 1550,
+     "raw_by_rank": {
+      "2": 15,
+      "3": 130
+     },
+     "equal_to_stored": true,
+     "stored_classes_by_rank": {
+      "2": 9,
+      "3": 44
+     },
+     "live_classes_by_rank": {
+      "2": 9,
+      "3": 44
+     }
+    },
+    "n4_rmax8": {
+     "nodes": 3920,
+     "raw_by_rank": {
+      "8": 70
+     },
+     "equal_to_stored": true,
+     "stored_classes_by_rank": {
+      "8": 20
+     },
+     "live_classes_by_rank": {
+      "8": 20
+     }
+    },
+    "n3_rmax7": {
+     "nodes": 355586,
+     "raw_by_rank": {
+      "4": 35,
+      "6": 910,
+      "7": 4340
+     },
+     "equal_to_stored": true,
+     "stored_classes_by_rank": {
+      "4": 14,
+      "6": 110,
+      "7": 440
+     },
+     "live_classes_by_rank": {
+      "4": 14,
+      "6": 110,
+      "7": 440
+     },
+     "equal_as_sets_to_wave3f_classes": {
+      "4": true,
+      "6": true,
+      "7": true
+     }
+    },
+    "n3_rank8": {
+     "generic_repeat_free_classes": 1640,
+     "wave3f_enumerator_without_single_sharer_rule": 1640,
+     "equal": true,
+     "with_single_sharer_rule": 1365,
+     "subset": true,
+     "generic_nodes": 6998819
+    }
+   }
+  },
+  "R7_generic_search_six_symbols_rank32": {
+   "passed": true,
+   "detail": {
+    "stored": {
+     "seeds": 1260,
+     "complete": true,
+     "nodes": 31292681,
+     "found": 4,
+     "classes": 2,
+     "equal_to_structured": true,
+     "heaviest_seed": [
+      3286960,
+      "rep_23_33333"
+     ]
+    },
+    "stored_run_without_nested_rule": {
+     "seeds_done": 726,
+     "of": 1260,
+     "nodes": 70989332,
+     "found": 2,
+     "found_seeds": [
+      "rep_13_33333",
+      "rep_23_33333"
+     ],
+     "nodes_by_seed_sample": {
+      "rep_12_12345": 4972,
+      "rep_13_33333": 373014,
+      "rep_15_11111": 96789,
+      "rep_12_55555": 4814196,
+      "rep_23_33333": 5744441
+     }
+    },
+    "live": {
+     "seeds": 1260,
+     "nodes": 31292681,
+     "found": 4,
+     "node_counts_equal_to_stored": true
+    },
+    "fault_lowest_position_only_found": 0,
+    "fault_nested_rank_set_found": 0,
+    "control_seeds_without_nested_rule": {
+     "nodes": 1193690,
+     "found": 2
+    },
+    "fault_strict_doubling_found": 0
+   }
+  },
+  "R8_no_repeat_below_minimal_rank": {
+   "passed": true,
+   "detail": {
+    "n2_rmax3": {
+     "seeds": 50,
+     "nodes": 50,
+     "found": 0,
+     "stored_nodes": 50
+    },
+    "n3_rmax7": {
+     "seeds": 150,
+     "nodes": 42528,
+     "found": 0,
+     "stored_nodes": 42528
+    },
+    "n4_rmax15": {
+     "seeds": 350,
+     "nodes": 64860937,
+     "found": 0,
+     "stored_nodes": 64860937
+    },
+    "stored_n4_r15": {
+     "complete": true,
+     "n_results": 350,
+     "seeds": 350,
+     "nodes": 64860937,
+     "found": 0,
+     "capped": 0,
+     "levels": 1,
+     "nested": 1,
+     "fault": 0
+    },
+    "n2_rmax4_found": 1900
+   }
+  },
+  "R9_classes_structure_and_gates": {
+   "passed": true,
+   "detail": {
+    "raw_configurations_identified": {
+     "K(1,3^5)": 4,
+     "K(2,3^5)": 4
+    },
+    "K(1,3,3,3,3,3)": {
+     "rows_with_repeat": 32,
+     "theorem29_structure_ok": true,
+     "parameters": [
+      [
+       1,
+       3,
+       2
+      ],
+      [
+       3,
+       5,
+       -2
+      ]
+     ],
+     "two_level": {
+      "two_level_pairs": 10,
+      "ok": true
+     },
+     "n_vars": 640,
+     "n_eqs": 2464,
+     "diag_P_without_term": 0,
+     "diag_sixth_without_term": 0,
+     "diag_sixth_with_two_terms": 64,
+     "verdict": "gradable",
+     "scale": 1,
+     "certificate_violations": 0,
+     "weights": [
+      -1,
+      1
+     ],
+     "corrupted_certificate_violations": 20,
+     "exact_gate_recomputed": true
+    },
+    "K(2,3,3,3,3,3)": {
+     "rows_with_repeat": 32,
+     "theorem29_structure_ok": true,
+     "parameters": [
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       -1
+      ]
+     ],
+     "two_level": {
+      "two_level_pairs": 10,
+      "ok": true
+     },
+     "n_vars": 608,
+     "n_eqs": 2272,
+     "diag_P_without_term": 64,
+     "diag_sixth_without_term": 0,
+     "diag_sixth_with_two_terms": 64,
+     "verdict": "no_P_term"
+    },
+    "cpp_gate": {
+     "K(1,3,3,3,3,3)": "gradable",
+     "K(2,3,3,3,3,3)": "no_P_term"
+    }
+   }
+  },
+  "R10_rank32_blind_and_ranks_33_34_35_excluded": {
+   "passed": true,
+   "detail": {
+    "K(d)_gates": {
+     "gradable": 182,
+     "no_P_term": 28
+    },
+    "no_P_term_iff_no_degree_1_or_5": true,
+    "rank32_fold_class_gate": [
+     "no_P_term"
+    ],
+    "S_5_contains": {
+     "32": true,
+     "33": false,
+     "34": true,
+     "35": true,
+     "36": true
+    },
+    "profiles_with_a_level_of_rank_at_least_16": {
+     "33": [],
+     "34": [
+      [
+       17,
+       17
+      ]
+     ],
+     "35": []
+    },
+    "profiles_36_with_a_level_of_rank_at_least_16": [
+     [
+      8,
+      12,
+      16
+     ],
+     [
+      18,
+      18
+     ]
+    ]
+   }
+  },
+  "R11_no_repeat_configuration_of_rank_33_to_38": {
+   "passed": true,
+   "detail": {
+    "rank_bound_35": {
+     "main_nodes": 38923077,
+     "main_found": [
+      [
+       32,
+       "K(1,3^5)"
+      ],
+      [
+       32,
+       "K(2,3^5)"
+      ]
+     ],
+     "superset_seeds": 2848,
+     "superset_found": 0,
+     "complete": true
+    },
+    "rank_bound_36": {
+     "main_nodes": 345975167,
+     "main_found": [
+      [
+       32,
+       "K(1,3^5)"
+      ],
+      [
+       32,
+       "K(2,3^5)"
+      ]
+     ],
+     "superset_seeds": 2848,
+     "superset_found": 0,
+     "complete": true
+    },
+    "rank_bound_37": {
+     "main_nodes": 354938987,
+     "main_found": [
+      [
+       32,
+       "K(1,3^5)"
+      ],
+      [
+       32,
+       "K(2,3^5)"
+      ]
+     ],
+     "superset_seeds": 2848,
+     "superset_found": 0,
+     "complete": true
+    },
+    "rank_bound_38": {
+     "main_nodes": 984013141,
+     "main_found": [
+      [
+       32,
+       "K(1,3^5)"
+      ],
+      [
+       32,
+       "K(2,3^5)"
+      ]
+     ],
+     "superset_seeds": 2848,
+     "superset_found": 0,
+     "complete": true
+    },
+    "superset_live_rank_bound_36": {
+     "seeds": 2848,
+     "nodes": 3488,
+     "found": 0
+    },
+    "control_class_minus_one_row_recovered": true,
+    "live_rank_bound_35": {
+     "nodes": 38923077,
+     "found": 4,
+     "ranks": [
+      32
+     ]
+    }
+   }
+  },
+  "R12_third_organisation_root_seeds_all_ra_configurations": {
+   "passed": true,
+   "detail": {
+    "rank_bounds_up_to_31": {
+     "16": 335,
+     "22": 335,
+     "24": 9893,
+     "26": 9938,
+     "28": 33176,
+     "30": 46024,
+     "31": 52116
+    },
+    "rank_bounds_from_32": {
+     "32": {
+      "nodes": 14276803,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     },
+     "33": {
+      "nodes": 14334622,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     },
+     "34": {
+      "nodes": 16986336,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     },
+     "35": {
+      "nodes": 17759596,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     },
+     "36": {
+      "nodes": 303181108,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     },
+     "37": {
+      "nodes": 337049530,
+      "raw": 226,
+      "classes": 37,
+      "classes_up_to_shift_and_transposition": 29
+     }
+    },
+    "largest_complete_root_bound": 37,
+    "supersets": {
+     "36": {
+      "seeds": 55164,
+      "nodes": 47840620,
+      "classes": [
+       [
+        "K(1,3,3,3,3,3)",
+        32,
+        384
+       ],
+       [
+        "K(2,3,3,3,3,3)",
+        32,
+        384
+       ]
+      ]
+     },
+     "37": {
+      "seeds": 55164,
+      "nodes": 47969449,
+      "classes": [
+       [
+        "K(1,3,3,3,3,3)",
+        32,
+        384
+       ],
+       [
+        "K(2,3,3,3,3,3)",
+        32,
+        384
+       ]
+      ]
+     }
+    },
+    "folded_classes_are_transposes": true,
+    "K(x,3^5)_invariant_under_shift_and_transposition": {
+     "K(1,3^5)": [
+      true,
+      true
+     ],
+     "K(2,3^5)": [
+      true,
+      true
+     ]
+    },
+    "live_rank_bound_31": {
+     "seeds": 210,
+     "nodes": 52116,
+     "found": 1,
+     "equal_to_stored_and_biplane": true
+    },
+    "control_root_111111_rank_bound_22_without_level_rules": {
+     "nodes": 2001,
+     "capped": 1
+    },
+    "live_rank_bound_32": {
+     "nodes": 14276803,
+     "raw": 226,
+     "classes": 37
+    },
+    "live_supersets_rank_bound_33": {
+     "seeds": 55164,
+     "nodes": 1128463,
+     "found": 768,
+     "ranks": [
+      32
+     ]
+    }
+   }
+  }
+ },
+ "all_passed": true,
+ "mode": "full",
+ "elapsed_s": 389.6
+}
