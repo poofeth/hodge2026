@@ -52,16 +52,6 @@ def deliverable_files():
 
 
 def manifest_values():
-    d = HERE
-    while d != d.parent:
-        m = d / "sniper_journal" / "validation_hardware.json"
-        if m.exists():
-            try:
-                js = json.loads(m.read_text())
-                return [str(js[k]) for k in ("ssh_host", "relay_ssh_host", "remote_workspace") if js.get(k)]
-            except Exception:  # noqa: BLE001
-                return []
-        d = d.parent
     return []
 
 
