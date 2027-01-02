@@ -1,0 +1,31 @@
+{
+ "nprime_dim": 53,
+ "rank_H_P": 380,
+ "random_in_nprime": [
+  422,
+  422,
+  422,
+  422
+ ],
+ "random_in_atom_span": [
+  380,
+  380
+ ],
+ "single_atom_classes": [
+  19,
+  19,
+  19,
+  19
+ ],
+ "filter": {
+  "nprime_dim": 53,
+  "unknowns": 212,
+  "kernel_dim": 20,
+  "unverified": 0,
+  "verified": 20,
+  "equations": 107352,
+  "compressed_equations": 1008,
+  "terms": 20,
+  "status": "ok"
+ }
+}

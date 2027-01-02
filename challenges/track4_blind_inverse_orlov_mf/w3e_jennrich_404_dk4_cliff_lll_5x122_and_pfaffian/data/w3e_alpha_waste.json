@@ -1,0 +1,165 @@
+{
+ "inc22_alpha": [
+  {
+   "subset": "alpha_6",
+   "planes": 6,
+   "rank": 114,
+   "19_times_planes": 114,
+   "nodes": 15,
+   "node_rank_measured": 15,
+   "law_6s_minus_20": 16
+  },
+  {
+   "subset": "alpha_7",
+   "planes": 7,
+   "rank": 133,
+   "19_times_planes": 133,
+   "nodes": 21,
+   "node_rank_measured": 21,
+   "law_6s_minus_20": 22
+  },
+  {
+   "subset": "alpha_8",
+   "planes": 8,
+   "rank": 152,
+   "19_times_planes": 152,
+   "nodes": 28,
+   "node_rank_measured": 28,
+   "law_6s_minus_20": 28
+  },
+  {
+   "subset": "alpha_9",
+   "planes": 9,
+   "rank": 169,
+   "19_times_planes": 171,
+   "nodes": 36,
+   "node_rank_measured": 34,
+   "law_6s_minus_20": 34
+  },
+  {
+   "subset": "alpha_10",
+   "planes": 10,
+   "rank": 185,
+   "19_times_planes": 190,
+   "nodes": 45,
+   "node_rank_measured": 40,
+   "law_6s_minus_20": 40
+  },
+  {
+   "subset": "alpha_11",
+   "planes": 11,
+   "rank": 200,
+   "19_times_planes": 209,
+   "nodes": 55,
+   "node_rank_measured": 46,
+   "law_6s_minus_20": 46
+  },
+  {
+   "subset": "alpha_12",
+   "planes": 12,
+   "rank": 214,
+   "19_times_planes": 228,
+   "nodes": 66,
+   "node_rank_measured": 52,
+   "law_6s_minus_20": 52
+  },
+  {
+   "subset": "alpha_13",
+   "planes": 13,
+   "rank": 227,
+   "19_times_planes": 247,
+   "nodes": 78,
+   "node_rank_measured": 58,
+   "law_6s_minus_20": 58
+  },
+  {
+   "subset": "ruling_all",
+   "planes": 9,
+   "rank": 171,
+   "19_times_planes": 171
+  },
+  {
+   "subset": "all",
+   "planes": 22,
+   "rank": 398,
+   "19_times_planes": 418
+  }
+ ],
+ "inc22b_alpha": [
+  {
+   "subset": "alpha_6",
+   "planes": 6,
+   "rank": 114,
+   "19_times_planes": 114,
+   "nodes": 15,
+   "node_rank_measured": 15,
+   "law_6s_minus_20": 16
+  },
+  {
+   "subset": "alpha_7",
+   "planes": 7,
+   "rank": 133,
+   "19_times_planes": 133,
+   "nodes": 21,
+   "node_rank_measured": 21,
+   "law_6s_minus_20": 22
+  },
+  {
+   "subset": "alpha_8",
+   "planes": 8,
+   "rank": 152,
+   "19_times_planes": 152,
+   "nodes": 28,
+   "node_rank_measured": 28,
+   "law_6s_minus_20": 28
+  },
+  {
+   "subset": "alpha_9",
+   "planes": 9,
+   "rank": 169,
+   "19_times_planes": 171,
+   "nodes": 36,
+   "node_rank_measured": 34,
+   "law_6s_minus_20": 34
+  },
+  {
+   "subset": "alpha_10",
+   "planes": 10,
+   "rank": 185,
+   "19_times_planes": 190,
+   "nodes": 45,
+   "node_rank_measured": 40,
+   "law_6s_minus_20": 40
+  },
+  {
+   "subset": "alpha_11",
+   "planes": 11,
+   "rank": 200,
+   "19_times_planes": 209,
+   "nodes": 55,
+   "node_rank_measured": 46,
+   "law_6s_minus_20": 46
+  },
+  {
+   "subset": "alpha_12",
+   "planes": 12,
+   "rank": 214,
+   "19_times_planes": 228,
+   "nodes": 66,
+   "node_rank_measured": 52,
+   "law_6s_minus_20": 52
+  },
+  {
+   "subset": "ruling_all",
+   "planes": 10,
+   "rank": 190,
+   "19_times_planes": 190
+  },
+  {
+   "subset": "all",
+   "planes": 22,
+   "rank": 404,
+   "19_times_planes": 418
+  }
+ ]
+}

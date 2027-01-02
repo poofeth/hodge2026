@@ -1,0 +1,1923 @@
+{
+ "mode": "full",
+ "checks": 29,
+ "passed": 29,
+ "seconds": 3627.5,
+ "tags": [
+  "T1",
+  "T2"
+ ],
+ "results": [
+  {
+   "name": "incidence configurations k = 20, 21, 22: nodes, no triple point, codim, dim C_6",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 4.6,
+   "detail": [
+    {
+     "fixture": "inc20_bilin",
+     "planes": 20,
+     "incidences": 112,
+     "triple_points": 0,
+     "pairs_meeting_in_a_line": 0,
+     "codim": 448,
+     "predicted_28k_minus_m": 448,
+     "dim_C6": 14,
+     "hessian_rank_recorded": 380,
+     "ok": true
+    },
+    {
+     "fixture": "inc21_bilin8",
+     "planes": 21,
+     "incidences": 133,
+     "triple_points": 0,
+     "pairs_meeting_in_a_line": 0,
+     "codim": 455,
+     "predicted_28k_minus_m": 455,
+     "dim_C6": 7,
+     "hessian_rank_recorded": 399,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "planes": 22,
+     "incidences": 159,
+     "triple_points": 0,
+     "pairs_meeting_in_a_line": 0,
+     "codim": 457,
+     "predicted_28k_minus_m": 457,
+     "dim_C6": 5,
+     "hessian_rank_recorded": 398,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "planes": 22,
+     "incidences": 156,
+     "triple_points": 0,
+     "pairs_meeting_in_a_line": 0,
+     "codim": 460,
+     "predicted_28k_minus_m": 460,
+     "dim_C6": 2,
+     "hessian_rank_recorded": 404,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "sequential construction bound: each plane meets at most d earlier ones",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "table": [
+     {
+      "k": 20,
+      "incidences_needed": 99,
+      "max_with_5_per_plane": 85,
+      "max_with_7_per_plane": 112,
+      "max_with_8_per_plane": 124,
+      "max_with_9_per_plane": 135
+     },
+     {
+      "k": 21,
+      "incidences_needed": 127,
+      "max_with_5_per_plane": 90,
+      "max_with_7_per_plane": 119,
+      "max_with_8_per_plane": 132,
+      "max_with_9_per_plane": 144
+     },
+     {
+      "k": 22,
+      "incidences_needed": 155,
+      "max_with_5_per_plane": 95,
+      "max_with_7_per_plane": 126,
+      "max_with_8_per_plane": 140,
+      "max_with_9_per_plane": 153
+     },
+     {
+      "k": 23,
+      "incidences_needed": 183,
+      "max_with_5_per_plane": 100,
+      "max_with_7_per_plane": 133,
+      "max_with_8_per_plane": 148,
+      "max_with_9_per_plane": 162
+     }
+    ],
+    "reading": "k = 20 needs 7 per plane, k = 21 needs 8, k = 22 is out of reach"
+   }
+  },
+  {
+   "name": "blind pencil records: kernel PASS, total_rank 4k, c_scale 1, 0 mismatches, bijection",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.2,
+   "detail": [
+    {
+     "fixture": "inc17_cycle",
+     "rank": 323,
+     "nprime_dim": 17,
+     "block_dims": [
+      19
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 68,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 17,
+     "seconds": 266.9,
+     "ok": true
+    },
+    {
+     "fixture": "inc18_hub3",
+     "rank": 342,
+     "nprime_dim": 18,
+     "block_dims": [
+      19
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 72,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 18,
+     "seconds": 273.8,
+     "ok": true
+    },
+    {
+     "fixture": "inc19_hub6",
+     "rank": 361,
+     "nprime_dim": 19,
+     "block_dims": [
+      19
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 76,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 19,
+     "seconds": 283.2,
+     "ok": true
+    },
+    {
+     "fixture": "inc20_bilin",
+     "rank": 380,
+     "nprime_dim": 20,
+     "block_dims": [
+      19
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 80,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 20,
+     "seconds": 229.2,
+     "ok": true
+    },
+    {
+     "fixture": "inc21_bilin8",
+     "rank": 399,
+     "nprime_dim": 21,
+     "block_dims": [
+      19
+     ],
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 84,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 21,
+     "seconds": 196.2,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "recorded k = 21 solution: recovered triples cut planes inside X and match planted ideals",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 5.6,
+   "detail": [
+    {
+     "koszul": true,
+     "planted_match": 4
+    },
+    {
+     "koszul": true,
+     "planted_match": 10
+    },
+    {
+     "koszul": true,
+     "planted_match": 7
+    }
+   ]
+  },
+  {
+   "name": "non additive k = 22 fixtures: pencil split absent, degree 1 tensor solves blind",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "deg1": [
+     {
+      "fixture": "inc22_alpha",
+      "rank": 398,
+      "nprime_dim": 22,
+      "filter_kernel_dim": 22,
+      "unknowns": 88,
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 88,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "matched": 22,
+      "ok": true
+     },
+     {
+      "fixture": "inc22b_alpha",
+      "rank": 404,
+      "nprime_dim": 22,
+      "filter_kernel_dim": 22,
+      "unknowns": 88,
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 88,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "matched": 22,
+      "ok": true
+     }
+    ],
+    "pencil_on_inc22_alpha": {
+     "status": "pencil_failed",
+     "nprime_dim": 22,
+     "eigenvalues_found": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "name": "alpha plane dependency law: node condition rank 6 s - 20 for s >= 8",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": [
+    {
+     "fixture": "inc22_alpha",
+     "s": 6,
+     "rank": 114,
+     "node_rank": 15,
+     "predicted": 15,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 7,
+     "rank": 133,
+     "node_rank": 21,
+     "predicted": 21,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 8,
+     "rank": 152,
+     "node_rank": 28,
+     "predicted": 28,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 9,
+     "rank": 169,
+     "node_rank": 34,
+     "predicted": 34,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 10,
+     "rank": 185,
+     "node_rank": 40,
+     "predicted": 40,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 11,
+     "rank": 200,
+     "node_rank": 46,
+     "predicted": 46,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 12,
+     "rank": 214,
+     "node_rank": 52,
+     "predicted": 52,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 13,
+     "rank": 227,
+     "node_rank": 58,
+     "predicted": 58,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "all_planes_rank": 398
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 6,
+     "rank": 114,
+     "node_rank": 15,
+     "predicted": 15,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 7,
+     "rank": 133,
+     "node_rank": 21,
+     "predicted": 21,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 8,
+     "rank": 152,
+     "node_rank": 28,
+     "predicted": 28,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 9,
+     "rank": 169,
+     "node_rank": 34,
+     "predicted": 34,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 10,
+     "rank": 185,
+     "node_rank": 40,
+     "predicted": 40,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 11,
+     "rank": 200,
+     "node_rank": 46,
+     "predicted": 46,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 12,
+     "rank": 214,
+     "node_rank": 52,
+     "predicted": 52,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "all_planes_rank": 404
+    }
+   ]
+  },
+  {
+   "name": "k = 23 alpha configuration forces the quadric into every sextic",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "alpha_planes": 16,
+    "ruling_planes": 7,
+    "k": 23,
+    "incidences": 183,
+    "triple_points": 0,
+    "predicted_codim": 461,
+    "measured_codim": 441,
+    "dim_C6": 21,
+    "quadric_conditions_alpha": 328,
+    "quadric_conditions_rulings": 28,
+    "h0_OQ6": 336,
+    "C6_inside_q_S4": true
+   }
+  },
+  {
+   "name": "phase transition law on every recorded kernel: dim(K_j R_6) = 426 j - C(j, 2)",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": [
+    {
+     "fixture": "inc17_cycle",
+     "atoms": 17,
+     "d_K": 103,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1734,
+      1734,
+      1734,
+      1734
+     ],
+     "nprime_dim": 17,
+     "ok": true
+    },
+    {
+     "fixture": "inc18_hub3",
+     "atoms": 18,
+     "d_K": 84,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1733,
+      1733,
+      1733,
+      1733
+     ],
+     "nprime_dim": 18,
+     "ok": true
+    },
+    {
+     "fixture": "inc19_hub6",
+     "atoms": 19,
+     "d_K": 65,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1732,
+      1732,
+      1732,
+      1732
+     ],
+     "nprime_dim": 19,
+     "ok": true
+    },
+    {
+     "fixture": "inc20_bilin",
+     "atoms": 20,
+     "d_K": 46,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1731,
+      1731,
+      1731,
+      1731
+     ],
+     "nprime_dim": 20,
+     "ok": true
+    },
+    {
+     "fixture": "inc21_bilin8",
+     "atoms": 21,
+     "d_K": 27,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1730,
+      1730,
+      1730,
+      1730
+     ],
+     "nprime_dim": 21,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "atoms": 22,
+     "d_K": 28,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1729,
+      1729,
+      1729,
+      1729
+     ],
+     "nprime_dim": 22,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "atoms": 22,
+     "d_K": 22,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1729,
+      1729,
+      1729,
+      1729
+     ],
+     "nprime_dim": 22,
+     "ok": true
+    },
+    {
+     "fixture": "pfaff_plane",
+     "atoms": 2,
+     "d_K": 336,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1749,
+      1749,
+      1749,
+      1749
+     ],
+     "nprime_dim": 2,
+     "ok": true
+    },
+    {
+     "cliff_j": 3,
+     "progress": [
+      426,
+      851,
+      1275
+     ],
+     "nprime_dim": 476,
+     "ok": true
+    },
+    {
+     "cliff_j": 4,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698
+     ],
+     "nprime_dim": 53,
+     "ok": true
+    },
+    {
+     "cliff_j": 5,
+     "progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1731
+     ],
+     "nprime_dim": 20,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "the cliff: dim N' = 20, 53, 476 at j = 5, 4, 3; pencil and filter behaviour",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "j5": {
+     "nprime": 20,
+     "pencil": "ok"
+    },
+    "j4": {
+     "nprime": 53,
+     "pencil": "no_clean_split",
+     "filter": {
+      "status": "solved",
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 80,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "filter": {
+       "nprime_dim": 53,
+       "unknowns": 212,
+       "kernel_dim": 20,
+       "unverified": 0,
+       "equations": 107352,
+       "terms": 20,
+       "status": "ok"
+      },
+      "atom_count": 20,
+      "matched": 20,
+      "bijection": true
+     }
+    },
+    "j3": {
+     "nprime": 476,
+     "pencil": "no_clean_split",
+     "filter": {
+      "status": "kernel_swamped",
+      "filter": {
+       "unknowns": 1904,
+       "kernel_dim": 956,
+       "unverified": 0,
+       "verified": 0,
+       "equations": 107352,
+       "compressed_equations": 2520
+      },
+      "planted_terms": 20,
+      "count_lower_bound_on_kernel": 218
+     }
+    }
+   }
+  },
+  {
+   "name": "rank filter inside N'(K_4): 422 generic, 380 on the atom span, 19 on single atoms",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "nprime_dim": 53,
+    "rank_H_P": 380,
+    "random_in_nprime": [
+     422,
+     422,
+     422,
+     422
+    ],
+    "random_in_atom_span": [
+     380,
+     380
+    ],
+    "single_atom_classes": [
+     19,
+     19,
+     19,
+     19
+    ],
+    "filter": {
+     "nprime_dim": 53,
+     "unknowns": 212,
+     "kernel_dim": 20,
+     "unverified": 0,
+     "verified": 20,
+     "equations": 107352,
+     "compressed_equations": 1008,
+     "terms": 20,
+     "status": "ok"
+    }
+   }
+  },
+  {
+   "name": "LLL fixture: F in every atom ideal exactly over Q, outside the product part, 35 bits",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 2.5,
+   "detail": {
+    "atoms": [
+     {
+      "F_equals_sum_u_g_over_Q": true,
+      "u_degrees": [
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "F_equals_sum_u_g_over_Q": true,
+      "u_degrees": [
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "F_equals_sum_u_g_over_Q": true,
+      "u_degrees": [
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "F_equals_sum_u_g_over_Q": true,
+      "u_degrees": [
+       1,
+       2,
+       2
+      ]
+     },
+     {
+      "F_equals_sum_u_g_over_Q": true,
+      "u_degrees": [
+       1,
+       2,
+       2
+      ]
+     }
+    ],
+    "F_outside_product_part": true,
+    "F_coeff_bits": 35,
+    "rref_height_bits": 682,
+    "lll_max_entries_product_part": [
+     73,
+     96,
+     93,
+     113,
+     113,
+     150,
+     130,
+     127,
+     128,
+     149,
+     149,
+     120,
+     198,
+     169,
+     166,
+     286
+    ],
+    "lll_max_entries_rest": [
+     17851287112,
+     14660492928,
+     16096132237,
+     23086158995,
+     15308185676,
+     20787600530,
+     17563159807,
+     23541004748,
+     22902471154,
+     24336661260,
+     24416919949,
+     24085307457,
+     19712569432,
+     23154952508,
+     22920453352,
+     23004685929,
+     31609380155,
+     23465689966,
+     28178160927,
+     26884300736,
+     27614603108
+    ]
+   }
+  },
+  {
+   "name": "blind exact Q lift of the five (1,2,2) atoms: A B = B A = F I_4, exact weights",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "status": "ok",
+    "primes": [
+     65521,
+     65519,
+     65497
+    ],
+    "check_prime": 65479,
+    "check_prime_agrees_all": true,
+    "mf_identity_over_Q": true,
+    "weights_over_Q": [
+     "2",
+     "-7",
+     "4",
+     "5",
+     "-3"
+    ],
+    "weights_equal_planted": true,
+    "class_identity_over_Q": true,
+    "kernel_acceptance": {
+     "251": {
+      "status": "PASS",
+      "total_rank": 20,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "1009": {
+      "status": "PASS",
+      "total_rank": 20,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     }
+    },
+    "recovered_nets_equal_planted_as_sets": true,
+    "wall_seconds": 961.6
+   }
+  },
+  {
+   "name": "Pfaffian atom: N N^# = N^# N = F I_6 rebuilt from M and F, entries in degrees 1..5",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 7.9,
+   "detail": [
+    {
+     "fixture": "pfaff_single",
+     "mf_identity": true,
+     "entry_degrees": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "codim_IZ6": 106,
+     "single_atom_ranks": [
+      71
+     ],
+     "target_rank": 71,
+     "containment": {
+      "I_Z6_dim": 356,
+      "I_Z6_in_R6_dim": 355,
+      "I_Z6_inside_Ann6": true
+     }
+    },
+    {
+     "fixture": "pfaff_plane",
+     "mf_identity": true,
+     "entry_degrees": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "codim_IZ6": 106,
+     "single_atom_ranks": [
+      71,
+      19
+     ],
+     "target_rank": 90,
+     "containment": {
+      "I_Z6_dim": 356,
+      "I_Z6_in_R6_dim": 355,
+      "I_Z6_inside_Ann6": true
+     }
+    }
+   ]
+  },
+  {
+   "name": "Pfaffian blind two atom pencil: plane block and Pfaffian block, kernel PASS",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "block_dims": [
+     71,
+     19
+    ],
+    "kinds": [
+     "pfaffian",
+     "ci"
+    ],
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 10,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    },
+    "nprime_dim": 2,
+    "score": {
+     "scored": true,
+     "planted_atoms": 2,
+     "recovered": 2,
+     "matched": 2,
+     "permutation": [
+      0,
+      1
+     ],
+     "planted_gen_degrees": [
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "recovered_gen_degrees": [
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "bijection": true
+    }
+   }
+  },
+  {
+   "name": "graded Pfaffian family: every measured ratio is below the plane ratio 19/28",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "plane_ratio": 0.6786,
+    "linear_pfaffian_ratio": 0.6698,
+    "graded": [
+     {
+      "generators": [
+       2,
+       3,
+       3,
+       3,
+       3
+      ],
+      "codim": 202,
+      "rank": 123,
+      "ratio": 0.6089,
+      "containment": true
+     },
+     {
+      "generators": [
+       3,
+       3,
+       3,
+       3,
+       4
+      ],
+      "codim": 262,
+      "rank": 152,
+      "ratio": 0.5802,
+      "containment": true
+     },
+     {
+      "generators": [
+       2,
+       4,
+       4,
+       4,
+       4
+      ],
+      "codim": 276,
+      "rank": 123,
+      "ratio": 0.4457,
+      "containment": true
+     },
+     {
+      "generators": [
+       3,
+       3,
+       4,
+       4,
+       4
+      ],
+      "codim": 307,
+      "rank": 158,
+      "ratio": 0.5147,
+      "containment": true
+     },
+     {
+      "generators": [
+       3,
+       4,
+       4,
+       4,
+       5
+      ],
+      "codim": 346,
+      "rank": 152,
+      "ratio": 0.4393,
+      "containment": true
+     },
+     {
+      "generators": [
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "codim": 362,
+      "rank": 182,
+      "ratio": 0.5028,
+      "containment": true
+     },
+     {
+      "generators": [
+       3,
+       4,
+       5,
+       5,
+       5
+      ],
+      "codim": 370,
+      "rank": 123,
+      "ratio": 0.3324,
+      "containment": true
+     },
+     {
+      "generators": [
+       4,
+       4,
+       4,
+       5,
+       5
+      ],
+      "codim": 389,
+      "rank": 158,
+      "ratio": 0.4062,
+      "containment": true
+     },
+     {
+      "generators": [
+       4,
+       5,
+       5,
+       5,
+       5
+      ],
+      "codim": 417,
+      "rank": 152,
+      "ratio": 0.3645,
+      "containment": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "complete intersection contributions: Hilbert series of the 6 generator CI, and the measured Hessian ranks 141, 92, 19",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.0,
+   "detail": [
+    {
+     "profile": [
+      1,
+      1,
+      1
+     ],
+     "H_Z(6)": 28,
+     "w3c_formula": 19,
+     "hilbert_series": 19,
+     "ratio": 0.6786
+    },
+    {
+     "profile": [
+      1,
+      1,
+      2
+     ],
+     "H_Z(6)": 49,
+     "w3c_formula": 32,
+     "hilbert_series": 32,
+     "ratio": 0.6531
+    },
+    {
+     "profile": [
+      1,
+      2,
+      2
+     ],
+     "H_Z(6)": 85,
+     "w3c_formula": 54,
+     "hilbert_series": 54,
+     "ratio": 0.6353
+    },
+    {
+     "profile": [
+      2,
+      2,
+      2
+     ],
+     "H_Z(6)": 146,
+     "w3c_formula": 92,
+     "hilbert_series": 92,
+     "ratio": 0.6301
+    },
+    {
+     "profile": [
+      2,
+      2,
+      3
+     ],
+     "H_Z(6)": 187,
+     "w3c_formula": 106,
+     "hilbert_series": 106,
+     "ratio": 0.5668
+    },
+    {
+     "profile": [
+      3,
+      3,
+      3
+     ],
+     "H_Z(6)": 297,
+     "w3c_formula": 138,
+     "hilbert_series": 141,
+     "ratio": 0.4747,
+     "measured_hessian_rank": 141
+    },
+    {
+     "profile": [
+      1,
+      1,
+      4
+     ],
+     "H_Z(6)": 74,
+     "w3c_formula": 32,
+     "hilbert_series": 32,
+     "ratio": 0.4324
+    },
+    {
+     "profile": [
+      2,
+      2,
+      4
+     ],
+     "H_Z(6)": 212,
+     "w3c_formula": 90,
+     "hilbert_series": 92,
+     "ratio": 0.434,
+     "measured_hessian_rank": 92
+    },
+    {
+     "profile": [
+      1,
+      1,
+      5
+     ],
+     "H_Z(6)": 80,
+     "w3c_formula": 17,
+     "hilbert_series": 19,
+     "ratio": 0.2375,
+     "measured_hessian_rank": 19
+    }
+   ]
+  },
+  {
+   "name": "planted fault: a corrupted recovered plane generator loses its Koszul factorization",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 1.2,
+   "detail": {
+    "clean": true,
+    "corrupted": false
+   }
+  },
+  {
+   "name": "planted fault: one corrupted border entry of N breaks N N^# = F I_6",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 5.9,
+   "detail": "the skew structure is kept, only one border quartic moves"
+  },
+  {
+   "name": "planted fault: F + x_0^6 leaves the atom ideal over Q, and a shifted weight breaks the exact class identity",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.8,
+   "detail": {
+    "perturbed_F_in_ideal": false,
+    "planted_identity": true,
+    "shifted_weight_identity": false
+   }
+  },
+  {
+   "name": "planted fault: moving one plane off its node changes the recomputed incidence count",
+   "tag": "T1",
+   "quick": true,
+   "ok": true,
+   "seconds": 0.5,
+   "detail": {
+    "recorded": 112,
+    "recomputed": 112,
+    "after_moving_one_plane": 105
+   }
+  },
+  {
+   "name": "blind pencil from (F, P_target) on k = 17, 18, 19, 20, 21, fresh scratch",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 979.6,
+   "detail": [
+    {
+     "fixture": "inc17_cycle",
+     "status": "solved",
+     "nprime_dim": 17,
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 68,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 17,
+     "ok": true
+    },
+    {
+     "fixture": "inc18_hub3",
+     "status": "solved",
+     "nprime_dim": 18,
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 72,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 18,
+     "ok": true
+    },
+    {
+     "fixture": "inc19_hub6",
+     "status": "solved",
+     "nprime_dim": 19,
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 76,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 19,
+     "ok": true
+    },
+    {
+     "fixture": "inc20_bilin",
+     "status": "solved",
+     "nprime_dim": 20,
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 80,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 20,
+     "ok": true
+    },
+    {
+     "fixture": "inc21_bilin8",
+     "status": "solved",
+     "nprime_dim": 21,
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 84,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "matched": 21,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "degree 1 annihilator tensor from (F, P_target) on both k = 22 fixtures, fresh scratch",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 384.3,
+   "detail": [
+    {
+     "fixture": "inc22_alpha",
+     "status": "solved",
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 88,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "filter": {
+      "nprime_dim": 22,
+      "unknowns": 88,
+      "kernel_dim": 22,
+      "unverified": 0,
+      "verified": 22,
+      "equations": 107352,
+      "compressed_equations": 756,
+      "terms": 22,
+      "status": "ok"
+     },
+     "matched": 22,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "status": "solved",
+     "kernel": {
+      "status": "PASS",
+      "total_rank": 88,
+      "c_scale": 1,
+      "r12_mismatches": 0
+     },
+     "filter": {
+      "nprime_dim": 22,
+      "unknowns": 88,
+      "kernel_dim": 22,
+      "unverified": 0,
+      "verified": 22,
+      "equations": 107352,
+      "compressed_equations": 756,
+      "terms": 22,
+      "status": "ok"
+     },
+     "matched": 22,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "phase transition probe on inc20_bilin at j = 5, 4, 3, fresh scratch",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 505.6,
+   "detail": {
+    "5": {
+     "fixture": "inc20_bilin",
+     "j": 5,
+     "planted_atoms": 20,
+     "hessian_rank": 380,
+     "image_bound_Ann_R13_of_KjR5": 456,
+     "rank_progress": [
+      426,
+      851,
+      1275,
+      1698,
+      1731
+     ],
+     "nprime_dim": 20,
+     "count_lower_bound": 0,
+     "nprime_exceeds_k": false,
+     "dumped": 20,
+     "pencil_status": "ok",
+     "pencil_block_dims": [
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19
+     ],
+     "pencil_notes": [],
+     "filter": {
+      "status": "solved",
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 80,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "filter": {
+       "nprime_dim": 20,
+       "unknowns": 80,
+       "kernel_dim": 20,
+       "unverified": 0,
+       "verified": 20,
+       "equations": 107352,
+       "compressed_equations": 756,
+       "terms": 20,
+       "status": "ok"
+      },
+      "atom_count": 20,
+      "matched": 20,
+      "bijection": true
+     },
+     "seconds": 164.9
+    },
+    "4": {
+     "fixture": "inc20_bilin",
+     "j": 4,
+     "planted_atoms": 20,
+     "hessian_rank": 380,
+     "image_bound_Ann_R13_of_KjR5": 702,
+     "rank_progress": [
+      426,
+      851,
+      1275,
+      1698
+     ],
+     "nprime_dim": 53,
+     "count_lower_bound": 53,
+     "nprime_exceeds_k": true,
+     "dumped": 53,
+     "pencil_status": "no_clean_split",
+     "pencil_block_dims": null,
+     "pencil_notes": [
+      "kernel_not_respected",
+      "kernel_not_respected",
+      "kernel_not_respected",
+      "kernel_not_respected"
+     ],
+     "filter": {
+      "status": "solved",
+      "kernel": {
+       "status": "PASS",
+       "total_rank": 80,
+       "c_scale": 1,
+       "r12_mismatches": 0
+      },
+      "filter": {
+       "nprime_dim": 53,
+       "unknowns": 212,
+       "kernel_dim": 20,
+       "unverified": 0,
+       "verified": 20,
+       "equations": 107352,
+       "compressed_equations": 1008,
+       "terms": 20,
+       "status": "ok"
+      },
+      "atom_count": 20,
+      "matched": 20,
+      "bijection": true
+     },
+     "seconds": 167.8
+    },
+    "3": {
+     "fixture": "inc20_bilin",
+     "j": 3,
+     "planted_atoms": 20,
+     "hessian_rank": 380,
+     "image_bound_Ann_R13_of_KjR5": 948,
+     "rank_progress": [
+      426,
+      851,
+      1275
+     ],
+     "nprime_dim": 476,
+     "count_lower_bound": 476,
+     "nprime_exceeds_k": true,
+     "dumped": 476,
+     "pencil_status": "no_clean_split",
+     "pencil_block_dims": null,
+     "pencil_notes": [
+      "kernel_not_respected",
+      "kernel_not_respected",
+      "kernel_not_respected",
+      "kernel_not_respected"
+     ],
+     "filter": {
+      "status": "kernel_swamped",
+      "filter": {
+       "unknowns": 1904,
+       "kernel_dim": 956,
+       "unverified": 0,
+       "verified": 0,
+       "equations": 107352,
+       "compressed_equations": 2520
+      },
+      "planted_terms": 20,
+      "count_lower_bound_on_kernel": 218,
+      "refined_kernel_lower_bound": 956
+     },
+     "seconds": 172.7
+    }
+   }
+  },
+  {
+   "name": "every new fixture: smooth X and the recorded Hessian rank, recomputed",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 324.8,
+   "detail": [
+    {
+     "fixture": "inc20_bilin",
+     "smooth": true,
+     "rank": 380,
+     "recorded": 380,
+     "ok": true
+    },
+    {
+     "fixture": "inc21_bilin8",
+     "smooth": true,
+     "rank": 399,
+     "recorded": 399,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "smooth": true,
+     "rank": 398,
+     "recorded": 398,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "smooth": true,
+     "rank": 404,
+     "recorded": 404,
+     "ok": true
+    },
+    {
+     "fixture": "pfaff_single",
+     "smooth": true,
+     "rank": 71,
+     "recorded": 71,
+     "ok": true
+    },
+    {
+     "fixture": "pfaff_plane",
+     "smooth": true,
+     "rank": 90,
+     "recorded": 90,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "name": "LLL fixture re-derived: C_6 over Q, saturation, LLL, same short vector",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 311.2,
+   "detail": {
+    "primes": 44,
+    "saturation": {
+     "common_denominator_bits": 670,
+     "index_bits": 24106
+    },
+    "same_vector": true,
+    "max_entries": [
+     73,
+     96,
+     93,
+     113,
+     113,
+     150,
+     130,
+     127,
+     128,
+     149,
+     149,
+     120,
+     198,
+     169,
+     166,
+     286,
+     17851287112,
+     14660492928,
+     16096132237,
+     23086158995,
+     15308185676,
+     20787600530,
+     17563159807,
+     23541004748,
+     22902471154,
+     24336661260,
+     24416919949,
+     24085307457,
+     19712569432,
+     23154952508,
+     22920453352,
+     23004685929,
+     31609380155,
+     23465689966,
+     28178160927,
+     26884300736,
+     27614603108
+    ]
+   }
+  },
+  {
+   "name": "blind exact Q lift re-run from the integral (F, P_target)",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 753.8,
+   "detail": {
+    "status": "ok",
+    "weights_over_Q": [
+     "2",
+     "-7",
+     "4",
+     "5",
+     "-3"
+    ],
+    "class_identity_over_Q": true,
+    "mf_identity_over_Q": true,
+    "check_prime_agrees_all": true,
+    "seconds": 753.7,
+    "permutation_recovered_to_planted": [
+     0,
+     3,
+     4,
+     2,
+     1
+    ],
+    "planted_in_that_order": [
+     "2",
+     "-7",
+     "4",
+     "5",
+     "-3"
+    ]
+   }
+  },
+  {
+   "name": "Pfaffian plus plane: blind pencil from (F, P_target), fresh scratch",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 215.5,
+   "detail": {
+    "status": "solved",
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 10,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    },
+    "block_dims": [
+     71,
+     19
+    ],
+    "score": {
+     "scored": true,
+     "planted_atoms": 2,
+     "recovered": 2,
+     "matched": 2,
+     "permutation": [
+      0,
+      1
+     ],
+     "planted_gen_degrees": [
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "recovered_gen_degrees": [
+      [
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ],
+     "bijection": true
+    }
+   }
+  },
+  {
+   "name": "alpha plane dependency law re-measured by sub-target Hessian ranks",
+   "tag": "T1",
+   "quick": false,
+   "ok": true,
+   "seconds": 78.0,
+   "detail": [
+    {
+     "fixture": "inc22_alpha",
+     "s": 6,
+     "rank": 114,
+     "node_rank": 15,
+     "predicted": 15,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 7,
+     "rank": 133,
+     "node_rank": 21,
+     "predicted": 21,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 8,
+     "rank": 152,
+     "node_rank": 28,
+     "predicted": 28,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 9,
+     "rank": 169,
+     "node_rank": 34,
+     "predicted": 34,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 10,
+     "rank": 185,
+     "node_rank": 40,
+     "predicted": 40,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 11,
+     "rank": 200,
+     "node_rank": 46,
+     "predicted": 46,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 12,
+     "rank": 214,
+     "node_rank": 52,
+     "predicted": 52,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "s": 13,
+     "rank": 227,
+     "node_rank": 58,
+     "predicted": 58,
+     "ok": true
+    },
+    {
+     "fixture": "inc22_alpha",
+     "all_planes_rank": 398
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 6,
+     "rank": 114,
+     "node_rank": 15,
+     "predicted": 15,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 7,
+     "rank": 133,
+     "node_rank": 21,
+     "predicted": 21,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 8,
+     "rank": 152,
+     "node_rank": 28,
+     "predicted": 28,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 9,
+     "rank": 169,
+     "node_rank": 34,
+     "predicted": 34,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 10,
+     "rank": 185,
+     "node_rank": 40,
+     "predicted": 40,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 11,
+     "rank": 200,
+     "node_rank": 46,
+     "predicted": 46,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "s": 12,
+     "rank": 214,
+     "node_rank": 52,
+     "predicted": 52,
+     "ok": true
+    },
+    {
+     "fixture": "inc22b_alpha",
+     "all_planes_rank": 404
+    }
+   ]
+  },
+  {
+   "name": "negative control: the pencil refuses a random degree 12 target on inc20_bilin",
+   "tag": "T2",
+   "quick": false,
+   "ok": true,
+   "seconds": 45.6,
+   "detail": {
+    "status": "pencil_failed",
+    "hessian_rank": 426,
+    "nprime_dim": 1751
+   }
+  }
+ ],
+ "data_sha256_16": {
+  "inc17_cycle.json": "a126252d9ebc3b2c",
+  "inc17_cycle_w3e_pencil.json": "9002eaa770890fdb",
+  "inc18_hub3.json": "a49a4f4200f5f77c",
+  "inc18_hub3_w3e_pencil.json": "0552476397fe2067",
+  "inc19_hub6.json": "850adccef9fc7094",
+  "inc19_hub6_w3e_pencil.json": "c7d67324141c99c4",
+  "inc20_bilin.json": "a3e7273c0095ebe9",
+  "inc20_bilin_w3e_cliff.json": "cb4d669001a11ebc",
+  "inc20_bilin_w3e_cliff_rankfilter.json": "a5ddc4ecd49ea9f2",
+  "inc20_bilin_w3e_pencil.json": "7c52f41b966fde5b",
+  "inc21_bilin8.json": "258ae5e3d6044617",
+  "inc21_bilin8_w3e_pencil.json": "26be503258608b8a",
+  "inc22_alpha.json": "389651e73da9d9de",
+  "inc22_alpha_w3e_deg1_g40.json": "cfb09c186dccc2fa",
+  "inc22_alpha_w3e_pencil.json": "16c2fc0a5634512b",
+  "inc22b_alpha.json": "d829bcca41481090",
+  "inc22b_alpha_w3e_deg1_g40.json": "f9960e165dfbda14",
+  "pfaff_plane.json": "8fc94a5c4aac17ba",
+  "pfaff_plane_w3e_pencil.json": "48f87b4b8b4c26f2",
+  "pfaff_single.json": "f5fe139f81a6c638",
+  "pfg_02222.json": "5c28a903f73ea3fb",
+  "pfg_02224.json": "bd275d59c706d679",
+  "pfg_11113.json": "e667a62884b96ba6",
+  "pfg_11115.json": "2051e17cb93b8f92",
+  "pfg_11133.json": "ffd322cfad4c4523",
+  "pfg_11135.json": "19d7e00e628d95b7",
+  "pfg_11333.json": "ccfa672729c72a2a",
+  "pfg_22222.json": "9426b7e0fc45ef7d",
+  "pfg_22224.json": "effebcf58c4b444c",
+  "qk122_lll.json": "ffd122ef09558d88",
+  "qk122_lll_w3e_qlift.json": "ae4845c6f726a872",
+  "w3e_alpha_waste.json": "2bf78516388c0f8b",
+  "w3e_ci_rank_check.json": "92874fb633005a49",
+  "w3e_inc23_obstruction.json": "d96b3acd3302b3f7",
+  "w3e_pfaffian_graded.json": "d74f17b6051c675c",
+  "w3e_phase_law.json": "b80c71d4cfb35c05"
+ }
+}

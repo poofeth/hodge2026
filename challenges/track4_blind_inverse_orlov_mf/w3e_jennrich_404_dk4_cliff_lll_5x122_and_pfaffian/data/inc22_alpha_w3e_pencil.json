@@ -1,0 +1,57 @@
+{
+ "status": "pencil_failed",
+ "p": 251,
+ "hessian_rank": 398,
+ "nprime_dim": 22,
+ "cond_rank": 1729,
+ "r12": 1751,
+ "ann6_dim_R6": 28,
+ "gens_used": 21,
+ "ann12_seconds": 92.3,
+ "pencil_status": "no_clean_split",
+ "block_dims": null,
+ "eigenvalues": null,
+ "pencil_tries": [
+  {
+   "attempt": 0,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  },
+  {
+   "attempt": 1,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  },
+  {
+   "attempt": 2,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  },
+  {
+   "attempt": 3,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  },
+  {
+   "attempt": 4,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  },
+  {
+   "attempt": 5,
+   "eigenvalues": 0,
+   "block_dims": [],
+   "total": 0
+  }
+ ],
+ "recovered_generators": [],
+ "score": {
+  "scored": false
+ },
+ "wall_seconds": 104.5
+}

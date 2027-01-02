@@ -1,0 +1,1921 @@
+{
+ "thread": "w3e_t3_opus56_ann_pencil_rank418_cliff_lll_5x122_and_pfaffian5x5",
+ "date": "2027-01-02",
+ "model": "Claude Opus 5.6",
+ "fields": {
+  "multi_atom": 251,
+  "lift_primes": [
+   65521,
+   65519,
+   65497
+  ],
+  "lift_check_prime": 65479
+ },
+ "fixtures": {
+  "inc17_cycle": {
+   "planes": 17,
+   "incidences": 17,
+   "predicted_codim6": 459,
+   "common_degree6_dim": 3,
+   "hessian_rank": 323,
+   "atom_class_rank": 17
+  },
+  "inc18_hub3": {
+   "planes": 18,
+   "incidences": 48,
+   "predicted_codim6": 456,
+   "common_degree6_dim": 6,
+   "hessian_rank": 342,
+   "atom_class_rank": 18
+  },
+  "inc19_hub6": {
+   "planes": 19,
+   "incidences": 80,
+   "predicted_codim6": 452,
+   "common_degree6_dim": 10,
+   "hessian_rank": 361,
+   "atom_class_rank": 19
+  },
+  "inc20_bilin": {
+   "planes": 20,
+   "atoms": 20,
+   "incidences": 112,
+   "predicted_codim6": 448,
+   "measured_codim6": 448,
+   "common_degree6_dim": 14,
+   "hessian_rank": 380,
+   "atom_class_rank": 20,
+   "triple_points": 0
+  },
+  "inc21_bilin8": {
+   "planes": 21,
+   "atoms": 21,
+   "incidences": 133,
+   "predicted_codim6": 455,
+   "measured_codim6": 455,
+   "common_degree6_dim": 7,
+   "hessian_rank": 399,
+   "atom_class_rank": 21,
+   "triple_points": 0
+  },
+  "inc22_alpha": {
+   "planes": 22,
+   "atoms": 22,
+   "incidences": 159,
+   "predicted_codim6": 457,
+   "measured_codim6": 457,
+   "common_degree6_dim": 5,
+   "hessian_rank": 398,
+   "atom_class_rank": 22,
+   "triple_points": 0
+  },
+  "inc22b_alpha": {
+   "planes": 22,
+   "atoms": 22,
+   "incidences": 156,
+   "predicted_codim6": 460,
+   "measured_codim6": 460,
+   "common_degree6_dim": 2,
+   "hessian_rank": 404,
+   "atom_class_rank": 22,
+   "triple_points": 0
+  },
+  "pfaff_single": {
+   "atoms": 1,
+   "common_degree6_dim": 356,
+   "hessian_rank": 71,
+   "atom_class_rank": 1,
+   "codim_IZ6_pfaffian": 106,
+   "single_atom_ranks": [
+    71
+   ],
+   "pfaffian_ratio": 0.6698,
+   "containment": {
+    "I_Z6_dim": 356,
+    "I_Z6_in_R6_dim": 355,
+    "I_Z6_inside_Ann6": true
+   }
+  },
+  "pfaff_plane": {
+   "atoms": 2,
+   "common_degree6_dim": 328,
+   "hessian_rank": 90,
+   "atom_class_rank": 2,
+   "codim_IZ6_pfaffian": 106,
+   "single_atom_ranks": [
+    71,
+    19
+   ],
+   "pfaffian_ratio": 0.6698,
+   "containment": {
+    "I_Z6_dim": 356,
+    "I_Z6_in_R6_dim": 355,
+    "I_Z6_inside_Ann6": true
+   }
+  }
+ },
+ "task1_pencil": [
+  {
+   "fixture": "inc17_cycle",
+   "status": "solved",
+   "hessian_rank": 323,
+   "nprime_dim": 17,
+   "block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 68,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 17,
+   "bijection": true,
+   "filter": null,
+   "wall_seconds": 266.9
+  },
+  {
+   "fixture": "inc18_hub3",
+   "status": "solved",
+   "hessian_rank": 342,
+   "nprime_dim": 18,
+   "block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 72,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 18,
+   "bijection": true,
+   "filter": null,
+   "wall_seconds": 273.8
+  },
+  {
+   "fixture": "inc19_hub6",
+   "status": "solved",
+   "hessian_rank": 361,
+   "nprime_dim": 19,
+   "block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 76,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 19,
+   "bijection": true,
+   "filter": null,
+   "wall_seconds": 283.2
+  },
+  {
+   "fixture": "inc20_bilin",
+   "status": "solved",
+   "hessian_rank": 380,
+   "nprime_dim": 20,
+   "block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 80,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 20,
+   "bijection": true,
+   "filter": null,
+   "wall_seconds": 229.2
+  },
+  {
+   "fixture": "inc21_bilin8",
+   "status": "solved",
+   "hessian_rank": 399,
+   "nprime_dim": 21,
+   "block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 84,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 21,
+   "bijection": true,
+   "filter": null,
+   "wall_seconds": 196.2
+  }
+ ],
+ "task1_nonadditive_deg1": [
+  {
+   "fixture": "inc22_alpha",
+   "status": "solved",
+   "hessian_rank": 398,
+   "nprime_dim": 22,
+   "block_dims": null,
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 88,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 22,
+   "bijection": true,
+   "filter": {
+    "nprime_dim": 22,
+    "unknowns": 88,
+    "kernel_dim": 22,
+    "unverified": 0,
+    "equations": 107352,
+    "terms": 22,
+    "status": "ok"
+   },
+   "wall_seconds": 264.5
+  },
+  {
+   "fixture": "inc22b_alpha",
+   "status": "solved",
+   "hessian_rank": 404,
+   "nprime_dim": 22,
+   "block_dims": null,
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 88,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "matched": 22,
+   "bijection": true,
+   "filter": {
+    "nprime_dim": 22,
+    "unknowns": 88,
+    "kernel_dim": 22,
+    "unverified": 0,
+    "equations": 107352,
+    "terms": 22,
+    "status": "ok"
+   },
+   "wall_seconds": 232.2
+  }
+ ],
+ "task1_pencil_on_inc22_alpha": {
+  "status": "pencil_failed",
+  "nprime_dim": 22
+ },
+ "task1_alpha_law": {
+  "inc22_alpha": [
+   {
+    "subset": "alpha_6",
+    "planes": 6,
+    "rank": 114,
+    "19_times_planes": 114,
+    "nodes": 15,
+    "node_rank_measured": 15,
+    "law_6s_minus_20": 16
+   },
+   {
+    "subset": "alpha_7",
+    "planes": 7,
+    "rank": 133,
+    "19_times_planes": 133,
+    "nodes": 21,
+    "node_rank_measured": 21,
+    "law_6s_minus_20": 22
+   },
+   {
+    "subset": "alpha_8",
+    "planes": 8,
+    "rank": 152,
+    "19_times_planes": 152,
+    "nodes": 28,
+    "node_rank_measured": 28,
+    "law_6s_minus_20": 28
+   },
+   {
+    "subset": "alpha_9",
+    "planes": 9,
+    "rank": 169,
+    "19_times_planes": 171,
+    "nodes": 36,
+    "node_rank_measured": 34,
+    "law_6s_minus_20": 34
+   },
+   {
+    "subset": "alpha_10",
+    "planes": 10,
+    "rank": 185,
+    "19_times_planes": 190,
+    "nodes": 45,
+    "node_rank_measured": 40,
+    "law_6s_minus_20": 40
+   },
+   {
+    "subset": "alpha_11",
+    "planes": 11,
+    "rank": 200,
+    "19_times_planes": 209,
+    "nodes": 55,
+    "node_rank_measured": 46,
+    "law_6s_minus_20": 46
+   },
+   {
+    "subset": "alpha_12",
+    "planes": 12,
+    "rank": 214,
+    "19_times_planes": 228,
+    "nodes": 66,
+    "node_rank_measured": 52,
+    "law_6s_minus_20": 52
+   },
+   {
+    "subset": "alpha_13",
+    "planes": 13,
+    "rank": 227,
+    "19_times_planes": 247,
+    "nodes": 78,
+    "node_rank_measured": 58,
+    "law_6s_minus_20": 58
+   },
+   {
+    "subset": "ruling_all",
+    "planes": 9,
+    "rank": 171,
+    "19_times_planes": 171
+   },
+   {
+    "subset": "all",
+    "planes": 22,
+    "rank": 398,
+    "19_times_planes": 418
+   }
+  ],
+  "inc22b_alpha": [
+   {
+    "subset": "alpha_6",
+    "planes": 6,
+    "rank": 114,
+    "19_times_planes": 114,
+    "nodes": 15,
+    "node_rank_measured": 15,
+    "law_6s_minus_20": 16
+   },
+   {
+    "subset": "alpha_7",
+    "planes": 7,
+    "rank": 133,
+    "19_times_planes": 133,
+    "nodes": 21,
+    "node_rank_measured": 21,
+    "law_6s_minus_20": 22
+   },
+   {
+    "subset": "alpha_8",
+    "planes": 8,
+    "rank": 152,
+    "19_times_planes": 152,
+    "nodes": 28,
+    "node_rank_measured": 28,
+    "law_6s_minus_20": 28
+   },
+   {
+    "subset": "alpha_9",
+    "planes": 9,
+    "rank": 169,
+    "19_times_planes": 171,
+    "nodes": 36,
+    "node_rank_measured": 34,
+    "law_6s_minus_20": 34
+   },
+   {
+    "subset": "alpha_10",
+    "planes": 10,
+    "rank": 185,
+    "19_times_planes": 190,
+    "nodes": 45,
+    "node_rank_measured": 40,
+    "law_6s_minus_20": 40
+   },
+   {
+    "subset": "alpha_11",
+    "planes": 11,
+    "rank": 200,
+    "19_times_planes": 209,
+    "nodes": 55,
+    "node_rank_measured": 46,
+    "law_6s_minus_20": 46
+   },
+   {
+    "subset": "alpha_12",
+    "planes": 12,
+    "rank": 214,
+    "19_times_planes": 228,
+    "nodes": 66,
+    "node_rank_measured": 52,
+    "law_6s_minus_20": 52
+   },
+   {
+    "subset": "ruling_all",
+    "planes": 10,
+    "rank": 190,
+    "19_times_planes": 190
+   },
+   {
+    "subset": "all",
+    "planes": 22,
+    "rank": 404,
+    "19_times_planes": 418
+   }
+  ]
+ },
+ "task1_inc23_obstruction": {
+  "alpha_planes": 16,
+  "ruling_planes": 7,
+  "k": 23,
+  "incidences": 183,
+  "triple_points": 0,
+  "predicted_codim": 461,
+  "measured_codim": 441,
+  "dim_C6": 21,
+  "quadric_conditions_alpha": 328,
+  "quadric_conditions_rulings": 28,
+  "h0_OQ6": 336,
+  "C6_inside_q_S4": true
+ },
+ "task1_sequential_bound": {
+  "20": {
+   "needed": 99,
+   "max_7": 112,
+   "max_8": 124,
+   "max_9": 135
+  },
+  "21": {
+   "needed": 127,
+   "max_7": 119,
+   "max_8": 132,
+   "max_9": 144
+  },
+  "22": {
+   "needed": 155,
+   "max_7": 126,
+   "max_8": 140,
+   "max_9": 153
+  },
+  "23": {
+   "needed": 183,
+   "max_7": 133,
+   "max_8": 148,
+   "max_9": 162
+  }
+ },
+ "task2_phase_law": {
+  "inc17_cycle": {
+   "atoms": 17,
+   "hessian_rank": 323,
+   "d_K": 103,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1734,
+    1734,
+    1734,
+    1734
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1734,
+    1734,
+    1734,
+    1734
+   ],
+   "nprime_dim": 17,
+   "equal": true
+  },
+  "inc18_hub3": {
+   "atoms": 18,
+   "hessian_rank": 342,
+   "d_K": 84,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1733,
+    1733,
+    1733,
+    1733
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1733,
+    1733,
+    1733,
+    1733
+   ],
+   "nprime_dim": 18,
+   "equal": true
+  },
+  "inc19_hub6": {
+   "atoms": 19,
+   "hessian_rank": 361,
+   "d_K": 65,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1732,
+    1732,
+    1732,
+    1732
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1732,
+    1732,
+    1732,
+    1732
+   ],
+   "nprime_dim": 19,
+   "equal": true
+  },
+  "inc20_bilin": {
+   "atoms": 20,
+   "hessian_rank": 380,
+   "d_K": 46,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1731,
+    1731,
+    1731,
+    1731
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1731,
+    1731,
+    1731,
+    1731
+   ],
+   "nprime_dim": 20,
+   "equal": true
+  },
+  "inc21_bilin8": {
+   "atoms": 21,
+   "hessian_rank": 399,
+   "d_K": 27,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1730,
+    1730,
+    1730,
+    1730
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1730,
+    1730,
+    1730,
+    1730
+   ],
+   "nprime_dim": 21,
+   "equal": true
+  },
+  "inc22_alpha": {
+   "atoms": 22,
+   "hessian_rank": 398,
+   "d_K": 28,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1729,
+    1729,
+    1729,
+    1729
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1729,
+    1729,
+    1729,
+    1729
+   ],
+   "nprime_dim": 22,
+   "equal": true
+  },
+  "inc22b_alpha": {
+   "atoms": 22,
+   "hessian_rank": 404,
+   "d_K": 22,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1729,
+    1729,
+    1729,
+    1729
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1729,
+    1729,
+    1729,
+    1729
+   ],
+   "nprime_dim": 22,
+   "equal": true
+  },
+  "pfaff_plane": {
+   "atoms": 2,
+   "hessian_rank": 90,
+   "d_K": 336,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1749,
+    1749,
+    1749,
+    1749
+   ],
+   "predicted_min_of_count_and_saturation": [
+    426,
+    851,
+    1275,
+    1698,
+    1749,
+    1749,
+    1749,
+    1749
+   ],
+   "nprime_dim": 2,
+   "equal": true
+  }
+ },
+ "task2_cliff_inc20_bilin": {
+  "5": {
+   "fixture": "inc20_bilin",
+   "j": 5,
+   "planted_atoms": 20,
+   "hessian_rank": 380,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698,
+    1731
+   ],
+   "nprime_dim": 20,
+   "count_lower_bound": 0,
+   "nprime_exceeds_k": false,
+   "dumped": 20,
+   "pencil_status": "ok",
+   "pencil_block_dims": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19,
+    19
+   ],
+   "pencil_notes": [],
+   "filter": {
+    "status": "solved",
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 80,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    },
+    "filter": {
+     "nprime_dim": 20,
+     "unknowns": 80,
+     "kernel_dim": 20,
+     "unverified": 0,
+     "equations": 107352,
+     "terms": 20,
+     "status": "ok"
+    },
+    "atom_count": 20,
+    "matched": 20,
+    "bijection": true
+   },
+   "seconds": 204.2,
+   "image_bound_Ann_R13_of_KjR5": 456,
+   "refined_kernel_lower_bound": 0
+  },
+  "4": {
+   "fixture": "inc20_bilin",
+   "j": 4,
+   "planted_atoms": 20,
+   "hessian_rank": 380,
+   "rank_progress": [
+    426,
+    851,
+    1275,
+    1698
+   ],
+   "nprime_dim": 53,
+   "count_lower_bound": 53,
+   "nprime_exceeds_k": true,
+   "dumped": 53,
+   "pencil_status": "no_clean_split",
+   "pencil_block_dims": null,
+   "pencil_notes": [
+    "kernel_not_respected",
+    "kernel_not_respected",
+    "kernel_not_respected",
+    "kernel_not_respected"
+   ],
+   "filter": {
+    "status": "solved",
+    "kernel": {
+     "status": "PASS",
+     "total_rank": 80,
+     "c_scale": 1,
+     "r12_mismatches": 0
+    },
+    "filter": {
+     "nprime_dim": 53,
+     "unknowns": 212,
+     "kernel_dim": 20,
+     "unverified": 0,
+     "equations": 107352,
+     "terms": 20,
+     "status": "ok"
+    },
+    "atom_count": 20,
+    "matched": 20,
+    "bijection": true
+   },
+   "seconds": 208.3,
+   "image_bound_Ann_R13_of_KjR5": 702,
+   "refined_kernel_lower_bound": 0
+  },
+  "3": {
+   "fixture": "inc20_bilin",
+   "j": 3,
+   "planted_atoms": 20,
+   "hessian_rank": 380,
+   "rank_progress": [
+    426,
+    851,
+    1275
+   ],
+   "nprime_dim": 476,
+   "count_lower_bound": 476,
+   "nprime_exceeds_k": true,
+   "dumped": 476,
+   "pencil_status": "no_clean_split",
+   "pencil_block_dims": null,
+   "pencil_notes": [
+    "kernel_not_respected",
+    "kernel_not_respected",
+    "kernel_not_respected",
+    "kernel_not_respected"
+   ],
+   "filter": {
+    "status": "kernel_swamped",
+    "filter": {
+     "unknowns": 1904,
+     "kernel_dim": 956,
+     "unverified": 0,
+     "verified": 0,
+     "equations": 107352,
+     "compressed_equations": 2520
+    },
+    "planted_terms": 20,
+    "count_lower_bound_on_kernel": 218
+   },
+   "seconds": 67.9,
+   "image_bound_Ann_R13_of_KjR5": 948,
+   "refined_kernel_lower_bound": 956
+  }
+ },
+ "task3_lll_fixture": {
+  "seed": 122007,
+  "rref_height_bits": 682,
+  "rref_primes": 44,
+  "saturation": {
+   "common_denominator_bits": 670,
+   "index_bits": 24106
+  },
+  "lll_max_entries": [
+   73,
+   96,
+   93,
+   113,
+   113,
+   150,
+   130,
+   127,
+   128,
+   149,
+   149,
+   120,
+   198,
+   169,
+   166,
+   286,
+   17851287112,
+   14660492928,
+   16096132237,
+   23086158995,
+   15308185676,
+   20787600530,
+   17563159807,
+   23541004748,
+   22902471154,
+   24336661260,
+   24416919949,
+   24085307457,
+   19712569432,
+   23154952508,
+   22920453352,
+   23004685929,
+   31609380155,
+   23465689966,
+   28178160927,
+   26884300736,
+   27614603108
+  ],
+  "product_part_dim": 16,
+  "chosen_lll_index": 16,
+  "F_max_abs_coeff": 17851287112,
+  "F_coeff_bits": 35,
+  "F_terms": 459,
+  "product_members_smooth_at_251": [
+   false,
+   false,
+   false
+  ],
+  "smooth_primes": [
+   251,
+   65521
+  ],
+  "weights_planted": [
+   2,
+   -3,
+   5,
+   -7,
+   4
+  ],
+  "P_target_coeff_bits": 166
+ },
+ "task3_qlift": {
+  "status": "ok",
+  "primes": [
+   65521,
+   65519,
+   65497
+  ],
+  "check_prime": 65479,
+  "labels_agree_across_primes": true,
+  "check_prime_agrees_all": true,
+  "mf_identity_over_Q": true,
+  "weights_over_Q": [
+   "2",
+   "-7",
+   "4",
+   "5",
+   "-3"
+  ],
+  "weights_equal_planted": true,
+  "class_identity_over_Q": true,
+  "kernel_acceptance": {
+   "251": {
+    "status": "PASS",
+    "total_rank": 20,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "1009": {
+    "status": "PASS",
+    "total_rank": 20,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   }
+  },
+  "recovered_nets_equal_planted_as_sets": true,
+  "wall_seconds": 961.6
+ },
+ "task4_pfaffian_blind_two_atom": {
+  "fixture": "pfaff_plane",
+  "status": "solved",
+  "hessian_rank": 90,
+  "nprime_dim": 2,
+  "block_dims": [
+   71,
+   19
+  ],
+  "kernel": {
+   "status": "PASS",
+   "total_rank": 10,
+   "c_scale": 1,
+   "r12_mismatches": 0
+  },
+  "matched": 2,
+  "bijection": true,
+  "filter": null,
+  "wall_seconds": 217.4
+ },
+ "task4_pfaffian_graded": {
+  "pfg_11133": {
+   "tag": "pfg_11133",
+   "e2": [
+    1,
+    1,
+    1,
+    3,
+    3
+   ],
+   "generator_degrees": [
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    54,
+    111,
+    195,
+    307,
+    447
+   ],
+   "codim_IZ6": 307,
+   "dim_IZ6": 155,
+   "hessian_rank": 158,
+   "ratio": 0.5147,
+   "H_minus_35": 272,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 155,
+    "I_Z6_in_R6_dim": 154,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 168.7
+  },
+  "pfg_11135": {
+   "tag": "pfg_11135",
+   "e2": [
+    1,
+    1,
+    1,
+    3,
+    5
+   ],
+   "generator_degrees": [
+    3,
+    4,
+    5,
+    5,
+    5
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    55,
+    119,
+    222,
+    370,
+    566
+   ],
+   "codim_IZ6": 370,
+   "dim_IZ6": 92,
+   "hessian_rank": 123,
+   "ratio": 0.3324,
+   "H_minus_35": 335,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 92,
+    "I_Z6_in_R6_dim": 91,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 169.0
+  },
+  "pfg_11113": {
+   "tag": "pfg_11113",
+   "e2": [
+    1,
+    1,
+    1,
+    1,
+    3
+   ],
+   "generator_degrees": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "H_Z": [
+    1,
+    6,
+    20,
+    46,
+    85,
+    137,
+    202,
+    280
+   ],
+   "codim_IZ6": 202,
+   "dim_IZ6": 260,
+   "hessian_rank": 123,
+   "ratio": 0.6089,
+   "H_minus_35": 167,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 260,
+    "I_Z6_in_R6_dim": 259,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 172.8
+  },
+  "pfg_11333": {
+   "tag": "pfg_11333",
+   "e2": [
+    1,
+    1,
+    3,
+    3,
+    3
+   ],
+   "generator_degrees": [
+    4,
+    4,
+    4,
+    5,
+    5
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    56,
+    123,
+    232,
+    389,
+    597
+   ],
+   "codim_IZ6": 389,
+   "dim_IZ6": 73,
+   "hessian_rank": 158,
+   "ratio": 0.4062,
+   "H_minus_35": 354,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 73,
+    "I_Z6_in_R6_dim": 72,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 170.1
+  },
+  "pfg_02224": {
+   "tag": "pfg_02224",
+   "e2": [
+    0,
+    2,
+    2,
+    2,
+    4
+   ],
+   "generator_degrees": [
+    3,
+    4,
+    4,
+    4,
+    5
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    55,
+    117,
+    213,
+    346,
+    517
+   ],
+   "codim_IZ6": 346,
+   "dim_IZ6": 116,
+   "hessian_rank": 152,
+   "ratio": 0.4393,
+   "H_minus_35": 311,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 116,
+    "I_Z6_in_R6_dim": 115,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 172.3
+  },
+  "pfg_02222": {
+   "tag": "pfg_02222",
+   "e2": [
+    0,
+    2,
+    2,
+    2,
+    2
+   ],
+   "generator_degrees": [
+    3,
+    3,
+    3,
+    3,
+    4
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    52,
+    102,
+    172,
+    262,
+    372
+   ],
+   "codim_IZ6": 262,
+   "dim_IZ6": 200,
+   "hessian_rank": 152,
+   "ratio": 0.5802,
+   "H_minus_35": 227,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 200,
+    "I_Z6_in_R6_dim": 199,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 172.9
+  },
+  "pfg_22224": {
+   "tag": "pfg_22224",
+   "e2": [
+    2,
+    2,
+    2,
+    2,
+    4
+   ],
+   "generator_degrees": [
+    4,
+    5,
+    5,
+    5,
+    5
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    56,
+    125,
+    242,
+    417,
+    656
+   ],
+   "codim_IZ6": 417,
+   "dim_IZ6": 45,
+   "hessian_rank": 152,
+   "ratio": 0.3645,
+   "H_minus_35": 382,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 45,
+    "I_Z6_in_R6_dim": 44,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 153.5
+  },
+  "pfg_22222": {
+   "tag": "pfg_22222",
+   "e2": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "generator_degrees": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "H_Z": [
+    1,
+    6,
+    21,
+    56,
+    121,
+    222,
+    362,
+    542
+   ],
+   "codim_IZ6": 362,
+   "dim_IZ6": 100,
+   "hessian_rank": 182,
+   "ratio": 0.5028,
+   "H_minus_35": 327,
+   "entry_degrees": [
+    2,
+    4
+   ],
+   "containment": {
+    "I_Z6_dim": 100,
+    "I_Z6_in_R6_dim": 99,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 153.0
+  },
+  "pfg_11115": {
+   "tag": "pfg_11115",
+   "e2": [
+    1,
+    1,
+    1,
+    1,
+    5
+   ],
+   "generator_degrees": [
+    2,
+    4,
+    4,
+    4,
+    4
+   ],
+   "H_Z": [
+    1,
+    6,
+    20,
+    50,
+    101,
+    176,
+    276,
+    401
+   ],
+   "codim_IZ6": 276,
+   "dim_IZ6": 186,
+   "hessian_rank": 123,
+   "ratio": 0.4457,
+   "H_minus_35": 241,
+   "entry_degrees": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "containment": {
+    "I_Z6_dim": 186,
+    "I_Z6_in_R6_dim": 185,
+    "I_Z6_inside_Ann6": true
+   },
+   "seconds": 154.5
+  }
+ },
+ "closed_form_correction_measured": {
+  "333": {
+   "profile": [
+    3,
+    3,
+    3
+   ],
+   "attempt": 0,
+   "hessian_rank": 141,
+   "entry_degrees": [
+    3
+   ]
+  },
+  "224": {
+   "profile": [
+    2,
+    2,
+    4
+   ],
+   "attempt": 0,
+   "hessian_rank": 92,
+   "entry_degrees": [
+    2,
+    4
+   ]
+  },
+  "115": {
+   "profile": [
+    1,
+    1,
+    5
+   ],
+   "attempt": 0,
+   "hessian_rank": 19,
+   "entry_degrees": [
+    1,
+    5
+   ]
+  }
+ },
+ "rank_filter_inside_nprime_K4": {
+  "nprime_dim": 53,
+  "rank_H_P": 380,
+  "random_in_nprime": [
+   422,
+   422,
+   422,
+   422
+  ],
+  "random_in_atom_span": [
+   380,
+   380
+  ],
+  "single_atom_classes": [
+   19,
+   19,
+   19,
+   19
+  ],
+  "filter": {
+   "nprime_dim": 53,
+   "unknowns": 212,
+   "kernel_dim": 20,
+   "unverified": 0,
+   "verified": 20,
+   "equations": 107352,
+   "compressed_equations": 1008,
+   "terms": 20,
+   "status": "ok"
+  }
+ },
+ "verifier_quick": {
+  "checks": 20,
+  "passed": 20,
+  "seconds": 57.3,
+  "verdicts": [
+   {
+    "name": "incidence configurations k = 20, 21, 22: nodes, no triple point, codim, dim C_6",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 9.0
+   },
+   {
+    "name": "sequential construction bound: each plane meets at most d earlier ones",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "blind pencil records: kernel PASS, total_rank 4k, c_scale 1, 0 mismatches, bijection",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 1.2
+   },
+   {
+    "name": "recorded k = 21 solution: recovered triples cut planes inside X and match planted ideals",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 21.2
+   },
+   {
+    "name": "non additive k = 22 fixtures: pencil split absent, degree 1 tensor solves blind",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "alpha plane dependency law: node condition rank 6 s - 20 for s >= 8",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "k = 23 alpha configuration forces the quadric into every sextic",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "phase transition law on every recorded kernel: dim(K_j R_6) = 426 j - C(j, 2)",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "the cliff: dim N' = 20, 53, 476 at j = 5, 4, 3; pencil and filter behaviour",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "rank filter inside N'(K_4): 422 generic, 380 on the atom span, 19 on single atoms",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "LLL fixture: F in every atom ideal exactly over Q, outside the product part, 35 bits",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 5.7
+   },
+   {
+    "name": "blind exact Q lift of the five (1,2,2) atoms: A B = B A = F I_4, exact weights",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.1
+   },
+   {
+    "name": "Pfaffian atom: N N^# = N^# N = F I_6 rebuilt from M and F, entries in degrees 1..5",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 10.0
+   },
+   {
+    "name": "Pfaffian blind two atom pencil: plane block and Pfaffian block, kernel PASS",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "graded Pfaffian family: every measured ratio is below the plane ratio 19/28",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "complete intersection contributions: Hilbert series of the 6 generator CI, and the measured Hessian ranks 141, 92, 19",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "planted fault: a corrupted recovered plane generator loses its Koszul factorization",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 1.3
+   },
+   {
+    "name": "planted fault: one corrupted border entry of N breaks N N^# = F I_6",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 7.3
+   },
+   {
+    "name": "planted fault: F + x_0^6 leaves the atom ideal over Q, and a shifted weight breaks the exact class identity",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.8
+   },
+   {
+    "name": "planted fault: moving one plane off its node changes the recomputed incidence count",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.7
+   }
+  ]
+ },
+ "verifier_full": {
+  "checks": 29,
+  "passed": 29,
+  "seconds": 3627.5,
+  "verdicts": [
+   {
+    "name": "incidence configurations k = 20, 21, 22: nodes, no triple point, codim, dim C_6",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 4.6
+   },
+   {
+    "name": "sequential construction bound: each plane meets at most d earlier ones",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "blind pencil records: kernel PASS, total_rank 4k, c_scale 1, 0 mismatches, bijection",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.2
+   },
+   {
+    "name": "recorded k = 21 solution: recovered triples cut planes inside X and match planted ideals",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 5.6
+   },
+   {
+    "name": "non additive k = 22 fixtures: pencil split absent, degree 1 tensor solves blind",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "alpha plane dependency law: node condition rank 6 s - 20 for s >= 8",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "k = 23 alpha configuration forces the quadric into every sextic",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "phase transition law on every recorded kernel: dim(K_j R_6) = 426 j - C(j, 2)",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "the cliff: dim N' = 20, 53, 476 at j = 5, 4, 3; pencil and filter behaviour",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "rank filter inside N'(K_4): 422 generic, 380 on the atom span, 19 on single atoms",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "LLL fixture: F in every atom ideal exactly over Q, outside the product part, 35 bits",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 2.5
+   },
+   {
+    "name": "blind exact Q lift of the five (1,2,2) atoms: A B = B A = F I_4, exact weights",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "Pfaffian atom: N N^# = N^# N = F I_6 rebuilt from M and F, entries in degrees 1..5",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 7.9
+   },
+   {
+    "name": "Pfaffian blind two atom pencil: plane block and Pfaffian block, kernel PASS",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "graded Pfaffian family: every measured ratio is below the plane ratio 19/28",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "complete intersection contributions: Hilbert series of the 6 generator CI, and the measured Hessian ranks 141, 92, 19",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.0
+   },
+   {
+    "name": "planted fault: a corrupted recovered plane generator loses its Koszul factorization",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 1.2
+   },
+   {
+    "name": "planted fault: one corrupted border entry of N breaks N N^# = F I_6",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 5.9
+   },
+   {
+    "name": "planted fault: F + x_0^6 leaves the atom ideal over Q, and a shifted weight breaks the exact class identity",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.8
+   },
+   {
+    "name": "planted fault: moving one plane off its node changes the recomputed incidence count",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 0.5
+   },
+   {
+    "name": "blind pencil from (F, P_target) on k = 17, 18, 19, 20, 21, fresh scratch",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 979.6
+   },
+   {
+    "name": "degree 1 annihilator tensor from (F, P_target) on both k = 22 fixtures, fresh scratch",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 384.3
+   },
+   {
+    "name": "phase transition probe on inc20_bilin at j = 5, 4, 3, fresh scratch",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 505.6
+   },
+   {
+    "name": "every new fixture: smooth X and the recorded Hessian rank, recomputed",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 324.8
+   },
+   {
+    "name": "LLL fixture re-derived: C_6 over Q, saturation, LLL, same short vector",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 311.2
+   },
+   {
+    "name": "blind exact Q lift re-run from the integral (F, P_target)",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 753.8
+   },
+   {
+    "name": "Pfaffian plus plane: blind pencil from (F, P_target), fresh scratch",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 215.5
+   },
+   {
+    "name": "alpha plane dependency law re-measured by sub-target Hessian ranks",
+    "tag": "T1",
+    "ok": true,
+    "seconds": 78.0
+   },
+   {
+    "name": "negative control: the pencil refuses a random degree 12 target on inc20_bilin",
+    "tag": "T2",
+    "ok": true,
+    "seconds": 45.6
+   }
+  ]
+ },
+ "sha256": {
+  "data/inc17_cycle.json": "a126252d9ebc3b2c4ef6e0e2c76c2024382b487b4c3ac18476a3ffb15beab53b",
+  "data/inc17_cycle_w3e_pencil.json": "9002eaa770890fdbededc30f3d77ed7cff59b60ae2d0935e8c4df1b70fd8285f",
+  "data/inc18_hub3.json": "a49a4f4200f5f77cce35315a8f66a52c112dbd5deb8373dd0c11511b845c08e6",
+  "data/inc18_hub3_w3e_pencil.json": "0552476397fe20679a73b7011f0851e982972a3c98a6441e0488e1d95e8b2b14",
+  "data/inc19_hub6.json": "850adccef9fc70947f3c98071af039277bc610e4da47701dc3c27c2f48f708b8",
+  "data/inc19_hub6_w3e_pencil.json": "c7d67324141c99c40429ba74f7e5e3d62ba1ac00143367b305035ec93d7f564a",
+  "data/inc20_bilin.json": "a3e7273c0095ebe95c1111bf8c9cbcb5b6ec2a95c4b236be80303a83d6d66683",
+  "data/inc20_bilin_w3e_cliff.json": "cb4d669001a11ebc0f34cf4bcb4162152ca24e5336a0dc30830063aa791b1dfe",
+  "data/inc20_bilin_w3e_cliff_rankfilter.json": "a5ddc4ecd49ea9f2a3dc207d4a40965523890cb1897bb4c6fed5d68b26822401",
+  "data/inc20_bilin_w3e_pencil.json": "7c52f41b966fde5b03e36c22bfceb5a9ff3c22663adfdc5cea9f33dc0f0f602a",
+  "data/inc21_bilin8.json": "258ae5e3d6044617f33ec44ac7d381799978b5338b8caa8339085b9f30ce0529",
+  "data/inc21_bilin8_w3e_pencil.json": "26be503258608b8a5782b90a0148b42b15109f630238edf653f76a79234d05c5",
+  "data/inc22_alpha.json": "389651e73da9d9de441803eb48b3470e7a3eb84f284ec372a88c6f896311a950",
+  "data/inc22_alpha_w3e_deg1_g40.json": "cfb09c186dccc2fa5fff200d099d692a9ffecd1658eee7d6ee4541a39930814f",
+  "data/inc22_alpha_w3e_pencil.json": "16c2fc0a5634512b00aa316d16bafe73921bd2a1b2611935c18a5cea4a5ed2f6",
+  "data/inc22b_alpha.json": "d829bcca414810906a14b2302f370e4e0d1bf8797cdbdef5818f14fd04a4f61a",
+  "data/inc22b_alpha_w3e_deg1_g40.json": "f9960e165dfbda1409f3bb87953d71dc3d70d931f0fedf3b124b2b23b3967e0e",
+  "data/pfaff_plane.json": "8fc94a5c4aac17ba0ee1fed3d7da5f43ee022235c93ba4bd0ef14b37ebb644dd",
+  "data/pfaff_plane_w3e_pencil.json": "48f87b4b8b4c26f2fbedad21421406ddff98a4ee9605605b1b6ff9d369b8df99",
+  "data/pfaff_single.json": "f5fe139f81a6c638c769145afca06a87348927e5c02131f76cf6b74bd9d61d9f",
+  "data/pfg_02222.json": "5c28a903f73ea3fb54ae507eadc4cb793590020b48a4bcc3177d7215631c445d",
+  "data/pfg_02224.json": "bd275d59c706d6796c0efa88ff06dec88aba9a7ff20ef030ecdfa69434a3e124",
+  "data/pfg_11113.json": "e667a62884b96ba6fb41a2ea3456be434e7605405dfdfbf2155d5f51f9a7901e",
+  "data/pfg_11115.json": "2051e17cb93b8f92abbf233bc1c87707fa0fb32f75e5a959adf4b04a4200b1c1",
+  "data/pfg_11133.json": "ffd322cfad4c45235f821c997b812efb2d665205ed48bd804a008735db940528",
+  "data/pfg_11135.json": "19d7e00e628d95b7894b530b0769b26301cfc76a110d90e0d5607a13dcd56f9a",
+  "data/pfg_11333.json": "ccfa672729c72a2a3947ed337fd538e0460e120cf19142b8d462a52111fbaa6e",
+  "data/pfg_22222.json": "9426b7e0fc45ef7de9e51f92d9c703fcc7b3dd1b08ee6118c72f5438038bce74",
+  "data/pfg_22224.json": "effebcf58c4b444c43616ed21d172566ae35c8be7eedcce91a8c9034678f935f",
+  "data/qk122_lll.json": "ffd122ef09558d882e8ca266e048ce7ea41c64dc27f8fb4b6771e9f147470af2",
+  "data/qk122_lll_w3e_qlift.json": "ae4845c6f726a872c9ba86b3cc584be9b55ff4fcb668b950314141e5cd71b729",
+  "data/w3e_alpha_waste.json": "2bf78516388c0f8bf43155079740f990ac8e8c946229f7e8d659949ae8f85f89",
+  "data/w3e_ci_rank_check.json": "92874fb633005a49198cbd1c53f81224696abd39a6148581a1fb2d8c0f13e990",
+  "data/w3e_inc23_obstruction.json": "d96b3acd3302b3f77fa9a72bd6e4d3aa4b84eff8d8002f964a4ccd00d1083201",
+  "data/w3e_pfaffian_graded.json": "d74f17b6051c675c52673722c4fbc7d29e8cfbf20f6f85b7bac2c4a8c3031a7d",
+  "data/w3e_phase_law.json": "b80c71d4cfb35c057e83426ed2fde32eea2cf59b91398bca1feef5cf64bf8655",
+  "scripts/alpha_waste.py": "f2cd77d2cb5d30c32af03aaaa93ffece80ad66d5aa53c8b0156e13eb213d2415",
+  "scripts/annfilter.py": "5bc321af0f7396e008de26e1c154a0188e6410282db1bb46ef25d76a74075391",
+  "scripts/ci_rank_check.py": "2d70883efadaa5c3fd3c579ca90e7e6a3904cf9f1abf247c50c508626310a7e1",
+  "scripts/cliff_rank_filter.py": "8a70cb7157cad65c6201e2d675a9ed2ebcf20480a59192c1d57c3c23a2b39862",
+  "scripts/gen_incid.py": "276a3d4eab0e4dedbc401cc87ab86a9335c4de56606ebf4d38f3ad1247ab4d62",
+  "scripts/gen_incid_w3e.py": "8a4f26a48c83213c902887c7e0b5b4bc97acf569933f47c0694595c8c08aba12",
+  "scripts/gen_k122q.py": "6e6e47eca374008a29738b73231094ac867f5b1456b3b72dedba498b76f1d829",
+  "scripts/gen_pfaff.py": "9f14690164d079319f0cd392a946a704cb08e763742ea7e263edec065f7f61f1",
+  "scripts/gen_pfaffg.py": "499c3240c4472bb4e21d867cc520acee9f5f91d4f31db61d774235770065827a",
+  "scripts/hlib.py": "d2eb493baff2c3b4f157e09af31ca196fb64e8977f7ad6328b70fa7049045b04",
+  "scripts/inc23_obstruction.py": "c2b28a8864de1dfbb3f33609ad915ba7e3d732bb1323d462e5f0ad35b120f40c",
+  "scripts/katom.py": "5592445d255673e7964f69832424557d5f2688cf2589808c6d355d3657e69e24",
+  "scripts/ladder.py": "bc95f15946385943ffc2df3029f327ab3d6d059ea563ac0b9079f1fca52d7ee2",
+  "scripts/lattice122.py": "8700251942c0fd78cdfbe341d8a519571d7255b3e8659103a252f07bc5c27a97",
+  "scripts/linkage.py": "6399f0a960affdcead122396aa9aa8c169a3373b9decf26c7d521ddfa9586845",
+  "scripts/make_receipt.py": "5a293480f03d81878cc48c65f7fb139f828592ba4544b7420f57ee30f3f93912",
+  "scripts/pencil.py": "6eff0036ad7ad7a9f5dd57464c02a748fbc155372fb110c70c1b81d82e3a6eba",
+  "scripts/pfaff.py": "c3aadf47ceca1c0334796eaf801280d9490ee31d5cb4797acaa4a64f12e9e885",
+  "scripts/phase_law.py": "078c9b1deba4c914fd556c13ccab69d89e581ea471af8e62c67e3d310c7ff2fa",
+  "scripts/planegeo.py": "3759e1e66edada0172f7a88b7b685a8525d1aa5d206cf4adbed99747790c97c8",
+  "scripts/proto_elliptic_pencil.py": "4b50e0b30792a7d96e3fad494c37bd922335c0ca454e5d98b523cf903ddc8c01",
+  "scripts/qlift.py": "2c6468385c2baafb96c8b09ebfff00a4dc3d1f2f1dc37d3b18ac2e79c86ca5a9",
+  "scripts/qlift122.py": "2ca1ec02658f873511fc6b0ba2e65b3cdd200962d0a47ef8b7fbda9045899e79",
+  "scripts/qq.py": "818b3e36b5203ff04629a40c9987fe6d9974ad76e7144a4e17c0adadf9d32ca0",
+  "scripts/ratio.py": "bde26128928de44168a9e2a86f1b0dbb6a5b23e482a9624b186793f1d71a4432",
+  "scripts/run_cliff_w3e.py": "b246f2c212eb88e1ee82f6fc708d7426495aed93cdd306d099e20b93eb7ba5b5",
+  "scripts/run_deg1_w3e.py": "3dee73d17de799ab420197a851f1232cea34827a8d1caf8510f9bc747506ef81",
+  "scripts/run_pencil_w3e.py": "1adc35a80a16ce7cb4c6244152b679796871af0042df9802bae0191263049cac",
+  "scripts/run_qlift122.py": "5dd9b12face5d608cc619d6d9d456ddb3cacc75a74c77acda8afb786045c4bd0",
+  "scripts/w3d.py": "e1e1598711891e28e42be090b1b471ea865bfe8dc4b2fd73a4ba6f7f9974da53",
+  "scripts/w3e.py": "7fef6eafc029b8b66a4508795c1b328771e0ed678d35a4b524aef0c0ee7c414c",
+  "scripts/w3lib.py": "161b041617aa42f49add6679f8d26720939ca676a5ab2ab8617fcaa49b27b903",
+  "src/blind_mf_eval_kernel.cpp": "46efcc62adea0c8ae71df8ecc0d2325467893704a22e18d92c274c17cb7fefc0",
+  "src/hlab.cpp": "c440dfb42c66c06ea18fe6db6f9ef02d53034af76b801c0cf435a877dc13dfc1",
+  "verify_wave3e_multiatom_and_qlift.py": "c5b605d06485ee6d9152fda561aef5f5bf958f0debd09a86c8cb05ac11a5669b",
+  "REPORT.md": "30df76eeb35be15c58861bc1a14b30720d2be0b3892071eb25f6ad04760a7246"
+ }
+}

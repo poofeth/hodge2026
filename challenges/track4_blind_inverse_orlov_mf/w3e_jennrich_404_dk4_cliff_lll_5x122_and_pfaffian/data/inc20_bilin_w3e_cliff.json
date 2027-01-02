@@ -1,0 +1,154 @@
+{
+ "5": {
+  "fixture": "inc20_bilin",
+  "j": 5,
+  "planted_atoms": 20,
+  "hessian_rank": 380,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1731
+  ],
+  "nprime_dim": 20,
+  "count_lower_bound": 0,
+  "nprime_exceeds_k": false,
+  "dumped": 20,
+  "pencil_status": "ok",
+  "pencil_block_dims": [
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19
+  ],
+  "pencil_notes": [],
+  "filter": {
+   "status": "solved",
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 80,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "filter": {
+    "nprime_dim": 20,
+    "unknowns": 80,
+    "kernel_dim": 20,
+    "unverified": 0,
+    "equations": 107352,
+    "terms": 20,
+    "status": "ok"
+   },
+   "atom_count": 20,
+   "matched": 20,
+   "bijection": true
+  },
+  "seconds": 204.2,
+  "image_bound_Ann_R13_of_KjR5": 456,
+  "refined_kernel_lower_bound": 0
+ },
+ "4": {
+  "fixture": "inc20_bilin",
+  "j": 4,
+  "planted_atoms": 20,
+  "hessian_rank": 380,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698
+  ],
+  "nprime_dim": 53,
+  "count_lower_bound": 53,
+  "nprime_exceeds_k": true,
+  "dumped": 53,
+  "pencil_status": "no_clean_split",
+  "pencil_block_dims": null,
+  "pencil_notes": [
+   "kernel_not_respected",
+   "kernel_not_respected",
+   "kernel_not_respected",
+   "kernel_not_respected"
+  ],
+  "filter": {
+   "status": "solved",
+   "kernel": {
+    "status": "PASS",
+    "total_rank": 80,
+    "c_scale": 1,
+    "r12_mismatches": 0
+   },
+   "filter": {
+    "nprime_dim": 53,
+    "unknowns": 212,
+    "kernel_dim": 20,
+    "unverified": 0,
+    "equations": 107352,
+    "terms": 20,
+    "status": "ok"
+   },
+   "atom_count": 20,
+   "matched": 20,
+   "bijection": true
+  },
+  "seconds": 208.3,
+  "image_bound_Ann_R13_of_KjR5": 702,
+  "refined_kernel_lower_bound": 0
+ },
+ "3": {
+  "fixture": "inc20_bilin",
+  "j": 3,
+  "planted_atoms": 20,
+  "hessian_rank": 380,
+  "rank_progress": [
+   426,
+   851,
+   1275
+  ],
+  "nprime_dim": 476,
+  "count_lower_bound": 476,
+  "nprime_exceeds_k": true,
+  "dumped": 476,
+  "pencil_status": "no_clean_split",
+  "pencil_block_dims": null,
+  "pencil_notes": [
+   "kernel_not_respected",
+   "kernel_not_respected",
+   "kernel_not_respected",
+   "kernel_not_respected"
+  ],
+  "filter": {
+   "status": "kernel_swamped",
+   "filter": {
+    "unknowns": 1904,
+    "kernel_dim": 956,
+    "unverified": 0,
+    "verified": 0,
+    "equations": 107352,
+    "compressed_equations": 2520
+   },
+   "planted_terms": 20,
+   "count_lower_bound_on_kernel": 218
+  },
+  "seconds": 67.9,
+  "image_bound_Ann_R13_of_KjR5": 948,
+  "refined_kernel_lower_bound": 956
+ }
+}

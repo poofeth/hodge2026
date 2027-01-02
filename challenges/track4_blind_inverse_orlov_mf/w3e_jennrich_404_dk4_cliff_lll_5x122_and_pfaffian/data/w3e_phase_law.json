@@ -1,0 +1,218 @@
+{
+ "inc17_cycle": {
+  "atoms": 17,
+  "hessian_rank": 323,
+  "d_K": 103,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1734,
+   1734,
+   1734,
+   1734
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1734,
+   1734,
+   1734,
+   1734
+  ],
+  "nprime_dim": 17,
+  "equal": true
+ },
+ "inc18_hub3": {
+  "atoms": 18,
+  "hessian_rank": 342,
+  "d_K": 84,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1733,
+   1733,
+   1733,
+   1733
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1733,
+   1733,
+   1733,
+   1733
+  ],
+  "nprime_dim": 18,
+  "equal": true
+ },
+ "inc19_hub6": {
+  "atoms": 19,
+  "hessian_rank": 361,
+  "d_K": 65,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1732,
+   1732,
+   1732,
+   1732
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1732,
+   1732,
+   1732,
+   1732
+  ],
+  "nprime_dim": 19,
+  "equal": true
+ },
+ "inc20_bilin": {
+  "atoms": 20,
+  "hessian_rank": 380,
+  "d_K": 46,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1731,
+   1731,
+   1731,
+   1731
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1731,
+   1731,
+   1731,
+   1731
+  ],
+  "nprime_dim": 20,
+  "equal": true
+ },
+ "inc21_bilin8": {
+  "atoms": 21,
+  "hessian_rank": 399,
+  "d_K": 27,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1730,
+   1730,
+   1730,
+   1730
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1730,
+   1730,
+   1730,
+   1730
+  ],
+  "nprime_dim": 21,
+  "equal": true
+ },
+ "inc22_alpha": {
+  "atoms": 22,
+  "hessian_rank": 398,
+  "d_K": 28,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1729,
+   1729,
+   1729,
+   1729
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1729,
+   1729,
+   1729,
+   1729
+  ],
+  "nprime_dim": 22,
+  "equal": true
+ },
+ "inc22b_alpha": {
+  "atoms": 22,
+  "hessian_rank": 404,
+  "d_K": 22,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1729,
+   1729,
+   1729,
+   1729
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1729,
+   1729,
+   1729,
+   1729
+  ],
+  "nprime_dim": 22,
+  "equal": true
+ },
+ "pfaff_plane": {
+  "atoms": 2,
+  "hessian_rank": 90,
+  "d_K": 336,
+  "rank_progress": [
+   426,
+   851,
+   1275,
+   1698,
+   1749,
+   1749,
+   1749,
+   1749
+  ],
+  "predicted_min_of_count_and_saturation": [
+   426,
+   851,
+   1275,
+   1698,
+   1749,
+   1749,
+   1749,
+   1749
+  ],
+  "nprime_dim": 2,
+  "equal": true
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "333": {
+  "profile": [
+   3,
+   3,
+   3
+  ],
+  "attempt": 0,
+  "hessian_rank": 141,
+  "entry_degrees": [
+   3
+  ]
+ },
+ "224": {
+  "profile": [
+   2,
+   2,
+   4
+  ],
+  "attempt": 0,
+  "hessian_rank": 92,
+  "entry_degrees": [
+   2,
+   4
+  ]
+ },
+ "115": {
+  "profile": [
+   1,
+   1,
+   5
+  ],
+  "attempt": 0,
+  "hessian_rank": 19,
+  "entry_degrees": [
+   1,
+   5
+  ]
+ }
+}

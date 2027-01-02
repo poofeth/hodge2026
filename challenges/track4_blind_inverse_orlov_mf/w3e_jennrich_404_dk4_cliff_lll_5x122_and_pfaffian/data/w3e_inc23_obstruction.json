@@ -1,0 +1,14 @@
+{
+ "alpha_planes": 16,
+ "ruling_planes": 7,
+ "k": 23,
+ "incidences": 183,
+ "triple_points": 0,
+ "predicted_codim": 461,
+ "measured_codim": 441,
+ "dim_C6": 21,
+ "quadric_conditions_alpha": 328,
+ "quadric_conditions_rulings": 28,
+ "h0_OQ6": 336,
+ "C6_inside_q_S4": true
+}
