@@ -44,11 +44,11 @@
         "rank_floor": 4
       }
     ],
-    "full_rank_lost_variance": "1",
+    "identity_variance_fraction_from_rank_seven": "1",
     "covariance_entries": 1296
   },
   "graph_dimension": 6,
-  "seventh_invariant": false,
+  "seventh_lifts_on_this_presentation": false,
   "controls": [
     "wrong right action sign",
     "quadratic term omitted",

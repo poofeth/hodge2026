@@ -156,7 +156,7 @@ def palette(mu):
     inv=[[(Q(i==j)-eta)/gain for j in range(n)] for i in range(n)]
     assert all(sum(x*y for x,y in zip(a[i],inv[j]))==int(i==j)
                for i,j in product(range(n),repeat=2))
-    assert 0<min(1-eta*c for c in bound)
+    assert Q(28,100)<min(1-eta*c for c in bound)
     assert min(1-3*eta*c for c in bound)<=0
     # A genuinely impossible small grid size based on constants alone.
     fail=next(j for j in range(m) if 3**j>840)

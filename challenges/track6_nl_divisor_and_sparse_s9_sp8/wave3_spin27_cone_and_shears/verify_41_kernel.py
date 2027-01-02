@@ -27,10 +27,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -211,7 +207,7 @@ def conjugate(a):
 
 def inv(a):
     n=len(a)
-    x=block_rows=[u+v for u,v in zip(a,eye(n))]
+    x=[u+v for u,v in zip(a,eye(n))]
     for k in range(n):
         i=next(i for i in range(k,n) if x[i][k])
         x[k],x[i]=x[i],x[k]
@@ -221,11 +217,11 @@ def inv(a):
             if i!=k and x[i][k]:
                 h=x[i][k]
                 x[i]=[u-h*v for u,v in zip(x[i],x[k])]
-    return [r[n:] for r in block_rows]
+    return [r[n:] for r in x]
 
 
 def integral(a):
-    assert all(not Q(t).denominator-1 for row in a for t in row)
+    assert all(Q(t).denominator==1 for row in a for t in row)
     return [[int(x) for x in row] for row in a]
 
 
@@ -352,7 +348,7 @@ def corners(L,M,scale):
         k=add(times(12,I),u,-1)
         c=add(mm(x,r),mm(y,k))
         f=add(mm(x,k),mm(y,r),-1)
-        W=mm(p,tr(tr(c[:8])))+mm(p,c[8:])
+        W=mm(p,c[:8])+mm(p,c[8:])
         assert W==times(d,f)
         g=Q(d**2,24**8*12**8)*Q(2,5)**4
         a=scale*RANKS[i]*RANKS[j]*g

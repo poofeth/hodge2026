@@ -87,16 +87,23 @@ def test_module():
     # Non-free C[t] modules give exact examples of (3). A long
     # length m and short m-1 have the quotient and t-inclusion.
     # Both composites act by t. Opposite exterior orders have opposite signs.
-    seen=0
+    seen=faults=0
+    def mul(A,B):
+        return [[sum(x*y for x,y in zip(row,col)) for col in zip(*B)] for row in A]
+    def shift(m):
+        return [[int(i==j+1) for j in range(m)] for i in range(m)]
     for m in range(2,18):
-        for j in range(m):
-            roundtrip=None if j==m-1 else j+1
-            assert roundtrip==(j+1 if j+1<m else None)
-            if j<m-1:
-                reverse=None if j+1==m-1 else j+1
-                assert reverse==(j+1 if j+1<m-1 else None)
-            seen+=1
-    return seen
+        down=[[int(i==j) for j in range(m)] for i in range(m-1)]
+        up=[[int(i==j+1) for j in range(m-1)] for i in range(m)]
+        assert mul(up,down)==shift(m)
+        assert mul(down,up)==shift(m-1)
+        assert mul(down,shift(m))==mul(shift(m-1),down)
+        assert mul(up,shift(m-1))==mul(shift(m),up)
+        up[-1][-1]=-1
+        faults+=int(mul(up,down)!=shift(m))
+        seen+=m
+    assert faults==16
+    return dict(basis_vectors=seen,planted_sign_faults=faults)
 
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Use assertions')

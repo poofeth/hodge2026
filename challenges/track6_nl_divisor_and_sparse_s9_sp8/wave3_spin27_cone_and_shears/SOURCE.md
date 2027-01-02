@@ -13,7 +13,7 @@ Consider a transverse determinant \(g:E\to F\) of equal rank \(r\), with line \(
 \]
 Suppose the target has a sufficiently large final polar twist after fixing all other bundles. Then \(L\) is ample, \(H^1(U)=0\) and \(H^i(U^\vee)=0\) for \(0\le i\le2\). These hold for the **unreduced** presentation in [the rank-eight proof](FIXED.md).
 
-We give the uniqueness needed in addition to the [lifting argument of Wave 2, Section 2](../verify_spin27_fiveplane_subtorus_bundle.py). The determinant resolution is
+We give the uniqueness needed in addition to the [lifting argument of Wave 2, Section 2](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). The determinant resolution is
 \[
  0\longrightarrow L^{-1}\longrightarrow U^\vee\longrightarrow S
    \xrightarrow{m}U\xrightarrow{\Delta} I_\Sigma L\longrightarrow0 ,

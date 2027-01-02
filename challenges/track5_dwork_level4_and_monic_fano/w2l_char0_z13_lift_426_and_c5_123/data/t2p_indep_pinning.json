@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "p": 11,
+      "B1": 2,
+      "B2": 6,
+      "b_divides_f": true,
+      "b_at_3_over_5": 8,
+      "matches_package": true,
+      "F_p_roots_of_cubic": [
+        0
+      ],
+      "package_F_p_values_of_c": [
+        "0"
+      ]
+    },
+    {
+      "p": 3109,
+      "B1": 1173,
+      "B2": 2114,
+      "b_divides_f": true,
+      "b_at_3_over_5": 2072,
+      "matches_package": true,
+      "F_p_roots_of_cubic": [
+        1233,
+        2028,
+        2960
+      ],
+      "package_F_p_values_of_c": [
+        "1233",
+        "2028",
+        "2960"
+      ]
+    },
+    {
+      "p": 8854169,
+      "B1": 3132206,
+      "B2": 8052184,
+      "b_divides_f": true,
+      "b_at_3_over_5": 2494006,
+      "matches_package": true,
+      "F_p_roots_of_cubic": [
+        3213098
+      ],
+      "package_F_p_values_of_c": [
+        "3213098"
+      ]
+    }
+  ],
+  "pass": true
+}

@@ -149,6 +149,42 @@ def anchors(x):
     assert x[167]['peak']['rank_limit']==x[117]['central_rank']
     assert x[167]['checked_vertices']==sum(z.get('vertices',0) for z in x[167]['certificates'])
     assert x[167]['missing_cases_rejected']==x[167]['faulty_weights_rejected']==13
+    assert x[168]['lines']['signature']==[1,5] and x[168]['witness']['plane_minimum']==36
+    assert Fraction(x[168]['average']['universal_bound'])==Fraction(36,1820)
+    assert x[169]['divisors']['positive_dimension']==x[170]['halves']['rank']
+    assert x[169]['divisors']['anticommuting_pairs']==210
+    assert x[170]['restriction']['end_cone_min']==x[171]['vanishing']['restriction_min']==2
+    assert x[171]['interpolation']['pushes']==2*x[149]['obstructions']['h1']+1
+    assert x[172]['bounds']['slope_bounds']==['1/4','1/3']
+    assert x[173]['numbers']['forced_one']+x[173]['numbers']['empty']==x[173]['numbers']['checked']//5
+    assert x[173]['terms']['support_comparison_through']==x[170]['restriction']['support_min']
+    assert x[174]['matrix']['partial_transpose_rank']==2*x[170]['halves']['rank']
+    assert x[175]['pairing']['planes']==56 and x[175]['ranks']['minimum_rank']==4
+    assert Fraction(x[175]['pairing']['kappa_lower'])*11==12*Fraction(x[175]['pairing']['rho_lower'])
+    assert x[176]['support']['smallest_jump']==x[175]['ranks']['minimum_rank']
+    assert x[176]['exterior'][-1]['top']==40320
+    assert x[177]['gap']['minimum_distance']*2==max(x[176]['support']['boundary'])
+    assert x[178]['filtration']['widths'][-2:]==[[6,34,7,0],[7,43,8,1]]
+    assert x[178]['laplacian']['dimensions'][8]==12870
+    assert x[179]['rays']['minimizers']==sum(2**i for i in range(1,7))
+    assert x[180]['maps']['adjacent_faults']==19
+    assert all(b==2**n-1 and c==1 for n,a,b,c in x[180]['profiles'])
+    assert x[181]['order'][3][1]==common['shared_coefficients']
+    assert x[181]['counts']['degree_spans'][-1]==x[178]['filtration']['widths'][-2][2]
+    assert x[182]['curves']['tests']==x[182]['curves']['wrong_rr_sign']
+    assert x[182]['determinant']['boundary_cohomology']==[1,2,1]
+    assert x[183]['reduction']['tests']==5*3**5
+    assert x[183]['top']['lower_power_faults']==3**4
+    assert x[184]['points']['examples']==4420 and x[184]['points']['missing_point']==1617
+    assert x[184]['curves']['examples']==x[184]['curves']['reversed_cube_faults']
+    assert x[185]['truncation']['min_low']==x[186]['split']['min_cut_degree']==3
+    assert x[185]['support']['allowed'][0]==[14,15,-1]
+    assert x[185]['sign']['at_boundary']==[56,0,16,8]
+    assert x[186]['restriction']['multiplier']==5**12
+    assert x[187]['weights']['ambiguity']==[x[111]['projector'][key] for key in ('relative_K1_weights','relative_K0_weights')]
+    assert x[187]['weights']['Uden']==9176764907520
+    assert x[188]['generic']['point_and_normal'][2][1]==x[111]['base']['full_coefficients']
+    assert x[189]['arcs'][-1][1:]==[common['shared_coefficients']]*2
     graph=x[103];pole=x[104]
     assert graph['counts'][-1]==[pole['vertices'],pole['edges'],1]
     assert sum(n for v,e,n in graph['counts'])==graph['edge_components']
@@ -189,7 +225,18 @@ def controls(x):
             (161,('flag','strata',-1,1)),
             (162,('nonreduced','tests')),(163,('directions','minimum')),
             (164,('gaps','wrong_sign_hits')),(165,('recurrences','overlap')),
-            (166,('residues','pairs')),(167,('checked_vertices',))]
+            (166,('residues','pairs')),(167,('checked_vertices',)),
+            (168,('witness','plane_minimum')),(169,('divisors','anticommuting_pairs')),
+            (170,('halves','rank')),(171,('interpolation','pushes')),
+            (172,('bounds','slope_bounds',1)),(173,('numbers','empty')),
+            (174,('matrix','partial_transpose_rank')),(175,('pairing','planes')),
+            (176,('exterior',-1,'top')),(177,('gap','minimum_distance')),
+            (178,('filtration','widths',-1,3)),(179,('rays','minimizers')),
+            (180,('maps','adjacent_faults')),(181,('order',3,1)),
+            (182,('curves','wrong_rr_sign')),(183,('reduction','tests')),
+            (184,('points','missing_point')),(185,('sign','at_boundary',1)),
+            (186,('restriction','multiplier')),(187,('weights','Uden')),
+            (188,('generic','point_and_normal',2,1)),(189,('arcs',-1,2))]
     for k,keys in faults:
         a=x.copy()
         node=a[k]=copy.deepcopy(x[k])
@@ -217,7 +264,7 @@ def wave2():
 def replay():
     files=sorted([p for p in ROOT.glob('verify_[0-9]*.py') if p.name!=Path(__file__).name],key=file_id)
     assert len({file_id(p) for p in files})==len(files)
-    assert set(range(1,168))-{99}<={file_id(p) for p in files}
+    assert set(range(1,190))-{99}<={file_id(p) for p in files}
     data={};failed=[]
     env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1','PYTHONHASHSEED':'0',
          'VECLIB_MAXIMUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1'}

@@ -1,0 +1,50 @@
+{
+  "package": "task2_123",
+  "sources": [
+    "src/t2_c5_123.cpp",
+    "src/t2_123_engine.hpp",
+    "src/t2_core.hpp",
+    "src/t2_core_impl.inc",
+    "tools/t2_123_exact.py"
+  ],
+  "builds": [
+    {"tag": "t2123", "src": "src/t2_c5_123.cpp", "out": ".build_cache/t2_c5_123"}
+  ],
+  "checks": [
+    {
+      "name": "task2_123.c5_123.quick",
+      "mode": "quick",
+      "cmd": [".build_cache/t2_c5_123", "--mode", "quick", "--threads", "6", "--json", "data/t2_123_quick.json"],
+      "timeout_s": 120,
+      "expect_exit": 0
+    },
+    {
+      "name": "task2_123.c5_123.default",
+      "mode": "default",
+      "cmd": [".build_cache/t2_c5_123", "--mode", "default", "--threads", "6", "--json", "data/t2_123_default.json"],
+      "timeout_s": 600,
+      "expect_exit": 0
+    },
+    {
+      "name": "task2_123.exact_char0",
+      "mode": "default",
+      "cmd": ["python3", "tools/t2_123_exact.py", "--json", "data/t2_123_exact.json"],
+      "timeout_s": 300,
+      "expect_exit": 0
+    },
+    {
+      "name": "task2_123.c5_123.full",
+      "mode": "full",
+      "cmd": [".build_cache/t2_c5_123", "--mode", "full", "--threads", "6", "--json", "data/t2_123_full.json"],
+      "timeout_s": 4200,
+      "expect_exit": 0
+    },
+    {
+      "name": "task2_123.exact_char0.full",
+      "mode": "full",
+      "cmd": ["python3", "tools/t2_123_exact.py", "--json", "data/t2_123_exact.json"],
+      "timeout_s": 300,
+      "expect_exit": 0
+    }
+  ]
+}

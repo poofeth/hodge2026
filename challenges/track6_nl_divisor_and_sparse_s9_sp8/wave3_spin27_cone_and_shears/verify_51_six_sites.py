@@ -388,11 +388,79 @@ def exact(p,edges):
     return dict(patterns=len(p),terms=points,separated=str(Q(factored,14**6)),results=data)
 
 
+
+# A second contraction on a rational unitary and rank-one marked change.
+def ring_six(p,edges):
+    from math import lcm
+    c=Q(3,5)
+    d=c**3
+    u=[]
+    v=[]
+    for i in range(3):
+        for j in range(3):
+            x=(1-c*c)*c**(2+i-j)/(1+d*d)
+            u.append((c*(i==j)-((1-c*c)*c**(i-j-1) if i>j else 0)+d*x,-x))
+            v.append((2*d*x/(1-d*d),-x))
+    N=lcm(*(h.denominator for pair in u+v for h in pair))
+    u,v=([[int(h*N)for h in pair]for pair in row]for row in (u,v))
+
+    def cm(a,b):
+        return a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]
+
+    def inner(a,b):return a[0]*b[0]+a[1]*b[1]
+
+    @cache
+    def minor0(m):
+        rr=[i for i in range(3) if m>>i&1]
+        ss=[i for i in range(3) if m>>(3+i)&1]
+        x=y=O
+        for order in permutations(ss):
+            a=b=(parity(order)*N**(3-len(rr)),0)
+            for i,j in zip(rr,order):
+                k=3*i+j
+                a=cm(a,u[k])
+                b=cm(b,ca(u[k],v[k]))
+            x=ca(x,a)
+            y=ca(y,b)
+        # Every subminor is affine in the marked parameter.
+        return x,ca(y,sc(-1,x))
+
+    @cache
+    def poly(t):
+        if not t:return U,O,O
+        a,b=minor0(t[-1])
+        x,y,z=poly(t[:-1])
+        return cm(x,a),ca(cm(y,a),cm(x,b)),ca(cm(z,a),cm(y,b))
+
+    tab=[poly(t) for t in p]
+    F=R=I=E=C=0
+    for i,j,k in edges:
+        x,y,z=tab[i]
+        q,r,t=tab[j]
+        F+=k*inner(x,q)
+        R+=k*(inner(y,q)+inner(x,r))
+        I+=k*(y[1]*q[0]-y[0]*q[1]+r[1]*x[0]-r[0]*x[1])
+        E+=2*k*(inner(z,q)+inner(t,x))
+        C+=2*k*inner(y,r)
+    assert R==8*F
+    den=16*(C+E-56*F)-2*C
+    f=Q(F,14**6*N**48)
+    w=Q(den,10752*F)
+    a=3+48*Q((56*F-2*E)*8*F-7*I*I,8*F*den)
+    bad=3+48*Q(56*F-2*E,den)
+    assert w>0 and a!=bad
+    return dict(F=str(f),w=str(w),a=str(a))
+
+
 def main():
     m=table()
     c=shutil.which('c++')
     p,edges=accelerated(m,c) if c and '--python' not in sys.argv else use_python(m)
+    edges=list(edges)
     y=exact(p,edges)
+    y['ring']=ring_six(p,edges)
+    assert y['ring']['a']==('163898128919650471154927283077456336450548774195284938309740067785/'
+                             '220701081050794942680362412529543276443966090317872969700421429127')
     assert y['patterns']==71435 and y['terms']==604325
     r,s,b=y['results']
     assert (r['a'],s['a'],b['a'])==('963672719/709816569','15540111560/11377207149','76106853224/56629558689')
@@ -400,7 +468,7 @@ def main():
     assert b['F']==s['F'] and b['C']!=s['C'] and b['E']!=s['E']
     assert r['F']!=s['F'] and r['a']!=s['a']
     assert 14**6<2**31 and 8**5*14**6*40320<2**63
-    y['rejected']=['reverse the site phases','omit the site phases']
+    y['rejected']=['reverse the site phases','omit the site phases','omit ring centering']
     (ROOT/'receipts').mkdir(exist_ok=True)
     (ROOT/'receipts/51_six_sites.json').write_text(json.dumps(y,indent=2)+'\n')
     print(y['patterns'],s['a'],y['rejected'])

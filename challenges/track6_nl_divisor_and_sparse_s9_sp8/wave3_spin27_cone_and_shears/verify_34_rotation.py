@@ -29,10 +29,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -181,7 +177,10 @@ def source():
     assert mm(D,A)==times(-1,mm(A,D))
     assert mm(D,K)==times(-1,mm(K,D))
     assert block(O4,K,tr(K),O4)==alt(P)
-    assert mm(D,D)!=times(-1,mm(D,D))
+    # Replace the signed JJ coefficient by the one with opposite sign.
+    bad=add(A,word('JJ'),10)
+    assert mm(bad,bad)==times(50,I4)
+    assert mm(D,bad)!=times(-1,mm(bad,D))
     u=[]
     v=[]
     scalars=[]

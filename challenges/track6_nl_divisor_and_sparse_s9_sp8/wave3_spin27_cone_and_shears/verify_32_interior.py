@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rational interpolation and positive support for all nine Pluecker moments."""
+"""Rational interpolation and positive support for all nine Plucker moments."""
 from fractions import Fraction as Q
 from itertools import combinations, product, combinations_with_replacement
 from math import comb, prod, factorial
@@ -24,10 +24,6 @@ def times(c, a):
 
 def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
-
-
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
 
 
 def mm(a, b):
@@ -193,7 +189,7 @@ def finite_counts():
     assert all(comb(i,d)==0 for i in range(d))
     assert comb(d,d)==1
     assert sum(comb(4,k) for k in range(5))==16
-    # Entries of an unnormalized Pluecker coordinate on the smaller
+    # Entries of an unnormalized Plucker coordinate on the smaller
     # eigenspace have degree at most the number of graph columns.
     degrees=[4*min(k,8-k) for k in range(9)]
     assert max(degrees)==d

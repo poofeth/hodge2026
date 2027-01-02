@@ -3,7 +3,7 @@
 from collections import Counter
 from itertools import combinations,product
 from pathlib import Path
-import json,random
+import json
 
 ROOT=Path(__file__).resolve().parent
 
@@ -104,9 +104,7 @@ def ext(T,H,n):
                 T[(i,j),(min(a,b),max(a,b))]+=n*x*y*(1 if a<b else -1)
 
 
-def orthogonal(seed):
-    r=random.Random(seed)
-    a=[r.randint(51,167) for _ in range(16)]
+def orthogonal(a):
     e=dot(a,a)
     return tuple(tuple(e*int(i==j)-2*x*y for i,x in enumerate(a)) for j,y in enumerate(a)),e
 
@@ -133,7 +131,8 @@ def main():
     T=target()
     W=Counter()
     R=refs()
-    H,K=orthogonal(19),orthogonal(47)
+    H=orthogonal([137,56,151,165,117,66,116,76,101,95,118,88,125,69,127,84])
+    K=orthogonal([96,59,106,121,109,124,94,83,116,100,101,129,56,152,104,135])
     for a,c in (H,K):assert mm(a,tr(a))==mul(c*c,eye(16))
     velocity=[w(s) for s in ('ZIII','IIII','XXII','XZII','XJJI')]
     neutral=[w('Z'+s) for s in ('JXJ','JZJ')]

@@ -25,10 +25,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -36,15 +32,6 @@ def mm(a, b):
 
 def tr(a):
     return [list(v) for v in zip(*a)]
-
-
-def word(s):
-    m = [[1]]
-    for z in s:
-        t = {'I': eye(2), 'X': [[0, 1], [1, 0]], 'Z': [[1, 0], [0, -1]],
-             'J': [[0, 1], [-1, 0]]}[z]
-        m = [[u*v for u in a for v in b] for a in m for b in t]
-    return m
 
 
 I = eye(8)

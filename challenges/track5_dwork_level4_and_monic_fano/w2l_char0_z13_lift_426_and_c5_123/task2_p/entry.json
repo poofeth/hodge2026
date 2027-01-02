@@ -1,0 +1,86 @@
+{
+  "package": "task2_p",
+  "title": "C_5-stable (2,2,2) on X_{5/3}: characteristics 11, 3109, 8854169 closed over Fbar_p",
+  "sources": [
+    "src/t2p_main.cpp",
+    "src/fq.hpp",
+    "src/mpoly.hpp",
+    "src/sextic.hpp",
+    "src/linalg.hpp",
+    "tools/t2p_exact.py"
+  ],
+  "builds": [
+    {
+      "tag": "t2p",
+      "src": "src/t2p_main.cpp",
+      "out": ".build_cache/t2p",
+      "cmd": ["c++", "-std=c++20", "-O3", "-pthread", "-Isrc", "src/t2p_main.cpp", "-o", ".build_cache/t2p"]
+    }
+  ],
+  "checks": [
+    {
+      "name": "quick_p11_closed_with_controls",
+      "mode": "quick",
+      "cmd": [".build_cache/t2p", "--p", "11", "--mode", "pinned", "--maxD", "2", "--threads", "4", "--json", "data/out_p11_quick.json"],
+      "timeout_s": 60,
+      "expect_exit": 0
+    },
+    {
+      "name": "p11_closed",
+      "mode": "default",
+      "cmd": [".build_cache/t2p", "--p", "11", "--mode", "pinned", "--maxD", "2", "--threads", "4", "--json", "data/out_p11.json"],
+      "timeout_s": 120,
+      "expect_exit": 0
+    },
+    {
+      "name": "p3109_closed",
+      "mode": "default",
+      "cmd": [".build_cache/t2p", "--p", "3109", "--mode", "pinned", "--maxD", "2", "--threads", "4", "--json", "data/out_p3109.json"],
+      "timeout_s": 120,
+      "expect_exit": 0
+    },
+    {
+      "name": "p8854169_closed",
+      "mode": "default",
+      "cmd": [".build_cache/t2p", "--p", "8854169", "--mode", "pinned", "--maxD", "2", "--threads", "4", "--json", "data/out_p8854169.json"],
+      "timeout_s": 120,
+      "expect_exit": 0
+    },
+    {
+      "name": "p11_full_with_exhaustive_search_and_free_mode",
+      "mode": "full",
+      "cmd": [".build_cache/t2p", "--p", "11", "--mode", "both", "--maxD", "2", "--threads", "6", "--brute", "--json", "data/out_p11_full.json"],
+      "timeout_s": 600,
+      "expect_exit": 0
+    },
+    {
+      "name": "p3109_full_with_free_mode",
+      "mode": "full",
+      "cmd": [".build_cache/t2p", "--p", "3109", "--mode", "both", "--maxD", "2", "--threads", "6", "--json", "data/out_p3109_full.json"],
+      "timeout_s": 300,
+      "expect_exit": 0
+    },
+    {
+      "name": "p8854169_full_with_free_mode",
+      "mode": "full",
+      "cmd": [".build_cache/t2p", "--p", "8854169", "--mode", "both", "--maxD", "2", "--threads", "6", "--json", "data/out_p8854169_full.json"],
+      "timeout_s": 300,
+      "expect_exit": 0
+    },
+    {
+      "name": "sympy_symbolic_crosscheck_skippable",
+      "mode": "full",
+      "cmd": ["python3", "-I", "tools/t2p_exact.py", "--json", "data/t2p_exact.json"],
+      "timeout_s": 600,
+      "expect_exit": 0
+    }
+  ],
+  "claims": {
+    "p11": "CLOSED over Fbar_11, certificate degree 2, both admissible (b,beta_1,beta_2) triples",
+    "p3109": "CLOSED over Fbar_3109, certificate degree 2, all three admissible triples",
+    "p8854169": "CLOSED over Fbar_8854169, certificate degree 2, all three admissible triples",
+    "shape_settled": "C_5-stable and D_5-stable (2,2,2) is now excluded in every characteristic where X_{5/3} is smooth, and over Qbar",
+    "open": "characteristics 2, 5, 7 (all outside the smooth range); non-equivariant surfaces; other shapes; the fully free eight-parameter certificate search at degree 1"
+  },
+  "notes": "notes/task2_p_notes.md"
+}

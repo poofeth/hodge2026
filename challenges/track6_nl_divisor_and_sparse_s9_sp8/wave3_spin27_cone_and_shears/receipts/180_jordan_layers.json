@@ -65,5 +65,8 @@
     "cancellations": 946,
     "largest_bound": 27
   },
-  "modules": 152
+  "modules": {
+    "basis_vectors": 152,
+    "planted_sign_faults": 16
+  }
 }

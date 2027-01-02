@@ -1,0 +1,11 @@
+  [cell 2 4] nvars=1 one_in_ideal=1 max_deg=0 max_cols=0 (0.000176833s)
+  [cell 3 4] nvars=0 one_in_ideal=1 max_deg=0 max_cols=0 (0.000190125s)
+  [cell 1 4] nvars=2 one_in_ideal=1 max_deg=0 max_cols=0 (0.000304209s)
+  [cell 0 4] nvars=3 one_in_ideal=1 max_deg=0 max_cols=0 (0.000733958s)
+  [cell 2 3] nvars=2 one_in_ideal=1 max_deg=7 max_cols=34 (0.00110875s)
+  [cell 1 3] nvars=3 one_in_ideal=1 max_deg=7 max_cols=109 (0.00246271s)
+  [cell 0 3] nvars=4 one_in_ideal=1 max_deg=7 max_cols=290 (0.0055445s)
+  [cell 1 2] nvars=4 one_in_ideal=0 max_deg=10 max_cols=744 (0.0314119s)
+  [cell 0 2] nvars=5 one_in_ideal=1 max_deg=12 max_cols=4543 (1.72669s)
+  [cell 0 1] nvars=6 one_in_ideal=1 max_deg=13 max_cols=20950 (223.23s)
+{"source":"planted F_13-plane in the Schubert cell with pivots (1,2,3)","mode":"section-lines","cells":10,"cells_with_one_in_ideal":9,"plane_free_over_closure":false,"seconds":223.238}

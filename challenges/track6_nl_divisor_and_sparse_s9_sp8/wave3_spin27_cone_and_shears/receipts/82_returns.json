@@ -119,13 +119,11 @@
         1
       ]
     ],
-    "surviving_step_signatures": [
-      [
-        1,
-        1,
-        14
-      ]
-    ],
+    "surviving_step_inertia": {
+      "positive": 1,
+      "negative": 1,
+      "zero": 14
+    },
     "scalar_dimension": 120
   },
   "rejected": [

@@ -1,0 +1,48 @@
+{
+  "partitions": {
+    "I": [
+      -12,
+      -120,
+      -252
+    ],
+    "J": [
+      -8,
+      -128,
+      -248
+    ],
+    "delta": [
+      -4,
+      8,
+      -4
+    ],
+    "tests": 900,
+    "single_term_faults": 840
+  },
+  "slopes": {
+    "slopes": 144,
+    "tiny_gaps": 1,
+    "eleven_probe_fault": 39916800
+  },
+  "lattice": {
+    "steps": [
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      2
+    ],
+    "last_power": 12
+  },
+  "limits": {
+    "terms": 13,
+    "planted_errors": 2
+  }
+}

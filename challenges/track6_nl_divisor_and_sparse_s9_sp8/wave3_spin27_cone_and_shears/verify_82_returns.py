@@ -90,7 +90,7 @@ def cuts():
     assert control == [(0,1)]  # exterior test alone still allows the scalar shift
     assert possible([7,5,4]+[3]*13) == []
     return dict(lowest_total_degree=low,scalar_shift_survivor=control,
-                surviving_step_signatures=[[1,1,14]],scalar_dimension=comb(16,2))
+                surviving_step_inertia=dict(positive=1,negative=1,zero=14),scalar_dimension=comb(16,2))
 
 
 def main():

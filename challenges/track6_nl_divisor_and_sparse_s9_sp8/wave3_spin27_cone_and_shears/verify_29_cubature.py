@@ -96,14 +96,13 @@ def check_moments():
     lower=min(a)*min(c)
     assert lower>Q(1,10**11)
     assert min(grid(4,vx)[0])<0 and min(grid(5,-vx)[0])<0
-    assert 10>=8 and 16>=16
     # For N >= 10^40 (1+L), the nonquadratic part of the scaled logarithm
     # has coefficient 1-norm <= 1/10^40. Use exp(3)<27 and exp(t)-1 <= 2t.
     assert (vx+vy)/2<3
     bound=Q(54,10**40)*fac(8)*fac(16)*r*s
     assert 2*bound<lower
     deg=[(i,j) for i in range(9) for j in range(17) if 2*i+j<=16]
-    assert len(deg)==81 and all(i<=10 and j<=16 for i,j in deg)
+    assert len(deg)==81 and all(i<len(a) and j<len(c) for i,j in deg)
     assert all((2*i1+j1)+(2*i2+j2)>16 for i1 in range(11) for j1 in range(17)
                if (i1,j1) not in deg for i2,j2 in deg)
     return dict(grid=[len(a),len(c)],scaled_variances=list(map(str,(vx,vy))),

@@ -1,0 +1,213 @@
+{
+ "tool": "t2_123_exact",
+ "skipped": false,
+ "checks": {
+  "F_restricted_is_symmetric_in_x0_x4": {
+   "ok": true
+  },
+  "residue_is_multiple_of_e1_sixth": {
+   "ok": true
+  },
+  "residue_coefficient": {
+   "ok": true,
+   "value": "(3*lmb**2*s1**5 - 6*lmb*s1**5 - 6*psi*s5*tau + s1**5*tau**6 + 2*s1**5 + 6*s5)/s1**5"
+  },
+  "L_forced_x5_equals_e1_over_psi": {
+   "ok": true,
+   "value": [
+    "1/psi"
+   ]
+  },
+  "general_psi_residue_is_3L2_6L_2_plus_psi_minus6": {
+   "ok": true,
+   "value": "(3*lmb**2*psi**6 - 6*lmb*psi**6 + 2*psi**6 + 1)/psi**6"
+  },
+  "lambda_quadratic_coefficients": {
+   "ok": true,
+   "value": [
+    46875,
+    -93750,
+    31979
+   ]
+  },
+  "lambda_discriminant_2793000000": {
+   "ok": true,
+   "value": {
+    "disc": 2793000000,
+    "factors": "{2: 6, 3: 1, 5: 6, 7: 2, 19: 1}"
+   }
+  },
+  "lambda_roots": {
+   "ok": true,
+   "value": [
+    "1 - 28*sqrt(57)/375",
+    "28*sqrt(57)/375 + 1"
+   ]
+  },
+  "lambda_irrational": {
+   "ok": true
+  },
+  "field_is_Q_sqrt57_with_57_eq_3_times_19": {
+   "ok": true
+  },
+  "F_in_ideal_for_both_roots": {
+   "ok": true,
+   "value": [
+    true,
+    true
+   ]
+  },
+  "integral_model_mu": {
+   "ok": true,
+   "value": [
+    1,
+    -750,
+    95937
+   ]
+  },
+  "ideals_are_galois_conjugate": {
+   "ok": true
+  },
+  "sextic_irreducible_over_Q": {
+   "ok": true
+  },
+  "sextic_discriminant": {
+   "ok": true,
+   "value": "{2: 10, 5: 5, 7: 2, 19: 1}"
+  },
+  "f_equals_u0_sixth_times_sextic": {
+   "ok": true
+  },
+  "Phi_at_the_zero_of_l": {
+   "ok": true,
+   "value": {
+    "value": 2200000,
+    "factors": "{2: 6, 5: 5, 11: 1}"
+   }
+  },
+  "no_weight_type_covers_all_four_planes": {
+   "ok": true,
+   "value": []
+  },
+  "caseB_plane_survivors_16": {
+   "ok": true
+  },
+  "caseB_survivors_all_have_wQ_and_wC_nonzero": {
+   "ok": true,
+   "value": "so P(W_0) forces f = 0, impossible since the u_0^6 coefficient is 1"
+  },
+  "line_survivors_for_L_equal_l": {
+   "ok": true,
+   "value": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "line_survivors_count_9": {
+   "ok": true
+  },
+  "core_system_satisfied_by_the_symmetric_point": {
+   "ok": true
+  },
+  "branch_i_eq_g_h_eq_1_over_g": {
+   "ok": true,
+   "value": [
+    {
+     "B": "1",
+     "g": "1"
+    }
+   ]
+  },
+  "branch_h_eq_minus_1_over_g_is_empty": {
+   "ok": true,
+   "value": {
+    "resultant": -242,
+    "factors": "{2: 1, 11: 2, -1: 1}"
+   }
+  },
+  "branch_i_eq_1_over_g_quartic": {
+   "ok": true,
+   "value": "-4*s**2*(s - 2)**2*(11*s**4 - 88*s**3 - 636*s**2 - 352*s + 176)"
+  },
+  "core_quartic_irreducible_over_Q": {
+   "ok": true,
+   "value": "(1, [(11*s**4 - 88*s**3 - 636*s**2 - 352*s + 176, 1)])"
+  },
+  "core_quartic_discriminant": {
+   "ok": true,
+   "value": {
+    "disc": 4425974784000000,
+    "factors": "{2: 16, 3: 6, 5: 6, 7: 2, 11: 2}"
+   }
+  },
+  "core_quartic_roots_mod_test_primes": {
+   "ok": true,
+   "value": {
+    "11": [
+     0
+    ],
+    "31": [],
+    "41": [],
+    "61": [],
+    "101": [],
+    "131": [
+     65,
+     98,
+     115,
+     123
+    ]
+   }
+  },
+  "branch_exceptional_characteristics": {
+   "ok": true,
+   "value": {
+    "B_eq_minus_1_needs": "340 = 2^2 * 5 * 17",
+    "h_eq_minus_1_over_g_needs": 11,
+    "integer_obstructions": [
+     2,
+     15,
+     20,
+     2250,
+     2200000
+    ]
+   }
+  }
+ },
+ "failures": [],
+ "seconds": 6.29,
+ "all_checks_pass": true
+}

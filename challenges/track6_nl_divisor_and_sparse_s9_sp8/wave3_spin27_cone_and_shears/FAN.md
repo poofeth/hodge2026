@@ -10,7 +10,7 @@ This graph is the small fan \(K_{2,4}\). The idea of testing a fan came from the
 
 ## Lines and labels
 
-Let \(x,y\) be the two coordinates of a point of \(E_i^2\) in the source of a graph. For each displayed symmetric matrix \(S\) use the graph of \(S\) in \(E_i^2\times E_i^2\). The Poincare transform on the second factor gives a line with Hermitian matrix \(X\otimes S\), up to common sign, as in [the four-line construction](../verify_spin27_fiveplane_subtorus_bundle.py). Equivalently pull the lines back by the Gaussian matrix with block rows \((I,I),(I,-I)\) to obtain \(2H\otimes S\) with \(H=\operatorname{diag}(1,-1)\). The pullback on Ext is injective by trace. The lines have degree zero and are hyperholomorphic. They sum to first character zero.
+Let \(x,y\) be the two coordinates of a point of \(E_i^2\) in the source of a graph. For each displayed symmetric matrix \(S\) use the graph of \(S\) in \(E_i^2\times E_i^2\). The Poincare transform on the second factor gives a line with Hermitian matrix \(X\otimes S\), up to common sign, as in [the four-line construction](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md). Equivalently pull the lines back by the Gaussian matrix with block rows \((I,I),(I,-I)\) to obtain \(2H\otimes S\) with \(H=\operatorname{diag}(1,-1)\). The pullback on Ext is injective by trace. The lines have degree zero and are hyperholomorphic. They sum to first character zero.
 
 Use indices \(0,1,2,3,4,5\) in the order above. The four middle rows \(u_j\) are
 \[

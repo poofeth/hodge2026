@@ -88,21 +88,29 @@ def local():
     n=0
     for d in range(100):
         # y*u-x*v, u,v homogeneous of degree d
-        rows=[[(i+1,j) for j in range(d+1) if j==i-1] for i in range(d+2)]
-        image={i for i in range(d+1)}|{i+1 for i in range(d+1)}
-        assert len(image)==d+2
-        assert 2*(d+1)-len(image)==d
-        # Column (x,y) kills each monomial of degree d-1.
-        for i in range(d):
-            e=[0]*(d+2);e[i+1]+=1;e[i+1]-=1
-            assert not any(e)
-        assert len(rows)==d+2
+        # Exponent i of x indexes a basis in each homogeneous part.
+        source=[(slot,i) for slot in range(2) for i in range(d+1)]
+        M={p:(i+slot,(-1)**slot) for p in source for slot,i in [p]}
+        image={m for m,v in M.values()}
+        assert len(image)==d+2 and len(source)-len(image)==d
+        def apply(rel):
+            coeff={}
+            for p,v in rel.items():
+                j,w=M[p]
+                coeff[j]=coeff.get(j,0)+w*v
+            return {j:z for j,z in coeff.items() if z}
+        ker=[{(0,i+1):1,(1,i):1} for i in range(d)]
+        assert all(not apply(rel) for rel in ker)
+        assert len({max(row) for row in ker})==d
+        if d:
+            ker[0][(1,0)]=-1
+            assert apply(ker[0])=={1:2}
         n+=1
     # Replacing y by y^2 changes the length of the double dual defect.
     lengths=[sum(i<a and j<b for i,j in product(range(6),repeat=2))
              for a,b in ((1,1),(1,2),(2,3))]
     assert lengths==[1,2,6]
-    return dict(degrees=n,lengths=lengths)
+    return dict(degrees=n,lengths=lengths,wrong_relations=n-1)
 
 def directions():
     rng=Random(163);cnt=bad=0

@@ -1,0 +1,374 @@
+{
+  "thread": "w2j_t5j_opus56_char0_z13_hensel_lift_426_planefree_and_p11_3109_psi53",
+  "mode": "default",
+  "checks_total": 18,
+  "checks_passed": 18,
+  "all_pass": true,
+  "seconds_total": 485.42,
+  "timestamp_utc": "2027-01-02T04:43:07Z",
+  "platform": {
+    "system": "Darwin",
+    "release": "25.6.0",
+    "machine": "arm64",
+    "python": "3.12.7",
+    "cxx": "/usr/bin/c++",
+    "cpu_count": 16,
+    "load_average": [
+      98.70556640625,
+      80.41015625,
+      92.703125
+    ]
+  },
+  "threads": 6,
+  "builds": [
+    {
+      "tag": "inc_jac",
+      "source": "src/inc_jac.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "cech_h0",
+      "source": "src/cech_h0.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "hensel13",
+      "source": "src/hensel13.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "quick426",
+      "source": "src/quick426.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "verify426",
+      "source": "src/verify426.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "t2_indep",
+      "source": "src/t2_indep.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "task2_p/t2p",
+      "source": "src/t2p_main.cpp",
+      "status": "cached"
+    },
+    {
+      "tag": "t2_c5_123",
+      "source": "src/t2_c5_123.cpp",
+      "status": "cached"
+    }
+  ],
+  "checks": [
+    {
+      "name": "witness sha256",
+      "pass": true,
+      "detail": "79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4",
+      "seconds": 0.0,
+      "mode": "quick"
+    },
+    {
+      "name": "inherited F_13 certificate (quick426)",
+      "pass": true,
+      "detail": "{\"all_checks_pass\":true,\"h_Z\":461,\"nb_rk\":426,\"rank_H_P\":426}",
+      "seconds": 2.78,
+      "mode": "quick"
+    },
+    {
+      "name": "Task 1.1 incidence scheme and Jacobian",
+      "pass": true,
+      "detail": "shared_lines=22; intersection_degree=71; conjugate_pairs=14; equations_nonzero_at_witness=0; nvar_inc=664; neq_inc=531; rank_inc=531; nvar_incplus=1125; neq_incplus=1217; rank_incplus=992; kernel_incplus=133; gauge_rank=133; gauge_rank_cfg=133; gauge_annihilated=1; total_overlap_rank=225; selected_sextic_equations=461; selected_total=992; rank_selected=992; selected_full_row_rank=1; lemma_matrices_invertible=1; control_drop_line_kernel=139; control_drop_point_kernel=134; all_pass=1",
+      "seconds": 2.53,
+      "mode": "quick",
+      "json": "data/t1_inc_jac.json"
+    },
+    {
+      "name": "Task 1.2 h^0(O_Z(6)) by the Cech complex",
+      "pass": true,
+      "detail": "shared_line_pairs=22; intersection_degree=71; cech_target_dim=225; pair_dim_mismatches=0; triples=364; triples_nonempty=0; brute_multi_points=351; brute_max_surfaces_per_point=2; brute_offline_points=43; rank_delta=225; delta_surjective=1; h0_OZ6=461; h1_OZ6=0; h_Z=461; dim_IZ6=1; restriction_surjective=1; greedy_ok=1; control_h0_after_planted_fault=462; all_pass=1",
+      "seconds": 3.83,
+      "mode": "quick",
+      "json": "data/t1_cech_h0.json"
+    },
+    {
+      "name": "Task 1.3 Hensel lift modulo 13^8 and 8x8 factorisations",
+      "pass": true,
+      "detail": "K=8; modulus=815730721; neq_cfg=531; pivot_variables=531; gauge_slice_dim=133; constant_lift_residual_valuation=1; stageA_residual_valuation=8; stageA_reduces_to_witness=1; frozen_moved=0; sextic_unknowns=461; sextic_equations_nonzero=0; sextic_equations_total=686; F_reduces_to_witness=1; condition_matrix_rank_mod13=461; divisions_ok=14; mf8_ok=14; control_F_fault_division_refused=1; all_pass=1",
+      "seconds": 2.92,
+      "mode": "quick",
+      "json": "data/t1_hensel_k8.json"
+    },
+    {
+      "name": "Task 1.3 Hensel lift modulo 13^16",
+      "pass": true,
+      "detail": "K=16; stageA_residual_valuation=16; frozen_moved=0; sextic_equations_nonzero=0; F_reduces_to_witness=1; divisions_ok=14; mf8_ok=14; all_pass=1",
+      "seconds": 8.71,
+      "mode": "default",
+      "json": "data/t1_hensel_k16.json"
+    },
+    {
+      "name": "prefix rigidity and the excess identity, n = 4..14",
+      "pass": true,
+      "detail": "full row rank and gauge rank 7n+35 at every n, excess [2, 5, 5, 4, 4, 3, 1, 0, 0, 0, 0], rigid for n in [11, 12, 13, 14], excess matches the builder E for n = 5..14",
+      "seconds": 23.13,
+      "mode": "default",
+      "prefixes": [
+        {
+          "n": 4,
+          "lines": 5,
+          "degree": 1,
+          "nvar": 110,
+          "neq": 45,
+          "rank": 45,
+          "kernel": 65,
+          "gauge": 63
+        },
+        {
+          "n": 5,
+          "lines": 7,
+          "degree": 3,
+          "nvar": 146,
+          "neq": 71,
+          "rank": 71,
+          "kernel": 75,
+          "gauge": 70
+        },
+        {
+          "n": 6,
+          "lines": 9,
+          "degree": 8,
+          "nvar": 194,
+          "neq": 112,
+          "rank": 112,
+          "kernel": 82,
+          "gauge": 77
+        },
+        {
+          "n": 7,
+          "lines": 11,
+          "degree": 14,
+          "nvar": 246,
+          "neq": 158,
+          "rank": 158,
+          "kernel": 88,
+          "gauge": 84
+        },
+        {
+          "n": 8,
+          "lines": 13,
+          "degree": 19,
+          "nvar": 294,
+          "neq": 199,
+          "rank": 199,
+          "kernel": 95,
+          "gauge": 91
+        },
+        {
+          "n": 9,
+          "lines": 15,
+          "degree": 25,
+          "nvar": 346,
+          "neq": 245,
+          "rank": 245,
+          "kernel": 101,
+          "gauge": 98
+        },
+        {
+          "n": 10,
+          "lines": 17,
+          "degree": 32,
+          "nvar": 402,
+          "neq": 296,
+          "rank": 296,
+          "kernel": 106,
+          "gauge": 105
+        },
+        {
+          "n": 11,
+          "lines": 19,
+          "degree": 38,
+          "nvar": 454,
+          "neq": 342,
+          "rank": 342,
+          "kernel": 112,
+          "gauge": 112
+        },
+        {
+          "n": 12,
+          "lines": 20,
+          "degree": 49,
+          "nvar": 524,
+          "neq": 405,
+          "rank": 405,
+          "kernel": 119,
+          "gauge": 119
+        },
+        {
+          "n": 13,
+          "lines": 21,
+          "degree": 60,
+          "nvar": 594,
+          "neq": 468,
+          "rank": 468,
+          "kernel": 126,
+          "gauge": 126
+        },
+        {
+          "n": 14,
+          "lines": 22,
+          "degree": 71,
+          "nvar": 664,
+          "neq": 531,
+          "rank": 531,
+          "kernel": 133,
+          "gauge": 133
+        }
+      ],
+      "excess": [
+        2,
+        5,
+        5,
+        4,
+        4,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "the lift is not rational of small height",
+      "pass": true,
+      "detail": "50 of 842 coordinates rational below height 20195, all of them the frozen integers",
+      "seconds": 0.14,
+      "mode": "default"
+    },
+    {
+      "name": "inherited F_13 certificate (verify426)",
+      "pass": true,
+      "detail": "{\"all_checks_pass\":true,\"h_Z\":461,\"nb_rk\":426,\"rank_H_P\":426,\"smooth\":true,\"seconds\":343.801}",
+      "seconds": 343.86,
+      "mode": "default"
+    },
+    {
+      "name": "independent check of the (1,2,3) witness",
+      "pass": true,
+      "detail": "p=41 lam=6 member; p=41 lam=37 member; p=41 lam=5 not a member; p=61 lam=22 member; p=61 lam=41 member; p=61 lam=23 not a member",
+      "seconds": 0.84,
+      "mode": "default"
+    },
+    {
+      "name": "independent symbolic check in the invariant ring",
+      "pass": true,
+      "detail": "integral quadratic: [46875, -93750, 31979] | discriminant: 2793000000 {2: 6, 3: 1, 5: 6, 7: 2, 19: 1}",
+      "seconds": 5.5,
+      "mode": "default"
+    },
+    {
+      "name": "task2_p: quick_p11_closed_with_controls",
+      "pass": true,
+      "detail": "wrote data/out_p11_quick.json",
+      "seconds": 2.76,
+      "mode": "quick"
+    },
+    {
+      "name": "task2_p: p11_closed",
+      "pass": true,
+      "detail": "wrote data/out_p11.json",
+      "seconds": 2.57,
+      "mode": "default"
+    },
+    {
+      "name": "task2_p: p3109_closed",
+      "pass": true,
+      "detail": "wrote data/out_p3109.json",
+      "seconds": 3.56,
+      "mode": "default"
+    },
+    {
+      "name": "task2_p: p8854169_closed",
+      "pass": true,
+      "detail": "wrote data/out_p8854169.json",
+      "seconds": 2.98,
+      "mode": "default"
+    },
+    {
+      "name": "task2_123: task2_123.c5_123.quick",
+      "pass": true,
+      "detail": "{\"package\":\"task2_123\",\"mode\":\"quick\",\"seed\":\"deterministic; Fourier cross-check uses xorshift64 seeded by 0x9E3779B97F4A7C15 ^ p\",\"target\":\"F_{5/3} = sum_{j<=5} x_j^6 - 10 prod_j ",
+      "seconds": 0.68,
+      "mode": "quick"
+    },
+    {
+      "name": "task2_123: task2_123.c5_123.default",
+      "pass": true,
+      "detail": "{\"package\":\"task2_123\",\"mode\":\"default\",\"seed\":\"deterministic; Fourier cross-check uses xorshift64 seeded by 0x9E3779B97F4A7C15 ^ p\",\"target\":\"F_{5/3} = sum_{j<=5} x_j^6 - 10 prod_",
+      "seconds": 71.28,
+      "mode": "default"
+    },
+    {
+      "name": "task2_123: task2_123.exact_char0",
+      "pass": true,
+      "detail": "}",
+      "seconds": 7.35,
+      "mode": "default"
+    }
+  ],
+  "sha256": {
+    "data/witness_rigid426_meta.json": "fe92720b168fa507daa8fd4d66eec766d345681499225c07641b290282b5ce8f",
+    "data/witness_rigid426_planefree_p13.json": "79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4",
+    "notes/task1_notes.md": "b7886b4eb7bd4d2a0fbaee0b1791060a10524048453c09a48ede44a1a004ca3f",
+    "src/cech_h0.cpp": "23cc20edc7c515b4daee63c9a811cbd64e5624556d840211c6d2f712d5ceb583",
+    "src/fano2_f4.cpp": "95d33750ffa176474e0ea4ef0c8f1cb0c3e73582cd9087aedd85ded25a267ef0",
+    "src/ff13.hpp": "807937022824f32afa854c95edea8e8edbbe54cf9027da829680eb1c0a156dce",
+    "src/gauge.hpp": "7ebdab64d2fc63cef722a126c7ff6998e0f869d9c8a22c8863a4ddce10481a68",
+    "src/hensel13.cpp": "2d1ed1d9470ee7c314c9920609b56508bad402117b8d6f6786642d6c105df77b",
+    "src/inc_jac.cpp": "6ed71f9e7a8c0c90ad18f0d37134aae807aa0ce6f6d15445692eef18afeba766",
+    "src/incdata.hpp": "efbbdbb5e4843d111477cd5f4a718f93776179f1d7598b741285e291596c7b49",
+    "src/incextract.hpp": "d228f6359cd93da60b25061d357c153e8e787ed6544d9c930d421cdafa486c62",
+    "src/jacring.hpp": "ce633a091ce9a9aadd1becdecc3c88414e6fd6e1e032a656f6055fcc2243e90a",
+    "src/kl426.hpp": "13a96ed8598aa8fda80d8f5a4b8089c38869c165aef9f88940160af1e046fe87",
+    "src/kl_lift.hpp": "687441e4391c451aad592ff187bb0f07206b19254c05cf463e8bd23095ff815b",
+    "src/quadsurf.hpp": "0733a88da40e225bcdf184494feb36516939ee0b2bab9fe72ab81983ba537d76",
+    "src/quick426.cpp": "133692c312378920390e2027a0deb8c539d20cf1237aba929c01af1138e7c757",
+    "src/select.hpp": "0db62acb9791f840d3dc455b288c04b6621e05b931fe7b100079cccfdce2216e",
+    "src/t2_indep.cpp": "1234986deefff416c95d36932dbef93d69e5ffabebe0e1fabe751730d490ccb0",
+    "src/verify426.cpp": "cf7b94a124b99c83507dabd46af9ddbed758da8a338df809269947c68f48f164",
+    "src/zlift.hpp": "e2f880595b57d33282e1141c3d5ef2076c2648db4262ec423479d41f1d64f344",
+    "tools/indep_sym_check.py": "9438bbd537c3f8ce139f93157b79a3e379eea64712426f7ab3d35378ee2ab65e",
+    "tools/ratrec.py": "43d7f8e9d956908af4190405b9604b2c26bcea0925fc984eadfdce76038d886c",
+    "verify_wave2j_t5j.py": "10d653cb995fd98fbbd61296ee44ff98dcde01c524c19274681ab7bdac15d06d",
+    "task2_p/entry.json": "25d5fdbe9e2cce4a3ed1f0d4c1ba6520dcf5bf5d84d383f496b1f70f647341f7",
+    "task2_p/tools/t2p_exact.py": "17b5e73f01915faaa6bbae3f41a8a1677a29905b6bda72198532db6c08505ad1",
+    "task2_p/notes/task2_p_notes.md": "40445c95a754b01d47fd851ca441d7565d556723fa05f3b58ce4f03cedbf23e7",
+    "task2_p/data/out_p11.json": "48f095fe9fa69d5cf9b0ea2762b14589284a77e4e14dbb091bbb36cd2c594417",
+    "task2_p/data/out_p11_full.json": "b09fa0a1e33049fc4f90a23b7777aed49c4b266bc105b6e891d28e011f6340ed",
+    "task2_p/data/out_p11_quick.json": "aaa83cdb19ba105f1c50d3c15088b67a667d2983917d486de3531974e886fb27",
+    "task2_p/data/out_p3109.json": "3ea6459a33d861946f7a383446a82f3182bdb5e9b7437ff22f95e360ea21951b",
+    "task2_p/data/out_p3109_full.json": "baf3e037bd9b3162b163c052b3a166997dbf144c52aad64a64257fbb2c114265",
+    "task2_p/data/out_p8854169.json": "5c1add8f9571992ea7e418be1f7f3eaaa912f09355a674106c7b62ab422b6c9f",
+    "task2_p/data/out_p8854169_full.json": "36388b10187c7c92d6f032509fc6527af317ab0153d34653870676ad5740b34d",
+    "task2_p/data/t2p_exact.json": "298901d7b203bfd436c2020e85e0a187e1e7a6a4be8a768222e0dd6a9894127d",
+    "task2_p/src/fq.hpp": "7ac07f92b23015c908868f676920107d735989598f7c828552d29bd303db04e2",
+    "task2_p/src/linalg.hpp": "e88b6b2521e2655deab1faed833144f82cfeb47e1a251a6e0932f4a124832e7c",
+    "task2_p/src/mpoly.hpp": "e9f35320e5f3b361abf8a5c02c3179f9a55b37f776cca9a952a5b9147ac6cd05",
+    "task2_p/src/sextic.hpp": "365534d45a546d15173e34010f612d26b51b608c558941d03cee2935fb76f656",
+    "task2_p/src/t2p_main.cpp": "1914f54501f92274a64281ebedfd47bbd574c150346b227f5640aba799884508",
+    "task2_123/entry.json": "1675586cbb6e30785fa0683138615b9652b516ae07322fa8994793278319f7c7",
+    "task2_123/tools/t2_123_exact.py": "c6eb1936df4257d86b8639357542c13d23841d872de791d5a3fffdfa4a8965ab",
+    "task2_123/notes/task2_123_notes.md": "5bd404fc5a1deea3e093a2608b1d3cf9ec5a4972e90eaecdf5caff848c8b9e3e",
+    "task2_123/data/t2_123_default.json": "e96ca3d3e67c1fca9fcf77c95e854f1b5fb7560580fce8813037d3997e725c97",
+    "task2_123/data/t2_123_exact.json": "ade5f73508782e99a951586bc70fe1f72fce4a01207642a1f1df10f4e85f53ac",
+    "task2_123/data/t2_123_full.json": "4b18ed7604c6f6fc730db185e68e76523f02a54cd61cc50238a6d1c0083e7ee8",
+    "task2_123/data/t2_123_quick.json": "7887374868e7e528c395f18ee03dec68a4c76330f57e5f42c8b51bc7c322585c",
+    "task2_123/src/t2_123_engine.hpp": "8927b941a98bd889fae5c433f76e00cdd2ecf000699fdfc5f97a9bcac8883e52",
+    "task2_123/src/t2_c5_123.cpp": "350aa8db727b660bcc50ceeeb8ad1cbaa8fc81f2cc0897c6226aeb3ddaa041c0",
+    "task2_123/src/t2_core.hpp": "774fc76e1860b1572fe4057666aad959ea3994e096e0b65e438329eec15f26c6",
+    "task2_123/src/t2_core_impl.inc": "18b468b5e159cf8d5dd3c679485b846a30a9e57e07a9fd9d691c25e0a201d0ea"
+  }
+}

@@ -27,7 +27,7 @@ The [exact verifier](verify_41_kernel.py) checks all 2,304 inverses and the 4,90
 
 ## A single transformation
 
-Use the original [subtorus arrows of Wave 2](../verify_spin27_fiveplane_subtorus_bundle.py) on each of two sites, before the individual transforms. Their exterior product has supports
+Use the original [subtorus arrows of Wave 2](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md) on each of two sites, before the individual transforms. Their exterior product has supports
 \[
                 A_L\times\widehat A_{L^\perp},\qquad
                 L=\ker(S-I)\oplus\ker(T-I),
@@ -110,7 +110,7 @@ Here is why the calculation allows passage to simple arrows. On the first cover,
 
 ## Transport of the curved square
 
-At a source support, in the first group a flat class is a vector \(u\in L\), and a normal translation is \(v\in L^\perp\). In the second group these roles are exchanged. The two diagonal relations of [the original arrow calculation](../verify_spin27_fiveplane_subtorus_bundle.py) give the mixed products
+At a source support, in the first group a flat class is a vector \(u\in L\), and a normal translation is \(v\in L^\perp\). In the second group these roles are exchanged. The two diagonal relations of [the original arrow calculation](../../../docs/SPIN27_ALL_ORDERS_YONEDA_AND_4_OF_7_EXTENSION.md) give the mixed products
 \[
             \tfrac12\Pi D\Pi,\qquad -(I-\Pi)D(I-\Pi)                  \tag{6}
 \]

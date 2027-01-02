@@ -167,8 +167,10 @@ def step(g, diff, y, s):
     cov = {p:(12*h[p]+sum(chi(p, q)*h[q] for q in WORDS))/(2560*mass) for p in WORDS}
     for p in WORDS:
         assert 256*cov[p]-16*sum(chi(p, q)*cov[q] for q in WORDS) == h[p]/mass
+    uncentered = cov[B[0]]
     cov[B[0]] -= mean**2
-    assert mean**2 > 0
+    assert cov[B[0]] != uncentered
+    assert 256*cov[B[0]]-16*sum(chi(B[0], q)*cov[q] for q in WORDS) != h[B[0]]/mass
     factor = cov[I]/3
     assert factor > 0
     for p in WORDS:

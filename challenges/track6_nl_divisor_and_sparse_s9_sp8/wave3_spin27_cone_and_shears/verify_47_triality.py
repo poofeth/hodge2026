@@ -27,10 +27,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -149,10 +145,6 @@ def wedge(x,y):
             if not (i&j):
                 c[i|j]+=sign(i,j)*h*v
     return {i:h for i,h in c.items() if h}
-
-
-def kron(a,b):
-    return [[x*y for x in row for y in col] for row in a for col in b]
 
 
 def mixed(a):

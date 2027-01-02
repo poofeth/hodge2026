@@ -30,10 +30,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -283,7 +279,7 @@ def char():
     assert op(G[6],word('ZJZJ'))!=Z16
     return dict(rank=int(rank),rank_with_lines=int(rank)+28,ch2_Z=int(u),missing_square_coefficient=int(gap),
                 norm_of_line_slope=2**15,opposite_pairs=14,cross=cross,
-                full_rank_lost_variance=str(Q(special,cov[0,0])),covariance_entries=36**2)
+                identity_variance_fraction_from_rank_seven=str(Q(special,cov[0,0])),covariance_entries=36**2)
 
 
 def main():
@@ -292,7 +288,7 @@ def main():
     a=action()
     z=char()
     o=dict(obstruction_transfer=a,integrated_character=z,
-           graph_dimension=6,seventh_invariant=False,
+           graph_dimension=6,seventh_lifts_on_this_presentation=False,
            controls=['wrong right action sign','quadratic term omitted',
                      'seventh direction inserted','singular adjugates removed',
                      'one or two neutral lines removed'])

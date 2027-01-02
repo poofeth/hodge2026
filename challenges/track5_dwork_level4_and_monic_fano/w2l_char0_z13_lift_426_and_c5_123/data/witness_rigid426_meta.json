@@ -1,0 +1,36 @@
+{
+  "witness": "data/witness_rigid426_planefree_p13.json",
+  "witness_sha256": "79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4",
+  "provenance": "build426r seed 2, starts 4, beam 8, eval-cap 3000, samples 2000, subset-cap 3000 (first builder version, single F_13 member per evaluation; log data/task1_evidence/build_seed2_main_witness.log); the residue_weights field was added afterwards",
+  "certifying_hyperplane_seeds": [
+    202,
+    303,
+    404
+  ],
+  "checkpoint_file": "checkpoints/ckpt_seed3_n13.txt",
+  "resume_args": [
+    "--seed",
+    "41",
+    "--beam",
+    "6",
+    "--eval-cap",
+    "3000",
+    "--samples",
+    "150000",
+    "--subset-cap",
+    "6000"
+  ],
+  "resume_expected_witness": "data/alt_witnesses/witness_seed41_main.json",
+  "resume_expected_sha256_fields": "188768a528186e8e098263564cd7f8d7d96fdde96eae6fdedf15a4890561e4ce",
+  "alt_witnesses": {
+    "data/alt_witnesses/witness_seed41_main.json": "44bebc0c880879d539523b183d324234bf85eb8812dfe373f577f26d2cc6b7d7",
+    "data/alt_witnesses/witness_seed41_alt1.json": "ed52fdb94bbe713fcfa25219bb8c62bfe7f184fcf4569d84e759a992e6e1ff45",
+    "data/alt_witnesses/witness_seed41_alt2.json": "4d05944c262243fa5237d0ba7c6b83f7f52c079d99ea51517b71ca86fdab8afd",
+    "data/alt_witnesses/witness_seed41_alt3.json": "4123ccf170ab69f718f56ccff691652d1f898eb3e145b120923d65a083020563"
+  },
+  "certificate_evidence": {
+    "202": "data/task1_evidence/section_lines_hseed202.json",
+    "303": "data/task1_evidence/section_lines_hseed303.json",
+    "404": "data/task1_evidence/section_lines_hseed404.json"
+  }
+}

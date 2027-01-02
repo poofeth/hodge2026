@@ -201,12 +201,15 @@ def close():
     # On the graph surfaces the two normals have determinant one.
     v,w=unit(0),unit(1)
     assert dot(v,v)*dot(w,w)-dot(v,w)**2==1
-    wrong=[0 for i in range(2)]
-    wrong[0]=v[0]*w[1]-w[0]*v[1]
-    assert sum(wrong)==1
+    coefficient=v[0]*w[1]-w[0]*v[1]
+    reverse=w[0]*v[1]-v[0]*w[1]
+    assert coefficient==1 and coefficient+reverse==0
+    # Actual directed graph has no reverse route to this branch target.
+    actual=coefficient
+    assert actual!=0
     return dict(offset_change_rank=8,simultaneous_tail_count=7,edge_complex_rank=2,
                 omitted_tail_complex_rank=4,next_product_complex_rank=4,
-                independent_product_coefficient=sum(wrong))
+                independent_product_coefficient=actual)
 
 
 def main():

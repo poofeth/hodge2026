@@ -73,7 +73,7 @@ The central \(B\)'s are bounded. For all sufficiently large \(u\) the Hom sheaf 
 
 On the joined scheme we now have
 \[
-                          [B]=5+y+[H^{-u}]([P^{-1}]-1).
+                          [B]=5+y+`H^{-u}`.
 \]
 This is where equality of numerical characters alone would lose information. [The flat correction](FLAT_CORRECTION.md) absorbs the last term by a uniformly bounded presentation and applies a fixed rank-five compression. This proves the implication in integral K-theory. The bounded solution is obtained at the same orders, after discarding finitely many small exponents. No compatibility of the recovered bundles at different orders is claimed.
 

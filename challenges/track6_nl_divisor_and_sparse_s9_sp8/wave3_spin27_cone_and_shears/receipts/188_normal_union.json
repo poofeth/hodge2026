@@ -1,0 +1,37 @@
+{
+  "projections": {
+    "samples": 3185,
+    "point_only": 3,
+    "surjectivity_faults": 173,
+    "onto": 3012
+  },
+  "square": {
+    "tests": 538,
+    "too_short_jet": 39
+  },
+  "generic": {
+    "tests": 252,
+    "point_and_normal": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        7,
+        1716,
+        7
+      ],
+      [
+        14,
+        77520,
+        14
+      ],
+      [
+        40,
+        53524680,
+        40
+      ]
+    ]
+  }
+}

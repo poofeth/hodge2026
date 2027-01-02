@@ -55,6 +55,6 @@
   "faults": [
     "independent tensor coefficient instead of simplex average",
     "replace full fourth norm by the color projection",
-    "retain first order but omit mean adjustment"
+    "omit mean adjustment in the independent Gaussian"
   ]
 }

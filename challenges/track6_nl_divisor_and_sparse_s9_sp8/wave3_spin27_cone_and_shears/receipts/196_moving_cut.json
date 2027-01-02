@@ -1,0 +1,18 @@
+{
+  "scaling": {
+    "cover_tests": 10075,
+    "forgot_pullback": 3580
+  },
+  "ranges": {
+    "gap_tests": 10530,
+    "low_top": 1,
+    "high_start": 3,
+    "dimension_three": 2
+  },
+  "gaps": {
+    "blocked_reciprocals": 1032,
+    "new_points": 6,
+    "intervals": 1026
+  },
+  "faithful": 432
+}

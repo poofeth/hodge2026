@@ -96,7 +96,7 @@ def calc(r,k,t,s):
     val=(j[0]-Q(8,5)*j[1]+Q(176,65)*j[2])*factorial(16)*t**12
     pair=c*factorial(12)*161280*t**12/5
     assert val.denominator==pair.denominator==1 and min(val,pair)>0
-    assert count(dual(change(z,n,9)))!=j or dual(change(z,n,9))[0]!=4
+    assert dual(change(z,n,9))[0]==5 and v[0]==4
     return dict(R=R,c=c,determinant_degree=v[1],twists=[s,10*s,n],
                 cut=t,node_integrand=j,nodes=val,primitive_pairing=pair)
 

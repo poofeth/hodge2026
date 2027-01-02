@@ -34,7 +34,7 @@ def rank(rows,p=1009):
 
 def linear3(m,n,main):
     # Lines (1,b,d), planes ker(-c,-a,1), d=c+a*b. Both fiber
-    # polynomials are quadratic after multiplying by the Pluecker norms.
+    # polynomials are quadratic after multiplying by the Plucker norms.
     keys=sorted(product(range(-m,m+1),range(-n,n+1)),key=lambda t:-abs(t[1]))
     ix={x:i for i,x in enumerate(keys)}
     def quad(x,y):
@@ -59,10 +59,6 @@ def linear3(m,n,main):
     return dict(points_per_side=len(keys),edges=len(rows),variables=k,
                 constraint_rank_mod_1009=a,polynomial_rank_mod_1009=b,
                 nullity_mod_1009=k-a)
-
-
-def add(A,B):
-    return tuple(tuple(x+y for x,y in zip(r,s)) for r,s in zip(A,B))
 
 
 def mm(A,B):

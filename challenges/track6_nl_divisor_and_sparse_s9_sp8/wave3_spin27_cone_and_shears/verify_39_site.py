@@ -237,7 +237,7 @@ def test_eighth(f,h):
     # Output basis vectors from two sets of surviving anchor columns.
     z=axis(f,h,True)
     diagonal=[(15^(1<<i)) | ((15^(1<<i))<<12) for i in range(4)]
-    assert [z[i] for i in diagonal]==[-28]*4 or [z[i] for i in diagonal]==[28]*4
+    assert [z[i] for i in diagonal]==[28]*4
     assert len(z)==264
     for t in T:
         p=times(12,I4)+t

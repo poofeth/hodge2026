@@ -1,0 +1,21 @@
+mode default, compiler /usr/bin/c++, threads 6, python 3.12.7
+[pass] witness sha256                                  0.00s  79c2315a7dbc38578fa836caae59264d9a12036c6e27f409eeea9b7c4be285d4
+[pass] inherited F_13 certificate (quick426)           2.78s  {"all_checks_pass":true,"h_Z":461,"nb_rk":426,"rank_H_P":426}
+[pass] Task 1.1 incidence scheme and Jacobian          2.53s  shared_lines=22; intersection_degree=71; conjugate_pairs=14; equations_nonzero_at_witness=0; nvar_inc=664; neq_inc=531; rank_inc=531; nvar_incplus=1125; neq_incplus=1217; rank_incplus=992; kernel_incplus=133; gauge_rank=133; gauge_rank_cfg=133; gauge_annihilated=1; total_overlap_rank=225; selected_sextic_equations=461; selected_total=992; rank_selected=992; selected_full_row_rank=1; lemma_matrices_invertible=1; control_drop_line_kernel=139; control_drop_point_kernel=134; all_pass=1
+[pass] Task 1.2 h^0(O_Z(6)) by the Cech complex        3.83s  shared_line_pairs=22; intersection_degree=71; cech_target_dim=225; pair_dim_mismatches=0; triples=364; triples_nonempty=0; brute_multi_points=351; brute_max_surfaces_per_point=2; brute_offline_points=43; rank_delta=225; delta_surjective=1; h0_OZ6=461; h1_OZ6=0; h_Z=461; dim_IZ6=1; restriction_surjective=1; greedy_ok=1; control_h0_after_planted_fault=462; all_pass=1
+[pass] Task 1.3 Hensel lift modulo 13^8 and 8x8 factorisations    2.92s  K=8; modulus=815730721; neq_cfg=531; pivot_variables=531; gauge_slice_dim=133; constant_lift_residual_valuation=1; stageA_residual_valuation=8; stageA_reduces_to_witness=1; frozen_moved=0; sextic_unknowns=461; sextic_equations_nonzero=0; sextic_equations_total=686; F_reduces_to_witness=1; condition_matrix_rank_mod13=461; divisions_ok=14; mf8_ok=14; control_F_fault_division_refused=1; all_pass=1
+[pass] Task 1.3 Hensel lift modulo 13^16               8.71s  K=16; stageA_residual_valuation=16; frozen_moved=0; sextic_equations_nonzero=0; F_reduces_to_witness=1; divisions_ok=14; mf8_ok=14; all_pass=1
+[pass] prefix rigidity and the excess identity, n = 4..14   23.13s  full row rank and gauge rank 7n+35 at every n, excess [2, 5, 5, 4, 4, 3, 1, 0, 0, 0, 0], rigid for n in [11, 12, 13, 14], excess matches the builder E for n = 5..14
+[pass] the lift is not rational of small height        0.14s  50 of 842 coordinates rational below height 20195, all of them the frozen integers
+[pass] inherited F_13 certificate (verify426)        343.86s  {"all_checks_pass":true,"h_Z":461,"nb_rk":426,"rank_H_P":426,"smooth":true,"seconds":343.801}
+[pass] independent check of the (1,2,3) witness        0.84s  p=41 lam=6 member; p=41 lam=37 member; p=41 lam=5 not a member; p=61 lam=22 member; p=61 lam=41 member; p=61 lam=23 not a member
+[pass] independent symbolic check in the invariant ring    5.50s  integral quadratic: [46875, -93750, 31979] | discriminant: 2793000000 {2: 6, 3: 1, 5: 6, 7: 2, 19: 1}
+[pass] task2_p: quick_p11_closed_with_controls         2.76s  wrote data/out_p11_quick.json
+[pass] task2_p: p11_closed                             2.57s  wrote data/out_p11.json
+[pass] task2_p: p3109_closed                           3.56s  wrote data/out_p3109.json
+[pass] task2_p: p8854169_closed                        2.98s  wrote data/out_p8854169.json
+[pass] task2_123: task2_123.c5_123.quick               0.68s  {"package":"task2_123","mode":"quick","seed":"deterministic; Fourier cross-check uses xorshift64 seeded by 0x9E3779B97F4A7C15 ^ p","target":"F_{5/3} = sum_{j<=5} x_j^6 - 10 prod_j 
+[pass] task2_123: task2_123.c5_123.default            71.28s  {"package":"task2_123","mode":"default","seed":"deterministic; Fourier cross-check uses xorshift64 seeded by 0x9E3779B97F4A7C15 ^ p","target":"F_{5/3} = sum_{j<=5} x_j^6 - 10 prod_
+[pass] task2_123: task2_123.exact_char0                7.35s  }
+
+18 of 18 checks pass, 485.4 s total, receipt receipts/wave2j_t5j_receipt.json

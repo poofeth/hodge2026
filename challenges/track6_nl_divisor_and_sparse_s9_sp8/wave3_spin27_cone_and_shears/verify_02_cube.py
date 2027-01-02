@@ -211,7 +211,13 @@ def traces(corners, total):
         for i, j in product(range(5), repeat=2):
             gram[i][j] += 4*m*(inner(v[i], v[j])-inner(v[i], I)*inner(v[j], I))
     assert sum(gram[i][i] for i in range(5)) == 8*total*(7*tau[0]+2*tau[1]+tau[3])
-    assert all(det([r[:k] for r in gram[:k]]) >= 0 for k in range(1, 6))
+    def psd(a):
+        return all(det([[a[i][j] for j in subset] for i in subset]) >= 0
+                   for k in range(1,6) for subset in combinations(range(5),k))
+    assert gram == tr(gram) and psd(gram)
+    bad=[row[:] for row in gram]
+    bad[4][4]=-1
+    assert not psd(bad)
     return tau, [[str(Q(z, total)) for z in row] for row in gram], rank(gram), rank(cov)
 
 

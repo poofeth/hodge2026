@@ -1,0 +1,24 @@
+{
+  "source": "data/witness_rigid426_planefree_p13.json",
+  "mode": "section-lines",
+  "hyperplane": "x5 = 1*x0 + 2*x1 + 9*x2 + 5*x3 + 12*x4 (seed 303, 14 surfaces checked for smooth conic sections)",
+  "scramble_seed": 0,
+  "cells": [
+    {"pivots": [3,4], "nvars": 0, "generators": 7, "one_in_ideal": true, "max_deg": 0, "max_cols": 0, "seconds": 0.000116333},
+    {"pivots": [2,4], "nvars": 1, "generators": 7, "one_in_ideal": true, "max_deg": 0, "max_cols": 0, "seconds": 9.1125e-05},
+    {"pivots": [1,4], "nvars": 2, "generators": 7, "one_in_ideal": true, "max_deg": 0, "max_cols": 0, "seconds": 0.000392791},
+    {"pivots": [0,4], "nvars": 3, "generators": 7, "one_in_ideal": true, "max_deg": 0, "max_cols": 0, "seconds": 0.000900709},
+    {"pivots": [2,3], "nvars": 2, "generators": 7, "one_in_ideal": true, "max_deg": 7, "max_cols": 34, "seconds": 0.00160929},
+    {"pivots": [1,3], "nvars": 3, "generators": 7, "one_in_ideal": true, "max_deg": 7, "max_cols": 104, "seconds": 0.00220138},
+    {"pivots": [0,3], "nvars": 4, "generators": 7, "one_in_ideal": true, "max_deg": 7, "max_cols": 293, "seconds": 0.00578075},
+    {"pivots": [1,2], "nvars": 4, "generators": 7, "one_in_ideal": true, "max_deg": 10, "max_cols": 744, "seconds": 0.0245512},
+    {"pivots": [0,2], "nvars": 5, "generators": 7, "one_in_ideal": true, "max_deg": 12, "max_cols": 4502, "seconds": 2.04658},
+    {"pivots": [0,1], "nvars": 6, "generators": 7, "one_in_ideal": true, "max_deg": 13, "max_cols": 20987, "seconds": 223.753}
+  ],
+  "cell_count": 10,
+  "cells_with_one_in_ideal": 10,
+  "plane_free_over_closure": true,
+  "worst_deg": 13,
+  "worst_cols": 20987,
+  "seconds": 223.762
+}

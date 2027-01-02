@@ -178,12 +178,6 @@ def cc(x):
     return x[0],-x[1]
 
 
-def cp(x,k):
-    r=1,0
-    for _ in range(k):r=cm(r,x)
-    return r
-
-
 def scale(k,t):
     return k*t[0],k*t[1]
 

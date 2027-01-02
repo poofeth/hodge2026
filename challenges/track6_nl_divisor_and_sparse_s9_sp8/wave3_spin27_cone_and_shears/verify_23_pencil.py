@@ -31,10 +31,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -42,30 +38,6 @@ def mm(a, b):
 
 def tr(a):
     return [list(v) for v in zip(*a)]
-
-
-def det(a):
-    """Fraction-free elimination with row exchanges."""
-    if not a:
-        return 1
-    m = [list(v) for v in a]
-    n = len(a)
-    s = d = 1
-    for k in range(n-1):
-        i = next((i for i in range(k, n) if m[i][k]), None)
-        if i is None:
-            return 0
-        if i != k:
-            m[k], m[i] = m[i], m[k]
-            s = -s
-        h = m[k][k]
-        for i in range(k+1, n):
-            for j in range(k+1, n):
-                q, rem = divmod(m[i][j]*h - m[i][k]*m[k][j], d)
-                assert rem == 0
-                m[i][j] = q
-        d = h
-    return s*m[-1][-1]
 
 
 def word(s):

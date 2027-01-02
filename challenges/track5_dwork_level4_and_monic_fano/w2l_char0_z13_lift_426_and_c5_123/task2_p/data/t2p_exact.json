@@ -1,0 +1,44 @@
+{
+ "all_pass": true,
+ "checks": {
+  "E3_matches_prior_wave": true,
+  "cubic_is_25_c_minus_1_cubed_eq_151": true,
+  "discriminant": true,
+  "eisenstein_at_5": true,
+  "fourier_integral_form": true,
+  "gb_over_Q_is_unit": true,
+  "pair_product": true,
+  "pinned_b_satisfies_E123_mod_p": true,
+  "smooth_locus": true
+ },
+ "checks_detail": {
+  "E3": "156250*B1**4 + 375000*B1**3 - 937500*B1**2*B2 - 562500*B1*B2 + 468750*B2**2",
+  "cubic": "-20*c**3 + 60*c**2 - 60*c + 704/5"
+ },
+ "modular_gb": {
+  "11": [
+   "B1 - 2",
+   "B2 + 5"
+  ],
+  "3109": [
+   "B1 - 1173",
+   "B2 + 995"
+  ],
+  "8854169": [
+   "B1 - 3132206",
+   "B2 + 801985"
+  ]
+ },
+ "pair_product_factorisation": {
+  "11": 1,
+  "19": 1,
+  "2": 15,
+  "3109": 1,
+  "5": 4,
+  "7": 5,
+  "8854169": 1
+ },
+ "pair_product_squared": "3921659971078997231513889685611638004121600000000",
+ "skipped": false,
+ "tool": "t2p_exact"
+}

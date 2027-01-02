@@ -29,10 +29,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -306,7 +302,7 @@ def solve(a,b):
 def poly(data,n):
     # Coefficients of x^(2i) y^(2j) t^(2n-2i-2j), symmetric in x,y.
     exp=[(i,j) for i in range(n+1) for j in range(min(n-i,i)+1)]
-    a=[[(1 if i==j else 1+0)*u**(2*j)*s**(2*n-2*i-2*j)
+    a=[[u**(2*j)*s**(2*n-2*i-2*j)
         +(u**(2*i)*s**(2*n-2*i-2*j) if i!=j else 0)
         for i,j in exp] for u,s in data]
     c=solve(a,list(data.values()))

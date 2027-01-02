@@ -27,10 +27,6 @@ def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
 
 
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
-
-
 def mm(a, b):
     col = list(zip(*b))
     return [[dot(u, v) for v in col] for u in a]
@@ -252,7 +248,11 @@ def evaluate():
     assert e[0]!=e[2]
     assert all(tuple(u-v for u,v in zip(e[i],e[i+1]))==step for i in [0,2])
     # Tensoring with a nonconstant independent factor destroys this uniqueness too.
-    assert len({(x,u) for u in [(1,49)] for x in (0,1)})==2
+    tensor=[row+(x,) for row in U for x in (0,1)]
+    tensor_set=set(tensor)
+    lifted=step+(0,)
+    assert [i for i,w in enumerate(tensor)
+            if tuple(a-b for a,b in zip(w,lifted)) in tensor_set]==[2,3]
     return dict(vertices=len(U),span=q,modulus=MOD,min00=str(Q(lo,den)),max00=str(Q(hi,den)),
                 rank_multiple=m,steps=len(arcs),difference_counts=sorted(a.items()),
                 one_component=len(component),isolated_step=[1,49],first_projection=[0,1],

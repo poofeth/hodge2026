@@ -163,6 +163,8 @@ def gauss():
             y=add(y,central(2*k+4,v))
             alt=add(alt,central(2*k+4,product(p,add(B,power(C,2),-Q(1,2)))))
     m0,a0=reference(x)
+    wrong=-Q(1,5)+x[2]/(240*x[3])
+    assert wrong>a0+Q(1,1000)
     def linear(u):
         F,G,H,W=u
         return (H/240+(m0*m0*F-m0*G/8)/shift2-(a0+Q(1,5))*W)/x[3]
@@ -243,8 +245,7 @@ def main():
               ranks=out,strict_a='1.79846618',strict_projection='0.99897970949',
               faults=['independent tensor coefficient instead of simplex average',
                       'replace full fourth norm by the color projection',
-                      'retain first order but omit mean adjustment'])
-    assert z!=z+mu*mu/shift2
+                      'omit mean adjustment in the independent Gaussian'])
     p=ROOT/'receipts/42_symmetric.json'
     p.parent.mkdir(exist_ok=True)
     p.write_text(json.dumps(data,indent=2)+'\n')

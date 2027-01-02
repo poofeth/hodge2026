@@ -75,7 +75,7 @@ There is a separate [six-dimensional family with the exact target](SIX.md). It u
 
 The [positive flag law](FLAGS.md) solves every traced return at all nine levels. The [matrix construction](ARROWS.md) also meets the diagonal equations and has irreducible coefficients. Mixed products are a separate condition. The obstruction below uses them and is specific to the indicated graph.
 
-For the 86 orbits of [Wave 2r](../../../docs/WAVE2R_K24_86ORBIT_WITNESS_BRANCHES_BOUNDARY_AND_MUKAI_L4_CLOSURE.md), merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
+For the 86 orbits of `Wave 2r`, merge edges lying in a common simple four-cycle, taking the transitive closure. Two consecutive edges in different classes have a unique middle subspace. The product of their matrices must vanish for each pair of labels. The independent label spaces for different intermediate flat types follow from the character decomposition of a finite isogeny. Reordering intervening matrix loops reduces their commutators to shorter words and opposite-edge products. Induction shows the same vanishing with **any** string of intervening loops. Thus an irreducible system uses only one class of edges.
 
 The [exact graph check](receipts/103_turns.json) finds 321,025 such classes in 962,304 edges on 668,036 vertices. Only one touches more than eight vertices. It has 6,020 vertices and 23,808 edges. See the [matrix proof](TURNS.md).
 
@@ -105,6 +105,18 @@ At degree seven exactly one monomial is invisible, \(m=t_0\cdots t_6\). Its coef
 The [obstruction calculation](MISSING.md) shows that its vanishing for the chosen jet is equivalent to lifting both individual ambient bundle jets used to represent the integral class. Their difference in \(K_0\) extends compatibly to every order. Each order admits a rank-eight representative on \(X\) with the same Hilbert polynomial. This has not given compatible **bundles** at all orders. The example at the end of [the fixed-rank proof](FIXED.md) explains the missing boundedness. The glued base has dimension six.
 
 **The first mixed obstruction can be made zero.** [The stronger proof](TOWER.md) keeps the seven branches fixed and joins them to the full jet at every order. The resulting integral classes are compatible on the joined schemes with a single multiplier \(b\). Choose the rank-eight representative and the four by four determinant once, for example at truncation modulo \(\mathfrak m^{14}\). This one matrix then has a full seven-variable jet through degree thirteen. The seven unramified analytic branches agree with it through that degree. It includes 77,520 coefficients per scalar series, of which [1,716 are invisible on every hyperplane](receipts/111_tower.json). In particular the test above vanishes for that choice. The compatible classes do not yet bound the polar twists or fix a common representative for the entire tower.
+
+### Across the missing parameter at a generic point
+
+The [normal jet comparison](NORMAL_JETS.md) strengthens the construction. For each \(h\), glue the seven rings \(A/(t_i^h)\) along their common full point jet \(A/\mathfrak m^h\). [One compatible integral tower](NORMAL_UNION.md) gives rank-five representatives on these larger schemes with one choice of multiplier. This time every branch keeps the first \(h-1\) **normal derivatives along the entire branch**. We choose denominators and the integral preimage in the stronger diagram. No previously fixed representative is assumed to extend.
+
+Now work over \(k=\overline{\operatorname{Frac}(A/(t_i))}\) and put \(x=t_i\). A bound on the maximal slope, or on sections over one test curve, is sufficient at \(x=0\) for representatives over just \(k[x]/x^h\) at arbitrarily high orders. The [return from the generic point](GENERIC_RETURN.md) gives one bundle over all seven variables after a possible further fixed multiple of \(b\). It preserves the central character up to that multiple. By itself this step does not identify the higher integral classes. [Checks 187](receipts/187_normal_jets.json), [188](receipts/188_normal_union.json) and [189](receipts/189_generic_return.json) test multiplication weights, the two limits and passage through a finite extension. The generic slope bound is still open.
+
+### A single numerical arc and the integral class
+
+A [numerical one-variable test](NUMERICAL_ARC.md) also suffices. Use \(t_j=x^{j+1}\) for \(0\le j\le6\), or just \(t_j=2^{j/7}x\). On either fixed arc, bounded central maximal slope for rank-five bundles with one character \(5+dZ|_X,\ d>0\) at arbitrarily high orders suffices for an ordinary bundle on the complete seven-variable family, allowing a fixed multiplier. The polynomial arc kills \(t_1-t_0^2\). The proof uses hyperbolic Ax-Lindemann on the moduli of the abelian varieties to show that the generic point of the arc nevertheless detects the algebraic locus of the whole graph.
+
+After such a return [the Gaussian projector](GAUSSIAN_PROJECTOR.md) gives **exactly the prescribed integral classes at every full point jet** after one fixed multiplier. It uses the Fourier correction \(Z-144\theta^2\) after pushing from the fourfold, multiplication by \(2+i\) over a rotation of the base, and the weight comparison in the completed K-group. This does not identify the ordinary K-classes on the entire six-dimensional branches. [Checks 190](receipts/190_gaussian_projector.json) and [191](receipts/191_numerical_arc.json) cover all 14,400 basis elements, the phase, the tangent equations and the Clifford bracket.
 
 ### Smoothness at the chosen center
 
@@ -142,7 +154,7 @@ For **unequal scales**, degree-zero inputs of equal rank up to 17, and nonnegati
 
 Conversely in the displayed determinant choices of the Pfaffian proof, a bounded result at sufficiently large twists gives a lifted alternating bivector \(A\) with \(A\wedge A/2=s\nu\) and \(\iota_\nu A=0\), where \(s\) defines the divisor. On a **very general** fourfold cut by twelve members of \(|t\Theta|,\ t\ge6\), two cases fail.
 
-1. The zeros of a nonzero \(\nu\) cannot consist of a nonempty pure surface which is a normal local complete intersection, even with isolated singularities. [The class identity](ZERO_SCHEME.md) requires total normal degree zero. [The conormal argument](FIBER_SURFACES.md) and [its extension to a resolution](RESOLVED_SURFACES.md) identify a component with a section of the inverse normal determinant as a fiber of an abelian surface quotient. That would lose at least four period directions, while [the first-order equations](EXCESS.md) allow it to lose at most one. Every remaining component lifts in all seven directions. Such a component has self-intersection divided by degree at least \(5/13\) by [the integral lattice](SURFACE_LATTICE.md). [Varying the cuts](MOVING_CUTS.md) bounds that ratio by \(297/800\) at normal degree zero and forces strictly positive normal degree in this case.
+1. A nonzero \(\nu\) with no divisorial zeros cannot have a nonempty reduced pure surface as zero scheme away from finitely many points. [The class identity](ZERO_SCHEME.md) forces zero third character in polar degree. For every integral surface in these cuts, [the canonical degree bound](REDUCED_SURFACES.md) gives \(K_{\widetilde S}\theta\ge12t\int_S\theta^2\) on a resolution. Equality forces a section of a fiber of an abelian surface quotient. In the reduced union all components must have equality, with pairwise intersections at most finite. But each such component loses at least four period directions while [the first-order equations](EXCESS.md) allow at most one. This extends [the normal case](RESOLVED_SURFACES.md).
 2. If \(A\) has rank two everywhere at the center, its image plane cannot lift in all seven directions. [The fourth Chern identity](QUARTIC.md) would require \(300w^2=89375p^2+33800pb-5708b^2\) with a nonzero rational triple. Reduction modulo three and then nine rules this out. A change to rank four off the divisor is a separate case.
 
 These arguments leave open a nowhere-zero \(\nu\), more general zero schemes and a matrix whose rank changes. They do not prove divergence for all representatives of \(5+y_h|_X\).
@@ -183,8 +195,9 @@ Suppose the evaluation minors have no common divisor and cut out a generically r
 * The quotient line is polar up to a flat twist, with no prescribed exponent.
 * The line is arbitrary and \(104\deg_H S < q(q-12t/e)\int_X H^4\). In particular any bounded degree works for \(q\to\infty\).
 * The line is arbitrary, the divisor is smooth, every union of components of \(S\) is Cohen-Macaulay, and the fourfold comes from very general cuts with \(t\ge4\). There is no numerical threshold on the bounded degree in this case.
+* For very general cuts with \(t\ge6\), [every integral modification divisor](BLOWUP.md) works for every line with no further condition on the bounded reduced surface. This includes nonnormal divisors.
 
-The proof uses [a linear Euler bound](GENERATED_EULER.md) without assumptions on the singularities of a generated quotient. In the last case [lifting the normalized rank-one sheaf](INSIDE_DIVISOR.md) separates a moving surface from components inside the divisor. Their combined third character has opposite bounds. [Checks 162](receipts/162_generated.json), [163](receipts/163_defect.json) and [164](receipts/164_inside.json) test the estimates and both torsion cases. A surface of unbounded degree remains outside this argument.
+The proof uses [a linear Euler bound](GENERATED_EULER.md) without assumptions on the singularities of a generated quotient. For the smooth divisor [lifting the normalized rank-one sheaf](INSIDE_DIVISOR.md) separates a moving surface from components inside the divisor. Their combined third character has opposite bounds. [Checks 162](receipts/162_generated.json), [163](receipts/163_defect.json) and [164](receipts/164_inside.json) test the estimates and both torsion cases. For an integral divisor, [lifting off points](PUNCTURED.md) suffices. Take a general threefold section and blow up the reduced curves on its divisor. For \(S'\subset Y\) reduced pure nonempty with \(H[S']=qH^2 A\), the strict inequality \(\int_X H^2 A^2>-\int_{S'} H^2\) contradicts the remaining character identities. The point correction was necessary in 1,617 numerical tests. See [182](receipts/182_reduced_surfaces.json), [183](receipts/183_punctured.json) and [184](receipts/184_blowup.json). A surface of unbounded degree remains outside this argument.
 
 ### Several changes
 
@@ -210,7 +223,49 @@ The proof has three parts.
 
 [Checks 168](receipts/168_plane_energy.json), [169](receipts/169_sixth_degree.json), [170](receipts/170_halves.json), [171](receipts/171_small_push.json), [172](receipts/172_end_terms.json) and [173](receipts/173_elliptic_pair.json) give the numerical and exterior calculations. These are conditions on the terms and on certain ambient extensions. They do not force the output slope to grow with \(h\).
 
-## 10. Reproduction and limits of the checks
+### The Fourier test with arbitrarily many shifted pushes
+
+Give the pushed terms arbitrary integer twists \(j\) and put \(r_j\) equal to the signed rank at that twist. Let \(d_j\) be the normalized degree of its signed first character after removing the twist. Suppose their polar coresolution bounds after removing their respective twists tend uniformly to zero. Then [the Fourier argument](FOURIER_LEVELS.md) proves
+\[
+       \mu_{\max}(V)\text{ bounded}\quad\Longrightarrow\quad
+                         \sum_j (j^2 r_j+2j d_j)\ge8b
+\]
+eventually, without any bound on the number of levels or their exponents. The weighted sum is zero for the actual interpolation inputs whenever the total character is as required. Thus all such monads have divergent maximal slope. With a fixed range of shifts and an ambient complex lifting on one six-dimensional branch, [the moving-period argument](FOURIER_BRANCH.md) forces the same inequality without assuming a slope bound. In this case those interpolation presentations fail altogether.
+
+The proof recovers each graded complex using a gap in its transformed cohomology. Two test twists then force the transformed support to have dimension at most two. A surface can occur only in degree 15, so its sign is negative. This gives a positive semidefinite test on the corrected second character at every level. The target fails it in the block of multiplicity 21. [Checks 185](receipts/185_fourier_levels.json) and [186](receipts/186_fourier_branch.json) include both transform directions and passage to a general cut.
+
+The first character in this formula matters. The support argument kills corrected characters above codimension two. A curve in the transform can retain a corrected first character. [Check 193](receipts/193_first_character.json) tests the degree term against all 120 skew words and includes the curve counterexample to dropping it. It vanishes directly on the specified interpolation inputs.
+
+### Rational twists, including dense sets of auxiliary exponents
+
+Give each input its rational shift \(v\) and an interval \([v-\delta_v,v+\delta_v]\) using the error after removing the shift. Allow signed ambient characters \(e^{v\theta}(r_v+\beta_v Z)\), with sums and ordered extensions as specified in [the interval argument](DENSE_LEVELS.md). Suppose the maximum length of a connected component of the interval union tends to zero. The number of components and the denominators can grow without bound.
+
+Bounded maximal slope now forces **at least 15 distinct twists in a single shrinking component containing a fixed rational point**. The net primitive coefficient on this component is positive. The bound rises to 17 if the last two primitive moments vanish separately, for example for nonpolar inputs at integer shifts and rational polar auxiliaries. In particular, disjoint intervals at distinct exponents cannot work. The proof uses [moving rational cuts](MOVING_CUT.md) and [three elliptic coordinates](THREE_AXES.md) to bound signed primitive sums independently of the spacing. The [limiting transform](REAL_LEVELS.md) requires a negative polar correction. [The integer rank lattice](COLLIDING_LEVELS.md) forces the collision count. These are necessary conditions. A signed example with 17 exponents meets the rank moments alone.
+
+The [Fourier support test](FOURIER_CORE.md) forces middle cohomology along a surface of flat twists in the required component. It also bounds the flat-line symmetries of its central part under the indicated filtration. [A second application of the rank formula](SECOND_INTERLEAVE.md) gives rank-17 representatives of the exact same joined class with only finitely many exceptional flat parameters in middle degrees on one side of zero. Using these representatives, **arbitrarily many rational polar auxiliaries cannot repair the integer-shifted interpolation**. An explicit rule choosing between two representatives also excludes arbitrary rational shifts under the shrinking-component hypothesis. These choices do not preserve arbitrary preassigned maps.
+
+[Checks 192](receipts/192_real_levels.json), [194](receipts/194_colliding_levels.json), [195](receipts/195_core.json), [196](receipts/196_moving_cut.json), [197](receipts/197_three_axes.json), [198](receipts/198_dense_levels.json) and [199](receipts/199_second_interleave.json) test these calculations, including a growing chain of short intervals whose union still covers the entire unit interval.
+
+## 10. Further restrictions and a finite test for equality
+
+At rank five [the fourth-degree bound](CENTRAL_ENERGY.md) already holds for a **single semistable reflexive sheaf on the Gaussian sixteenfold** with \(c_1=0,\operatorname{ch}_2=bZ,\operatorname{ch}_3=0\). No moving semistable family is required. For a stable equality case of arbitrary rank \(r\) write
+\[
+ \operatorname{ch}_4=h a^2 Z^2/(2r),\qquad
+ \operatorname{ch}_6=k a^3 Z^3/(6r^2).
+\]
+[The primitive triple calculation](TRIPLES.md) gives \(h\ge4/7,\ k\ge5h^2/14\) and \(r\ge4\). It uses the whole seven-direction obstruction kernel. [The flat twist theorem](FLAT_LOCUS.md) also gives [a full minor condition](FULL_MINORS.md) on projectively flat presentations. After any rational hyperholomorphic shift and restriction to any rational quaternionic subspace, the maximum rank of the compressed slopes must equal the dimension of their joint image. At equality every vertex has a vertex at distance at least eight in a graph of complex rank-two steps.
+
+There is a **finite-order criterion** on one real direction with rationally independent entries. For \(n\) stable factors counted with multiplicity it suffices to solve
+\[
+                      x(t)^2=-t o_A \pmod {t^{\max(2,n)}}
+\]
+with a nonflat factor present. The constant term may be nonzero. [A minimizing change of bases](FINITE_RAY.md) over Laurent series loses at most \(n-1\) orders and produces weight-semistable square-zero arrows. Taking their stable factors and imposing the contracted real equation gives an exact curved solution. The rational return then gives the stable equality case.
+
+[The finite module argument](JORDAN_LAYERS.md) covers complexes with changing differentials. If a nonflat stable type has nonzero alternating multiplicity, length \(2n\) suffices for \(n\) remaining slots after central cochain cancellations. The proof uses a gap between lengths of Jordan blocks and a bound on the power of \(t\) acting trivially up to homotopy.
+
+For a fourfold monad assume it extends at the center to the product, with first self-Ext surjective and second self-Ext injective under restriction. Suppose its central terms are filtered in decreasing order by polar twists of hyperholomorphic stable bundles. [The split version](POLAR_LEVELS.md) already forces an individual corrected stable solution at first order when each level splits. [The extension version](FILTERED_LEVELS.md) gives a full stable solution if the output maximal slope stays bounded at arbitrarily high orders. **No bound on the ranks of the terms is needed for this implication.** Strong Artin approximation retains the actual center of each sufficiently high bounded lift, so its particular presentation can be tested to any finite order. Neither the polar filtrations nor the Ext comparison have been proved for arbitrary rank-five lifts.
+
+## 11. Reproduction and limits of the checks
 
 The [current brief](LAB_NOTES.md) gives the latest decisions and [the detailed history](HISTORY.md) indexes the other constructions, exclusions and corrections. The scripts test the explicit arithmetic, finite linear algebra, graphs, formal coefficient rules and planted failures. The geometric arguments, infinite-family deductions and applications of cited theorems are in the linked proofs. In particular the sample fault in [the mixed coefficient check](receipts/110_mixed.json) does not compute the unknown global obstruction.
 

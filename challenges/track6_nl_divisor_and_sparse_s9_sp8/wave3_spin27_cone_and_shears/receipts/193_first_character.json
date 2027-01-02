@@ -1,0 +1,56 @@
+{
+  "expectation": {
+    "skew_words": 120,
+    "tests": 30720
+  },
+  "wall": {
+    "codimension_degree_dual_original": [
+      [
+        14,
+        15,
+        -1,
+        2
+      ],
+      [
+        15,
+        15,
+        0,
+        1
+      ],
+      [
+        15,
+        16,
+        -1,
+        1
+      ],
+      [
+        16,
+        15,
+        1,
+        0
+      ],
+      [
+        16,
+        16,
+        0,
+        0
+      ],
+      [
+        16,
+        17,
+        -1,
+        0
+      ]
+    ],
+    "curve_example": [
+      15,
+      15,
+      0,
+      1
+    ]
+  },
+  "signed": {
+    "dropped_degree_false_no": 640,
+    "dropped_degree_false_yes": 474
+  }
+}

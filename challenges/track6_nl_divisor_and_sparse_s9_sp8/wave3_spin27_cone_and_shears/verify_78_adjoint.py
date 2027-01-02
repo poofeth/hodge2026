@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction as Q
 from itertools import product
-from math import prod, factorial, comb
+from math import prod, factorial
 from pathlib import Path
 import json
 

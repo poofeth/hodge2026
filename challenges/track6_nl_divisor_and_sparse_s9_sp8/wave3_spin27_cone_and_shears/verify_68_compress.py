@@ -15,20 +15,12 @@ def eye(n):
     return [[int(i == j) for j in range(n)] for i in range(n)]
 
 
-def add(a, b, k=1):
-    return [[x + k*y for x, y in zip(u, v)] for u, v in zip(a, b)]
-
-
 def times(c, a):
     return [[c*x for x in row] for row in a]
 
 
 def dot(x, y):
     return sum(a*b for a, b in zip(x, y))
-
-
-def inner(a, b):
-    return sum(dot(x, y) for x, y in zip(a, b))
 
 
 def mm(a, b):

@@ -1,0 +1,31 @@
+{
+  "witness": "data/witness_rigid426_planefree_p13.json",
+  "orbits": 14, "f13_orbits": 14, "fp3_orbits": 0, "geometric_surfaces": 14,
+  "surfaces_valid": true, "rational_orbits_defined_over_F13": true, "fp3_orbits_have_3_distinct_conjugates": true, "pairwise_distinct": true, "surfaces_on_X": 14,
+  "h_Z": 461, "dim_I_Z_6": 1, "nb_rk": 426, "smooth_along_Z_grid": true, "e_proj": 0,
+  "smooth_R25_zero": true, "R_dims": [1,6,21,56,126,246,426,666,951,1246,1506,1686,1751,1686,1506,1246,951,666,426,246,126,56,21,6,1,0],
+  "catalecticant_ranks": [6,21,56], "lie_aut_dim": 0,
+  "orbit_reports": [
+    {"orbit": 0, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 1},
+    {"orbit": 1, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 8},
+    {"orbit": 2, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 5},
+    {"orbit": 3, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 11},
+    {"orbit": 4, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 10},
+    {"orbit": 5, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 5},
+    {"orbit": 6, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 11},
+    {"orbit": 7, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 11},
+    {"orbit": 8, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 11},
+    {"orbit": 9, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 3},
+    {"orbit": 10, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 4},
+    {"orbit": 11, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 10},
+    {"orbit": 12, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 12},
+    {"orbit": 13, "size": 1, "division_exact": true, "mf4_AB_BA_F": true, "mf12_weil": null, "planted_mf_fault_detected": true, "supertrace_prop": true, "residue_identity": true, "kappa": 11}
+  ],
+  "all_mf4": true, "all_weil12": true, "all_mf_faults_detected": true, "supertrace_over_detJac_constant": true, "supertrace_ratio": [8,0,0], "all_residue_identities": true, "all_surface_hankel_rank_32": true,
+  "residue_weights_used": true,
+  "P_target_mult_ranks_d0_to_d6": [1,6,21,56,126,246,426], "rank_H_P": 426, "rank_H_P_via_hankel": 426, "orbit_class_rank_in_R12": 14,
+  "weights": [4,11,7,5,11,2,9,1,8,5,9,4,5,4],
+  "scramble_det_g": 10,
+  "seconds": 343.792,
+  "all_checks_pass": true
+}

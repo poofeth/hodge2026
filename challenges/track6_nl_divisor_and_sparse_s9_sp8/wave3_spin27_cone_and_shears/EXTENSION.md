@@ -1,6 +1,6 @@
 # Extending the six-class witness
 
-The [Wave 2h six-class solution](../../../docs/WAVE2H_DISTINCT_RAY_M3_COMPLEX_AND_BOTT_STABILIZER_HIERARCHY.md) reaches the plane layer with the prescribed masses. It fails at the very next step. The problem already occurs at **one plane of positive weight**. Allowing every possible plane from both shells still fails at that same step. Hence the four-space layer is never reached.
+The `Wave 2h six-class solution` reaches the plane layer with the prescribed masses. It fails at the very next step. The problem already occurs at **one plane of positive weight**. Allowing every possible plane from both shells still fails at that same step. Hence the four-space layer is never reached.
 
 Use the [two traced equations](LAYER_MASSES.md) on real orthogonal reflections and the same two-shell marking. In particular each incoming normal at \(W\) lies in \(W\), and the rank-one matrices on those normals have to span all five compressed Clifford matrices on \(W\). Their common kernel is zero, since \(\sum_j(v^t C_j v)^2=|v|^4\). Thus the normals span \(W\). The identical facts apply to the outgoing normals from \(U\) in \(U^\perp\).
 

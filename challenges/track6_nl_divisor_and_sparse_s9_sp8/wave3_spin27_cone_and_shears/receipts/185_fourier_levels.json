@@ -1,0 +1,73 @@
+{
+  "truncation": {
+    "tests": 53196,
+    "first_forbidden_codim": 14,
+    "min_low": 3,
+    "integer_wall_faults": 31
+  },
+  "support": {
+    "cohomology": [
+      15,
+      16,
+      17
+    ],
+    "dual": [
+      -1,
+      0,
+      1
+    ],
+    "allowed": [
+      [
+        14,
+        15,
+        -1
+      ],
+      [
+        15,
+        15,
+        0
+      ],
+      [
+        15,
+        16,
+        -1
+      ],
+      [
+        16,
+        15,
+        1
+      ],
+      [
+        16,
+        16,
+        0
+      ],
+      [
+        16,
+        17,
+        -1
+      ]
+    ],
+    "longer_min": [
+      13,
+      14,
+      -1
+    ]
+  },
+  "matrix": {
+    "tests": 725,
+    "omitted_orientation": 306,
+    "sign": 1
+  },
+  "sign": {
+    "tests": 16025,
+    "trace_only_faults": 4358,
+    "minimum_second_moment": 8,
+    "at_boundary": [
+      56,
+      0,
+      16,
+      8
+    ]
+  }
+}

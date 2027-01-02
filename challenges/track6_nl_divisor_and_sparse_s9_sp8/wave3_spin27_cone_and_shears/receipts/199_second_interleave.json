@@ -1,0 +1,36 @@
+{
+  "polynomial": {
+    "orders": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "last_exponent": 131071,
+    "missing_block": 1
+  },
+  "orientation": {
+    "tests": 1573,
+    "reversed_choice_faults": 1430,
+    "large_errors": 104
+  },
+  "twists": {
+    "negative": 144,
+    "central": 828,
+    "positive_resonances": 276
+  },
+  "covers": 640
+}

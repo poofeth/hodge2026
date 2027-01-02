@@ -1,6 +1,6 @@
 # Which matrix arrows can occur in the same simple representation
 
-The test here applies to the **untransformed flag graph** of [Wave 2r, Sections 1A and 1B](../../../docs/WAVE2R_K24_86ORBIT_WITNESS_BRANCHES_BOUNDARY_AND_MUKAI_L4_CLOSURE.md). It uses all incidences, including those that could have zero arrow coefficients. No orbit invariance of the arrows or multiplicities is required. We work before taking a critical Fourier transform. A character test after that transform need not be a character test before it.
+The test here applies to the **untransformed flag graph** of `Wave 2r, Sections 1A and 1B`. It uses all incidences, including those that could have zero arrow coefficients. No orbit invariance of the arrows or multiplicities is required. We work before taking a critical Fourier transform. A character test after that transform need not be a character test before it.
 
 ## Partition the edges by squares
 
@@ -52,7 +52,7 @@ The argument uses the space of labels, not just one product evaluated at one tor
 
 ## The actual 86 orbits
 
-[Check 103](verify_103_turns.py) uses the integer inputs of [the Wave 2r verifier](../../track2_nonsplit_eightfold_complex/verify_wave2r_k24_86orbit_and_mukai_l4_bounds.py). It includes its twelve generators of subspaces, the realized 51 subsets, the coordinate subspaces, four groups of 45-degree flags and the four additional gluing orbits. The first twelve vectors are data here, so no pseudorandom sequence is needed. Conjugation by the projected group permutes the 36 real symmetric Pauli words up to sign. We check this directly on the generators and generate all 4,608 distinct actions. We include both signs of each reflection.
+[Check 103](verify_103_turns.py) uses the integer inputs of `the Wave 2r verifier`. It includes its twelve generators of subspaces, the realized 51 subsets, the coordinate subspaces, four groups of 45-degree flags and the four additional gluing orbits. The first twelve vectors are data here, so no pseudorandom sequence is needed. Conjugation by the projected group permutes the 36 real symmetric Pauli words up to sign. We check this directly on the generators and generate all 4,608 distinct actions. We include both signs of each reflection.
 
 Write \(S=2P_U-I\). Its coordinates are \(\operatorname{tr}(S W_i)/8\) in that basis. For consecutive dimensions the exact test is \(\operatorname{tr}(S T)=6\), or dot product \(3/4\) in the coordinates. This is equivalent to containment because \(\operatorname{tr}(P_U P_V)\le\min(\dim U,\dim V)\) with equality just for nested subspaces. The program uses integer arithmetic. It places several integer dot products side by side in separate 36-bit fields, checking the bound against carry and rechecking every match individually. Both this pass and an initial pass with separate dot products gave the same partition.
 

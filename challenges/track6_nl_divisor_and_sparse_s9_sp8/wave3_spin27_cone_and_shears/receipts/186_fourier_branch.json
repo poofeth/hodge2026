@@ -1,0 +1,41 @@
+{
+  "restriction": {
+    "flag_length": 12,
+    "multiplier": 244140625,
+    "examples": [
+      [
+        3,
+        0,
+        1,
+        "3173828117/45"
+      ],
+      [
+        3,
+        3,
+        1,
+        "208251953117/45"
+      ]
+    ],
+    "tests": 176
+  },
+  "exponents": {
+    "tests": 14314,
+    "one_half_faults": 10940,
+    "cover_fault": [
+      "1/17",
+      "4/17"
+    ]
+  },
+  "split": {
+    "level_pairs": 20335,
+    "omitted_fiber_gap": [
+      0,
+      1
+    ],
+    "min_cut_degree": 3
+  },
+  "sign": {
+    "tests": 3200,
+    "half_threshold_faults": 146
+  }
+}

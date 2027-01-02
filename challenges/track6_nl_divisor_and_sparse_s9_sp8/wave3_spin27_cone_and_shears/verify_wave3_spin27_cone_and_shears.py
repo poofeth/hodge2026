@@ -316,6 +316,21 @@ SUITES = [
     "verify_182_reduced_surfaces.py",
     "verify_183_punctured.py",
     "verify_184_blowup.py",
+    "verify_185_fourier_levels.py",
+    "verify_186_fourier_branch.py",
+    "verify_187_normal_jets.py",
+    "verify_188_normal_union.py",
+    "verify_189_generic_return.py",
+    "verify_190_gaussian_projector.py",
+    "verify_191_numerical_arc.py",
+    "verify_192_real_levels.py",
+    "verify_193_first_character.py",
+    "verify_194_colliding_levels.py",
+    "verify_195_core.py",
+    "verify_196_moving_cut.py",
+    "verify_197_three_axes.py",
+    "verify_198_dense_levels.py",
+    "verify_199_second_interleave.py",
 ]
 
 
@@ -393,7 +408,7 @@ def verify_receipt_invariants() -> None:
     assert r20["determinant_rank"] == 3
 
     r24 = load_json("24_six.json")
-    assert r24["graph_dimension"] == 6 and r24["seventh_invariant"] is False
+    assert r24["graph_dimension"] == 6 and r24.get("seventh_lifts_on_this_presentation", r24.get("seventh_invariant")) is False
     assert r24["integrated_character"]["rank_with_lines"] == 124554051612
     assert r24["integrated_character"]["ch2_Z"] == 11811160064
 
@@ -728,6 +743,51 @@ def verify_receipt_invariants() -> None:
     r184 = load_json("184_blowup.json")
     assert len(r184) >= 1
 
+    r185 = load_json("185_fourier_levels.json")
+    assert r185["truncation"]["first_forbidden_codim"] == 14 and r185["truncation"]["min_low"] == 3
+
+    r186 = load_json("186_fourier_branch.json")
+    assert r186["restriction"]["flag_length"] == 12 and r186["exponents"]["one_half_faults"] > 0
+
+    r187 = load_json("187_normal_jets.json")
+    assert r187["weights"]["newton_degree"] == 28 and r187["weights"]["relative_rank"] == 10780
+
+    r188 = load_json("188_normal_union.json")
+    assert r188["projections"]["onto"] == 3012 and r188["projections"]["surjectivity_faults"] == 173
+
+    r189 = load_json("189_generic_return.json")
+    assert len(r189["arcs"]) == 8 and r189["trace"]["missing_trace_factor"] == 66
+
+    r190 = load_json("190_gaussian_projector.json")
+    assert r190["fourier"]["terms"] == 65520 and r190["fourier"]["Lambda_Z"] == -48
+
+    r191 = load_json("191_numerical_arc.json")
+    assert r191["brackets"] == 225 and r191["clifford"]["symmetric_axes"] == 7
+
+    r192 = load_json("192_real_levels.json")
+    assert r192["walls"]["disjoint"] == 4587520 and r192["walls"]["two_coordinate_faults"] == 1966080
+
+    r193 = load_json("193_first_character.json")
+    assert r193["expectation"]["skew_words"] == 120 and r193["expectation"]["tests"] == 30720
+
+    r194 = load_json("194_colliding_levels.json")
+    assert r194["integrality"]["tests"] == 1568 and r194["integrality"]["one_power_short"] == 1568
+
+    r195 = load_json("195_core.json")
+    assert r195["degrees"]["triples"] == 81 and r195["symmetry"]["minimum_rank"] == 99
+
+    r196 = load_json("196_moving_cut.json")
+    assert r196["faithful"] == 432 and r196["scaling"]["forgot_pullback"] == 3580
+
+    r197 = load_json("197_three_axes.json")
+    assert r197["partitions"]["delta"] == [-4, 8, -4] and r197["slopes"]["slopes"] == 144
+
+    r198 = load_json("198_dense_levels.json")
+    assert len(r198["levels"]) >= 4 and len(r198["long_component"]) >= 4
+
+    r199 = load_json("199_second_interleave.json")
+    assert r199["polynomial"]["last_exponent"] == 131071 and r199["covers"] == 640
+
 
 def _run_one(name: str) -> tuple[str, float, int, str, str]:
     st = time.time()
@@ -754,7 +814,7 @@ def main() -> int:
     verify_receipt_invariants()
     run_negative_controls()
     print(
-        f"WAVE3_SPIN27_183_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
+        f"WAVE3_SPIN27_198_SUITES_AND_5_NEGATIVE_CONTROLS_PASSED elapsed_s={time.time() - t0:.2f}",
         flush=True,
     )
     return 0

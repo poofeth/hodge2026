@@ -1,0 +1,17 @@
+surfaces 14, lines 22, point incidences 57 (degree 71), overlap rank 225, selected 461
+stage A: 531 equations, 664 variables, rank 531, gauge slice dimension 133
+constant lift of the witness: minimum 13-adic valuation of the incidence residuals 1 (so the naive lift already fails modulo 13^2)
+stage A: 531 x 531 pivot block factored over Z/13^8  [0.1 s]
+stage A: after 8 Newton steps the minimum residual valuation is 8 (target 8)
+stage A: reduction modulo 13 equals the witness: 1
+stage A: frozen gauge-slice coordinates moved: 0 of 133
+stage B: 461 x 461 sextic block solved over Z/13^8  [0.3 s]
+stage B: sextic equations nonzero modulo 13^8: 0 of 686
+stage B: F_k reduces to the witness sextic modulo 13: 1
+stage B: rank of the condition matrix modulo 13 is 461, so it has a 461 x 461 unit minor and (I_Z)_6 is free of rank 1 over Z/13^8
+stage C: exact divisions 14 of 14, 8x8 factorisations Q^2 = F_k I_8 verified 14 of 14  [0.4 s] 
+control, F_k perturbed by 13^7 in one coefficient: 599 of 686 sextic equations nonzero
+control, exact division of the perturbed sextic along S_1 refused: 1 (nonzero remainder after q division)
+control, one lifted coordinate perturbed by 13^5: incidence residual valuation drops to 5
+control, one Koszul entry corrupted by 13^7: factorisation still valid 0 (diagonal entry is not F)
+all checks pass: 1   [1.1 s]

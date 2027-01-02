@@ -1,0 +1,44 @@
+{
+  "weights": {
+    "ambiguity": [
+      [
+        0,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3
+      ]
+    ],
+    "obstruction": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "Uden": 9176764907520,
+    "newton_degree": 28,
+    "missing_root_fault": 4294967296,
+    "relative_rank": 10780
+  },
+  "polynomial": {
+    "roots": 33,
+    "tests": 231,
+    "deleted_largest_fault": true
+  },
+  "normal": {
+    "samples": 380,
+    "missed_by_eight": 340,
+    "max_first_visible_order": 128
+  }
+}
